@@ -1,0 +1,618 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-2652371-text/part-i.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="part-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. PART I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-part-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Indian Lunacy Manual (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-lunacy-manual.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE INDIAN LUNACY MANUAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. PART I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PART V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-part-i">Chapter 1: PART I<a class="headerlink" href="#chapter-1-part-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-part-i">1.1 PART I<a class="headerlink" href="#11-part-i" title="Permanent link">&para;</a></h2>
+<p>Lunatic Asylums in India serve :--</p>
+<p>1. As Hospitals for treatment of acute and curable cases of mental disorder, and</p>
+<p>2. As Homes for the care of incurable cases of insanity and mental deficiency.</p>
+<p>The following is a list of the Government Lunatic Asylums in India and Burma :---</p>
+<p>BENGAL PRESIDENCY ..</p>
+<p>Berhampore (Central Asylum), Bhawanipur.</p>
+<p>Madias (('entral Asylum), Calicut, Waltair</p>
+<p>MADRAS PRESIDENCY ...</p>
+<p>(Vizagapatam).</p>
+<p>Colaba, Naupada (Thana), Ratnagiri, Poona</p>
+<p>BOMBAY PRESIDENCY ...</p>
+<p>(Central), Dharwar, Ahmedabad, Hyderabad (Sind).</p>
+<p>Agra (Central Asylum), Bareilly, Benares,</p>
+<p>UNITED PROVINCES</p>
+<p>PUNJAB ...</p>
+<p>... . Labore (Central A-ylum).</p>
+<p>Dacca, Tezpur.</p>
+<p>ASSAM</p>
+<p>CENTRAL PROVINCES ...</p>
+<p>Nagpur.</p>
+<p>ORISSA</p>
+<p>Patna.</p>
+<p>Rangoon (Central Asylum), Minbu.</p>
+<p>BURMA</p>
+<p>The six central asylums are whole-time charges for their Medical Superintendent.</p>
+<p>There are, at present, no licensed private asylums or hospitals for mental diseases in India.</p>
+<p>Private patients in Asylams may be :---</p>
+<p>(i) Voluntary Boarders.</p>
+<p>(ii) Patients admitted by "Reception Order on Petition."</p>
+<p>(iii) Patients committed to a lunatic asylum by order of a</p>
+<p>Presidency High Court, or District Court after inquisition.</p>
+<p>(I) Voluntary Boarders.- A patient who desires admission to a Lunatic</p>
+<p>Asylum for treatment as a Voluntary Boarder must Act IV, 1912, Bec. 4 apply, in person to the Superintendent. If the</p>
+<p>Superintendent of the Asylum considers the case a suitable one for admission, the Prospective Boarder must then make a written application for admission, which application must be countersigned by two Official Visitors of the Asylum in token of their approval.</p>
+<p>In the Madras Asylum a special form may be obtained from the Superintendent for this purpose. The form is filled up and signed by the Voluntary Boarder.</p>
+<p>Discharge of Voluntary Boarders.</p>
+<p>(a) Voluntary Boarders may be discharged by the Aet IV, 1912, Sec 4</p>
+<p>(2), Sec 81 (i).</p>
+<p>Official Visitors.</p>
+<p>(b) At then own request, on giving 24 hours notice in writing to the Superintendent.</p>
+<p>Voluntary Boarders are subject to the usual rules as regards payment of maintenance, etc.</p>
+<p>(11) Patients admitted by Reception Order on Act IV, 1912, Sec</p>
+<p>7 or 10</p>
+<p>Petition .- The necessary steps for the admission of a patient of this class are as follow :---</p>
+<p>The patient's nearest available relative must ascertain if there is accommodation for the patient in the lunatic asylum; Sec 5 &amp; sequitur and must obtain two medical certificates indicating the mental condition of the patient, on Foim 3 (Act IV, 1912). These medical certificates must be filled in and signed by two Medical Officers, or by a Medical Officer, and a recognised Medical Practitioner, who must examine the patient separately.</p>
+<p>The relative should then fill up and sign the application for the Reception Ordei on Form 1 (Act IV, 1912) and present</p>
+<p>Bec 19.</p>
+<p>the three completed forms within 7 days of the date of medical certification to a First Class Magistrate.</p>
+<p>That Officer will decide if the case is a suitable one for admission to the lunatic asylum, and for this purpose will usually</p>
+<p>Sec 10.</p>
+<p>require the patient to be produced before him. He may, if he deems it necessary, adjourn the enquiry for further evidence.</p>
+<p>If the Magistrate decides that the case is a suitable one for admission, he will make the necessary Reception Order (Form 2,</p>
+<p>Sec. 11 (b)-</p>
+<p>Act IV of 1912) and will require the petitioner, or some other person, to engage in writing to pay the cost of maintenance of the patient.</p>
+<p>The patient, accompanied by those documents, may then be conveyed to the lunatic asylum.</p>
+<p>In case any obstacle should prevent the patient's immediate removal to the asylum, the Magistrate may order the temporary</p>
+<p>Sec. 28.</p>
+<p>detention of the patient in a suitable place and under proper custody.</p>
+<p>Discharge of patients admitted by Reception Order .- Such a patient shall be discharged :---</p>
+<p>(a) At any time, irrespective of his or her recovery, or otherwise, on written application to the Superintendent of the Lunatic Asylum by the person who signed the petition for the patient's Reception Order.</p>
+<p>But, if the officer in charge of the lunatic asylum certifies in writing that the patient is dangerous, and unfit to be at large.</p>
+<p>Sec 82 the patient shall not be discharged</p>
+<p>(b) at any time, by three Official Visitors to the</p>
+<p>Sec 81 lunatic asylum;</p>
+<p>(c) by the High Court, or the empowered Dis-</p>
+<p>Sec 84 trict Court after inquisition.</p>
+<p>(III) Patients jound insane by inquisition .- It any person, possessed of considerable property, and residing within the Secs 38 &amp; 89 jurisdiction of the High Courts of Fort William, Madras, or Bombay, 18 believed to be insane, application for the enquiry into his or her mental condition may be made to the High Court within the junisdiction of which the supposed insane resides, by any relative or by the Advocate-General.</p>
+<p>If the suspected insane resides in the mofussil, application may be made to the District Court by any relative, or by a Public Culator, or by the Government Pleader, as defined in the Civil Procedure Code ; or if the alleged lunatic possesses landed property, by the Collector of the District for the same purpose.</p>
+<p>(For the procedure before the Court-See Chapters IV &amp; V of Act IV of 1912, at pp. 54 to 60 of the Manual.)</p>
+<p>The court applied to may order an inquisition regarding the mental condition of the person alleged to be insane. As a result of the inquisition, the individual in question may be found (a) to be of sound mind; (b) to be of unsound mind, so as to be incapable of managing his or her affairs, but capable of managing himself or herself, and not dangerous to himself or others, and (c) of unsound mind and incapable of managing himself and his affairs.</p>
+<p>In case of finding (b) the court may make such orders as it thinks fit for the managing of the estate of the lunatic, including provision for the maintenance of himself and his family, but need not make any order as to the custody of the patient's person.</p>
+<p>Such a patient may, of course, enter an asylum as a Voluntary Boarder.</p>
+<p>If he should at any time become dangerous to himself or others, an application may be made to a Magistrate for a Reception Order by his wife or nearest relative.</p>
+<p>In case of finding (c), the court may make orders both for the custody of the insane, and for the management of his or her Secs. 45 &amp; 46. 25 estate. In practice, the court either appoints a relative as guardian of the insane's person, or orders the insane to be confined in a lunatic asylum.</p>
+<p>In cases of urgency, when confinement of the individual in an asylum is obviously necessary, application may be made to a Magistrate for a Reception Order on Petition in the usual way, and the patient may be confined in an asylum. Application for inquisition may be subsequently made to the proper court so as to enable the property of the lunatic to be admini-- tered during his period of insanity.</p>
+<p>Relatives of insanes possessing personal or landed property should remember that, for the purpose of administering their insane relatives' property during his period of unsoundness of mind, application for inquisition before the proper court is necessary, and that they take considerable risks by neglecting to make such application.</p>
+<p>Discharge of Patients found Insam by Inquisition.</p>
+<p>Court patients may be discharged from the lunatic a-ylum in which they have been confined :---</p>
+<p>(a) By an order in writing of three Official Visitors of the asylum, one of whom must be a Medical Officer.</p>
+<p>Notice of the order for such discharge must be immediately communicated to the court.</p>
+<p>(b) By order of the court which originally</p>
+<p>Sec. 48 authorised the patient's detention.</p>
+<p>Reduction of charges or exemption from payment in the case of private insanes is made only when it appears to the Official Visitors, or Superintendent that the friends or relatives are unable to pay the whole or part of the maintenance of the patient. For instance, a reduction of charge may be made. when though a man's income is valued at a certain sum, he has to support a family or part of it, or again when a relative or friend who is paying for an inmate shows that, owing to illness or other cause, he cannot reasonably be expected to pay or continue to pay a higher rate.</p>
+<p>When any sum is payable in respect of pay, pension, gratuity or other</p>
+<p>.similar allowance to any person by Government and Act IV of 1912.</p>
+<p>Sec. 95.</p>
+<p>• the person to whom the sum is payable is certified by a Magistrate to be a lunatic, the Government officer under whose authority such sum would be payable if the payee were not a lunatic may pay so much of the said sum as he thanks fit to the person having charge of the lunatic, and may pay the surplus, if any, or such part thereof as he thinks fit for the maintenance of such members of the lunatic's family as are dependent on him for maintenance.</p>
+<p>The Secretary of State for India in Council shall be discharged of all liability in respect of any amounts paid in accordance with this section.</p>
+<p>A man having the means is obliged to maintain Sec 488. C P. C.</p>
+<p>his wife and legitimate or illegitimate child unable to maintain itself.</p>
+<p>Local and Municipal bodies are relieved of all charges connected with pauper lunatics, whether for their maintenance in GONO 815 F of511-88 &amp; No 22 L &amp; lunatic asylums or elsewhere, or for their trans- M of 8-1-91.</p>
+<p>port, etc.</p>
+<p>GENERAL RULES, ETC., IN CONNECTION WITH</p>
+<p>"PRIVATE PATIENTS."</p>
+<p>Medical Officers are not empowered to send Patients to the</p>
+<p>Lunatic Asylum for " Observation."</p>
+<p>Before applying for a Reception Order, enquiry should be made as to whether accommodation is available. As far as possible</p>
+<p>Act IV due notice should be given of time of arrival at the</p>
+<p>Sec. 11 asylum, so that arrangements for diets may be made.</p>
+<p>For each asylum, Official and Non-Official Visitors are appointed by</p>
+<p>Government ; and three of them, one of whom shall- Secs 28 and 29 be a Medical Officer, shall once at least in every month together inspect every part of the asylum and submit a report on it.</p>
+<p>In addition to the monthly inspections, any Official or Non-Official Visitoi may at any time visit and inspect any asylum of which he is a visitor, and may see all inmates, visit all wards, cells, and yards and call for and examine all papers and records. At the close of the visit, the Visitoi shall second in the visitor's book any remarks and suggestions he may wish to make, and the Superintendent shall forward a copy of such second to the Surgeon-General for orders.</p>
+<p>Block- in a special range, on the male and female side of the asylum, are reserved for paying patients. As far as possible the class of paying patients are accommodated together.</p>
+<p>No mechanical means of restraint are used except G O No. 618 of under special circumstances and under the orders of 23rd June 1902 the Superintendent.</p>
+<p>The use of the distinctive asylum clothing is- G O No 669 of 14th May 1872 obligatory only in the case of criminal insanes.</p>
+<p>Separate accommodation is provided for Europeans and Indians. Females and juvenile insanes are attended to by female attendants.</p>
+<p>A private patient may have a private servant, but the latter must be paid for by the insane or his representatives. All patients may be visited in the asylum by relations and friends on Saturdays between 2 and 4 P.M., unless the visit is likely to be prejudicial ; but private patients may be visited on other days by permission of the Superintendent or Deputy Superintendent.</p>
+<p>Letters to and from patients in an asylum must always be submitted to the Superintendent prior to delivery or despatch. If likely to produce or aggravate excitement, a letter to a lunatic will be returned to the writer with an explanatory note. Letters from insanes are forwarded as the Superintendent thinks proper.</p>
+<p>For the mental occupation and recreation of patients, a library, news- G O. No 689, Finl, of papers, periodicals, musical instruments, games and 12th Sept 1895 writing and drawing materials are provided.</p>
+<p>Tractable and well-behaved insanes may at the discretion of the</p>
+<p>Superintendent be allowed to go out for a few hours G. O No 1701, Judi. of 28th Oct 1896.</p>
+<p>a day accompanied by an attendant.</p>
+<p>All patients except such as are excited or seriously ill in hospital are weighed once a fortnight, and a report made to the Surgeon-General; the Superintendent recording therein any remarks regarding those who have lost weight, showing how he has dealt with them.</p>
+<p>Clergymen may be permitted to visit and minister to inmates of their respective denominations. In all cases, the Superin- G O. No 601 Pub, tendent shall decide whether an inmate is in a fit state of 20th March 1879 to receive religious instruction.</p>
+<p>Arrangements can always be made with the asylum officials for relatives or friends to be informed in case of serious illness, or if there is any likelihood of the patient dying. In many cases periodical reports are made on the bodily and mental state of the inmates to relations or friends In case of death, the funeral expenses of paying patients should be defrayed by the person responsible for their maintenance.</p>
+<p>TRANSFER OF INSANES TO EUROPE.</p>
+<p>Insane pappers of European parentage may be transferred to the United Kingdom at the public expense under the following circumstances :-</p>
+<p>(a) If they have an unquestionable settlement in the United Kingdom. and if the Superintendent of the Lunatic Asylum in which they are confined certifies in writing that their transfer home is likely to promote their recovery.</p>
+<p>(b) Or, if they have relatives in the United Kingdom who apply for their transfer, and undertake to bear the cost of their maintenance at home.</p>
+<p>2. These transfers are arranged for by the Government of Bombay, and as a rule the accommodation provided on the Indian troopships returning to England is atilised for the purpose, but when such accommodation is unavailable, and in the case of females, arrangements are made with lines of steamships plying between Bombay and England.</p>
+<p>3. The following procedure will be adopted in such cases :---</p>
+<p>The pauper patients in question shall, in the first place, be admitted to a Central Lanatic Asylum. The Surgeon-General or the Inspector-General of the Province shall be addressed by the friends of the patient who wish him transferred to England, or by the Superintendent of the Asylum in which the lunatic is confined.</p>
+<p>Copies, in triplicate, of the patient's admission documents, and the medical 'history sheet shall accompany the application, as also shall full information regarding patient's European domicile, and the names of any relatives or friends who wish to receive and maintain the patient in the United Kingdom with their written undertaking to that effect.</p>
+<p>4. If the Surgeon-General, or the Inspector-General of the Province considers the case a suitable one for transfer home, he will address the Local Government on the matter.</p>
+<p>5. The Government will deal with each case, as it arises, in direct communication with Lieutenant-General of the Command in which the asy lum where the lunatic is detained, is situated.</p>
+<p>6. (a) Private insanes, not paupers, admitted to the asylums by Reception Order, on petition or otherwise ; or persons found lunatic by inquisition under the provisions of Chapter IV and Chapter V of Act IV of 1912, may, at the discretion of the Local Government, be similarly dealt with, on application being made through the Surgeon-General to Government or Inspector- General of Civil Hospitals of the Province. In such cases, all the expenses of the transfer shall be payable by the relative of the patient who makes the application ; or if the patient is found insane by the High Court of Judicature, after enquiry under Chapters V and VI of Act IV of 1912, in such manner as the coult may order.</p>
+<p>(b) The relatives of lunatics found so by inquisition, or admitted to asylums by Reception Order on petition, or otherwise, may, however, make private arrangements for the transfer of the lunatic home, with, in the former case, the consent of the court, if they so desire.</p>
+<p>In these cases, if the patient is an inmate of the lunatic asylum, he or she must be first discharged under section 32 or 33 of Act IV of 1912, to the care of the relative or friend who applies for the transfer.</p>
+<p>7. Pauper lunatics transferred to the United Kingdom under these rules will be handed over to the Poor Law authorities at their permanent domicile, or to the relative or friend who originally applied for the transfer, or an agent legally authorised by such relative or friend.</p>
+<p>Lunatics cannot be directly transferred from an Indian Lunatic Asylum, to one in the United Kingdom. Fresh certification according to the laws of the United Kingdom on arrival in England is always necessary.</p>
+<p>'8. All particulars regarding the transfer of lunatics to the United Kingdom shall be despatched, before the transfer of the lunatic, by the Government of the Province direct to the Secretary of State for India.</p>
+<p>9. These rules do not apply to insane seamen, who will be sent home under instructions issued by the Board of Trade under the provisions of the Merchant Shipping Act, or to Insane Prisoners and Criminal Lunatics, who are dealt with under Statute 14 and 15 Victoria, Chapter 81; and the orders and directions of the Local Government must, under that Statute, be conveyed to commanders of vessels and others to whom the care and custody of such persons may be committed, as a warrant and authority for their removal to England.</p>
+<p>10. In the event of necessity arising for sending from India to Europe distressed insane persons who are not British subjects, application should be made to the Con-uls or other representatives in India of the Foreign Government to which the lunatics owe allegiance, for the conveyance of such persons direct to their own country.</p>
+<p>If no such assistance should be available, it will be necessary to extend to those non-British subjects the same consideration No 21-558-64. Exas is given to British subject- who are insane. Insane tract from Proceedings of the Govern.</p>
+<p>persons not being of European parentage should, under ment of India in the no circumstances, be sent to England, and even luna- Home Department, Medical, Simla, 29th tics of European patentage should be deported only in Oct 1886.</p>
+<p>cases where their transfer is likely to promote their G. O. No 1284 of 15th May 1886 and No. 8085 recovery, or where there is reason to believe that they of 18th Nov. 1886 have relatives in the United Kingdom who will be able and willing to bear the cost of their maintenance. Persons who, though of European parentage, have been born in India, and spent their whole lives in this country, ought not to be deported to England, unless they have an unquestionable settlement somewhere in the United Kingdom. It is clear that no benefit to lunatic, who are not British-born subjects can, as a general rule, arise from their transfer from the land of their birth to a country where climate is so different from what they have been accustomed to where they have no friends, and where all old associations must be wanting, while, on the other hand, the expense incurred in maintaining them in asylums in England must be considerably greater than if they were retained in asylums in India.</p>
+<p>It is of great importance that the most accurate information should be collected regarding the medical history of every insane patient sent to England, and that this information, together with full particulars concerning his relatives, should be transmitted to the Secretary of State in anticipation of the departure of the insane person from India, in.order that the necessary communications may be sent to the relatives (if any), as well as police authorities, advising them of the expected arrival of the insane person in England or about a given date. Copies of document should also accompany the patient in each case. The responsibility of maintaining pauper lunatics in England rests on the Poor Law Guardians, and these authorities should be enabled before the patient's arrival as. far as possible, to discover the parishes of all those who may possess a settlement original or derivative in the United Kingdom. All such persons, on reaching the United Kingdom, will be treated as ordinary paupers and will be dealt with as such, not by the Secretary of State for India or under his orders but by the Police and Poor Law Authorities of the country.</p>
+<p>Government Medical Officers shall not give a G. O. No 22-6880, certificate as to the mental condition of persons to Medical of 11th Dec 1900.</p>
+<p>effect their removal from this country for confinement in foreign lunatic asy lums.</p>
+<p>Officers of the British or Indian Army and G.O No 685 Public, of 28th May 1912</p>
+<p>Indian Medical Service, when pronounced unmistakably insane, shall not be allowed to return to duty. SUMMARY OF THE RULES RELATING TO THE ADMISSION OF</p>
+<p>PRIVATE PATIENTS INTO THE GOVERNMENT LUNATIC</p>
+<p>ASYLUMS OF THE MADRAS PRESIDENCY.</p>
+<p>I. Private patients are of two classes :---</p>
+<p>(a) Voluntary Boarders</p>
+<p>(b) Patients admitted under section 7 or 10, Indian Lunacy Act, 1912, after application for a Reception Order has been made to a First Class Magistrate by a relative of the patient.</p>
+<p>(a) A Voluntary Boarder is a patient who suffers from some mental disorder and wishes to enter the asylum for treatment Such a patient must apply to the Superintendent for a form, which he (the patient) will fill up, sign and have countersigned by two Official Visitors. He then can enter the asylum as a voluntary patient</p>
+<p>Voluntary Boarders may leave the asylum at any time, on giving the Superintendent 24 hours' notice in writing</p>
+<p>If in possession of means, Voluntary Boarders will pay at the rates laid down in the asylum rules But, if destitute, such prtients may be admitted free.</p>
+<p>(b) To secure the admission of a relative under section 7 or 10. Act IV of 1912, the following document- are necessary-</p>
+<p>(1) (Form I) application for a Reception Order This form must be filled up by patient's nearest relative (or, if not by the nearest relative, the reason should be stated), and presented to a First Class Magistrate of the district or division in which the patient resides, together with-</p>
+<p>(2) Two medical certificates (on Form III) These medical certificates must be signed, one by a Gazetted Medical Officer, and the other by a recognized Medical Practitioner, who must have examined patient separately within the previous seven days.</p>
+<p>(3) Reception Order (Form II). . This document is filled up and signed by the Magistrate, after he has enquired into the case and is the authority for the admission of the patient to the Lunatic Asylum.</p>
+<p>(4) An engagement in writing to the satisfaction of the Magistrate by the petitioner or some other person, to pay the cost of the maintenance of the lunatic in the asylum.</p>
+<p>II The rates at which patients are admitted are graded according to income. In the case of poor patients with families dependent on them, a reduction of charges may be made.</p>
+<p>III. All forms may be obtained free from Government Medical Officers and from the Superintendents of Lunatic Asylums.</p>
+<p>IV. Patients admitted under Reception Order can be removed from the asylum at any time by the relative who petitioned for their admission on making an application in writing to the Superintendent. But the Superintendent may refuse to discharge a patient of this class whom he considers dangerous and unfit to be at large.</p>
+<p>V. All classes of private patients may have private servants, if they pay for them. These private servants are, as a rule, engaged by the Superintendent, and work under his control</p>
+<p>VI. Friends or relatives are permitted to visit patients on Saturday-, between the hours of 2 and 4 PM., or by special arrangement, on other days the Superintendent or Deputy Superintendent giving the nece-sary permission in suitable cases.</p>
+<p>VII. All letters to and from patients must pass through the hands of the Superintendent who is the sole judge as to the advisability of their being delivered to the parties concerned.</p>
+<p>VIII. Arrangements can always be made for report- on the health of the patients being sent to friends or relations and for notice being given in case of sudden or dangerous illness.</p>
+<p>IX. Before applying for the reception of a patient to an asylum. enquiry should be made as to whether accommodation is available and, as fai as possible, due notice should be given of the time of arrival, so that an angements for diet, etc., may be made beforehand.</p>
+<p>SCALE OF HOSPITAL CHARGES. In the ' General Wards' Private Patients, both official and non-official, pay at the following rates -</p>
+<p>Monthly incomes.</p>
+<p>Rates per diem</p>
+<p>Rs. A. P.</p>
+<p>From Rs. 25 to Rs. 49<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">2</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">3</a></sup><sup id="fnref:p19-4"><a class="footnote-ref" href="#fn:p19-4">4</a></sup><sup id="fnref:p19-5"><a class="footnote-ref" href="#fn:p19-5">5</a></sup></p>
+<p>In the ' Special Wards' as follows :-</p>
+<p>Scale of daily</p>
+<p>Scale of daily</p>
+<p>Monthly income of the patient or head charges for charges of a family.</p>
+<p>Government for non-officials.</p>
+<p>officials.</p>
+<p>EUROPEANS AND EURASIANS. Minimum 300 to</p>
+<p>399 400 to</p>
+<p>499</p>
+<p>578 500 to</p>
+<p>599</p>
+<p>699 600 to</p>
+<p>799 700 to</p>
+<p>893 800 to 900 to</p>
+<p>999 1,000 to 1,099 1,100 and above</p>
+<p>NATIVES. Minimum 50 to 75 to 100 to 149 150 to 199 200 to 299 300 and above</p>
+<p>The rates for Europeans and Eurasians</p>
+<p>Children of twelve years of age and less will in all cases be charged half-rates.</p>
+<p>When two or more children of the same person are in the asylum at the same time, the total charge will not exceed the daily rate payable by the head of the family.</p>
+<p>Hospital charges are recovered monthly in arrear. Cheques and money orders should be made payable to the Superintendent.</p>
+<p>2. A sum of money may be deposited with the Steward of the Lunatic Asylum, on behalf of any private patient, for the purchase of clothing and extras not supplied by the asylum, for the payment of carriage or motor hire, etc. All such expenditure to be incurred with the permission of the Superintendent.</p>
+<p>A private patient's ledger is maintained by the Asylum Steward and may be inspected at any time by the patient or his guardian.</p>
+<p><em>Scan pages 8–20 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Indian_Lunacy_Manual_for_Medical_Officers_a.../nid=2652371">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>4 0&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>to .,&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>8 0</p>
+<p>100 to „ 149&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-4">
+<p>12 0</p>
+<p>150 to „ 199</p>
+<p>200 and above&#160;<a class="footnote-backref" href="#fnref:p19-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-5">
+<p>0 0 Children under 15 years-1 rate for the head of the family. Children above 15 years and wives -frac{1}{2} rate for the head of the family. Military patients treated in the General Wards shall be charged the rates</p>
+<p>laid down in the Army Regulations as in Military Hospitals.&#160;<a class="footnote-backref" href="#fnref:p19-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="part-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. PART II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. PART II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
