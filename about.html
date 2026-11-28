@@ -1,0 +1,2065 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/about.html">
+<link rel="prev" href="subjects/index.html">
+<link rel="next" href="install.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>About this library - Pustakālaya</title>
+<link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-shelves" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+About this library
+</span>
+</div>
+</div>
+</div><a href="index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--shelf" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Home
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="books.html" class="md-nav__link">
+<span class="md-ellipsis">
+All books
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subjects/index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Categories
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+About this library
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="about.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+About this library
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-shelves" class="md-nav__link">
+<span class="md-ellipsis">
+The shelves
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#the-collections" class="md-nav__link">
+<span class="md-ellipsis">
+The collections
+</span>
+</a>
+<nav class="md-nav" aria-label="The collections">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a href="#rare-texts-darsana" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-darsana-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-epics-purana-literature" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Epics, Purāṇa &amp; Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-buddhism-jainism-dharma" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Buddhism, Jainism &amp; Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-jyotisa-ganita-language" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Jyotiṣa, Gaṇita &amp; Language
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-history-archaeology" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: History &amp; Archaeology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-folklore" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Folklore
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="#how-it-was-produced" class="md-nav__link">
+<span class="md-ellipsis">
+How it was produced
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#images" class="md-nav__link">
+<span class="md-ellipsis">
+Images
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#your-interests" class="md-nav__link">
+<span class="md-ellipsis">
+Your interests
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-on-this-site" class="md-nav__link">
+<span class="md-ellipsis">
+Reading on this site
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-as-an-app" class="md-nav__link">
+<span class="md-ellipsis">
+Reading as an app
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#adding-a-book" class="md-nav__link">
+<span class="md-ellipsis">
+Adding a book
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#image-credits" class="md-nav__link">
+<span class="md-ellipsis">
+Image credits
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="install.html" class="md-nav__link">
+<span class="md-ellipsis">
+Get the app
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publish.html" class="md-nav__link">
+<span class="md-ellipsis">
+Publish your book
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="format.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book format
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21114249-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An address at the opening of the session of 1847-8 of the Indiana Medical College (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28269858-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Memoir of James Burnes, K.H., F.R.S., &c. &c. &c. : physician-general, Bombay Army (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22337192-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A treatise on the small pox (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2234777x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On ailantus excelsa (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22293498-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cholera and water (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22478711-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An analysis of a series of 500 consecutive operations for primary cataract (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24916560-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Note on the treatment of plague with Yersin-Roux serum at the Indore state plague hospital and in the city of Indore (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-950231-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Demand XVII Chemical Examiner Ayurveda Department Including Grants to Ayurvedic Medical Institutions and Honoraria to Vaidyans and Sanitary Department (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-1251821-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Resolutions on matters of General public Interest (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-1251061-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Ayurveda / ആയുര്‍വേദ (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-1302281-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">23-Ayurveda / 23-അയ്യൂര്‍വേദം (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21020188-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A paper on the sanitary state of Bombay : read before the Public medicine section of the British Medical Association, at Leeds, on the 30th July, 1869. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21135125-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Description of the Missourium, or Missouri leviathan : together with its supposed habits, and Indian traditions concerning the location from whence it was exhumed : also, comparisons of the whale, crocodile, and Missourium, with the leviathan, as described in 41st chapter of the Book of Job / by Alb (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21146020-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Address delivered before the State Medical Society of Indiana : in Indianapolis, November 18th, 1862 / by Theophilus Parvin. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21153966-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An introductory lecture to a course on surgery : in the Indiana Medical College, session 1847-8 / by A.B. Shipman. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21354765-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Rules and regulations proposed by the Board of Health for the purpose of preventing the introduction and spreading of the disease called cholera morbus...to which are added, A warning to the British public against the alarming approach of the Indian cholera / by Sir Gilbert Blane, and the History of (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21362737-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Animal vaccination : being information supplied by the Government of Bombay to that of New South Wales, on the subject of animal lymph and vaccination, and embodying the Bombay Act No. 1 of 1877, for the compulsory vaccination of children in the city of Bombay. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21464844-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Remarks on the operation of bronchotomy / by William Martin, Esq. (Bengal Medical Service). (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21480783-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Madras Medical Service in 1867. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21689982-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Anti-choleraic inoculations in India / by W.M. Haffkine. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22290783-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">[Report on cholera in Calcutta]. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22292494-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A short note on peritoneoclysis, hypodermoclysis, and vesicoclysis in cholera : a paper read before the Bombay Medical and Physical Society, February 6, 1885 / by Cameron Macdowall. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22301847-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">European child-life in Bengal / by J. Fayrer. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22306663-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cholera : a practical study as well as a personal experience / by W. Curran. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22318069-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Surgery in Bengal : an address to the Bengal branch of the British Medical Association / by J. Fayrer. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22320799-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Retrospective address, for the year 1893 / by Rustomjee Naservanjee Khory. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2234987x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Papers on small pox, vaccination, &c. ... / by Robert Pringle. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22350172-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An address delivered to the graduates admitted at the Convocation of the Senate of the University of Madras, held on Monday, April 5, 1878 / by M.C. Furnell. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22353276-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A letter to the Secretary of State for India on the past, present and future of the Indian Medical Service / by 'a surgeon-major'. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22355492-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the attack of cholera, in the central prison at Agra, in 1856 / by John Murray. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22399914-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Rules regarding defects of vision which disqualify candidates for admission into the various departments of the Indian Government Service / by J. Fayrer ; with appendix containing the regulations as to range of vision necessary to qualify a candidate for admission into the Royal Navy, British Army a (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22416985-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A study of the evidence as to the source of the infection which caused the cases of tetanus at Mulkowal, Punjab, India, during inoculation against plague in October, 1902 / by James Cantlie. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22478826-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Hints on cholera and its treatment ... / S. Dickson. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2491650x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The plague prophylactic : what it is, how it is prepared, and what its uses are. Being the substance of a lecture delivered under the auspices of the Bombay Sanitary Association, in the hall of the Health Section of the Bombay Industrial and Agricultural exhibition on the evening of 20th December 19 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24916547-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Memorandum on the recent observations in the serum-therapy of plague in India. Submitted to the sanitary commissioner with the Government of India, September 1907 / by Khan Bahadur N. H. Choksy. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28521845-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian Medical Service and its death warrant. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-243560-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Plague in India, 1896, 1897 Vol. IV (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2683941-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On the Rise and Progress of Rational Medical Eductaion in Bengal: An inrtoductory lecture, delivered on the 15th June 1860, on the Opening of the Twenty-Fifth Sesssion of the Medical College of Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2684028-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An Introductory Lecture addressed to the Students of the Calcutta Medical College, on the 15th June, 1859 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-1003061-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">VII - Ayurveda department / VII-ആയുര്‍വേദ വകുപ്പ് (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-1050601-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">XXVI -Ayurveda. / XXVI-ആയുര്‍വേദം (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-1051330-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">XXV-Ayurveda / XXV-ആയുര്‍വേദം (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2476520x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Preliminary report : an investigation of the results of vaccination from the calf in the various countries of Europe, in India, and America ; with proposals for the establishment of a central government establishment for continuous supply of fresh calf lymph to public vaccinators in Great Britain. P (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24997365-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Third Report of the Committee appointed by the Right Honourable the Governour of Bengal for the  establishment of a Fever Hospital, and for inquiring into Local Management and Taxation in Calcutta. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28520245-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Surgery in Bengal : an address to the Bengal branch of the British Medical Association : at the annual general meeting, 14th February 1865. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2545304-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The First Indian Red Crescent Medical Mission To Europe (Turkey and Roumania) (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22348876-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Suggestions in reference to the present cholera epidemic, for the purification of the water supply, and the reclamation of east London : with remarks on the origin of cholera poison, proofs given in facts connected with the sources of water supply in India, with illustrative incidents descriptive of (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2148160x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On the early seats of cholera in India, and in the East, with reference to the past and present / by John Macpherson, M.D. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22350354-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The early seats of cholera in India, and in the east : with reference to the past and the present / by John Macpherson. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24399097-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Vaccination systems of India / by Shantaram V. Kantak. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21465010-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An account of the system of clinical instruction and examination followed in the Grant Medical College at Bombay, with remarks on medical education / by C. Morehead, M.D. (Principal, and Professor of Medicine.). (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21473146-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Annual address of the President of the South Indian Branch of the British Medical Association / by Surgeon-General G. Bidie. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22273591-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Grievances of surgeons, Indian Medical Service. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2233466x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Is the cholera spasmodica of India a contagious disease? : the question considered in a letter addressed to Sir Henry Halford, Bart., M.D., President of the Board of Health, &c. &c. &c. / by William Macmichael. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22337209-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An essay on the culture and manufacture of indigo : to which was awarded the prize of eight hundred rupees by the Madras Government, 1860 / by John Shortt. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2684003-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Medical College of Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21954239-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On the epidemics of the Bengal and North-West Presidencies / by K. MacKinnon. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22292664-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The later history of spirillum fever at Bombay, 1882-83 : memoir based upon cases read before the Medical and Physical Society / by H.V. Carter. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2474931x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Note on the epidemic connection of the cholera of Madras and Bombay with the cholera epidemics of the Bengal Presidency. / By James L. Bryden. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21909635-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The historical relations of ancient Hindu with Greek medicine in connection with the study of modern medical science in India : being a general introductory lecture delivered June 1850, at the Calcutta Medical College (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24765120-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Rules regarding the measures to be adopted on the outbreak of cholera or appearance of small-pox (G.O.C.C. No. 193, dated 3. Aug. 1870). (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28043807-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of proceedings at the Madras Medical College for the purpose of granting diplomas to native candidates for graduation, 27th April, 1852. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2650845-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Guide to the Royal Botanic Garden, Calcutta (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21635183-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cataract in the Madras presidency Southern India : with a tabular statement of five hundred cases / by T. H. Pope. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22334683-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Observations on cholera : comprising a description of the epidemic cholera of India, the mode of treatment, and the means of prevention / by T.J. Pettigrew. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-hakimajmalkhan-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Hakim Ajmal Khan (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22287930-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Statistics of cholera / by Edward Balfour. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22352703-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Statistics of unnatural deaths in Madras and other presidencies and provinces in India / by R.S. Mair. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22276774-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Retrospective address (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24751327-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Papers relative to the disease called cholera spasmodica in India, now prevailing in the north of Europe (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24916559-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An address on the general pathology and serum treatment of plague (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2840709x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On the preparations of the Indian hemp, or Gunjah (Cannabis indica) (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21080379-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cholera, its character and treatment (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21353426-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A treatise on the epidemic cholera of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21353530-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on epidemic cerebro-spinal meningitis in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21465022-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An introductory lecture delivered in the Grant Medical College at Bombay, on the 15th June, 1853, at the opening of the session 1853-54 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21947612-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Observations on the nosological arrangement of the Bengal medical returns (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2195897x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Papers relative to the disease called cholera spasmodica in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22320313-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Abstract of the Report of the Leprosy Commission in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22350627-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On the influence exercised by trees on the climate of a country (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22374668-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cholera morbus (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2241213x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Reports on the asylums for European and native insane patients at Bhowanipore and Dullunda for 1856 and 1857 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22651093-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Indian Medical Service past and present (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24749321-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the general aspects of epidemic cholera in 1872 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24997262-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Abridgement of the Report of the Committee appointed by the Right Honourable the Governour of Bengal for the Establishment of a Fever Hospital (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-236661-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Committee on the Organisation of Medical Research Under the Government of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-236802-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Committee on the Organisation of Medical Research Under the Government of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-241505-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the Caoutchouc of Commerce (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b20410621-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On a ready method of administering remedies adapted to the requirements of medical practitioners, especially those who practice in country districts, India and the colonies [electronic resource] : containing a materia medica, adapted to the method, and comprising all the essentials of the pharmacpi (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21052219-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A catalogue of Indian medicinal plants and drugs (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21054630-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An historical account of the plague and other pestilential distempers which have appeared in Europe (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-catalogueofindia00flem-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A catalogue of Indian medicinal plants and drugs (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-242344-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Topography of Calcutta (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21120006-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The house-keepers' guide and Indian doctor (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21353438-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Essay on cholera (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21356634-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Drainage Committee, Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-238189-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">East India- Medical Services Committee (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2652371-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian Lunacy Manual (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21353542-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Observations on the cholera morbus of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22285271-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Index to books and papers on the physical geography, antiquities, and statistics of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22364985-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The principal diseases of India, briefly described (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24400683-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Banting in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24766823-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Annual report of the Medical College of Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28036761-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">In memoriam: Theodore Duka, 1825-1908 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21353712-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Memoir on the cholera morbus of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21111972-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An address on American literature (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22287620-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the treatment of leprosy with gurjun oil and other remedies in hospitals of the Madras Presidency (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22333137-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The non-bacillar nature of abrus-poison (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-237186-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Committee Appointed by the Government of India to Examine the Question of the Re-Organization of the Medical Services in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2675817-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Observations on the Evidence Contained in the Stational Reports Submitted to Her By the Royal Commission on the Sanitary State of the Army in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21358138-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Preliminary report on an investigation of the results of vaccination from the calf in the various countries of Europe, in India, and America (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21358291-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">London Vaccine Institution (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22314313-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Medico-legal experience in Calcutta (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22392798-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Modern Indian leprosy (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2106202x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Serious crime in an Indian province (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21468746-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Suc̲ruta-samhita ̄ (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24766847-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Annual report of the Medical College of Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28149130-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the vaccination in the province of Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b29290545-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A catalogue of Indian medicinal plants and drugs (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21943746-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Notes on Bright's disease of the kidney (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-241389-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Medico- Topographical Account of Bikanir (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-241910-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian Medical Service (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-indianoperationo00elliiala-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian operation of couching for cataract (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22372027-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Hindu medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2440035x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Science of sphygmica or sage kanád on pulse (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-proceedingsofcha01char-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The proceedings of the Charaka Club (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-243469-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Sketch of the Flora of British India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b20413415-001-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Pharmacographia indica (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21310245-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Pharmacographia (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-colloquiesonsimp00orta-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Colloquies on the simples & drugs of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b20471099-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Ayurvedic medicines (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21701064-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Commentary on the Hindu system of medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21720071-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A digest of the principles and practice of medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24758863-0001-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Review of the history of medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24758863-0002-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Review of the history of medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-241698-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Matheran Hill (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-241811-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Western Rajputana States (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-242374-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Essay on the Productive Resources of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-243191-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Visit to the Court of Sinde (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-243971-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Transactions of the Medical and Physical Society of Calcutta (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22281538-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An essay on the antiquity of Hindoo medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-in-ernet-dli-2015-196157-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Ayurvedic System Of Medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b33095346-0001-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An essay on the antiquity of Hindoo medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-india-history-resource-89011-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Ayurvedic System of Medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-pharmacographiah00flck-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Pharmacographia (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-proceedingsofcha02char-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The proceedings of the Charaka Club (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-proceedingsofcha04char-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The proceedings of the Charaka Club (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21161823-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian practice of medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21155331-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian doctor's dispensatory (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21355861-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The sanitation of British troops in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21982661-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Thesis on the nature and history of plague, as observed in the North-Western Provinces of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24398469-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Suggestions in regard to sanitary works required for improving Indian stations (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21150874-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Silver-knife (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-242613-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Economic Botany of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24766811-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Annual report of the Medical College of Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2491549x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Sketch of the medical history of the native army of Bombay, for the year 1876 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-developmentofind031932mbp-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Development Of Indian Agriculture (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-glimpsesintolife00pfle-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Glimpses into the life of Indian plants (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-glimpsesintothel031226mbp-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Glimpses Into The Life Of Indian Plants (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-handbookofindian030505mbp-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Handbook Of Indian Agriculture (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-in-ernet-dli-2015-44886-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Kautilya (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ayurvedaorhindus00unse-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Ayurveda or The Hindu System Of Medical Science (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21017645-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A short history of the "Medical women for India" fund of Bombay. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21353347-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Observations on idiopathic dysentery, as it occurs in Europeans in Bengal, particularly in reference to the anatomy of that disease. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21974263-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Scientific memoirs by medical officers of the Army of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22295318-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">One year's statistics of lithotomy operations performed in the Hyderabad Civil Hospital, Sind, India / by B.C. Keelan. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22313436-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cholera asiatica maligna (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24749308-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the general aspects of epidemic cholera in 1869 : a sequel to A report on the cholera of 1866-68 / by James L. Bryden. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24914988-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Memorandum on the age tables and rates of mortality of the Indian census of 1901 / by G. F. Hardy. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24997274-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Second Report of the Committee appointed by the Right Honourable the Governour of Bengal for the Establishment of a Fever Hospital, and for inquiring into local management and taxation in Calcutta. (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-237575-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on Indian Labour Emigrating to Ceylon and Malaya (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-240921-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Advice to Officers in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-241583-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Twenty-Second Annual Report: Of the National Association for Supplying Female Medical Aid to the Women of India, For the Year 1906 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-241618-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Medico-Topographical Account of Kota and Jhalawar with Plans (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-242275-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the Medical Topography and Statistics of the Presidency Division of the Madras Army (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2567301-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Plants and Drawings of Athenian Buildings (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2111402x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An investigation of the properties and effects, of the Spiraea trifoliata of Linnaeus, or Indian physic (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21159191-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An experimental dissertation on the Spigelia marilandica, or Indian pink (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22345498-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Measures for the prevention of cholera among European troops in northern India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2113666x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Dr. H.W. Libbey's Indian medical infirmary and national bath rooms (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21721506-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A dissertation on the best mode of treating spasmodic cholera (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21950313-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On cholera, more especially as it has occurred during late years in British India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22325037-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Deaths in Bombay (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22353781-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Dengue (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22400631-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Deaths in Bombay (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24916523-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Serum-therapy of plague in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24976386-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A treatise on vaccination (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24976714-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cholera (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-235859-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Indian Jail Committee (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-242862-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Medico-Topographical Account of Deoli, Rajputana (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2651675-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">India for the Indians (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2683216-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Culture of Exotic Roses in India Made Easy (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-in-ernet-dli-2015-63712-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Short Account Of The Antiquity Of Hindu Medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22337751-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Elephantiasis orientalis (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22370079-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An appeal from the surgeons of the Indian Medical Service (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22383360-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Lecture on the action of the cholera poison on the body, and its nature and history outside the body (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28038344-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Age and length of service as affecting the sickness and mortality of the European army (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2652330-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian Lunacy Manual (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-keralalegislativeassembly-proceedings-1300159-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Voting of Demands for grants - Ayurveda (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21356154-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Malaria in the Duars (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21357225-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Smallpox and vaccination in British India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21366020-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on cholera in southern India for the year 1869 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24997328-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Appendix I. to Second Report of Committee upon the Fever Hospital and Municipal Improvements (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21359866-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The sanitation of British troops in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24915506-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Medical and sanitary report for the native army of Bombay, for the year 1877 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-235881-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Army in India Committee (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-237546-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Pilgrim Committee (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-237593-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">General Report on Eight Investigations into the Finance and Marketing of Cultivators Cotton (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-pharmacopcea-of-life-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Pharmacopoea of life (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-39002086311033-med-yale-edu-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A short history of Aryan medical science (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-anessayonantiqu00roylgoog-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">An Essay on the Antiquity of Hindoo Medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21365921-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A note on the sanitation of Calcutta (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22400588-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Dorjé-Ling (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24764371-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Notes of medical experiences in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2476680x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Annual report of the Medical College of Bengal (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-236096-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Royal Commission on Agriculture in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2547040-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Short History of Aryan Medical Science (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2547873-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Remarks on the Uses of Some of the Bazaar Medicines and Common Medical Plants of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2683497-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A voyage to India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-3069784-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Remarks on the Uses of Some of the Bazar Medicines and Common Medical Plants of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-proceedingschar00clubgoog-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The proceedings of the Charaka club (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-shorthistoryofar00bhag-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A short history of Aryan medical science (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21366032-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Supplement to the Account of plague administration in the Bombay Presidency (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21954215-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On the epidemic cholera (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28406886-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the medical topography and statistics of the Presidency Division of the Madras Army (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b29338657-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Taleef shereef (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-bibliothecaindi01indigoog-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Bibliotheca Indica (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2559529-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Neilgherries (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-in-gov-ignca-35316-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Some account of the general and medical topography (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21068355-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Rough notes of a trip to Reunion, the Mauritius and Ceylon (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2107088x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Epitomes of three sciences (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24907017-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report and evidence taken by the Committee appointed to enquire into the pay, status, and conditions of service of the medical officers of the army (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28149129-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">General report no 5 on the lunatic asylums, vaccination, and dispensaries in the Bengal presidency, 1872 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24751406-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Medical and sanitary reports of the native army of Madras for the year 1874 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2814921x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the cholera epidemic of 1872 in Northern India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2723293-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Surgical Instruments of the Hindus (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-3004386-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Bombay Artillery (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21046566-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Practical observations on the hygiene of the army in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24915014-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on typhoid or enteric fever in relation to British troops in the Madras command (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24925081-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Medical, geographical, and agricultural report of a committee appointed by the Madras government to inquire into the causes of the epidemic fever which prevailed in the provinces of Coimbatore, Madura, Dindigul, and Tinnivelly, during the years 1809, 1810, and 1811 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-in-gov-ignca-20558-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Medicine, magic, and Religion (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21118061-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The vegetable family physician (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21458522-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The causes, symptoms and treatment of Burdwan fever (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2240062x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">On the supply of water to Bombay (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24401092-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Experiences of an army surgeon in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b2474878x-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Cholera (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24764280-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Anglo-Indian's health abroad and at home (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21154697-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian doctor's dispensatory (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21354674-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Medical, geographical, and agricultural report of a committee appointed by the Madras Government to inquire into the causes of the epidemic fever which prevailed in the provinces of Coimbatore, Madura, Dindigul, & Tinnivelly, during the years 1809, 1810, and 1811 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21983252-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Topography of Assam (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22290874-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on pilgrimage to Juggernauth, in 1868 (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b22345267-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report on the prevalence & characters of leprosy in the Bombay Presidency, India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21153231-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">The Indian guide to health (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21164502-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Observations on the climate in different parts of America (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b21351685-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Malarial fevers and malarial parasites in India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b24400907-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Food-grains of India (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-b28037637-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Outline of the topography and statistics of the southern districts of Oud'h (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-236520-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Mesopotamia Commission Report (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-236754-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Report of the Coalfields Committee (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-240625-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Medico-Topographical Account of Ajmere, Rajputana (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2665302-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Arabian Medicine (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2674719-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Observations on the Neilgherries (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2682663-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">A Plea for Malaria (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-2684190-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">Memories of Seven Campaigns (machine-read text)</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rare-ayurveda/lib-ic-3076746-text/index.html" class="md-nav__link">
+<span class="md-ellipsis">First Book of Indian Botany (machine-read text)</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-shelves" class="md-nav__link">
+<span class="md-ellipsis">
+The shelves
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#the-collections" class="md-nav__link">
+<span class="md-ellipsis">
+The collections
+</span>
+</a>
+<nav class="md-nav" aria-label="The collections">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a href="#rare-texts-darsana" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-darsana-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Darśana II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-veda-upanisad-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Veda &amp; Upaniṣad II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-epics-purana-literature" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Epics, Purāṇa &amp; Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-buddhism-jainism-dharma" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Buddhism, Jainism &amp; Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-ayurveda-sciences" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Āyurveda &amp; Sciences
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-jyotisa-ganita-language" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Jyotiṣa, Gaṇita &amp; Language
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-history-archaeology" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: History &amp; Archaeology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-silpa-vastu-art-music-ii" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Śilpa, Vāstu, Art &amp; Music II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#rare-texts-folklore" class="md-nav__link">
+<span class="md-ellipsis">
+Rare Texts: Folklore
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="#how-it-was-produced" class="md-nav__link">
+<span class="md-ellipsis">
+How it was produced
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#images" class="md-nav__link">
+<span class="md-ellipsis">
+Images
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#your-interests" class="md-nav__link">
+<span class="md-ellipsis">
+Your interests
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-on-this-site" class="md-nav__link">
+<span class="md-ellipsis">
+Reading on this site
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#reading-as-an-app" class="md-nav__link">
+<span class="md-ellipsis">
+Reading as an app
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#adding-a-book" class="md-nav__link">
+<span class="md-ellipsis">
+Adding a book
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#image-credits" class="md-nav__link">
+<span class="md-ellipsis">
+Image credits
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="about-this-library">About this library<a class="headerlink" href="#about-this-library" title="Permanent link">&para;</a></h1>
+<p>Pustakālaya is a reading room for the knowledge traditions of the Indian subcontinent, beginning with the
+twenty-four volumes of <em>Bhāratīya Jñāna Paramparā</em>. Tap a cover to start reading where you left off; every
+volume can be kept on your device for reading without a connection.</p>
+<h2 id="the-shelves">The shelves<a class="headerlink" href="#the-shelves" title="Permanent link">&para;</a></h2>
+<p>The library is kept on 12 sites, called shelves, at the same address. Their books are listed here with the others: a cover leads to the book on its own shelf, and your reading progress goes with you.</p>
+<ul>
+<li><a href="https://pustakalaya-org.github.io/rare-darsana/">Rare Texts: Darśana</a>, the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies: 346 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-darsana-2/">Rare Texts: Darśana II</a>, the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies: 87 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-veda/">Rare Texts: Veda &amp; Upaniṣad</a>, the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies: 220 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-veda-2/">Rare Texts: Veda &amp; Upaniṣad II</a>, the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies: 1 book</li>
+<li><a href="https://pustakalaya-org.github.io/rare-epics/">Rare Texts: Epics, Purāṇa &amp; Literature</a>, the Rāmāyaṇa, the Mahābhārata, the Purāṇas, poetry and the Tantras: 204 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-dharma/">Rare Texts: Buddhism, Jainism &amp; Dharma</a>, Buddhist and Jaina texts and the Dharmaśāstras and law books: 276 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-ganita/">Rare Texts: Jyotiṣa, Gaṇita &amp; Language</a>, astronomy, mathematics, grammar and the languages of India: 212 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-history/">Rare Texts: History &amp; Archaeology</a>, history, archaeology, inscriptions and the gazetteers: 173 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-art/">Rare Texts: Śilpa, Vāstu, Art &amp; Music</a>, architecture, sculpture, painting, music and drama: 102 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-art-2/">Rare Texts: Śilpa, Vāstu, Art &amp; Music II</a>, architecture, sculpture, painting, music and drama: 26 books</li>
+<li><a href="https://pustakalaya-org.github.io/rare-folklore/">Rare Texts: Folklore</a>, the folk tales, songs and customs of India: 109 books</li>
+</ul>
+<h2 id="the-collections">The collections<a class="headerlink" href="#the-collections" title="Permanent link">&para;</a></h2>
+<h3 id="rare-texts-darsana">Rare Texts: Darśana<a class="headerlink" href="#rare-texts-darsana" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 346 books by A. Berriedale Keith, A. Govindscarya Svamin, A. King (translator), A. P. Mukerji, Abhay Kumar Majumdar, Abhedânanda Swâmi, Aiyar, N. Vythinatha, Alan Butterworth, Aleister Crowley, Ananda Acharya, Annambhatta, Annie Besant, Annie Wood Besant, Arthur Berriedale Keith, Asiatic Society of Bengal., Aurobindo, Aurobindo Ghose, B.R. Rajam Aiyar, Badarayana, Badarayana; George Thibaut (translator), Baij Nath, Ballantyne, James Robert, 1813-1864, Banerjee, B. N., Basu Major B. D., Basu, b.d. (editor), Bdaryaa, Sankarcarya, Rmnuja, George Frederick William Thibaut (translator), Bharatitirtha, Bhattacharyya, H.D. (editor), Bose, Pramatha Nath, Bose, Roma, Tr., Bragdon, Claude, Bryan Sewall Stoffer, Bābā Premānand Bhārati, C Venkatarava, C.M. Padmanabha Char, Charles Freer Andrews, Basil Alfred Yeaxlee, Charles Johnston, Charles Johnston (translator), Charles Rockwell Lanman, Chatterji, Jagadish Chandra, Chinmayananda Swami, Christopher Isherwood (editor), Christopher Isherwood, Gerald Heard, Aldous Huxley, Swami Vivekananda, Colȯnel Vans Kennedy, Curzon, Lord, Damodar Satwalekar, Daniel R. Stephen, Dasgupta, Surendranath, Date, V.h., Davies, John, d. 1890, E. B. Cowell (translator), Edward Carpenter, Emma Hawkridge, F Max Muller, K M, F. Max Muller, F. Max Muller (editor); George Thibaut (translator), Friedrich Max Müller, G Krishna Sastri, G.R. Malkani, R. Das, T.R.V. Murti, Ganganatha, Ganganatha Jha, Ganganatha Jha (editor), Gautama, Georg Buhler, George Adolphus Jacob, George Small, George Thibaut, George Thibaut (translator), Gotama Buddha, Graves Champney Haughton, Gunada Charan Sen (translator), H. D. Bhattacharyya (editor), H.H. Wilson, H.T. Colebrooke, Hamid Raza, Hardy, R. Spence (Robert Spence), 1803-1868, Hereward Carrington, Hervey DeWitt Griswold, J.F.C. Fuller, Jagadisa-Chandra Chattopadhyaya, Jagadisha Chandra Chatterji, Jaimini, James Ballantyne, James Haughton Woods, James Haughton Woods (translator), Vyasa, Vachaspati Misra, James R Ballantyne, Jha, Ganganatha, Jogendra Chunder Ghose (editor), John Davies, John Davies (translator), John Wilson, Joseph Mullens, Julian Johnson, K Chakravarti, K Sundararama Aiyar, K. A. Krishnaswami Iyer, K. Narayanacharya, K. Narayanaswami Aiyer, K.V. Mulbagala, Kanada; Sankara Misra; Chandrakanta Tarakalankara; Jayanarayana Tarkapanchanana; Nandalal Sinha (translator), Kapadia, S.A., Kapila, Kapila; Fitzedward Hall (translator), Kapila; J. R. Ballantyne (translator), Kapila; James R. Ballantyne (translator), Kapila; James Robert Ballantyne (translator); Fitzedward Hall (editor), Karbhari, Bhagu F. Ed., Kendall, Patricia, Kesava Misra; Poul Tuxen (translator), Kovoor T. Behanan, Krishna Mohan Banerjea, Kumārila Bhaṭṭa, L. N. Fowler, Lala Sreeram, Lanman, Charles Rockwell, 1850-1941, Lilian Whiting, Lily Adams Beck, Lionel David Barnett, Madhava Acharya, Madhavananda Swami, Mahanam Brata Brahmachari, Manassukharama Suryarama Tripathi, Manilal Nabhubhai Dvivedi (translator), Manilal Nabhubhi Dvivedi, Melville T. Kennedy, Monier Monier-Williams, Sir, Monier Williams, Monier-Williams Monier, Müller, Friedrich Max, 1832-1900; Royal Institution of Great Britain, Nagaraja Rao P., Nalluswamy Pillai J.M Meikandar, Not Available, P. T. Srinivasa Iyengar, Paramananda Swami, Paramananda, Swami, 1884-1940, Paramhansa Yogananda, Patanjali; Vyasa Sankhya-pravachana-bhashya; Vācaspatimiśra, fl. 976-1000. Yogatattvavaisāradī; Woods, James Haughton, 1864-1935 tr, Patañjali, Patañjali; William Quan Judge, Paul Deussen, Paul Deussen, C. Mabel Rickmers (translator), Paul Deussen, Charles Johnston (translator), Paul Deussen, James Haughton Woods (translator), Catharine Bird Runkle (translator), Peter Peterson, Prabhu Dutt Shastri, Pula Brunton; K.p. Churamani, Puran Chand Nahar; Krishnachandra Ghosh Vedantachintamoni, R. Gordon Milburn, R. Spence Hardy, R.W. Frazer, Rabindranath Tagore, Radhakrishnan, Radhakrishnan, S., Rajan Iyengar, Tirumangalum Chrishna, Ram Chandra Bose, Rama Prasad, Ramacharaka, Ramacharaka Yogi, Ramakrishna, Gupta, Mahendra Nath, Vedanta Society, Ramakrishna-vivekananda Center Of New York, Ramanuja, Rangacharya, Malur, Rāmachandra Vasu, Rev. W. Ward, Richard Garbe, Rifgt Hon. Proffessor Max Muller, Robert Spence Hardy, Roma Bose, Roma Bose (translator), Ronaldshay, Roy, U.N., S'rimat Kuvalayananda J. G. Gune, S. K. Belvalkar R. D. Ranade, S. Muzumdar, S. Radhakrishnan, S.H. Kellogg, Sadajiro Sugiura, Edgar Arthur Singer (editor), Sadananda Yogindra; James Robert Ballantyne (translator), Sadānanda Yogīndra, Sadānanda Yogīndra (translator), Samuel Johnson, Sankaracarya, Sankarakarya, George Thibaut (translator), Saroj Kumar Das, Sarvepalli Radhakrishnan, Sāyaṇa, Sh Chandra Banerji, Sister Devamata, Sister Nivedita, Sivananda Saraswati, Sri Krishna Prem, Sri Sadananda Yogindra Saraswati, Swami Nikhilananda (translator), Sundar Ram Iyer, Surendranath Das Gupta, Surendranath Dasgupta, Swami A. P. Mukerji, Swami Abhedananda, Swami Abhedānanda, Swami Bodhananda, Swami Narvedananda, Swami Paramananda, Swami Paramanande, Swami Pratyagatmananda Saraswati, Swami Rama Tirtha, Swami Ramakrishnananda, Swami Sivananda, Swami Sivananda Saraswati, Swami Vivekananda, Swami Vivekānanda, Swami,vivekanandh, Swâmai Abhedânanda, Swâmi Vivekânanda, T Rajagopalachariar, T. W. Rhys Davids, T. W. Rhys Davids and Hermann Oldenberg, T.R. Srinivasa Ayyangar, S. Subrahmanya Sastri, The Rev J J Lucas, U. Ghoshal, Udayanācárya, Unknown, Urquhart, W. S. (William Spence), 1877-1964, Vacaspatimisra, Ganganatha Jha (translator), Vasant G. Rele, Vasu, Sris Chandra (translator), Vasudev Anant Sukhtankar, Vasudeva J. Kirtikar, Vasudeva J. Kirtikar Rao Bahadur; Mukund R. Jayakar, Venkateswara, S.V., Victoria Institute (Great Britain); Monier-Williams, Monier, Sir, Vihari Lala Mitra, Vivekananda, Vivekananda, Swami, 1863-1902. n 80032751, Von hbe maung Tin, W. B. Yeats Shri Purohit Swami, W.B. Yeats, Shri Purohit Swami (translator), W.y. Evans-wentz, William Joseph Flagg, William Quan Judge, William Thomson, William Walker Atkinson, YOGI RAMACHARAKA, Yogi Ramacharaka, j.n. Mukerji, the Advaita Ashrama.</em></p>
+<p>Machine-read texts of rare books on the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-darsana-ii">Rare Texts: Darśana II<a class="headerlink" href="#rare-texts-darsana-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 87 books by ANNIE BESANT, Abhedananda Swami, Abhedananda, Swami, 1866-1939, Aiyar B. R. Rajam, Almora (Divya-Jyoti), Arundale,George S., Badarayana, Badarayana; Sankaracarya; Ramanuja, 1017-1137; Thibaut, George Frederick William, 1848-1914, Bdaryaa; Sankarcarya; Rmnuja, 1017-1137; Thibaut, George Frederick William, 1848-1914, Brahmachari Gitanand, Das, Tatini Ed., Dasgupta, Surendranath., Day, Lal Behari, Ed., Dutt, Romesh Chunder, Edward Byles Cowell (part 1, from Sanskrit), Max Müller, and Takakusu Junjiro (Amitâyur), Friedrich Max Muller, G. B. Foster, George Thibaut, Ghose, Aurobindo, 1872-1950, Kapila; Vijnañabhiksu, fl. 1550, Lectures by Swami Vivekananda, Madhava Acharya, Narayanaswami Aiyar, K, Not Available, Old, W. Gorn, P. M. Modi, Paramananda Swami, Paramananda, Swami, 1884-1940, Patañjali; Judge, William Quan, 1851-1896; Connelly, J. H. (James Henderson), 1840-1903 joint ed, Patañjali; Christian Literature Society for India; Murdoch, John, 1819-1904, Radhakrishnan, S. (Sarvepalli), 1888-1975, Rolland, Romain, 1866-1944, S. Radhakrishnan, Sarvapalli Radhakrisnan, Satischandra Chatterjee, Sir Monier Monier Williams, Sri Ramanuja, M Rangacharya, MB Varadaraja Aiyangar, Surendranath Dasgupta, Swami Swarupananda (editor), Swami Vivekananda, Swarupananda, Swarupananda (editor), T. W. Rhys Davids, Theodor Goldstucker, Tripathi Manssukharma Suryarma, Unknown, Various Author, Vivekananda, Swami, 1863-1902, Vivekananda, Swami, 1863-1902; Patañjali, Vivekananda, Swami, 1863-1902; Patañjali, Wassan, yogi, 1882- [from old catalog].</em></p>
+<p>Machine-read texts of rare books on the darśanas: Nyāya, Sāṅkhya, Yoga, Mīmāṃsā and Vedānta, in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-veda-upanisad">Rare Texts: Veda &amp; Upaniṣad<a class="headerlink" href="#rare-texts-veda-upanisad" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 220 books by A. Mahadeva Sastri, A. Mahadeva Sastri (translator), A. Mahadeva Sastri,, A. Mooslim, A.A. Macdonell, M.A., Ph.D., Hon. LL.D., Abel Bergaigne, Abinas Chandra Das, Albert Pike, Arthur Berriedale Keith, Arthur Berriedale Keith (translator), Aurobindo, Bal Gangadhar Tilak, Berriedale Keith, Arthur, Berriedale,Keith Arthur., Brian Brown, Brian Brown (editor), Brown, B. H. (Brian H.), Burman, Debajyoti, Ed., Butler, William, Butler, William, 1818-1899, Bábu Rájendralála Mitra, Chandra Basu, Charles Johnston, Christian Literature Society for India, Cook F. C., David C Muthu, Dayananda Sarasvati, Swami; Durgaprasada, of Lahore (translator), Deussen, Paul, Dutt, Romesh Chunder, 1848-1909, E W West, Edward B. Eastwick, Edward Moor, Edward Washburn Hopkins, Eggeling, Julius, 1842-1918, Eggeling, Julius, 1842-1918, ed. and tr, Ernest P. Horrwitz, F. Max Muller, F. Max Muller (editor), F. Max Muller (editor), Julius Eggeling (translator), F. Max Muller (translator), F. Max Mullet (editor and translator), Ferdinand Kittel, Frederic Charles Cook, Friedrich Max Müller, G. Srinivasa Murti (editor), Ganga Prasad Upadhyaya (translator), Georg Buhler, George Thibaut, George Thibaut (translator), Ghose, Jogendra Chunder, Ed., Griffith Ralph H., Griffith Ralph T. H, Griffith, Ralph T. H. (Ralph Thomas Hotchkin), 1826-1906, Griffith, Ralph T.H., Griffith, T. H. Ralph, Tr., Griswold, Hervey De Witt, Gustav Holst, H Kern, H Oldenberg, H. H. Wilson, H. Oldenberg, H. W. Wallis, H.H. Wilson, H.T. Colebrooke, H.h. Wilson, Har Bilas Sarda, Har Nârâyana, Herbert W. Magoun, Hermann Jacobi, Hermann Oldenberg (editor), (translator), F. Max Müller (editor), (translator), Hermann Oldenberg, Otto W Weyer, Albert Hogni Stefánsson Gunlogsen, Hopkins, Edward Washburn, 1857-1932, Horace Hayman Wilson (translator), Edward Byles Cowell (translator), William Frederick Webster (translator), J Talbays Wheeler, J. Eggeling, J. Muir, J. Stevenson, J. Stevenson (translator), J. T. Wheeler, J. Talboys Wheeler, Jaimini, James Talboys Wheeler, Jha, Ganganath Tr., John Stevenson (translator), Julius Eggeling, Julius Eggeling (translator), Julius Jolly, L.D. Barnett, Lala Ganeseshi Lal, Lokamanya Balgangadhar Tilak, M. M. Kunte, Macdonald, K. S., Macdonald, Kenneth Somerled, Macdonell, Arthur Anthony, 1854-1930, Mahadeva Sastri A, Major B D Basu, Majumdar, R.C., Manmatha Nath Dutt (editor), Manning, MRS., Margaret Macnicol (editor), Maurice Bloomfield, Maurice Phillips, Max Muller, Mitra, Rajendralala, Monier Monier-Williams, Monier Williams, Monier-Williams, Monier, Sir, 1819-1899, Muller, F. Max, Nagendranath Ghose, Nagendranath Ghosh, Nateshan G A And Company, Not Available, Npendra Kumar Dutt, Patanjali, Praphullachandra Basu, Prasad, Beni, Radhakrishnan, Raja Rammohun Roy, Rajeswar Gupta, Ralph T. Griffith, Arthur Berriedale Keith, Maurice Bloomfield, Ralph T. H. Griffith, Ralph T. H. Griffith (editor), Ralph T. H. Griffith (translator), Ralph T.H. Griffith, Ralph T.h.griffith, Ralph Thomas Hotchkin Griffith, Ralph Thomas Hotchkin Griffith (editor and translator), Ranade, R. D., Rapson, E.J., Rig-Veda, Robert Ernest Hume, Roer, E., Dr., Romesh Chunder Dutt, Roth, Rudolf von, 1821-1895; Mackichan, D. (Dugald), 1851-1932, Röer, Edward, 1805-1866, Rulia Ram Lashyap, Samuel Beal, Sankaracarya; Suresvaracarya; Madhava, son of Chavunda, d.1391?; Mahadeva Sastri, Alladi, d. 1926?; Madhava, d. 1386, Sastri, Sitaram, Sastri, Sivanath, Sitanath Tattvabhushan, Sitaram Sastri, Swami Nikhilananda, Swami Sankarananda, Swami Sharvananda, T. W. Rhys Davids, T. W. Rhys Davids and Hermann Oldenberg, T.H. Griffith; H.R. Bhagavat, T.h. Griffith, Taittirya Sanhita, U.N. Ghoshal, Unknown, V. Rangacharya, Vincenc Lesný, Vireswarananda,swami, W. D. Whitney, W. Norman Brown, W. S. Urquhart, W.f. Webster, Walter Petersen, Webster, W. F. Ed., Whitney, W. D., Whitney, W. D. (translator), Wilkins, W. J., Wilkins, W. J. (William Joseph), 1843-1902. no 98109835, William Butler, William D. Whitney, William Joseph Wilkins, Zenaide A. Ragozin, Zénaïde A. Ragozin, william butler, Śaṅkarācārya, Rājendralāla Mitra.</em></p>
+<p>Machine-read texts of rare books on the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-veda-upanisad-ii">Rare Texts: Veda &amp; Upaniṣad II<a class="headerlink" href="#rare-texts-veda-upanisad-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 1 book by Pierre Arnold-Bernard.</em></p>
+<p>Machine-read texts of rare books on the Vedas, Brāhmaṇas and Upaniṣads in old editions, translations and studies. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-epics-purana-literature">Rare Texts: Epics, Purāṇa &amp; Literature<a class="headerlink" href="#rare-texts-epics-purana-literature" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 204 books by A. Mahadeva Sastri, A. Mahadeva Sastri,, Aiyar, C.p.ramaswami, Annie Besant, Annie Besant (translator), Annie Wood Besant, Arnold, Edwin Sir, Aurobindo Ghose, Ayyangar, Sreenivasa, C.r. Tr., Barborka, Geoffrey A, Besant, Annie Wood, 1847-1933, Bhagavan Das, Charles Wilkins (translator), Cockburn J Thompson, Coomaraswamy, Ananda Kentish, 1877-1947; Freer Gallery of Art, D. S. Sarma, Dreamer, Dutt, Romesh C., Dutta, Romesh. C, Edwin Arnold, Edwin Arnold (translator), Edwin Arnold, translator; Jayadeva, Ethel Simkins, F. S. Growse, F. S. Growse (translator), F.S. Growse, F.T. Brooks, F.s. Growse (translator), Flora Annie Steel, Frederic Salmon Growse, G. Keatinge, Ganesh And Co Madras, Gould, Frederick James, 1855-1938; Banker, Ashok, H H Wilson, H.H. Wilson (translator), Horace Hayman Wilson, Horace Hayman Wilson (translator), Fitzedward Hall (editor), J. Talboys Wheeler, J.M. Macfie, Jivan Sing, John Campbell Oman, John Davies, John Davies (translator), John Dowson, John Dudley, Kalidasa; T. Holme, Kegan Paul Trench Truner And Co Ltd, Keith, Arthur Berriedale, 1879-1944, Kennedy, Vans, 1784-1846, Kisari Mohan Ganguli, Kisari Mohan Ganguli (translator), Krishna-Dwaipayana Vyasa, Krishna-Dwaipayana Vyasa (translator), Krishna-dwaipayana Vyasa, Lafcadio Hearn, Lionel David Barnett, M.S.Purnalingam Pillai, MN Dutt (editor), MacDonald, Frederika Richardson, Mahabharata, Mahabharata; Manmatha Nath Dutt (editor), Mahadeva Sastri Alladi (translator), Sankaracarya, Makhan Lal Sen (translator), Manmatha Nath Dutt, Manmatha Nath Dutta, Manmathnath Dutt, Maurice, Thomas, 1754-1824, Monier-Williams, Monier, Sir, 1819-1899, Muller, F. Max Tr., N.v Thadani, Nath Dutt Manmatha, Not Available, Oman, John Campbell, Oman, John Campbell, 1841-1911; Vlmki. Rmyana, P C Ray, Pratap Chandra Ray, Pratap Chandra Roy, Pratap Chandra Roy (editor), Kisari Mohan Ganguli (translator), Pratap Chandra Roy (translator), Kisari Mohan Ganguli (translator), Pratapa Chandra Ray, Pratapa Chandra Ray (translator), Pratāpacandra Rāya, Kisari Mohan Ganguli, Protap Chandra Roy, Protap Chandra Roy (translator), Protap Chundra Roy, Rai Promatha Nath Mullick Bahadur, Ralph T.H. Griffith, Ramanujachari, V.k., Rangacharya,m., Professor, Robert Caldwell, J.L. Wyatt, Romesh C. Dutt, Romesh Chunder Dutt, Roy, P.C. (translator), Roy, Pratap Chandra, 1842-1895; Ganguli, Kisari Mohan, Roy, Pratap Chandra, 1842-1895; Kisari Mohan Ganguli, Roy, Protap Chundra, Roy,pratap Chandra, Rāya, Pratāpacandra, 1842-1895; Ganguli, Kisari Mohan, S. C. Roy, S. D. Budhiraja, Sarat Chandra Mitra, Satis Chandra Sen (editor), Sir Edwin Arnold, Sister Nivedita, Sri Swami Shivananda, Subba Row, Tiruvalum, 1856-1890, Swami Balananda, Tulasidasa, Frederic Salmon Growse (translator), Tulsidas, Unknown, V.R. Ramachandra Dikshitar, Valmiki, Valmiki; Dutt, Manmatha Nath (Ed.), Valmiki; Manmatha Nath Dutt (editor), Valmiki; Manmatha Nath Dutt (translator), Vans Kennedy, Vasant G. Rele, Vālmīki, Vidyasankara Bharati Svami, W Douglas P Hill (translator), W. J. Wilkins (editor), Ward, William, 1769-1823, William Quan Judge (translator), William Ward, Wilson, Epiphanius, Wilson, Epiphanius, 1845-1916, Wilson, H. H. (Horace Hayman), 1786-1860; Hall, Fitzedward, 1825-1901, Wilson, H. H. (Horace Hayman), 1786-1860; Hall, Fitzedward, 1829-1901, Wilson, H. H., Tr., Wilson, H.h., unknown.</em></p>
+<p>Machine-read texts of rare books on the Rāmāyaṇa, the Mahābhārata, the Purāṇas, poetry and the Tantras. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-buddhism-jainism-dharma">Rare Texts: Buddhism, Jainism &amp; Dharma<a class="headerlink" href="#rare-texts-buddhism-jainism-dharma" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 276 books by A Barth (editor), A. H. Sayce, Acharya Shri Kunda, Albert Joseph Edmunds, Albert Swindlehurst, Alfred Percy Sinnett, Ananda Coomaraswamy, Anguttara-Nikaya, E. M. Hare (translator), Anguttara-Nikaya; Woodward, F. L. (Tr.); Pali Text Society, Annie Wood Besant, Anuruddha; Hsan Aung Shwe (translator); Caroline A. F. Rhys Davids (translator), Arthur H. Ewing, Atmananda, Auguste Barth, Auguste Barthe, James Wood, Avinasa-Chandra Mitra, B.m Barua, Babu Kamtaprasad Jain, Banyopadhayaya, Arayan Chandra, Besant, Annie Wood, 1847-1933, Bhattacharya, Harisatya, Bhut Devanna, Bigandet, Paul Ambrose, Bp., d. 1894, Bimala Charan Law, Bombay (Presidency). Supreme Court, Buddha; Silacara, Bhikkhu, Buddhaghosa, Buddhaghosa; Maung Tin (translator); Mrs. Rhys Davids (editor), Buddhaghosa; Tin, Maung (Tr.); Davids, Rhys Mrs. (Ed.), Buddhaghosha, Buhler, G., Burlingame, Eugene Watson, 1876-1932, Burnell, A. C. (Arthur Coke), 1840-1882; Hopkins, Edward Washburn, 1857-1932, C. R. Jain, C.A.F. Rhys Davids, C.R. Jain, Caroline A. F. Rhys Davids (translator), Chalmers, Robert, Tr., Champat Rai Jain, Charles Francis Horne, Clarence Herbert Hamilton, Cochrane, John; Great Britain. Privy Council. Judicial Committee; Tagore, Joteendro Mohun, Sir, maharaja bahadur, 1831-1908; Tagore, Ganendro Mohun, Coomara M. Swamy (translator), Davids, Caroline A.F Rhys, Davids, Rhys, Davids, T. W. Rhys (Tr.); Muller, F. Max (Ed.), Dayaram Gidumal, Dhammapada; Muller, F. Max (Tr.), Douglas Montagu Thornton, E. E. Salisbury, E. H. Brewster, E. J. Thomas (translator), L. Cranmer-Byng (editor), E. J. Thomas, Henry Thomas Francis, E.B. Cowell, Edmunds, Albert J. (Albert Joseph), 1857-1941, Edward B. Cowell (translator), Robert Chalmers (translator), W. H. D. Rouse (translator), H. T. Francis (translator), Robert Alexander Neil (translator), Ellen C Babbitt, Ellen C. Babbitt, Erskine Sir Perry, Eugene Watson Burlingame, Eugene Watson Burlingame (translator), F L Woodward (translator), F. L. Woodward (translator), F. Max Muller, F. Max Muller (editor), T. W. Rhys Davids (translator), Hermann Oldenberg, Friedrich Max Müller (translator), Ganga = Natha Jha (translator), Ganga Natha Jha, Ganganatha Jha, Ganganatha Jha (translator), Georg Bühler, George Thomas Bettany, George Turnour, Girish Chandra Tarkalankar, Golapchandra Sarkar, Gooroodass Banerjee, Goss, L. Allan, H. H. Wilson, H. T. Colebrooke, H. T. Francis, H. T. Francis, M. A. and R. A. Neil, M. A., H. Wenzel, H.T. Francis, Hemachandra Acharya, Hemchandra Raychaudhuri, Henry Stewart Cunningham, Henry Thomas Francis, Edward Joseph Thomas, Herbert Cowell, Herbert Warren, Hermann Georg Jacobi, Hermann Georg Jacobi (translator), Hermann Jacobi (translator), Horace Hayman Wilson, Horace Hayman Wilson, Reinhold Rost, J.D. MAYNE, J.H. Nelson, Jagannātha Tarkapañchānana, James Charles Colebrooke Sutherland, Jatakas, Jefferson Ellsworth Scott, Jha, Ganga Natha, Jha, Ganganatha, Jha, Gangantha, Jogendra Chunder Ghose, Jogendra Chundra Ghose, Jogendranath Ghose, John Bruce Norton (editor), John D Mayne, John D. Mayne (editor), John Dawson Mayne, John Nicol Farquhar, John Wilson, Jolly, Julius, 1849-, ed. and tr; Nârada; Brihaspati, Julius Jolly, Julius Jolly (editor and translator), Justice Innes, K.K. Bandyopadhyaya, Kamta Prasad Jaina, Karma-kanda Gommatsara, Kashinath Trimbak Telang, Kenneth J. Saunders, Kenneth James Saunders, Krause, Charlotte, Kundakunda chrya, Lal Mohun Doss, Laurence Austine Waddell, Lawrence Austine Waddell, Lepel Griffin, Mabel Haynes Bode, MacNaghten, Sir William Hay, 1793-1841; Wilson, H. H. (Horace Hayman), 1786-1860, MacNaughten, Francis Workman, Macnaghten, William Hay, Mahacancama, Wilhelm Geiger (translator), Maharishi Shew Bhart Lal, Murari Lal, Manu, Manu; Burnell, Arthur Coke, 1846-1882; Hopkins, Edward Washburn, 1857-1932, Margaret Stevenson, Max Arthur Macauliffe, Milinda, King (translator), F. Max Muller (editor), T. W. Rhys Davids (translator), Milinda, King; Muller, F. Max (Ed.); Davids, T. W. Rhys (Tr.), Mitra, S.M., Moggaliputta Tissa, Shwe Hsan Aung (translator), Caroline A. F. Rhys Davids (translator), N Gosvami, N. R. Raghavachariar, Natha Jha, Ganga, Nelson, J. H. (James Henry), d. 1898, Not Available, Nyanatiloka, Parāśara, Paul Ambrose Bigandet, Paul Carus, Pramathanath Banerjea, Priyanath Sen, Prossonno Coomar Tagore, Puran Chand Nahar, Krishnachandra Ghosh, Rai Jain Champat, Raja Rammohun Roy (translator), Rajendra Nath Sen, Rajkumar Sarvadhikari, Raymond Sir West, Georg Bühler (translator), Raymond Sir West, Georg Bühler, Abdul satyd Majid, Rhys Davids, Robert Chalmers (translator), S. S. Tr. Setlur (translator), Samuel Beal (translator), Sastri Golapchandra Sarkar, Shahani, Dayaran Gidumal, Shri Kunda Kunda Acharya, Shridhar V. Ketkar, Shrimat Amrita Chandra Suri; Ajit Prasada, Sinclair Stevenson, Sir Thomas Strange, Sir William Jones, Sircar, S. C. (Shama Churun), Sircar, Shama Churun, Smritis. Yajnavalkya; Vidyarnava, Sirsa Chandra (Tr.), Standish Grove Grady, Stevenson, Sinclair, Mrs., 1875-1957, Strange, Thomas, T. W. Rhys Davids (editor), T. W. Rhys Davids (translator), T. W. Rhys Davids (translator), Caroline A. F. Rhys Davids, T. W. Rhys Davids (translator), Caroline A. F. Rhys Davids (translator), T. W. Rhys Davids, Hermann Oldenberg, T.A. Swaminatha Ayar, Theodor Goldstuecker, Thomas Andrew Lumisden Strange, Thomas Steele, Thomas Strange, Thomas William Rhys Davids, Thomas William Rhys Davids (translator), Caroline Augusta (Foley) Rhys Davids (editor), Thomas William Rhys Davids (translator), Caroline Augusta Rhys Davids (editor), Thomson, Reginald, Trailokyanath Mitra, Transaleted by J.R. Gharpure, Unknown, V. Fausboll, V. H. Blackman, V. Subrahmanyasastry (translator), W. D. C. Wagiswara , Kenneth James Saunders, W. Norman Brown, W. W. Hunter, W.H. Macnaghten, W.H.D. Rouse, Waddell, L. A. (Laurence Austine), 1854-1938, Walter Eugene Clark, Wilhelm Geiger, Mabel Haynes Bode (translator), William H. Macnaghten, William H. Morley, William Jones, William Jones, Collated Graves Chamney Haughton, Standish Grove Grady, William Sir Markby, Woodward, Frank Lee; Davids, Caroline A. F. Rhys (Caroline Augusta Foley Rhys), 1857-1942, Yajñavalkya; Vijnanesvara; Srisa Chandra Vasu (translator), Yatawara, T. B, Yatawara, T.b., h.d. Bhattacharyya (editor), professor e. b. cowell.</em></p>
+<p>Machine-read texts of rare books on Buddhist and Jaina texts and the Dharmaśāstras and law books. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-ayurveda-sciences">Rare Texts: Āyurveda &amp; Sciences<a class="headerlink" href="#rare-texts-ayurveda-sciences" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 265 books by A. A. Roberts, A. F. Smith and J. Merwin, Albert Carl Koch; National Library of Medicine (U.S.), Albert Edward Foote, Albert Howard, Gabrielle. L. C Howard, Allan Webb, Andrew Buchanan, Andrew Henderson Leith, Archer, Charles, Archibald Adams, Arthur Herbert Church, Azariah Booth Shipman; Indiana Medical College; National Library of Medicine (U.S.), B.G. Seton; J. Gould, Bannerman, W. B.; London School of Hygiene and Tropical Medicine, Barrack and Hospital Improvement Commission, Bengal (India). Committee upon the Fever Hospital and Minicipal Improvements.; London School of Hygiene and Tropical Medicine, Bengal (India). Committee upon the Fever Hospital and Municipal Improvements., Bengal (India). Committee upon the Fever Hospital and Municipal Improvements.; London School of Hygiene and Tropical Medicine, Bengal (India). Drainage Committee., Benjamin B. Walker, Bhagvat Sinh, Bhim Chandra Chatterji, Bidie, George; British Medical Association; Glasgow University Library, Bombay (Presidency). Military Department., Bombay (Presidency). Plague Department; London School of Hygiene and Tropical Medicine, C. A. Gordon, C. F. Andrews, C.J. Robertson-Milne, Cantlie, James, Sir, 1851-1926.; Royal College of Surgeons of England, Charaka Club, Charaka club, Charles Alexander Gordon, Charles James Hislop Warden, Laurence Waddell, Charles Morehead, Charles Morehead; Grant Medical College and Sir Jamshedjee Jeejeebhoy Group of Hospitals; Glasgow University Library, Charles Turner Thackrah, Choksy, Khan Bahadur N. H.; London School of Hygiene and Tropical Medicine, Curran, William, 1927-; Royal College of Surgeons of England, D. Gopalacharlu, Daniel Oliver, Daniel Robert Thompson, David Barry; Sir William Russell, 1st Baronet, of Charlton Park; Royal College of Physicians of Edinburgh, David Boyes Smith, David C. Muthu, David Douglas Cunningham (editor), B. Simpson (editor), Donald Butter, Donald Campbell, E. A. Birch (editor), E. Carrick Freeman, East India Company; Royal College of Surgeons of England, Eatwell, W. C. B., Edward Green Balfour, Edward Green Balfour; Royal College of Surgeons of England, Edward Green Balfour; William Cullen; Charles Irving Smith; Joseph Hume; Royal College of Surgeons of England, Edward John Waring, Elizur Deming, Ernest Abraham Hart, Eustace John Kitts, Fayrer, Sir Joseph, 1824-1907.; John Tweedy; Royal College of Surgeons of England, Fayrer, Sir Joseph, 1824-1907.; Royal College of Surgeons of England, Florence Nightingale, Frederic J. Mouat, Frederick Forbes, Friedrich A. Flückiger, Daniel Hanbury, Friedrich August Flückiger, Daniel Hanbury, Furnell, Michael Cudmore, 1829-1888.; Royal College of Surgeons of England, G. Elliot Smith, G. Sherman, Garcia de Orta, Francisco Manuel de Melo Ficalho (translator), George Buist, George Stuart Hawthorne, Girindranath Mukhopadhyaya, Glasgow University Library, Gopal R. Tambe, Gopaul Chunder Roy, Government of India, Government of India, Committee on the Organization of Medical Research, Government of India, Medical Services Committee, Great Britain. General Board of Health; Royal College of Physicians, London, Great Britain. War Office. Committee on the Pay, Status and Conditions of Service of Medical Officers of the Army [and Navy]; Royal College of Physicians, London, H. H. Sir Bhagavat Sinh Jee, H. H. Sir Bhagvat Sinh Jee, H. S. Lawrence, H.R. Woolbert, Haffkine W. M. (Waldemar Mordecai Wolffe), 1860-1930.; Royal College of Physicians of Edinburgh, Hardy, G. F.; London School of Hygiene and Tropical Medicine, Harimohan Banerjee, Hart, Ernest.; London School of Hygiene and Tropical Medicine, Hedge Thompson, Heneage Gibbes, Edward Klein, Henry Vandyke Carter, Henry Vandyke Carter; Royal College of Surgeons of England, Henry Vincent Bayley, Hermann Oldenberg; Joseph Jastrow; Carl Heinrich Cornill, Hewlett, T. G.; Harvey Cushing/John Hay Whitney Medical Library, Hosea W. Libbey, Hugh Williamson, Hussain, Muhammad, I Pfleiderer, I. Pfleiderer, J. Campbell Brown, J.F. Royle, J.Y. Smith, Jacob De La Motta, James Boyle, James Bryden, James Bryden; Royal College of Physicians, London, James Burnes, James Collins, James Conquest Cross, James Cuningham, James Graham, James Howard Thornton, James L Bryden, James Wallace, John Austin, John Fleming, John Forbes Royle, John Hovey Robinson, John Macpherson; Epidemiological Society of London; Glasgow University Library, John Macpherson; Royal College of Surgeons of England, John McCosh, John Murray, John Murray; Royal College of Surgeons of England, John Waring, Edward, Joseph A. Kay, Joseph D. Hooker, Joseph Fayrer; British Medical Association. Bengal Branch; Royal College of Physicians, London, Joshua Duke, José Gerson da Cunha, K. D. Ghose, Kantak, Shantaram V.; London School of Hygiene &amp; Tropical Medicine Library &amp; Archives Service; London School of Hygiene and Tropical Medicine, Keelan, B.C.; Royal College of Surgeons of England, Kerala Legislative Assembly, Khan Bahadur N. H. Choksy, Khory Rustomjee Naserwanjee, Khory, Rustomjee Naservanjee.; Royal College of Surgeons of England, King, George, Kirby, Edmund A. (Edmund Adolphus), Kittredge, George A.; Harvey Cushing/John Hay Whitney Medical Library, London School of Hygiene and Tropical Medicine, London Vaccine Institution; Royal College of Physicians, London; London School of Hygiene and Tropical Medicine, M. Aurel Stein, M. F. O'Dwyer, MacKinnon, K.; Royal College of Physicians of Edinburgh, Macdowall, Cameron Joseph Francis Stuart, 1832-; Royal College of Surgeons of England, Madras (India : Presidency). Medical Committee to Inquire into the Causes of the Epidemic Fever., Christy, M., Whitelaw Ainslie, Smith, A., Madras Medical College; Royal College of Physicians of Edinburgh, Madras. Medical Board Office.; Royal College of Physicians, London, Mair, Robert Slater.; Royal College of Surgeons of England, Marjorjbanks, N. E., Martin, William, Bengal Medical Service; Glasgow University Library, McCosh, John, Medical College of Bengal; Royal College of Physicians, London, Michael Cudmore Furnell, Middleton, J.H, Muhammad Bakir bin Muhammad al-Husaini ad-Damad, N. K. Choksy, Nagendra Nath Sen Gupta, Nagendra Nath Sengupta, Narayan Chandra Bandyopadhyaya, Nasarvanji Hormasji Choksy, Nathan, R., New South Wales. Board of Health.; Bombay (India : State); London School of Hygiene and Tropical Medicine, Niya Gopal Mukerji, Norman Chevers, Nottidge Charles Macnamara; Royal College of Surgeons of England, Náráyan Dájí, P. Durrell Pank, P. Heffernan, Peter Smith, Pierre François Keraudren (translator), Pope, Thomas H. (Thomas Henry); University College, London. Library Services, Pringle, Robert, 1830-1899.; Royal College of Surgeons of England, Privy Council of the United Kingdom; Blane, Sir Gilbert, 1749-1834.; London School of Hygiene and Tropical Medicine, R. F. Alfred Hoernlé, R. Goodwin, Richard Burdekin, Raleigh, Walter; London School of Hygiene and Tropical Medicine, Reginald Bryson, Robert Baikie, Robert Elliot, Robert Hamilton, Robert Henry Elliot, Royal Asiatic Society of Bengal, Asiatick Society, Royal College of Physicians of Edinburgh, Royal College of Physicians, London, Royal College of Surgeons of England, Russick Lal Gupta, Rustomjee Naservanjee Khory, S. E. Maunsell, Samuel Bulfinch Emmons, Samuel Dickson, Samuel Dickson; Royal College of Surgeons of England, Samuel Rickard Christophers; C. A. Bently, Sanderson, William, C.E.; Royal College of Surgeons of England, Secretary (George Pearse), Shortt, John; Royal College of Surgeons of England, Society for the Resucitation of Indian Literature, Squire H. Selman, Stephen Coull Mackenzie, Stewart Clark, Surgeon-Major.; Royal College of Surgeons of England, Sydney Price James, Theophilus Parvin; Indiana State Medical Society; National Library of Medicine (U.S.), Thomas Brown, Thomas Pettigrew; Royal College of Surgeons of England, Thomas Wise, Unknown, Verney Lovett, W. B. O'Shaughnessy, W. G. Hunter, W. W. Clemesha, W.H. Neilson, Webb, Allan; Royal College of Physicians of Edinburgh, Weir, P.A.; Crofts, J., Whitelaw Ainslie, Whitelaw Ainslie; A. Smith, William Alexander Laurie, William Burns Beatson, William Campbell Maclean, John Shortt (translator), William Digby, William Dymock, C. J. H. Worden, David Hooper, William Macmichael; Royal College of Surgeons of England, William Robert Cornish, William Simpson.</em></p>
+<p>Machine-read texts of rare books on Āyurveda, medicine and the sciences. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-jyotisa-ganita-language">Rare Texts: Jyotiṣa, Gaṇita &amp; Language<a class="headerlink" href="#rare-texts-jyotisa-ganita-language" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 212 books by Alexander Cunningham, Arulnandi Sivacharya, J. M. Nallaswami Pillai, Asiatic Society (Kolkata, India), Asiatic Society of Bengal, Avadhesh Narayan Singh, B.D Basu (editor), B.D. Basu, B.v.raman, Bal Gaungaelhar Tilak, Bapudevasastrilancelotwilkinson, Basu B. D., Bhagwan Das Pathak, Bhavabhuti, editor Shripad Krishna Belvalkar, Bibhutibhusan Datta; Avadhesh Narayan Singh, Bibhutibhusan_datta, Brahmagupta, Aryabhata, Burgess, Ebenezer, C W Allen, Bombay, Calcutta. India. Imperial Record Department, Campbell, Frank, Chaturvijay, Cowell E B, D. Gopaul Chetty, D.Gopal Chetty,, Datta Bibhutibhusan, Deva, Bapu, Douglas Dewar, Ebenezer Burgess, Elbert Benjamine, Emmeline Mary Plunket, Ethel Bruce Sainsbury, Ethel Bruce Sainsbury; W. T. Ottewill, Ethel Bruce Sainsbury; William Foster, Firminger, Walter Kelly, Fitz-Edward Hall, G. R. Kaye, G.R. Kaye, Gopaul D Chetty, Government of Travancore, H. A. Rose, H. Scott Smith, H.T. Francis (translator), Haran Chandra Banerji (translator), Horace Bell, Horrwitz, E., Imperial Record Department, India. Archaeological Department, J. M. Nallasami Pillai; J. M. Nallaswami Pillai, V. V. Raman, J.M. Nallaswami Pillai, J.M. Nallaswami Pillai, B.A.,B.L.,, Jagdise Chandra Chatterji, John Beames, John Bentley, John Fisk, John Warren, Journal of the Asiatic Society of Bengal, Juvenis, K. G. Sankar, K. Subramania Pillai, Kaye, G.R., Kaye, John William, L R Dillon, L.D. Swamikannu Pillai, Lee, W. A., Louis H. Gray (translator), Manen, Johan van; Asiatic Society (Calcutta, India), Maung Tin, McCrindle, J.W. (translator), Mihira, Varma, Nandalal Sinha, Nisikanta Sanyal, Not Available, P M Elders, Printed at the Times’ Press, Bombay by T W Wray, Ratilal N. Mehta, Robert Caldwell, Sachau, Edward C., Saha, Tribhuvan Laharichand, Saksena, Ram Babu, Samuel Richard Bosanquet, Alexander Hamilton, Samuel Smith and Co., Shashi Prabha Tiwari, Sorabjee Dorabjee, Sri Kantha, Translation by: A. Mahadeva Sastri, B.A.,, Srisa Chandra Vasu, Stella coeli, Sudhindra Natha Vasu, Unknown, W. Brennand, Wiliam Dwight Whitney, William D. Whitney, William Dwight Whitney, William Foster, William Skeen.</em></p>
+<p>Machine-read texts of rare books on astronomy, mathematics, grammar and the languages of India. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-history-archaeology">Rare Texts: History &amp; Archaeology<a class="headerlink" href="#rare-texts-history-archaeology" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 173 books by A Cunningham, A. K. C., A. V. Williams Jackson, A. V. Williams Jackson, Romesh Chunder Dutt, Vincent Arthur Smith, Stanley Lane-Poole, H. M. Elliot, A. Yusuf Ali, Abbott, Justin E., Abraham Valentine Williams Jackson (editor), Romesh Chunder Dutt, Vincent Arthur Smith, Stanley Lane-Poole, Henry Miers Elliot, Sir, Will Hunter, Ananda Kentish Coomaraswamy, Anderson, John, Archaeological Survey of India, Archaeological Survey of India, Eastern Circle; Dikshit, K. N., Archaeological Survey of India, Eastern Circle; Duroiselle, C., Archaeological Survey of India, Eastern Circle; Spooner, D. B., Archaeological Survey of India, Punjab Circle, Arthur Wellesley Wellington, Duke of, August Friedrich Rudolf Hoernle, Herbert Alick Stark, Berriedale Keith, Beveridge, Henry, 1799-1863, Beveridge, Henry, 1799-1863. [from old catalog], Broughton, Thomas Duer., C Murray, James Burgess, C U Aitchison, C.H. Payne, C.L. Fabri, Carlleyle A.C.L, Charles Augustus Kincaid; Dattātraya Baḷavanta Pārasanīsa, Claude Fraser De La Fosse, D. G Apte, Duff, James Grant, 1789-1858; Edwardes, S. M. (Stephen Meredyth), 1873-1927, ed, Dutt, Romesh Chunder, 1848-1909, E. Washburn Hopkins, E.J. Rapson, Elphinstone, Mountstuart, 1779-1859, Francis Bradley Bradley-Birt, Frederick Sadleir Brereton, G. B. Malleson, G.U. Pope, Gabrielle Festing, George Bruce Malleson, George Forrest, George Forrest, Bombay Secretariat, George Uglow Pope, Gholam-Hoseyn Khan, Tabataba'i, Gholam-Hoseyn Khan, Tabataba'i, b. 1727 or 8, Govind Sakharam Sardesai, Guilford Lindsey Molesworth, Faredun K. Dadachanji, H . G Keeene cie, H.H Dodwell, Har Bilas Sarda, Henry Cousens, Henry George Keene, Henry Heras, Henry Miers Sir Elliot; John Dowson, Honorary Philological Secretary, Hugh George Rawlinson, J. C. Allen, J. D. Beglar, A.C.L. Carlleyle, J. Estlin Carpenter, J.N. Samaddar, Jadunath Sarkar, Jahangir, Emperor of Hindustan, 1569-1627, James Burgess, James Grant Duff, James Talboys Wheeler, James Tod, James Tod, William Crooke, James Vaughan, John Clark Marshman, John Dowson (editor), John Foster George Ross-of-Bladensburg, John Malcolm, John Murray, John Watson M'Crindle (translator), Kavalam Madhava Panikkar, Krshnaji Ananta Sabhasada, Surendra Nath Sen (translator), L Prasad, Lahore. Central Museum; Whitehead, Richard Bertram, Lane-Poole, Stanley, 1854-1931, Laurence Frederic Rushbrook Williams, Laurence Hope, Marshman, John Clark, 1794-1877, Marx, Karl, 1818-1883, Maurice J.D Cockle, McCrindle, John Watson, 1825-1913; Arrian. Anabasis; Curtius Rufus, Quintus; Diodorus, Siculus. Bibliotheca historica; Plutarch. Alexander; Justinus, Marcus Junianus, Meadows Taylor, Mountstuart Elphinstone, Muhammad Qasim Hindushah Astarabadi Firishtah, N. H. Choksy, Neil B.E Baillee (translator), Nicol Macnicol (translator), Otto Rothfield, P. D. Bonarjee, P. T. Srinivasa Iyengar, Pramathanath Bandyopadhyay, Radhakumud Mookerji, Radharaman Gangopadhyay, Rajputana (Agency ), Rajputana (Agency), Ramesh Chandra Majumdar, Richard Wellesley Marquess Wellesley, Romesh Chunder Dutt, Roper Lethbridge, Royal College of Surgeons of England, Rájendralála Mitra, S A Ali, S. R Sharma, S.Krishnaswami Aiyangar, Sam Higginbottom, Saunders, Kenneth J. (Kenneth James), 1883-1937, Sānchi (India). Museum of Archaeology, Shapurji Kavasji Hodivala, Sir Henry Miers Elliot, John Dowson, Sir J.D. Rees, Sir Ramkrishna Gopal Bhandarkar, Sister Nivedita, Stanley Lane-Poole, Surendra Nath Sen, T. Bloch, Thomas Maurice, Trotter, Lionel J. (Lionel James), U N Ghoshal, Unknown, Vincent A. Smith, Vincent Arthur Smith, W. H. Davenport Adams, William F. Martin, Wolseley Haig, Zafar Hasan.</em></p>
+<p>Machine-read texts of rare books on history, archaeology, inscriptions and the gazetteers. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-silpa-vastu-art-music">Rare Texts: Śilpa, Vāstu, Art &amp; Music<a class="headerlink" href="#rare-texts-silpa-vastu-art-music" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 102 books by A. Berriedale Keith, Alex Rea, Alice Getty, Ananda K. Coomaraswamy, Ananda Kentish Coomaraswamy, Archaeological Survey of India, Northern Circle, Archer, Arthur Berriedale Keith, Atiya Begum Fyzee Rahamin, Bainbridge, Oliver, Berriedale Keith A., Bhāsa, Bholanauth Chunder, Bourne &amp; Shepherd, Burlington Fine Arts Club, Charles Lushington, Charles Russell Day, Coomaraswamy, Ananda Kentish, 1877-1947, Dacca Museum, E. P. Horrwitz, E.B. Havell, Ernest Binfield Havell, Ernst Arthur Voretzsch, F. H. Gravely, T. N. Ramachandran, Forbes Watson, Francis Bernier, G. Sanderson, George William De Rhe-Philipe, George, Sir, 1851-1930 Watt, Gurwood, Colonel, H. Clive Barnard, Havell, E. B. (Ernest Binfield), 1861-1934, Henry Cotton, Henry Cousens, Henry Hardy Cole, Horace Hayman Wilson, Humphry Repton, J. Burgess, J. F Blacker, J. Geoghegan, J. N. Gupta, JF Blacker, James Fergusson, John Comfort Fillmore, John Griffiths, John Marshall, John Pickford, John Woodroffe, Kende Galleries at Gimbel Brothers, Ludwig Bachhofer, Majumdar, N. G., N.J. Krom, Percy Brown, Prasanna Kumar Acharya, Rajendralala Mitra, Ramaprasad Chanda, Renton-Denning, J., Richard Phené Spiers, S. J. Teller &amp; Co, S.M. Tagore, Sayid Ali Bilgrami, Stella Kramrisch, T. A. Gopinatha Rao, Tagore, Sourindro Mohun, 1840-1914, Unknown, Vincent A. Smith, W. Hoffmeister, W.E. Gladstone Solomon, Wilmot Corfield, Wilson, Horace Hayman.</em></p>
+<p>Machine-read texts of rare books on architecture, sculpture, painting, music and drama. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-silpa-vastu-art-music-ii">Rare Texts: Śilpa, Vāstu, Art &amp; Music II<a class="headerlink" href="#rare-texts-silpa-vastu-art-music-ii" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 26 books by Archaeological Survey of India, Northern Circle, Brown, Percy, 1872-1955, Charles Wakefield Cadman, Coomaraswamy, Ananda Kentish, 1877-1947, Dey, Mukul, 1895-1989, Duncan, E.A., E.B. havell, Edwin A. Barber, Hamilton Bell, Havell, E.B., Horrwitz E P, Horrwitz, E. P. (Ernest Philip), b. 1866, Kramrisch, Stella, Public work department Govt of Bengal, Rodgers, Chas J., Sella Kramrisch (editor), Stella Kramrisch, Tagore,sourindro Mohun, Unknown, W. H. Sykes, Wilson, H. H. (Horace Hayman), 1786-1860, Wilson, H. H. (Horace Hayman), 1786-1860. tr.</em></p>
+<p>Machine-read texts of rare books on architecture, sculpture, painting, music and drama. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h3 id="rare-texts-folklore">Rare Texts: Folklore<a class="headerlink" href="#rare-texts-folklore" title="Permanent link">&para;</a></h3>
+<p><em>Texts of rare books, read by machine from their scans: searchable, and set as books. 109 books by A. V. Williams Jackson, A.E. Dracott, Abdul Hamid Minhas, Alfred Reginald Radcliffe-Brown, Annie Wood Besant, Anton Schiefner, William Ralston Shedden Ralston (translator), Arthur W. Ryder, Augusta Klein, B. A. Gupte, B.A. Gupte, Balkrishna Atmaram Gupte, Benoy Kumar Sarkar, Hemendra Kishor Rakshit, Bhahadur D.sen Rai, Bihar research society, Brown, W. Norman, C A Kincaid, C.A. Kincaid, Charles Augustus Kincaid, Charles Swynnerton, Christian Lassen, Das, Dineschandra Sen, Dineshchandra Sen, Donald A. Mackenzie, Donald Alexander Mackenzie; Warwick Goble, E. M Gordon, Elaine Goodale Eastman, F. Anton Von Schiefner, F.W. Bain, Fa Xian, James Legge (translator), Flora Annie Webster Steel, Florence Mrs Griswold, Francis Bradley Bradley-Birt, Abanindranath Tagore, G. R. Subramiah Pantulu, Ganeshji Jethabhai; N. M. Dhruva, Georgiana Kingscote, S. M. Natesa Sastri, Georgiana Wolff Kingscote, S. M. Natesa Sastri, Gurusaday Dutt, H. Parker (translator), Hanford Lennox Gordon, Haskell institute, Haughton, Henry Parker, Herman Jensen, J. M. Macfie, J. Owen Dorsey, John Aikin, John Henry Rivett-Carnac, Joseph Jacobs, K. J. Saunders (translator), Lal Behari Day, M. Frere, Maharanee Sunity Devee, Margaret Johnston, Marguerite Aspinwall, Mary Eliza Isabella Frere, Mary Frere, Mary Stokes Wayne; Maive S. H Stokes, Michael Macmilan, Milly Cattell, Morley, Henry, 1822-1894; Wilkins, Charles, Sir, 1750-1836, N. B. Dennys, N.A., Not Available, Ram Satya Mukharji, Ram Satya Mukharji (editor), Richard Wilson, S. B. Banerjea; Francis Henry Skrine, S. Mukerji, S. O. Heinemann, Sister Nivedita, Somadeva Bhatta, Norman Mosley Penzer (translator), Charles Henry Tawney (translator), Srisa Chandra Vasu, T. C. Hodson, T. K. Gopal Panikkar, T.k. Gopal Panikkar, Thomas Callan Hodson, Toru Dutt, Unknown, W. Crooke, W. Norman Brown, W. Trego Webb, Wahburn Hopkins, Wilkins, Charles, Sir, William Crooke, William Crooke, W. H. D. Rouse, William Jones, William McCulloch, William Morton, William Waterfield, William Waterfield (translator), Sir George Grierson (editor).</em></p>
+<p>Machine-read texts of rare books on the folk tales, songs and customs of India. The text of rare books of the Rare Books shelf, read by machine (OCR) from the scanned pages of the Archaeological Survey of India and the Digital Library of India, held on the Internet Archive, and set as books: the English translations and studies of the Vedas, Upaniṣads, Brāhmaṇas, darśanas, Āyurveda, mathematics and astronomy, and texts in Sanskrit. Each is in the public domain in India. The reading has not been proofread and contains recognition errors; passages printed in Devanagari inside an English book are not read, and a note sends the reader to the scan. The scans of each book are on its page on the Rare Books shelf.</p>
+<h2 id="how-it-was-produced">How it was produced<a class="headerlink" href="#how-it-was-produced" title="Permanent link">&para;</a></h2>
+<p>The web edition of the books that have a print edition is generated from its LaTeX sources. Nothing is retyped: when the sources change, the site is generated again from them. In the conversion:</p>
+<ul>
+<li>each chapter becomes a page, and each book has a landing page with the preface and the list of chapters;</li>
+<li>chapter, section, figure, table and appendix numbers are those of the print edition, and cross-references such as "Chapter 3" or "Table 4.2" link to their targets;</li>
+<li>the boxes of the print edition (verses, key concepts, scholarly notes, safety notes and the others) appear as boxes with their titles; safety notes are always kept;</li>
+<li>citations are rendered in author-date form and link to the bibliography page of the book, which lists every entry of the print bibliography;</li>
+<li>diagrams drawn in TikZ are compiled with each book's own settings and shown as vector graphics (SVG);</li>
+<li>mathematics is typeset with MathJax;</li>
+<li>print-only material is left out: page numbers and running heads, ornaments, the printed contents lists and, in volume 13 of <em>Bhāratīya Jñāna Paramparā</em>, the printed index. Page numbers of the print edition are therefore not shown; please cite by chapter and section.</li>
+</ul>
+<p>The field guides, the course books and the English book were written as web pages or Markdown. They are converted to the same form: each chapter is one page, its sections are numbered, boxes keep their titles, code is shown with a language, mathematics is typeset with MathJax, diagrams are shown as vector graphics, and the exercises of the English book have their answers folded away until they are opened. They have no print edition, so their numbers are those of the web edition.</p>
+<h2 id="images">Images<a class="headerlink" href="#images" title="Permanent link">&para;</a></h2>
+<p>The print editions contain photographs and other raster images. A photograph is reproduced in the web edition only if its licence has been confirmed for this use. Every other photograph is replaced by a grey note, "Photograph not reproduced in the web edition (licence not confirmed)", and its caption is kept so that the text still reads in full. The diagrams drawn in the books' own sources are included in full.</p>
+<h2 id="your-interests">Your interests<a class="headerlink" href="#your-interests" title="Permanent link">&para;</a></h2>
+<p>On your first visit the front page asks what you would like to read: one or more streams (Science, Engineering &amp; Technology, Computers &amp; IT, Languages and the others), and, if you like, the subjects within them and a level. The front page, the Categories menu and All books then show those books first, with <strong>Show all</strong> a tap away; <strong>Continue reading</strong> always shows every book you have opened. The choice is kept in this browser only.</p>
+<p class="pk-int-about" markdown="0"><button type="button" class="pk-btn pk-btn-quiet" data-pk-interests>Change interests</button> <span class="pk-int-now"></span></p>
+<h2 id="reading-on-this-site">Reading on this site<a class="headerlink" href="#reading-on-this-site" title="Permanent link">&para;</a></h2>
+<p>The books are published for reading on this site only. A tap on a cover on the front page opens the book in a full-screen reader, at the place where you stopped or, for a book you have not read, at its preface or first chapter. The small <strong>i</strong> button on a cover opens the page of the book itself: its description, <strong>Start reading</strong> or <strong>Continue</strong>, <strong>Keep for offline reading</strong> and the full contents, with the chapters you have read marked.</p>
+<p>In the reader, turn pages by tapping or clicking the edges of the screen, swiping, or with the arrow keys, Page Up/Page Down and the space bar; at the end of a chapter the next turn continues with the next chapter. A tap in the middle shows the controls, which hide again while you read. The bottom of the screen shows the page in the chapter, the time left in it (from your own reading speed; a tap shows the time left in the book, or the pages) and how far you are through the book; the slider in the controls, with a mark for each chapter, moves anywhere in the book. On a wide landscape screen two pages are shown side by side.</p>
+<ul>
+<li><strong>Aa</strong> sets the typeface (a serif, a book serif or a sans-serif face), the size of the type, the light and warmth of the page, the line spacing, the margins, justified or ragged text, how pages turn, and the page colour: white, sepia, dark, black, or <strong>Auto</strong>, which follows your device (with <strong>Night</strong>, the page turns dark from 8 pm to 6 am).</li>
+<li><strong>More</strong> (the three dots) holds search, <strong>Read aloud</strong> (the browser reads the page in the language of the book and turns the pages), <strong>Present</strong>, your bookmarks and notes, and full screen. Select a word to <strong>Look up</strong> its meaning in Wiktionary.</li>
+<li>The contents panel lists the chapters and sections, with a <strong>Go to</strong> box; its other tabs list your <strong>bookmarks</strong> and your <strong>highlights and notes</strong>. Select a passage to highlight it or add a note; the bookmark button marks the page.</li>
+<li>The search button searches the text of the book.</li>
+<li>A tap on a figure shows it full screen, where it can be zoomed; wide tables and code open full screen too. Footnotes, references to figures, tables and sections, and citations open in a small window, from which you can go to them.</li>
+<li>Keys: arrows and space turn pages, <strong>C</strong> contents, <strong>A</strong> settings, <strong>B</strong> bookmark, <strong>/</strong> search, <strong>+</strong> and <strong>-</strong> text size, <strong>?</strong> all the keys, <strong>Esc</strong> closes.</li>
+</ul>
+<p>Your settings, bookmarks, highlights and notes and your place in each book are kept only in this browser, on this device.</p>
+<h2 id="reading-as-an-app">Reading as an app<a class="headerlink" href="#reading-as-an-app" title="Permanent link">&para;</a></h2>
+<p>Pustakālaya can be installed as a reading app. On an iPad or iPhone, open the site in Safari, tap the Share button and choose <strong>Add to Home Screen</strong>; the books then open full screen from their own icon, without the browser's address bar. On a laptop, Chrome and Edge show an install button at the right of the address bar (or <strong>Install</strong> in the browser menu). On Android, Chrome offers <strong>Install app</strong> or <strong>Add to Home screen</strong> in its menu. The page <a href="install.html">Get the app</a> has the steps for each device.</p>
+<p>Pages you have opened are remembered for reading without a connection. To keep a whole book, use <strong>Keep for offline reading</strong> on the page of the book (the <strong>i</strong> button on its cover): every chapter, the front and back matter and the figures and photographs of the book are then stored in your browser, with a progress bar while this happens, and the book is marked <strong>Available offline</strong>. <strong>Remove from this device</strong> frees the space again. When a new edition of the site is published, a small notice offers to reload, and books you have kept are brought up to date the next time you are online. The front page shows the book you are reading under <strong>Continue reading</strong>, and on each cover you have started, how far you have read; a book kept on the device is marked on its cover. All of this is stored only in your browser.</p>
+<h2 id="adding-a-book">Adding a book<a class="headerlink" href="#adding-a-book" title="Permanent link">&para;</a></h2>
+<p>Books are added to the library one repository at a time. If you have written a book, in Markdown, LaTeX or HTML, the page <a href="publish.html">Publish your book</a> shows how to start from the template, check the book and send it, and the <a href="format.html">Book Format</a> describes the format in full.</p>
+<h2 id="image-credits">Image credits<a class="headerlink" href="#image-credits" title="Permanent link">&para;</a></h2>
+<p>No photographs are reproduced in this edition at present, because no photograph has yet had its licence confirmed. Credits will be listed here when photographs are added.</p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="subjects/index.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Categories">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Categories
+</div>
+</div>
+</a>
+<a href="install.html" class="md-footer__link md-footer__link--next" aria-label="Next: Get the app">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Get the app
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="about.html">About this library</a> &middot;
+<a href="publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="assets/mathjax.js?v=773adb7420"></script>
+<script src="assets/viz.js?v=97faa5745a"></script>
+<script src="assets/remote.js?v=cf7f07b4ba"></script>
+<script src="assets/scans.js?v=2ced2b00fc"></script>
+<script src="assets/reader.js?v=96514a4aef"></script>
+<script src="assets/app.js?v=29ce824190"></script>
+<script src="assets/slides.js?v=dca590e2bf"></script>
+<script src="assets/speak.js?v=c93b47b712"></script>
+<script src="assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
