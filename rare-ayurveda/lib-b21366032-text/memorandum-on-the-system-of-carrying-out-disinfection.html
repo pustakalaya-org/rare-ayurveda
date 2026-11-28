@@ -1,0 +1,591 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21366032-text/memorandum-on-the-system-of-carrying-out-disinfection.html">
+<link rel="prev" href="appendix-2-directions-for-searchers.html">
+<link rel="next" href="text.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#memorandum-on-the-system-of-carrying-out-disinfection-during-the-recent-poona-plague-committee_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Supplement to the Account of plague administration in the Bombay Presidency (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supplement-to-the-account-of-plague-administration-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+Supplement to the Account of plague administration in the Bombay Presidency from September 1896 till May 1897.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-2105-of-1897-from.html" class="md-nav__link">
+<span class="md-ellipsis">
+No. 2105 OF 1897. FROM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="draft-of-report-to-government-by-the-late-mr-w-c-rand-i-c-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAFT OF REPORT TO GOVERNMENT BY THE LATE MR. W. C. RAND, I.C.S., CHAIRMAN, POONA PLAGUE COMMITTEE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-2-directions-for-searchers.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX 2. DIRECTIONS FOR SEARCHERS.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="memorandum-on-the-system-of-carrying-out-disinfection.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#memorandum-on-the-system-of-carrying-out-disinfection-during-the-recent-poona-plague-committee_1" class="md-nav__link">
+<span class="md-ellipsis">
+Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#memorandum-on-the-system-of-carrying-out-disinfection-during-the-recent-poona-plague-committee_1" class="md-nav__link">
+<span class="md-ellipsis">
+Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="memorandum-on-the-system-of-carrying-out-disinfection-during-the-recent-poona-plague-committee">Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.<a class="headerlink" href="#memorandum-on-the-system-of-carrying-out-disinfection-during-the-recent-poona-plague-committee" title="Permanent link">&para;</a></h1>
+<h2 id="memorandum-on-the-system-of-carrying-out-disinfection-during-the-recent-poona-plague-committee_1">Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.<a class="headerlink" href="#memorandum-on-the-system-of-carrying-out-disinfection-during-the-recent-poona-plague-committee_1" title="Permanent link">&para;</a></h2>
+<p>The measures recently adopted in Poona during the plague epidemic to destroy the bacilli of plague in infected houses, among clothes, grain and other articles of domestic use, consisted of-</p>
+<p>I.-Disinfection-</p>
+<p>By chemical disinfectants { a. Fumigation.b. Spraying with germicides.</p>
+<p>II.-Lime-washing-</p>
+<p>Including treatment of floors and privies.</p>
+<p>III .- Disinfection by heata. Burning of infected clothing, rags, &amp;c.</p>
+<p>b. Exposure to direct sunlight.</p>
+<p>c. Boiling clothes for period of 15 minutes.</p>
+<p>Composition of Disinfection Parties.</p>
+<p>Distinguishing</p>
+<p>British</p>
+<p>Distinguishing</p>
+<p>Parties.</p>
+<p>Officers,</p>
+<p>Pioneers.</p>
+<p>Carts.</p>
+<p>Troops, letters.</p>
+<p>flag.</p>
+<p>ABCD</p>
+<p>Red.</p>
+<p>To carry out these measures efficiently it was found necessary to organise a complete disinfecting Disinfection- Constitution of Parties.</p>
+<p>and lime-washing staff with the required transport and materials ready to hand.</p>
+<p>In connection with the military arrangements were attached three divisions of ten parties each and thirty equipped carts for disinfecting duty.</p>
+<p>Each of the search divisions was attended by one of these parties with a cart, ready for the immediate disinfection of an infected house, on a case of plague or a corpse being found by the searchers. The remainder of the parties worked in various divisions of the city, disinfecting houses from lists supplied daily to the officer in charge.</p>
+<p>Every party consisted of one European and two native soldiers, who were previously instructed in their duties and taught the manner of carrying out disinfection by the various methods adopted.</p>
+<p>For convenience, a supply of disinfectants was kept at the Military Camp at Párwati, in order that the carts as they came in should have the expenditure of material checked and the supply kept up ready for the next day's use. These arrangements were under the charge of two Sergeants of the Royal Engineers<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">1</a></sup></p>
+<p>Number.</p>
+<p>Contents.</p>
+<p>Remarks. "Fumigation," black oxide of manganese and salt</p>
+<p>Marked " For fumigation." Pumps, brass ...Chinese, wooden ", ChineseTin with paste Measuring glass, 4 oz. Brushes, paste paint Chatties for fumigating Pails, galvanized iron</p>
+<p>Interior painted white. Lamp Wooden box with partition for acids</p>
+<p>Lbs.</p>
+<p>For burning bedding, &amp;c. Kerosine oil Paper for pasting Paint, red Pan for carbolic lotion Red flag, distinguishing</p>
+<p>It was found that very few of the houses in Poona City lent themselves to fumigation owing to the impossibility of completely</p>
+<p>Disinfection.</p>
+<p>closing all the numerous crevices and openings. Many of the houses were mere mud huts, with open roofs composed of bamboo-rafters and loose tiles, and most, instead of window sashes, had square openings, with wooden or iron bars, and it was next to impossible to prevent the egress of the gas used.</p>
+<p>To obviate this difficulty, disinfection by means of spraying was instituted and the fumigation reserved for shops full of wares.</p>
+<p>The process of fumigation was carried out by the employment of chlorine gas.</p>
+<p>After all crevices in the room had been carefully blocked by means of paper pasted over them, the whole interior and contents Fumigation by Chlorine were rendered moist by means of a hand pump, and gas.</p>
+<p>all clothes and other articles distributed or hung about the room. A chattie or earthen-ware pot, was then taken and placed as high up as circumstances would permit, having regard to the density of the gas to be used ; four ounces of water and two of strong commercial sulphuric acid (which immediately generated heat) and a fumigation powder were then poured in.</p>
+<p>For convenience each of the carts was supplied with a number of these powders ready for immediate</p>
+<p>Fumigation.</p>
+<p>use which consisted of-</p>
+<p>Black oxide of manganese (MnO2) 1 oz.,</p>
+<p>Sodium chloride (NaCl) 4 oz., mixed together, made up in packets, and labelled " For fumigation."</p>
+<p>This quantity was for 1,000 cubic feet of room space.</p>
+<p>According to the formula -<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">2</a></sup></p>
+<p>The quantities of acid required to be carried in operations such as these were against this process, but the action is distinctly rapid. The house was then left undisturbed for 6 hours.</p>
+<p>In each cart were also a number of powders marked "For disinfecting,"</p>
+<p>these consisted of 280 grains of perchloride of mer- Disinfection by spraying.</p>
+<p>cury (HgCl.) with sufficient salt, to render the mercurial salt soluble in water on being added to the pails used. These powders containing 2 gallons, gave a solution of 1 - 1,000. By means of these the thorough disinfection of houses and contents was carried out. One ounce of the salt will disinfect over 3,000 square feet at a small cost. On a case of plague being removed the bedding and any other garments soiled by discharges, &amp;c., from the patient were burnt in the street and the remainder left in the house. The whole interior and contents were then thoroughly washed down and soaked with the perchloride of mercury solution by means of Chinese wooden hand-pumps, which gave an efficient spray of considerable force, and being made of wood, were not acted on by the salt or mercury. As, at the time it was impossible to procure wooden pails and the mercary from the perchloride was deposited on the metal, corroding it and also rendering the solution inert, the interior of the galvanized iron pails used were coated with a layer of white paint which entirely obviated this difficulty. In some instances a 5 per cent. solution of carbolic acid was used, the crude acid being made mixable with water by the addition of soft soap. This was the method chiefly adopted in the Cantonment; but of the two processes the perchloride is undoubtedly the one mostly to be relied upon, being more cleanly to use, easier to work, and less expensive. All that is necessary is to have the powders containing the perchloride ready mixed with some chloride, such as sodium chloride, the least expensive ammonium chloride, &amp;c., which renders it soluble, and the powders are thrown into the water and used at once. The wet method by spraying over the gascons has the advantage, that every nook and cranny can be reached by the solution, which is thrown with considerable force, all articles being soaked by it are penetrated and the germs destroyed ; whereas in fumigation the more resistant germs, and those not freely exposed, lurking among the folds of cloths, behind partitions, &amp;c., are not reached by the gas. The objection of having to close up the house and render it air-tight is also obviated. In the class of house in Poona where the floors are chiefly composed of cow-dung, the penetration through the floor is considerable, although some of its effect may be lost by contact with organic matter throwing down an inert precipitate. The proportions suggested by the Local Government Board are 1 oz. of mercuric chloride, 1 oz. of hydrochloric acid and 5 grs. of commercial aniline blue in three gallons of water, costing about 3d. At first this was the basis of the solution used in Poona, but it was found inconvenient to carry the hydrochloric acid and so a chloride was substituted, which answered all requirements.</p>
+<p>II.—Lime-washing.</p>
+<p>All houses after disinfection were thoroughly lime-washed inside, and for this a mixture of half quick-lime, care being taken to use</p>
+<p>Lime-washing.</p>
+<p>only the best, and half chloride of lime, was used. An effort was made to lime-wash all the houses possible in such a large area (four square miles), and especially those which had been shut up on the inmates fleeing the city and which, there being no means of telling, were possibly many of them, infected houses, the cases having been removed. On return of the people there was danger of re-infection from this cause.</p>
+<p>There were organised three divisions of lime-washers of ten parties each, a party consisting of one European and three Native Sappers, under an officer and with an equipped transport of 30 carts. A daily list of houses to be limewashed was supplied to the officer in charge, and the parties worked a day behind the search parties and disinfectors.</p>
+<p>All rubbish found in the houses, especially old rags, numerous in every house, were burnt, but no property of any value was destroyed, except under the directions of a Medical Officer. After carefully lime-washing the interiors, the floors were dug up for a depth of four inches and saturated with a solution of chloride of lime in water ; all privies attached to the houses were similarly treated. The house was left standing open for at least ten days and no fresh cases of plague, as far as can be discovered, other than those brought in for the sake of concealment, occurred in houses thus treated, on the return of the occupiers.</p>
+<p>The total number of houses lime-washed was 3,068 and those disinfected 1,916. This does not include Municipal work or Cantonment.</p>
+<p>All houses without efficient ventilation, which was the rule, had square holes 2 feet times 2 feet knocked in the walls, and, where necessary, tiles were removed from the roofs to let in air and sunlight. The dryness of the climate rendered this possible. In some cases it was necessary to burn the thatch roofs full of filth, as capable of no other treatment. In one settlement, Bhokar-vádi, containing about 150 small low castle-walled thatched dwellings, crowded together, recking of fifth, only equalled by the inhabitants, where the plague was rampant, the whole settlement was unroofed, the roofs burned being full of filth and vermin. The interiors and exteriors were lime-washed and the floors removed, with the result, that, on the inhabitants being allowed to return at once, having nowhere else to go to, no case of plague occurred.</p>
+<p>III.—The treatment of Grain.</p>
+<p>This was a question of difficulty, especially in large grain stores which had been infected by the rats being affected by the plague. The The treatment of Grain, &amp;c.</p>
+<p>rats in Poona, as far as my experience goes, were not in excessive numbers, certainly not so numerous as in Hongkong in 1894. In many stores dead rats were found in every state of decomposition - from those just recently dead to those dried and hardened to the brittleness of a biscuit. Their coats were in many instances staring and dull, and abdominal swelling was frequent, this before post-mortem change could have affected it. It was thus necessary to remove all the grain, to dig up, as far as possible, runs and holes, and in doing this, many more corpses of rats were found, and to thoroughly disinfect and lime wash the premises and yards attached. Any grain that had been in actual contact with infected persons, corpses or dead rats was ordered to be burnt, but in practice this was luckily hardly ever necessary. The grain on being removed from the stores was required to be placed in the sun for a whole day or longer, and in this way sufficient protection was afforded. In a complete block of grain stores in Náná's Peth, where several cases of plague had occurred, and where many rats dead of the disease were constantly being discovered, the whole of the grain was removed, exposed to sunlight, and the premises limewashed and floors re-made.</p>
+<p>On being re-occupied no further cases of plague occurred, nor were any more dead rats found. It seems evident that this method of treating grain from infected houses is sufficient. Again in the case of tobacco, where much valuable stock might be destroyed, it is only necessary to expose to direct sunlight for the day. Grain is usually cooked before eating and tobacco burned in process of consumption.</p>
+<p>In the case of cloth merchants, tailors, &amp;c., all rags, which were regarded as most dangerous in harbouring contagion, were taken from their shops, when infected and burnt, the other contents were fumigated and afterwards exposed to sunlight. Fortunately not many shops were infected in Poona, partly from their owners having fled the city, removing their wares also.</p>
+<p>Treatment of infected Clothes, Bedding, &amp;c., at the Government</p>
+<p>Segregation Camp.</p>
+<p>A part of the segregation camp near the entrance was specially set apart for disinfection of clothing, bedding, &amp;c., brought in</p>
+<p>Segregation Camp.</p>
+<p>by those segregated and consisted of a shed, containing three large iron cauldrons with fires beneath for boiling clothes, also six cauldrons of perchloride of mercury 1-1,000 solution coloured with aniline blue. Around was railed off a portion of ground for the drying and exposure to sun of articles there treated.</p>
+<p>These operations were under the care of a military party, consisting of one non-commissioned officer and 5 men, whose duty it was to immediately disinfect the property of those segregated. On being removed from their houses the people were allowed to bring with them a change of clothing, bedding, cooking pots, money, &amp;c., ample time being allowed them to collect these articles and make arrangements before they were conducted off.</p>
+<p>On arrival at the camp the people were desired to take a carbolic bath which there was no trouble in their acceding to. All clothes and other articles which were not liable to be injured by the process were at once boiled for the period of 15 minutes, a temperature of 100°C. being sufficient to kill the plague bacillus, and were afterwards spread out in the sun to dry. Other articles were sprayed with perchloride of mercury and exposed to sunlight.</p>
+<p>The sheds occupied by the segregated were separated from one another by ample space, each contained two rooms, and on a case of plague occurring could be evacuated without inconvenience. The whole shed was disinfected with perchloride of mercury solution 1-1,000, the floors removed and re-made and the shed allowed to remain unoccupied for 10 days. No cases re-occurred in these huts. The clothes of the Police burying parties were also treated at the segregation camp in a similar manner.</p>
+<p>Disinfection of Ambulances.</p>
+<p>The ambulance carts used in the operations were kept in a separate part of the Military Camp at Párwati, and each day on their</p>
+<p>Ambulances.</p>
+<p>return were subjected to a thorough disinfection and washing with carbolic lotion (1-20). Strict orders were enforced to prevent any one, other than the sick, from riding in those carts. Public conveyances, which by any chance were used to convey patients to the hospitals, were detained there and thoroughly disinfected either with perchloride of mercury solution or carbolic.</p>
+<p>Precautions taken with regard to the Troops employed on Plaque duty.</p>
+<p>Only those men who were temperate and in good health were selected. A medical inspection took place every morning, and those Precautions with Troops.</p>
+<p>who showed signs of ill health, fever, debility, or who were suffering from cuts or abrasions were retained in camp until well, their places being taken by others.</p>
+<p>On return of the troops they were again inspected and required to immediately change their clothes, which were then hung up in the sun for the day, and to take a bath. After this they had a good meal and rested for the remainder of the day. Before starting in the morning, also, each officer and man had a substantial meal. Should any man receive a cut or an abrasion whilst working. he at once bathed it in carbolic lotion, some of which was carried by each search party.</p>
+<p>Each Medical Officer in charge of the search divisions was provided with some disinfectants wherein to rinse his hands after examining a plague case or corpse.</p>
+<p>It is not claimed that these precautionary measures were absolutely the cause of there being no case of plague among the whole body of troops engaged in the plague operations, but there is no doubt that they went a long way to prevent contagion, and I would be sorry to put any men into actual contact with a highly contagious disease, such as plague, and in plague environments, without these precautionary measures being strictly enforced. It was a source of gratification that during the whole of the operations these precautions were never relaxed, which reflects the highest credit on both the officers and men.</p>
+<p>It is to be regretted that in a large city such as Poona no steam disinfector existed such as is in common use in almost every town</p>
+<p>Remarks.</p>
+<p>and village in England and most of the colonies. Had there been one, it would have been of immense value in the treatment of infected clothes, saving time and labour.</p>
+<p>Fortunately there was a sufficient supply of disinfectants, and it is as well to avoid multiplying their kind, as there is a tendency to. The disinfectants which were practically sufficient for all purposes were perchloride of mercury, carbolic acid and bleaching powder. The experience of such disinfectants as creasotine and phenyle is not of the exact scientific value to justify their sub-stitution for either the corrosive sublimate or carbolic acid. Carbolic powder, so frequently seen used, should in plague operations be replaced by the use of bleaching powder.</p>
+<p>W. W. O. BEVERIDGE, M.B.,</p>
+<p>Surgeon-Captain, A. M. S. в 1641 2 Houses</p>
+<p>Houses</p>
+<p>Remarks.</p>
+<p>Remarks Date. Dis-infected</p>
+<p>Date.</p>
+<p>Dis-infected.</p>
+<p>April 16 March 13 disinfecting</p>
+<p>Two divisions of 10 par</p>
+<p>One case found:</p>
+<p>ties each. 1920</p>
+<p>Found 2 cases and one<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">3</a></sup></p>
+<p>Articles.</p>
+<p>Number.</p>
+<p>Remarks.</p>
+<p>Half band. Lime-washing tubs Pails, zinc Brushes, lime-washing „ paint …Brooms, sweeping Ladders, bambooPaint, red ...</p>
+<p>10 feet long.</p>
+<p>Lbs.</p>
+<p>111 Pickaxes Shovel Acid, carbolic ...</p>
+<p>Bottle</p>
+<p>For antiseptic lotion. Kerosine</p>
+<p>Cwt. Lime, quick „ chloride ...Flag, white ...</p>
+<p>Lbs.</p>
+<p>Distinguishing flag. Box for acid</p>
+<p>Diary of Houses Lime-washed by Military Parties.</p>
+<p>HousesLime-washed,</p>
+<p>HousesLime-</p>
+<p>Date.</p>
+<p>Remarks.</p>
+<p>Date.</p>
+<p>Romarks.</p>
+<p>washed.</p>
+<p>1 case.</p>
+<p>With cases of plague</p>
+<p>April 15 March 13</p>
+<p>1 case, 1 corpse.</p>
+<p>and plague corpses found by lime-washers.</p>
+<p>2021</p>
+<p>1 corpse found.</p>
+<p>... 35, 10</p>
+<p>Two divisions.</p>
+<p>1920</p>
+<p>1 corpse found.</p>
+<p>1 case.</p>
+<p>1 corpse.</p>
+<p>One division.</p>
+<p>22 23 24 25 26 26 26 26 26 26 26</p>
+<p>Three divisions.</p>
+<p>1 case, 2 corpses.</p>
+<p>1 corpse.</p>
+<p>1 case.</p>
+<p>1 case, 1 corpse.</p>
+<p>132</p>
+<p>May</p>
+<p>122</p>
+<p>I corpse.</p>
+<p>2 cases and 1 corpse.</p>
+<p>l corpse. April</p>
+<p>108</p>
+<p>1 case.</p>
+<p>186</p>
+<p>110</p>
+<p>678</p>
+<p>102</p>
+<p>103</p>
+<p>1 case.</p>
+<p>1 corpse. April April April Moy May May May(897 1897 1897 1897 1897 189716-20 21-25 26-30 1-5 6-10 11-15</p>
+<p><em>Scan pages 128–135 of the <a href="https://wellcomecollection.org/works/dqbjy5ud">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p128-1">
+<p>assisted by a few soldiers. Contents of Disinfecting</p>
+<p>The contents of each cart were as follows :--- Carts.</p>
+<p>Contents.</p>
+<p>Number</p>
+<p>Remarks.</p>
+<p>One lb. each.</p>
+<p>... Bottles Acid, Carbolic Acid, sulphuric Acid, hydrochloric</p>
+<p>Lbs. Chloride of lime</p>
+<p>For disinfecting privies. Powders in tin boxes "disinfecting,"</p>
+<p>per-</p>
+<p>Marked "For disinfection" one to a chloride of mercury and salt ...</p>
+<p>pail of water.</p>
+<p>в 1641-1&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>operatorname{NaCl} + operatorname{MnO}_2 + 2 operatorname{H}_2 operatorname{SO}_4 = operatorname{Na}_2 operatorname{SO}_4 + operatorname{Mn} operatorname{SO}_4 + 2 operatorname{H}_2 operatorname{O} + operatorname{Cl}_2</p>
+<p>This method was found the most convenient in practice, as being easily worked and less bulky than the method with bleaching powder and a mineral acid, all the chlorine gas also being obtained.</p>
+<p>The other methods consisted in pouring 11 pints of hydrochloric acid or 1 pint of strong sulphuric acid on to one pound of chloride of lime (Cl2O2Cl2), thus :-</p>
+<p>CaOCl_2 + 2 HCl = CaCl_2 + H_2 O + Cl_2</p>
+<p>or CaOCl + H2 SO4=CaSO4=H2 O+Cl2.&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>23</p>
+<p>corpse. Increased to</p>
+<p>168</p>
+<p>2627</p>
+<p>three divisions of 10</p>
+<p>parties each.</p>
+<p>103</p>
+<p>Found one corpse.</p>
+<p>101</p>
+<p>May</p>
+<p>Two divisions. April</p>
+<p>4777</p>
+<p>One division.</p>
+<p>Two parties only.</p>
+<p>Nil.</p>
+<p>Nil. Estimate of Disinfectants expended in the Plague Operations from March 13th to May 20th, 1897, including City, Cantonment, Segregation Camp, Hospitals and Suburban Municipality.</p>
+<p>Name of Disinfectant,</p>
+<p>Quantity used,</p>
+<p>[Skt.]</p>
+<p>4915 Lime, quick</p>
+<p>Tons.</p>
+<p>10^{5}_{20}10^{5}_{20} „ chloride Perchloride of mercury ....</p>
+<p>1,185</p>
+<p>Lbs. Manganese, di-oxide</p>
+<p>480</p>
+<p>Jars. Acid, hydrochloric</p>
+<p>frac{12}{4}</p>
+<p>= 5 gallons each. „ sulphuric„ carbolic</p>
+<p>Drams. Permanganate of potassium</p>
+<p>Lbs. Sodium, chloride</p>
+<p>281</p>
+<p>Other disinfectants used in hospitals not included. Scheme of Lime-washing Parties. British Native Flag. Officers, Carts. Parties. Sappers. Infantry. Troops. White, April April 21897 18976-10 11-15 189718971-5 REDUCED POPULATION h March March March A1 1897 1897 18978 17-21 22-26 27-31 1858 Paona MORTALITY Feb? Feb? Warch March March March 18971897 1897 1897 1897 1897 18971519 20-24 25-2 3-7 8-11 12-16 C317849 HDRA32 [Skt.] TO [Skt.] WITH Gay Chatarines Office. NORMAL Drawn &amp; Litte NORMAL DAILY DAILY Feb2189710-14 Feb?18975-9 Jan47 Jan47 Jan42 Feb27 F1897 1897 1897 1897 1897 116-20 21-25 26-30 31-4 5 Jan 2189711-15 Jan 7 Jan 7 Jan 7 J1897 1897 11-5 6-10 1897. JUNE Decf189628-31 POONA 111 Decf189620-25 TotalMortalitySdey periods Means B 1215. 63. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 555. 5&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-2-directions-for-searchers.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX 2. DIRECTIONS FOR SEARCHERS.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX 2. DIRECTIONS FOR SEARCHERS.
+</div>
+</div>
+</a>
+<a href="text.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Text">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Text
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

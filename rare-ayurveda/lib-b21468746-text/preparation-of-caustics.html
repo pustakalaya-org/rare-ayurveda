@@ -1,0 +1,603 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21468746-text/preparation-of-caustics.html">
+<link rel="prev" href="blunt-instruments.html">
+<link rel="next" href="description-of-blood.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. PREPARATION OF CAUSTICS. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-preparation-of-caustics" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. PREPARATION OF CAUSTICS.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Suc̲ruta-samhita ̄ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-sucruta-first-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATION OF THE SUCRUTA. / FIRST SECTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-medical-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN OF MEDICAL SCIENCE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-initiation-of-a-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE INITIATION OF A PUPIL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-contents-of-this-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CONTENTS OF THIS WORK.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminaries-for-surgery.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PRELIMINARIES FOR SURGERY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="blunt-instruments.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BLUNT INSTRUMENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. PREPARATION OF CAUSTICS.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="preparation-of-caustics.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. PREPARATION OF CAUSTICS.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-preparation-of-caustics" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 PREPARATION OF CAUSTICS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="description-of-blood.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DESCRIPTION OF BLOOD.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-preparation-of-caustics" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 PREPARATION OF CAUSTICS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-preparation-of-caustics">Chapter 6: PREPARATION OF CAUSTICS.<a class="headerlink" href="#chapter-6-preparation-of-caustics" title="Permanent link">&para;</a></h1>
+<h2 id="61-preparation-of-caustics">6.1 PREPARATION OF CAUSTICS.<a class="headerlink" href="#61-preparation-of-caustics" title="Permanent link">&para;</a></h2>
+<p>weak, moderate, and strong. (3) He who wishes to prepare a caustic, should, on an auspicious day in the autumn, after purifying himself and fasting, (select) a large-sized, middle-aged, uninjured 142 Muskaka tree (Stereospermum suaveolens), bearing dark flowers 143 and growing on an anspicious spot 144 on a (lonely) mountain, and perform the adhivāsana or 'preliminary ceremony,' saying the following incantation 145 :---</p>
+<p>"Oh thou tree of fiery power! thou of great power!</p>
+<p>may thy power not be lost ! Oh thou anspicious one, stay ties of the Areca Catechu, see Pharmacographia Indica, Vol. III, p. 524. It is especially the fresh nut which causes intoxication, and the sensations of strangling and giddiness. 141 The commentaries refer to the chapter on qulma or abdominal tumours, and subsequent chapters; i.e., to Part VI (Uttara-tantra), chapter 42 ff., where a number of formulae will be found, into the composition of which various kinds of caustics enter. The commentaries, however, add that, in the case of caustics for internal use, the second boiling is omitted, and the measures for their three strengths are one pala, three karsa (or three-quarter pala), and half a pala of alkaline ashes respectively. 142 By fire or insects : so the commentaries. 143 The Muşkaka tree is also called Ghanțāpāțali or Ghantāpārali. It is probably a variety, with particularly dark-coloured flowers, of the Patali or Stereospermum suaveolens, which has dark, dull-crimson flowers, and a campanulate calyx, and is sacred to Durgā. BHĀ. quotes from Viçvāmitra the following verse : 'there are four varieties of Muşkaka with white, dark (kāla), red and yellow flowers, among them the dark-flowered one is considered the best.' 144 I.e., in which there are no holes (cvabhra) nor any burying place, etc. So BHĀ. 145 The adhivāsana is an oblation (bali-karman) accompanied with an incantation (mantra). According to the commentaries, Bhoia even here and accomplish my work! When once my work is done, then thou mayest go to heaven!" After which he should make an oblation with a thousand white flowers. At daybreak (of the next day), if he observe no change (in the tree) nor any marvel,146 he should proceed as follows.147 He should cut down suitable pieces (of the tree), and having gives the following directions and incantation: 'he should there, with his face to the east, offer an oblation, and then, on all four sides, with joined palms, devoted mind and pure body, addressing the tree, repeat (the following words): "Whatever spirits may inhabit this tree, let them depart hence; for to-morrow this tree is to be cut for a high object!"' 146 I.e., if no branches are broken or other damage done; and no shower of blood (rudhira-varsa) has fallen. So the commentaries. 147 In the above given translation I have adopted the older recension which, to judge from Cakrapāņidatta's commentary, appears to have been contained in the copy of Sucruta which he annotated. As it is not to be found in any of the modern editions of Sucruta, I give it here, reconstructed from the commentaries. In the edition of Kavirāj Gaugāprasād Sen, an attempt to do so is made, but it is given in an imperfect form. It runs as follows: ... adhivāsy=ābhimantry=ānēna mantrēņa agnivīrya etc. up to gamişyati çvēta-puspam sahasram juhuyāt 🛚 prabhātē vaikrtam= adbhutum na paçyet tad=upakalpayet khandaçah prakalpy=āvapātya nirvātē dēçē citim krtvā tila-nālair=ādīpayēt 11 etc. The later and ordinary recension is given in Jivananda Vidyasāgara's and other editions. Its translation will run thus: '... and perform the adhivasana ceremony. On the following day he should cut down the tree with the following incantation: "Oh thou tree of fiery power" (etc., as above in the text); after which he should offer an oblation with a thousand white and a thousand red flowers. He should then cut the tree into suitable pieces' (etc., as above in the text). This later recension makes the whole tree, "a large-sized one," to be cut down, while the older recension only directs pieces of it to be lopped off. For the case in hand (merely preparing some alkaline ashes) the latter is obviously the more rational one; accordingly I have preferred it.</p>
+<p>PREPARATION OF CAUSTICS. piled them for burning in a spot sheltered from wind,143 he should set fire to them with stalks of Sesame. When the fire has burned out, he should collect separately the ashes of the wood and the nodules of the ashes.149 [6] In the same way the following trees may be burned, including their branches, leaves. fruit, and roots : 150</p>
+<p>148 According to NI., one recension of Sucruta interpolates here sudhā-çarkarāç=ca praksipya, i.e., 'and having thrown in some limestone,' and afterwards substitutes kata-carkarāc=ca or 'excess of (lime-)stone' for bhasma-carkarāç=ca or 'nodules of ashes.' BHĀ. knows nothing of this recension : apparently in Cakrapāņidatta's time it did not vet exist. In the modern editions of Jīvānanda, Avināça Candra Kaviratna, and Gangāprasād Sen, confusedly, the interpolation is adopted, but not the substitution. Besides"excess of lime-stone" is a very forced interpretation of the word kata-carkarā which is otherwise only known as a name of the Bonduc-nut; see below §[9]. 149 The bhasma-carkarā or 'nodules of ashes' are thus explained by BHA. from the Nighanta : "When during the burning of the (green) Muskaka wood, its sap exudes, it forms hard particles with the ashes; these particles are called 'nodules of ashes.'" According to the commentaries, these nodules are collected separately, in order to be used in a subsequent stage of the preparation of the alkaline lye. See below §[9]. 150 This does not mean (as it appears to have been misunderstood by some) that the whole tree should be cut down and burnt, but that any part of it may be used; the remark has evidently special reference to the case of climbing plants (such as the Köşātakī) which would afford but little wood.</p>
+<p>The commentaries here speculate on the reason why the Muskaka is mentioned separately. They give two alternative explanations. (1) Either Muskaka by itself, or a mixture of all the others (Kutaja, etc.) together, may be used to prepare ashes. (2) All the plants (Muskaka as well as Kuțaja, etc.), in combination, must be used, but in that case one-half of the ashes must be of Muskaka, while the other half should be of Kutaja etc. combined. BHA. seems to prefer the former, while NI. adopts the latter alternative.</p>
+<p>Holarrhena antidysenterica (Conessi bark),</p>
+<p>Kutaja</p>
+<p>Palāça</p>
+<p>Butea frondosa (Bastard Teak),</p>
+<p>Açvakarna</p>
+<p>Shorea robusta (Sal tree).</p>
+<p>Pāribhadraka 151</p>
+<p>Erythrina indica (Coral tree),</p>
+<p>Vibhītaka</p>
+<p>Terminalia belerica (Beleric myrobalan),</p>
+<p>Aragbadha</p>
+<p>Cassia Fistula (Indian Laburnum),</p>
+<p>Tilvaka</p>
+<p>Symplocos racemosa,</p>
+<p>Arka</p>
+<p>Calotropis gigantea Gigantic Swallowwort),</p>
+<p>Snuhi</p>
+<p>Euphorbia neriifolia</p>
+<p>Apāmārga</p>
+<p>Achyranthes aspera (Prickly Chaff-flower),</p>
+<p>Pātalā</p>
+<p>Stereospernum suaveolens.</p>
+<p>Naktamāla</p>
+<p>Pongamia glabra,</p>
+<p>Adhatoda Vasica (Malabar-nut tree),</p>
+<p>Vrsa</p>
+<p>Kadalī</p>
+<p>Musa paradisiaca (plantain),</p>
+<p>Plumbago zeylanica,</p>
+<p>Citraka</p>
+<p>Pūtīka</p>
+<p>Caesalpinia Bonducella (Bonduc-nut),</p>
+<p>Indravrksa152</p>
+<p>Wrightia tinctoria.</p>
+<p>Āspliota 158</p>
+<p>Salvadora persica,</p>
+<p>Açvamāraka</p>
+<p>Nerium odorum (Oleander),</p>
+<p>Saptacchada</p>
+<p>Alstonia scholaris,</p>
+<p>Agnimantha</p>
+<p>Premna integrifolia,</p>
+<p>Guñjā</p>
+<p>Abrus precatorius (Jequirity),</p>
+<p>Four varieties of</p>
+<p>Luffa. [7]</p>
+<p>Kōśātakī 454 161 According to the commentaries, this may also be the Deodār (Cedrus Deodara). 152 Dr. U. C. Dutt identifies this with Terminalia Arjuna. But NI says that it is a kind of Kutaja, of which there are two varieties: one with brownish flowers, the other with white flowers. Dr. Dymock's Pharmacographia Indica, Vol. II, p. 397, says that the Wrightia tinctoria is often confounded with and substituted for Holarrhena antidysenterica, but that it has "white jasmin-like flowers." 158 This is the identification given by Dr. U. C. Dutt. however, identifies it with Sārivā (Hemidesmus indicus or Ichnocarpus frutescens). Buā. does not explain it. Both Sārivā are climbing plants. 154 According to the commentaries these are : 1, with large fruit,</p>
+<p>PREPARATION OF CAUSTICS. Next one drona of the ashes should be stirred into six dronas of water or of the prescribed kind of urine,165 then strained (through cloth) twenty-one times, and finally boiled slowly in a large pan, agitating it (all the time) with a ladle. When (the fluid) becomes clear, red-coloured, pungent, and soapy to the touch,156 it should be taken off (the fire), strained through a large piece of cloth, and placed once more on the fire, while the residium may be thrown away. Of the alkaline water, thus obtained, (eventually) either one kudava (i.e., 8 pala) or one kudava and a half (i.e., 12 pala) will have to be taken.167 [8] In the meantime some Bonduc-nuts, nodules of the ashes [see note 149], bivalve-shells and conch-shells, after having been made red-hot in an iron vessel,158 should be thrown into the afore-mentioned (8 or 12 pala of) alkaline water, crushed to powder, and stirred into a paste. Then this paste should 2, with small fruit, 3, with yellow flowers, 4, with white flowers. They are all climbing plants or vines. 165 I.e., of a cow. The reference is to the 1st paragraph of the 7th chapter of the Kalpasthana (or 5th section); [see page 640, line 16, of Jivananda's edition]. So NI. But the reference in BHA. is to the division on urine in the 45th chapter of the Sūtrasthāna (or 1st section), where the urine of a number of other animals is also permitted; [see paragraph 1 on page 191 of Jivananda's edition.] The latter reference is undoubtedly the correct one. 156 This stage is generally reached when the fluid is decocted to one-fourth, or according to others, to one-third of its original quantity. So the commentaries. See below note 159. 167 In the case of fluids the equation of the quantities is doubled. Thus for solids or dry substances one kudava is equal to 4 pala; while for fluids it is equal to 8 pala. See paragraph 8 in chapter 31 of the Cikitsāstāna (or 4th Section), page 538 of Jīvānanda's edition. 153 BHĀ. says that an iron vessel is used either because of its hardness, or because the iron enhances the strength of the preparation. The English word potash is said to be "derived from the circumstance that the water in which the ashes are washed is evaporated in iron pots."</p>
+<p>SEC. 1. be superadded to that afore-mentioned decoction 159 and (the whole) should be boiled under constant, attentive agitation 159 I read ten=aiva prativāpya, i.e., ' having superadded to that very (decoction).' The commonly printed recension reads ten= aiva dvi-drone 'sta-pula-sammitam çaykhanābhy-ādīnām pramonam prativāpya, i.e., ' having superadded conch-shells etc. at the rate of 8 pala to that very decoction consisting of 2 drona.' Both readings are noted and commented on by BHA. and NI.; and BHA. seems to prefer the reading which I have adopted, and which is clearly, as I shall show, the older and better one. The directions given in the latter are as follows : Of wood-ashes one drona should be taken; ashes being solid, a drona is equal to 256 pala. Of water (or optionally urine) 6 drona must be taken, i.e., six times he quantity of water, i.e., 1536 pala (not 3072 pala, as one might suppose, see note 157; the calculation of both commentaries is explicit on this point). The mixture of wood-ashes and water (or urine) is to be reduced or thickened by decoction : no definite limit is stated; this is left to the physician's discretion; practically the required state of decoction is reached at one-third or one-fourth of the original quantity (see note 156). Of the decocted mixture either 8 pala or 12 pala (here the mode of measuring liquids is adopted, see note 157) may be taken, again at discretion. The commentaries here expressly state that these quantities are mentioned to serve as a guide to the quantities of the extra-ingredients which have to be superadded. Of these extra-ingredients there are four (bonduc-nut, etc). The quantities of these are once more left to the physician's discretion : as BHA., expressly states, more or less of them may be taken, only there should be sufficient to form a paste with 8 or 12 pala of the decoction; thus the latter quantity is a sort of guide. Having prepared this paste of extra-ingredients (the technical term for which is prativapa), it should be thrown into the remainder of the decoction (i.e., into what remains after taking away 8 or 12 pala). The whole is now to be boiled until it reaches the proper state of consistency. Now in course of time, it became the accepted practice to decoct the original quantity of 6 drona or 1536 pala of water (or urine) to one-third, i.e., to 2 drona or 512 pala, and to let the ratio of the quantities of the extra-ingredients be 8 pala. The reason was this: taking 8 pala of each of the 4 extras, we</p>
+<p>PREPARATION OF CAUSTICS. (with a ladle). Great care must be taken, lest (the solution) becomes too thick or too thin. When it has reached the (proper stage of) boiling, it should be removed (from the fire) to a sheltered place and deposited in an iron jar with its mouth</p>
+<p>This (process yields a caustic solution of) middling well covered.</p>
+<p>The same process, but without the addition of any strength. superadded ingredients [i.e., without the paste of bonduc-nuts, etc.], gives a weak solution or (what is called) sameyūhima or 'a simple mixture.' [9] As extra-ingredients such of the following drugs as are available should be used :---</p>
+<p>Dantī</p>
+<p>Baliospermum axillare,</p>
+<p>A kind of Danti,</p>
+<p>Dravanti160</p>
+<p>Plumbago zeylanica,</p>
+<p>Citraka</p>
+<p>Lāŋgalakī</p>
+<p>Gloriosa superba (Superb Lily),</p>
+<p>Pūtīka-pravāla161 Sprouts of Caesalpinia Bonducella (Bonduc-nut tree),</p>
+<p>Tālapatrī</p>
+<p>Curculigo orchioides,</p>
+<p>Vida</p>
+<p>Vid-salt, black salt,</p>
+<p>Carbonate of Soda,</p>
+<p>Suvareikā obtain 32 pala, and these are the 16th part of 512 pala; a mixture in these proportions was supposed to give the best potash; the 8th part was supposed to give a middling sort, and the 4th part, a weak sort of potash. When this had become the accepted practice, the text was altered and the above-mentioned passage was interpolated. The commentaries, however, note that some decocted the original quantity to one-fourth, and others, even to one-sixteenth (or 1536 = 96 pala); again others made 8 pala to be the total quantity of the extra-ingredients, i.e., 2 pala of each of the four. All this shows that the original text was drawn so as to leave a wide discretion to the operator. 160 The identity of this plant is uncertain. The commentaries say that it is a kind of Danti, which BHA. describes as jivita-patrā or 'having living leaves (?)'; but N1. adds that according to Bhādālaka it is the same as Samvarī. But the identity of the latter is also doubtful; it may be Salvinia cucullata or Anthericum tuberosum. 161 NI. says that according to some this is Chirivilva or Pongamia glabra.</p>
+<p>Kanaka-ksīrī162</p>
+<p>A kind of earth of gold colour,</p>
+<p>Ferula alliacea (asafoetida),</p>
+<p>Hinga</p>
+<p>Acorus Calamus (Sweet Flag),</p>
+<p>Vacã</p>
+<p>Aconitum ferox (Indian Aconite),</p>
+<p>Visa A cakti (or half a pala) of each of these drugs, in fine powder, will make up the extra-ingredients. The caustic solution prepared with them, is the strongest and (is called) pakya or 'the boiled one.'163 (4) In the administration of these (three kinds of caustics) account must be taken of the (nature of the) disease and the strength (of the patient). If any caustic solution should loose its power, some fresh alkaline water may be added, by which its strength will be re-gained.164 [10] Here come in (the following two verses) :---</p>
+<p>A caustic should be neither too strong, nor too weak, nor too white; it should be soft and soapy (to the touch); 162 The commentaries give the synonym kankustha, which suggests the possibility of the proper reading being kanaka-ksāra, as kanaka-kşīrī is only known as the name of certain plants. kankustha, see Garbe's Indische Mineralien, p. 69, No. 141, foot-note. 163 The text classifies caustics into (1) samvyūhima or 'weak,' which has no extra-ingredients (prativāpa); (2) madhyama or 'middling' which has the extra-ingredients consisting of paste of bonduc-nut, etc.; (3) pākya or 'boiled,' i.e., extra boiled with an additional set of extra-ingredients consisting of paste of Danti, etc. BHA. quotes the following classification from Bhoja : "Caustics are divided into samvyūhima or 'weak' and pākya or 'boiled,' and the latter are again divided into sa-prativapa or 'middling' (lit., 'with an extra-ingredient') and tiksna or 'strong.'" This is similar to the classification of Sucruta. But BHA. also refers to another system of preparation, according to which all three kinds of caustic solutions are made with extra-ingredients, and are distinguished from each other only by the quantities of the latter, these being 4, 8, and 16 parts respectively for the weak, middling, and strong solutions. Compare note 159. 164 The commentaries explain that, after adding the fresh alkaline water, the mixture should be again boiled. A caustic may become ineffective either through lapse of time or through deficiency in ingredients.</p>
+<p>PREPARATION OF CAUSTICS.</p>
+<p>it should have only a gentle flow, 165 and (in its action) it should be beneficial and quick. These are declared to be its eight good qualities. [11] On the other hand, its bad qualities are said to consist in its being too weak, too cool,166 too hot, too strong, too soapy, too spreading, or too thick; also in its being underboiled, or deficient in ingredients. [12] (5) Now when (the physician) goes to see a patient suffering from a disease curable by a caustic application, he should select (for the operation) a spacious place protected from draughts and the sun, and the conditions previously explained.167 should then, after having placed handy all his appliances, examine the patient's (diseased) part, rub it, scrape it, and scarify it, and then with a probe apply the caustic; and having done so, he should wait for the space of time required to utter one hundred words.163 On the application of the caustic, the diseased part turns black, and this is the sign of its being (properly) burnt. When this occurs, (the application of) any acetic acid,169 mixed with clarified butter and honey, will give relief. [14]</p>
+<p>But if by reason of its being deeply imbedded, the burnt 165 So that, on application, it does not spread unduly. So the commentaries. 166 NI. explains çaitya by çuklatā, 'too white,' but I am not aware that caitya or cita ever has that meaning. See, however, S 1 and verse [11]. 167 That is, he should select an auspicious moment of time, as explained in § 3 of the 5th chapter. So the commentaries. 168 I have adopted Dallana's recension of this passage, which is adopted in Gangāprasād Sen's edition and runs as follows: calākayā ksāram pratisārayēd=dattvā vāk-çata-mātram=upēksēta. Cakrapānidatta appears to have read chittvā for dattvā and to have omitted upēksēta, while the current edition (of Jīvānanda and Avinaça Candra) reads pātayitvā for pratisārayēd=dattvā. There is no practical difference in meaning. 169 According to the commentaries the reference here is to any of the artificially prepared acetic acids, such as the sour gruels fermented from rice or barley or pulses infused in water. On these see infra. chap. 45, §§ [44-47].</p>
+<p>part does not (easily) come off, an ointment should be freely applied to it, [15] consisting of a paste made of equal parts of the sediment of kānjika or 'fermented rice-water,' sesamum-seeds, and liquorice. [16] The granulation of the wound may be promoted by a paste made of sesamum seeds, liquorice and a little clarified butter. But how can the fire-like alkaline caustic be neutralised by applying to it the (fermented rice-water with its)</p>
+<p>equally fire-like, hot, pungent, acid taste? [17] If this is your difficulty, my son, then listen to my explanation.</p>
+<p>Know that in a caustic all tastes are present except the acid. [18] 170 It has an acrid sub-taste, but its prevalent taste is saline; when joined to an acid (substance), the caustic, with its pungent-saline taste, [19] turns very mild and relinquishes its pungent nature. Through its mildness its (burning) is neutralised, just as a fire, when drenched with water, (is extinguished). [20] 170 In the original this is a rather puzzling passage, and perhaps the reading is corrupt. In my translation I have adopted a suggestion of Dallana. Cakrapāņidatta explains : "its prevalent taste is acrid, but it has a saline sub-taste." Dallana points out that this cannot be correct: because 1, people take saline things to neutralise acidity in their food; 2, the caustics are treated in the division relating to saline things, but not in that relating to acrid things. A caustic, therefore, is in the main saline; and when in §1 of this chapter a caustic is said to be acrid, it is only said to be so because a caustic is prepared with agneya or ' heating' medicaments. Hence Dallana proposes to construe anurasa with kaţuka, and bhūyistha with lavana. With the reading as it now stands, such a construction is impossible; that can only be translated : 'it is acrid, but it has a prevalent saline sub-taste': but a sub-taste can hardly be said to be the prevalent one. Dallana's contention, however, seems to me to be right; it agrees with Caraka, who, as Cakrapānidatta points out, says katur=lavanabhūyisthah (ksārah), i.e., 'a caustic is acrid, but in the main saline.' Perhaps the correct reading of the passage should be katukas=tatr=ānurasõ lavana-bhūyisthas=tathā (though being au unusual form of cloka).</p>
+<p>PREPARATION OF CAUSTICS. Now when the burning (of the afflicted part) is done properly, the disease (for which it was applied) is cured, the system is relieved, and the discharge ceases. When the burning is done insufficiently, there is shooting pain, itching, and insensibility, and the disease increases. When the burning is done to excess, there is burning pain, suppuration, redness, (increased) discharge, pain in the limbs, sense of weariness, thirst, and fainting, and even death may result. The wound, caused by the (insufficient or excessive) burn of a caustic, should be treated according to the (nature of the) deranged humour and of the disease. [21] (5) The following persons should not be treated with caustics:171 weak people, children, old and timid people, those who suffer from general anasarca or (internal) hæmorrhage [see ante § 2], pregnant and menstruating women, people who are in an advanced stage of fever, who are weakened by phthisis, who are subject to fits of (morbid) thirst and fainting, or who are suffering from seminal exhaustion, or from the displacement downwards or upwards of the testicles or the uterus. [22] Caustics should not be applied to the vital parts, blood-vessels, nerves, joints, cartilages, 172 sutures, 173 dhamani-vessels, 174 throat, navel, inside of the nails, penis, (excretory) canals, and parts thinly covered with flesh,175 nor to the eyes with the exception of the diseases of the eyelids. [23] But even in the case of diseases curable by (the application of) caustics, these afford no cure to a patient who is subject to fits of anasarca, violent 171 Either internally, or externally, or both, according to circumstances. So the commentaries. 172 I.e., those of the nose, ear, nape, eye and forehead. So the commentaries. 173 Of these there are seven: five on the cranium, one on the tongue, and one on the perinæum. So the commentaries. 174 On these see below, chapter 9 of the Carira Sthana or 3rd Section. There is nothing exactly equivalent to them in modern anatomy. See also ante, note 60. 175 Such as the knee, the upper surface of the foot, the forehead. etc. So the commentaries. pain in the bones, aversion to food, or pain in the heart and joints. [24] Here comes in (the following verse) :--</p>
+<p>In the same manner as poison, fire, sharp weapons, and lightning, caustics, if applied by a careless physician, cause death. When applied properly by a careful physician, they quickly cure (many) serious diseases.</p>
+<p>THE TWELFTH CHAPTER.</p>
+<p>ON THE MODE OF APPLYING THE ACTUAL CAUTERY. [1] (1) With regard to surgical treatment, actual cautery is said to be superior to caustics,176 inasmuch as diseases treated with the actual cautery do not re-appear, and because it can cure diseases which are incurable by medicines, instruments, and caustics. [2] (2) The means for carrying out the actual cautery are the following : long pepper, goat's dung, orpiment, an arrow-head, or a wick; also oval-headed probes,177 made of iron or other metals; further, honey, treacle, and the various kinds of oleaginous substances.178 Of these, long pepper, goat's dung, orpiment, arrowheads and wicks are used in the case of (diseases) affecting the skin; probes made of iron or other metals (such as copper, silver, etc.) in the case of (diseases) affecting the muscles; and honey, treacle, and oleaginous substances, in the case of (diseases) affecting the blood-vessels, nerves, joints and bones. [3] The actual cautery may be used in all seasons except the autumn and 176 The commentaries explain that though in chapter 11, § 1 caustics are said to be superior to all substitutes, including the actual cautery, there is no contradiction here.</p>
+<p>Each is superior from its own point of view : cautery with regard to effectiveness of treatment, caustics with regard to variety of application.</p>
+<p>in The text has jāmbaustha which is a probe with a head shaped like the oval fruit of the Jambu tree. So BHA. See also ante, chap. 7, § 7. 178 These are the following four: oil, clarified butter, fat, and marrow.</p>
+<p>ACTUAL CAUTERY. summer; and even in these (it may be used) if a rapidly fatal disease cannot be cured without it, provided that suitable precautions 179 are taken. [4] In all diseases and in all seasons the actual cautery should be performed on a patient only after he has been kept on a mucilaginous diet, but in the case of complex labour, stone in the bladder, fistula-in-ano, piles, and diseases of the mouth, (it should be performed on him) on an empty stomach. [5] (4) Some say that there are (only) two kinds of cautery, namely that of the skin and that of the muscles; but here (in this treatise) there is no prohibition against the cauterization of blood-vessels, nerves, joints and bones.180 [6] When the skin 179 The commentaries explain that this refers to cool cloths and diet, as suitable to those two hot months. 180 According to BHA. and NI. the reference is to Kaçyapa from whom they quote the following verse: "under no eireumstances should the irritating part be surgically removed from blood-vessels, nerves, joints and bones, or the potential or actual cautery be applied to those parts." Kāçyapa is one of the ancient Hindū physicians. He is quoted in the Bower Manuscript (see my edition, p. 170, verse 1020) and in the Astanga Hrdaya (VI, 2, verse 43). A Kāçyapa Samhitā still exists and the above quotation is probably from that work. I have no means of verifying it. NI. tries to reconcile the discrepancy by saying that Sucruta here only means to say that the cautery should be used to stop the flow of blood, when a blood-vessel or nerve, etc., is divided, but not, that it should be used to cure any disease of those parts; for the latter object is practically included in the cauterization of the muscles, as a bye-product of it, according to the saying of Madaçaunaka : "along with the cauterization of the muscles diseases seated in the blood-vessels, nerves, bones and joints are also relieved." This harmonization, however, seems untenable in view of Sucruta's direction in § [8], that cautery should be applied to the blood-vessels, nerves, joints and bones, as well as to the skin and muscles, in the case of a painful inflammation caused by the deranged air of the body. The reconciliation suggested by BHA. has more probability. It says : "the use of the negative phrase "cautery is not prohibited," instead of the positive "cautery is cauterized, the burning is attended with a (crackling) noise, bad smell, and contraction of the skin. When the muscles are cauterized, (the burnt part assumes) the colour of a grey pigeon, is slightly swollen and painful, and its wound is dry and contracted. When blood-vessels and nerves are cauterized, the wound appears black and elevated, and the discharge is stopped. When joints and bones are cauterized, the burnt part becomes rough and red, and the wound is hard and solid. [7] In headache and ophthalmia the eyebrows, forehead, and temples should be cauterized. In diseases of the eyelids, the roots of the eyelashes should be cauterized, after protecting the eve with a piece of wetted cotton cloth.181 In very painful affections, caused by deranged air, of the skin, muscles, blood-vessels, nerves, joints, or bones, in sores forming hard and insensible protuberances, 182 in cystic tumours, piles, tumours, fistula-iu-ano, enlarged lymphatic glands, elephantiasis, condyloma, black moles, scrotal enlargements, and injuries to joints and blood-vessels the actual cautery should be applied. [8]</p>
+<p>(5) Now, there are (four) different ways of performing the is enjoined," shows that cautery is only intended to be used in the case of a rapidly fatal disease of the blood-vessels, etc." In any case, it may be noted that though Sucruta permits the use of the actual cautery, he prohibits the employment of the potential cautery, in the case of diseases of blood-vessels, nerves, etc.; see § 5 of the 11th chapter. 181 The text has alaktaka, which NI. explains simply by karpata or 'piece of cotton cloth.' Dr. U. C. Dutt says it is " cotton coloured red with lac." 182 Dr. U. C. Dutt, in his translation takes this and the preceding phrase to signify but one disorder: "when a painful inflammation is caused by deranged air on the skin, flesh, etc., and the inflamed part is hard, swollen and insensible." But a " painful inflammation " could not at the same time be "insensible." Clearly two distinct disorders are referred to.</p>
+<p>This is also seen from Cakrapānidatta's remark that vrana is to be taken sāmānya or 'in a general sense,' and therefore not with any particular reference to deranged air. The latter term seems to indicate a different disorder : painful rheumatic affection.</p>
+<p>ACTUAL CAUTERY. actual cautery : namely, in circles, points, lines, and areas.183 [9] Here comes in (the following verse) :---</p>
+<p>When he has examined the place and form of the disease, as well as the vital parts and the strength or weakness of the patient, only then the physician should decide on carefully performing the actual cautery. [10] After the part is thoroughly cauterized, it should be dressed with honey and clarified butter. (6) Now the actual cautery may not be performed on the following persons: those who are of a bilious temperament, who are subject to internal hæmorrhage or diarrhœa, and who have unextracted foreign substances in their body, weak people, children, old and timid people, also those who are suffering from numerous ulcerations,184 and those who cannot be made to perspire.185 [11] (7) We shall now proceed to describe the symptoms of cauterization when improperly performed. Fire is made a means of cauterization by being introduced into some oleaginous or dry substance.186 But an oleaginous substance, if well heated by fire, will, by following the minute vessels of the body, penetrate into its skin and its other parts, and rapidly cauterize them. Hence in cauterization by an oleaginous substance there is a 183 To suit the differences in the shape of the diseased part, as the commentaries explain. I follow the reading given in Gangaprasād Sēn's edition, which is also that of BHA. and NI.</p>
+<p>The latter, however, says that some add rog-ākrtim=avēksya, i.e., 'with a view to the shape of the diseased part.' The reading of Vidyasāgara's edition rog-adhisthāna-bhēdād=agnikarma caturdhā bhidyātē, i.e. 'on account of the difference in the seats of the diseases the actual cautery is divided in four kinds,' is clearly a redundant interpolation. 184 Text: aneka-vrana-pidita. BHA., however, reads anekavyādhi-pīdita, i.e., ' who suffer from various diseases,' that is, such diseases as are unsuitable for treatment by cautery, lest they be increased. 185 E.g., those who suffer from morbid pallor, morbid micturition, morbid thirst, hæmorrhage, etc. So the commentaries. 186 I.e., by strongly heating wood, stones, metals, etc., or, on the other hand, clarified butter, oil, etc. greater amount of pain. [12] Now there are four grades of cauterization : scorching, deficient burning, proper burning, and over-burning. Scorching is that which merely results in a heavy discoloration (of the skin). Deficient burning is that where severe blisters arise with a sensation of drying up and burning up, combined with redness, suppuration, and pains, and take a long time to heal. Proper burning is that in which the burn is not too deep, coloured (yellow) like the (ripe) fruit of the Palmyra palm (Borassus flabelliformis), well-formed, 187 and furnished with all the characters previously [see S 4] described. Over-burning is that in which the flesh is pendulous, the body languid, the blood-vessels, nerves, joints and bones excessively injured, and fits of fever, burning sensation, thirst and fainting supervene; in which moreover the sore heals very slowly, and, even after heating, has an unhealthy colour. All these four kinds of cauterizations fulfill (for the physician) their own proper purpose.188 [13] Here come in (the following verses) :---</p>
+<p>Irritated by fire, the blood of living beings becomes greatly deranged; and its derangement quickly communicates itself to their bile. [14] For these two (substances)</p>
+<p>are like one another in regard to their (hot) power, their</p>
+<p>(bitter) taste and their (character as) elements (of the body). Hence severe pains arise: burning comes as a natural result (of the fire) [15]; blisters quickly spring up; and fever and thirst supervene. (8) Now the treatment adapted to neutralise (the effects of)</p>
+<p>cauterisation is the following. [16] In the case of scorching, heat should be applied, and heating medicines administered, for, when the body copiously perspires, the blood becomes thin. [17] For cold water naturally thickens the blood. Hence heat gives relief, but never cold. [18] In the case of deficient burning, the physician should adopt both cold and hot treatments. Dressing with clarified butter and 187 I.e., neither too much raised, nor too much depressed. So the commentaries. 133 Le., they show him both what he should do, and what he must avoid. So the commentaries.</p>
+<p>ACTUAL CAUTERY.</p>
+<p>sprinkling with cold water should be resorted to by him.</p>
+<p>[19] In the case of proper burning a dressing made of</p>
+<p>(equal parts of) bamboo-manna, (bark of) Plaksa (Ficus</p>
+<p>Tiakela), (red) sandal-wood, and Amrta (Tinospora cordifolia), and greased with clarified butter, should be applied.</p>
+<p>[20] Also a plaster, made of the pounded flesh of animals living in villages, marshes or water,189 may be applied.</p>
+<p>In fact, the treatment should be with enduringly heating medicines, the same as in the case of deep-seated abscesses caused by deranged bile. [21] In the case of over-burning all loose-hanging pieces of flesh should be removed, and a cooling treatment adopted by the physician; afterwards a plaster made of the grains of Çāli or 'cold-</p>
+<p>.season-rice,' [22] or of the bark of Tinduki (Diospyros</p>
+<p>Embryopteris) or other trees with an astringent bark, mixed with clarified butter, should be applied ; and the sore should be covered with leaves of Guduci (Tinospora cordifolia)</p>
+<p>or of some water-plant. In fact, the physician should follow altogether the same treatment as in the case of erysipilas caused by deranged bile. [23] The following makes an excellent granulating agent for every kind of cauterized burns, namely a paste made of (equal parts of)</p>
+<p>wax, honey, (bark of) Lodhra (Symplocos racemosa), resin of</p>
+<p>Sarja (Shorea robusta), madder, (red) sandalwood, and</p>
+<p>(leaves and root) of Mūrvā (Sanseviera zeylanica), powdered and boiled in clarified butter. [24] In cauterizations by</p>
+<p>(heated) oleaginous substances a dry method of treatment should preferentially be followed. (9) We shall now proceed to describe the symptoms of suffocation by smoke. [25] (The patient) breathes and sneezes hard,190 becomes distended with wind, and coughs;</p>
+<p>his eyes become burning and red; [26] his expirations are 189 Such as horses, etc., boars, buffaloes, etc.; turtles, etc. So NI. 190 The text has ksanti, which NI. explains by hikkati or 'he hiccoughs.' But the reference is to sneezing, as Dr. Dutt translates.</p>
+<p>mixed with smoke; he can smell nothing else but smoke, nor can he recognize any tastes; his hearing also is impaired; [27] he is thirsty, hot and feverish; he sinks</p>
+<p>(under the treatment) and faints. Such is suffocation by smoke. Now hear its treatment. [28] The patient should be given clarified butter with the juice of sugarcane, or raisins with milk, or sugared water, or sweetened acid juices in order to cause him to vomit. [29] By vomiting the bowels are cleared, and the smell of the smoke disappears.</p>
+<p>By this treatment, the languor, sneezing, fever, [30]</p>
+<p>burning, fainting, thirst, flatulence, (difficulty of) breathing, and coughing are alleviated. The use of sweet, saline, acid and acrid gargles [31] restores the functions of the senses and revives (those of) the mind. Errhines, skilfully administered to the patient by the physician, [32] clear his sight and (relieve) his head and neck. A diet should be prescribed of articles which are not heating, easy of digestion, and oleaginous. [33] In cases of burns from hot winds or exposure to sun, a cooling treatment should always be adopted. Burns caused by exposure to icy cold or showery winds are alleviated by (the use of) heating and oleaginous substances. In the case, however, of a burn by lightening there is no chance of recovery.191 [34] 191 The text has atitejas, lit. 'excessive burn,' which both BHĀ. and NI. explain to refer to lightening. BHA. in its comment, however, adds that "if only slighty burnt by lightning (managdagdha), the patient may recover," and N1. supports this comment. This clearly let to the textual addition of verse [35], which is given in Jīvānanda's edition, and runs as follows : "but if the patient survives after being struck by lightening, he should be treated with oleaginous applications, washes and poultices." Dallana's time this addition already existed; but he says: "the commentaries (nibandha) do not acknowledge it. Cakrapāņidatta did not read it in his text; and in Gangāprasād Sēn's edition it is omitted. Instead of the usual recension cita-vars-anilair ' cold and showery winds,' I read, with Cakrapānidatta, hima-varş-ānilair 'icy cold and showery winds.' Dallana who reads cita explains it by the popular saying : "that hima or icy-cold burns like heat."</p>
+<p>APPLICATION OF LEECHES.</p>
+<p>THE THIRTEENTH CHAPTER.</p>
+<p>ON THE APPLICATION OF LEECHES. 192</p>
+<p>(1) Leeches may be said to be the mildest of all means for extracting blood, well adapted for princes, rich persons, children, old, timid and weak people, women, and delicate persons. [2]</p>
+<p>(2) Blood deranged by air, bile, or phlegm may be extracted by horns, leeches, and gourds respectively, or any kind of deranged blood (may be extracted) by any (of the three); but if blood is to be extracted profusely, the horn, leech and gourd should be employed (in the order mentioned).193 [3] Here come in (the following verses) :---</p>
+<p>The horns of cows are said to be heating, mild and unctuous; 194 hence they are the proper (instrument) for extracting blood in diseases caused by deranged air. [4]</p>
+<p>Leeches are born in water, have a cold exterior and are mild ; 195 hence they are proper (to be used) for extracting 192 The commentaries explain that this chapter really treats of the various 'accessory instruments' for extracting blood. Of these leeches are the mildest, then come horns and gourds, and finally scarification and venesection, the last two being not ' mild' at all. 193 I have adopted the reading of the text of Dallana and Cakrapāņidatta. It is also given in the edition of Gangāprasād Sen. According to Dallana the concluding sentence was rejected by some commentators, including Jaijhata. It is also omitted in the editions of Jīvānanda and Avināça Candra. On the other hand, Jīvānanda's edition interpolates, after the first sentence, the words "by reason of their unctuous, cooling, and dry natures," which Dallana says are rejected by all commentators, and they undoubtedly seem to be superfluous, seeing that their purport is stated in the succeeding verses [4-6]. 194 BHA. reads claksnam 'smooth' for usnam 'heating.' 195 Text vāri-sambhava 'born in water,' to distinguish them from trna-jalaukā, lit., 'grass-leech,' i.e., a caterpillar. So BHĀ. Çīt-ādhivāsā is explained by NI. as çīta-gīhā or 'living in cold places,' but by BHA. as cita-sambaddha, which I have adopted. Madhurā is explained by BHA. as 'mild in application.'</p>
+<p>blood in diseases caused by deranged bile. [5] Gourds are said to be acrid, dry and pungent; hence they are the proper (instruments) for extracting blood in diseases caused by deranged phlegm.196 [6] Now in cupping, the blood should be extracted by means of a horn to which a small bladder is tied as a cover, after sucking it; 197 or by means of a gourd in the inside of which a burning wick is placed. [7] (3) The leeches are called jal-bar{a}yuka because jala or 'water' is their ayuh or 'food;' and they are called jal-aukasa because water is their okas or 'dwelling place.' They are of twelve kinds six of these are poisonous and just as many are non-poisonous.198 The poisonous ones are (the following): Krsnā, Karvurā, Alagardā, Indrayudha, Samudrika and Gocandana. Among these the Krsnā or 'black one' is of the colour of (black) collyrium and has a broad head. The Karvara or 'variegated one' is as 196 According to Gangaprasad Sen, his Bombay copy adds here the following verse: alāvv=astāngulam vidyāt crngan=tu drūdaçāngulam, jalaukā ca harēd=raktam cītā sarva-gatam nrnām 11 i.e., ' the gourd should be of the size of 8 angula, and the horn, of 12; the cold leech draws the blood of men from any part.' Dallana refers to this verse, though he does not quote it. But he quotes the following from an unnamed authority: 'the horn should be that of a white cow and should be of the size of seven angula, and shaped like the disk of the moon; at the top there should be a hole of the size of a pea.' According to him, the gourd should measure 8 angula (6 inches) in circumference, and 4 angula (3 inches) in size. Cakrapāņidatta's measures are; the horn should be 3 angula, and its hole should be of the size of the stalk of an oleander flower. His measure for the gourd is not fully given.</p>
+<p>197 The sucking, of course, creates a vacuum in the horn; so does the burning of the wick in the gourd. I read, with BHA. and NI., vasti or 'bladder.' Another reading, also mentioned by NI. and given in Jīvānanda's edition has vastra or 'piece of cloth.'</p>
+<p>193 The commentaries state, that according to another text-book (tantra), not named by them, the poisonous leeches are of eight kinds.</p>
+<p>APPLICATION OF LEECHES. long as an eel, 199 and has an abdomen, in some places raised, in others depressed.200 The Alagarda looks as if covered with hair, has large sides and a black mouth. The Indrayudha or 'rainbow' is adorned with (longitudinal) lines on its back, of the colours of the rainbow. The Sāmudrikā or 'the stamped one' is of a slightly whitish-yellow colour and marked with flowerlike spots of various forms. The Gocandana has a bifurcated tail resembling the scrotum of a bull, and a small mouth. If any person is bitten by these, their bite produces swelling and excessive itching of the part, and fainting, fever, heat, vomiting, delirium, and general collapse supervene. In such a case the Mahāgada201 or 'Great Antidote' should be administered in the form of a potion or an ointment or an errhine or in any other form. The bite of an Indrayudha is incurable. So far the poisonous leeches and the treatment (of their bite) have been described. [8] Now the non-poisonous leeches are the following Kapilā, Pingalā, Çanku-mukhī, Mūşikā, Puņdarīka-mukhī, Sāvarikā. Among these the Kapilā or 'the greenish one' has its two sides of the colour of orpiment, and on its back it is smooth and of the colour of a (green) pea.202 The Pingalā or 'tawny 199 The original has varmi-matsya or 'Varmi fish.' The Hindū medical dictionaries explain it as a "kind of river fish," and say that in the vernaculars it is called vāni or vāni or vāin or vān (Bangali) and bāmbī or bām (Hindi). This is the name of the eel. The Petersburg Dictionary does not identify it. says that it is "like a snake," but it adds that some identify it with the Rohits fish, which is a kind of carp. The comparison with an eel would indicate a rather long species of leech. 200 I.e., probably, as Dr. U. C. Dutt paraphrases it, "it has. elevated stripes across its abdomen "; but not, as Dr. Wise puts it in his Hindu System of Medicine, p. 177, that "it moves irregularly." 201 This antidote will be found described infra, in verses [59-61] of chapter V of the Kalpasthana (or 5th Section). 202 Kapilā is somewhat puzzling. It cannot have here the usual meaning of 'brown' or 'tawny,' because the commentaries explain the following pingalā by kapilā. Of Mudga (Phaseolus one' is of a reddish-brown colour and a round body and moves quickly. The Canku-mukhī is (bluish-red) of the colour of liver. sucks quickly, and has a long sharp mouth. The Mūsikā or 'rat-like one' has the shape and colour of a rat's (tail)203 and is of a disagreeable smell. The Pundarika-mukhi or 'lotus-faced one' is of the colour of a (green) pea,202 and has a mouth like the lotus. The Sāvarikā is slimy, (green-)coloured like a lotus-leaf, and eight angulas (or 6 inches) in length; it is only fit for extracting blood from animals. Such is the description of the non-poisonous (leeches). The countries in which they occur are the Yavana, Pandya, Saliya, Pautana and others.204 The leeches found in these countries are large-bodied, and strong, suck (blood) quickly and eat much, and are specially free from poison. Those leeches which are produced in dirty water and from the decomposition of poisonous fishes, insects, frogs, urine, and fœces are poisonous. Those which are produced in pure water and from the decomposition of the various kinds of lotus, called Padma, Utpala, Nalina, Kumuda, Saugandhika, Kuvalaya, Pundarīka,205 and of Caivāla Mungo) there are two kinds: green and yellow. Cakrapānidatta says that the harita-mudga or 'green pea' is intended; and harita is also a synonym of kapila. The latter is an undecided colour. 203 So BHA.: it is like the tail of a rat on account of its length. 204 According to Dallana, by Yauvana is meant the country of the Turuska (i.e., the trans-Indus country); by Pbar{a}ndya, the Dekkan or Southern India, by Sahya, the country about the Narbadā or Central India, and by Pautana, the country about Mathurā or Western India. Both Dallana and Cakrapāņidatta state that some commentators reject this passage; but in that case they would have to read, in the following sentence, tāsu instead of tēsu, in order to make it applicable to the feminine jalaukā, 'a leech.' The neuter teşu refers to kşetrāni and clearly presupposes the existence of the passage in question.</p>
+<p>205 All these are different varieties of Nelumbium speciosum and Nymphaea lotus. According to Dallana, "Padma is whitish, and Pundarika, very white; Nalina is reddish and Kuvalaya, red; Utpala is bluish; Saugandhika is very sweet-scented and opens in moonlight; Kumuda is the well-known vernacular Kuiyā or Koz." The two last-mentioned are white varieties.</p>
+<p>APPLICATION OF LEECHES. (Blyxa Octandra) are non-poisonous. [9] Here comes in (the following verse) :---</p>
+<p>These beneficial (leeches) have their habitat in meadows and fresh waters; they do not live in confined places, nor do they lie in quagmires. [10] As to the means of securing them, they may be caught with (a piece of) wet leather, or with some other (suitable) article.206 They should then be kept in a new large earthen pot, filled with mud and water from a pond or lake. For food, they should be given of the green fungi growing on stagnant water, dried meat, and powdered tubers of aquatic plants; and for bedding, grasses and leaves of water-plants. Every second or third day, fresh water and food should be given, and every week the earthen pot should be changed. [11] Here comes in (the following verse) :---</p>
+<p>Leeches the middle of which is thick, or which are exhausted, or are expanded, or which move slowly, or do not fix, or suck little, or which are poisonous, should not be selected (for use). [12] (4) When about to apply a leech to a person who has got a disease curable by them, the patient should be made to lie down, and the (affected) part, if free from ulcers,207 should be rubbed dry with powdered cowdung and earth. Then having taken hold of the leech, and irritated its body with (a mixture of) turmeric and mustard rubbed into a paste with water, it should be placed, for a little while, in a cup of water, till its dullness is seen to have passed off;203 and then it may be applied to the ^{206} E.g., a piece of freshly killed meat, or one's leg smeared with butter, or milk, etc. So the commentaries. 207 Because, otherwise, by rubbing the ulcers the disease will be increased; or else it sucks the ulcer, attracted by the wet and smell of the blood. So the commentaries. 208 The usual text has vigata-klama 'freed from dulness'; but Cakrapānidatta reads vigata-malu which he explains by apagatavāhya-mala, 'freed from external impurities.' Both readings make good sense. The leeches are smeared with the paste to excite them, and they are put in water to clean them again from the paste, before applying them. diseased part, eovering it with a fine white wet piece of eottoneloth, but so as to leave its mouth free. If it does not fix quickly, a drop of milk or a drop of blood may be applied to, or a small incision may be made (in the deceased part). If even then it does not fix, another should be applied. When it fastens on (the part), a leech raises its shoulder and bends its head like a horse-shoe, then it may be known to be sucking; and while it is thus sucking, it should be covered up with a wet cloth. in the bitten part itching or pain is felt, it is a sign that the leech is drawing pure blood; and such a leech should be removed. If on account of its scenting the blood,209 it will not let go, it should be bestrewed with powdered rock-salt. When it now falls off, its body should be irritated with powdered rice and its mouth smeared with oil and salt; then taking hold of it by its tail with two fingers of the left hand, its body should be slowly and gradually pressed with the thumb and index-finger of the right hand, (from the tail) towards the head, and thus it should be made to vomit, until it is thoroughly emptied. When it is thoroughly emptied and placed in a cup of water, it goes about in it in search of food. If it sinks (to the bottom) and does not move about, it is not quite emptied, and should again be made to vomit till it is thoroughly empty. A leech which has been insufficiently emptied, is attacked with an incurable disease called Indramada.210 A leech which has been completely emptied should be replaced, as before explained, (in the earthen vessel). According as the (quantity of) blood (drawn) is proper or improper, the leech-bites should either (in the former ease) be rubbed with honey, or sprinkled with cold water and bandaged. or (in the latter ease) the wound may be also poulticed with 209 The usual reading is conita-gandhena 'by the smelling of blood,' but according to Dallana some substitute conita-gardhena 'through greed for blood,' on the ground that leeches have got no sense of smell. 210 According to the commentaries some reject this passage, on the ground that the nature of the Indramada disease is not explained in any medical text-book. Cakrapanidatta himself would seem to have been in favour of rejecting it.</p>
+<p>DESCRIPTION OF BLOOD. cooling poultices made of astringent or sweet drugs mixed with clarified butter.211 [13] Here comes in (the following verse) :---</p>
+<p>Whose knows (all about) the leeches, their habitat, the mode of catching them, their varieties, and the manner of keeping and applying them, he is able to overcome all diseases curable by them. [14]</p>
+<p>THE FOURTEENTH CHAPTER.</p>
+<p>DESCRIPTION OF THE BLOOD. [1] (1) Food, which is derived from the five (primary) elements, is of four kinds, and possesses six tastes, two or (according to others) eight sensific powers, and many other qualities,212 yields, if 211 This is the interpretation given by some commentators, according to Dallana and Cakrapānidatta. It is also adopted by Dr. U. C. Dutt, though in a slightly and incorrectly modified form. It seems to me to be the only admissible one : two alternative bloodeffusions are mentioned, and the treatment adapted to each. Dallana and Cakrapānidatta themselves, however, prefer another interpretation with a fourfold division. According to them avoga is of three kinds: hina, ati and mithya. Rubbing with honey is intended for hina-yoga or 'insufficient extraction,' sprinkling with water and bandaging for atiyoga or 'excessive extraction,' and dressing with poultices for mithyā-yāga or 'imperfect extraction' (i.e., when impure blood is left in the wound). This interpretation, however, leaves no treatment indicated for yoga or 'proper extraction.' Hence those commentators add, out of their own head, that it should be treated by dhauta-ghrt-abhyanga, i.e., 'dressing with well-washed clarified butter.' 212 On the five (primary) elements see notes 16 and 30. The four kinds of food are those which must be drunk (pēya), licked (lehya), swallowed (açita or bhojya), and masticated (bhaksya or khbar{a}dita). On the tastes, sensific powers, and other qualities, see infra, chapters 40-42. By the other qualities are especially meant those of light (laghu) and heavy (guru) digestion; so BHA. Altogether twenty guna or 'qualities' are counted. it is suitably taken and thoroughly digested, its clarified 213 essence (as a fluid substance) of very great fineness, which is called rasa or 'chyle.' The seat (of this chyle) is the heart, which is purified thereby.214 Then proceeding from the heart, through the twenty-four dhamani-vessels, ten ascending, ten descending, and four transverse, it, day by day, satiates the whole body, increasing, maintaining, and strengthening it, by some mysterious manner of action.215 From the fact that it pervades the whole body it can be further inferred that its condition is liable to the ills of deficiency and excess.216 Seeing that this chyle pervades the 213 The term tējobhūta is explained in three different ways. Cakrapāņidatta says it means 'pure' (nirmala or prasanna), and he quotes Caraka in support. But he allows the optional meaning ghrta-vad=utpanna 'produced like clarified butter from butter,' teias being a synonym of ghrta. Dallana also allows the latter; but he prefers the meaning vahni-sambhūta or 'produced by fire' (i.e., the digestive fire). 214 The heart is also said to be the seat of ojas or 'vital force.' Hence Dallana says that here by 'heart' is to be understood not the heart itself but its region, while Cakrapānidatta says that the seat of blood is that portion of the heart which is not occupied by ojas as its seat. On ojas see the next chapter. I read, with BHA., yack= chhuddham after sthānam. 215 The terms 'increasing,' 'maintaining' (dhārayati or as some read jivayati), and 'strengthening' refer respectively to youth, middle age, and old age. So the commentaries. 216 I.e., rasa or 'chyle' pervades the whole body, seeing that, being healthy (tbar{e}jbar{o}bhbar{u}ta) itself, it keeps the body in a healthy state (tbar{e}ias), as explained in the preceding passage. But the body is not always healthy; it is subject to diseases; hence it follows that the rasa itself must be subject to ills. This seems to me the correct construction of the passage, and its obvious meaning as intended by Sucruta. The commentators, however, give an entirely different construction and interpretation of it. They construe thus: tasya anusarato gatir=anumānād=upalaksitavyā ksaya-vrddhi-vaikrtaih; and interpret thus : 'The fact of the chyle pervading the body can be inferred from its ills of deficiency and excess (and the consequent diseases of the body).' But why should the latter be a</p>
+<p>DESCRIPTION OF BLOOD. whole body, its limbs, humours, constituent parts, &#36;17 secretions, and receptacles,218 the question arises,219 is this substance proof of the prevalence of the chyle throughout the body, any more or any better than the health of the body? In fact this proof is already given by Sucruta in the preceding passage : it is the health of the body which proves that the chyle which is also a healthy substance pervades the body. But there remains a difficulty which Sucruta had clearly to answer. If the prevalence of the healthy chyle makes the body healthy, how are the diseases of the body to be accounted for? The answer is : that the chyle, though essentially a healthy substance, is subject to deficiency or excess. Moreover the very term upalaksitaryā indicates that some additional mark of the chyle is referred to; its health is previously spoken of, now its drawbacks are noted. Dallana evidently felt this difficulty, for he suggests that ca 'and 'must be understood (drastavya) with ksayā-vrddhi-vaikrtuik. But this would be not only a gratuitous addition, but the awkwardness of his construction of anumanat still remains. The diseases of the body consequent on the ills of the chyle are exemplified by Dallana thus: deficiency of chyle causes pains and palpitation of the heart, etc., excess of it, languor of the heart, etc.-It may be also noted, that all modern editions read : cariram=anudhāvatō or 'flowing through the body,' while both Dallana and Cakrapānidatta read cariram= anusarato. This is clearly the older reading which I have adopted. It may mean the same as anudhāvatō 'flowing' or 'moving,' but not necessarily; it may also simply mean 'pervading' (as, as a matter of fact, it does mean in the immediately following passage). and in the original context of Sucruta, as I have adopted it from Cakrapānidatta, neither he nor Suçruta can have meant anything else by it. The whole context only further proves the well-known fact, that in Cakrapanidatta's time and before it the circulation of blood (i.e., chyle reddened) was not yet known. The substitution. in the context, of the explicit term anudhāvatō would seem to have been a resultant of the spread of that knowledge into India. 217 The dhātu or 'constituent parts' (or secondary elements) of the body are seven; see below § [6], and ante, footnote 30. 213 On these parts of the body see the 5th chapter of the Carirasthana (or 3rd Section), also the next paragraph of the present chapter. Secretions include both excreta and secreta. 219 That question arises in this way: of the parts of the body a cooling or a heating one. The answer is this: chyle is indeed an all-pervading substance,220 but from the fact of its being a lubricating, vitalizing, nourishing, and preserving agent, it may be concluded to be a cooling one.</p>
+<p>(2) Now this chyle, though originally a watery fluid, assumes a red colour by contact with (the bile situated in) the liver and spleen. [1] There are also (the following two verses) :---</p>
+<p>Now this watery fluid, which (in itself) is devoid of any colour, is reddened through the heating power</p>
+<p>(of the bile) present in the body of corporeal beings in a healthy state, and it is hence called rakta or 'blood'</p>
+<p>(lit. the red substance). [2] From this same chyle also the so-called rajas or 'menstrual blood' of women is derived; this blood begins to appear at the age of twelve and comes to an end at the age of fifty.221 [3] That the menstrual blood, however, has the property of heat may be seen from the fact that the womb has both the properties of heat and cold.222 Other (medical) authorities add that the blood of living beings is (ultimately) composed of the five elements; [4]</p>
+<p>for (they say) the smell of raw meat, liquidity, red colour, tendency to ooze, and lightness, which are the some are cold, as phlegm, others are hot, as bile ; but chyle pervades all: is it, then, cold or hot? So the commentaries. 220 I read only anusārī with N1. and BHA. The reading drav- ānusārī, lit. 'flowing pervader,' is an emendation due to the same cause as the reading anudhāvatō, see note 216. 221 For the third verse, Dallana mentions the following curious reading, unknown to Cakrapānidatta : rasād=ēva rajas=strīņām māsi māsi try-aham dravēt tad=varsād=dvādaçād=urdhvam yāvat=pañcāsatam samāh || i.e., 'from this same chyle flows the menstrual blood of women, month by month, for three days, beginning from the age of twelve up to that fifty years.' 222 The meaning is this: it is well-known that the womb, into which both the semen and the menstrual blood enter, possesses both the hot and cold properties. Now the semen is cold, and accounts for the cold property of the womb. It follows hence</p>
+<p>DESCRIPTION OF BLOOD.</p>
+<p>five qualities of earth and the other (four elements respectively), are also observable in the blood. [5] (Further,)</p>
+<p>blood being produced from chyle, flesh is next produced from blood, fat from flesh, bones from fat, marrow from bones, and (lastly) semen from marrow. [6] Thus chyle, being itself the essence of food and drink, nourishes these (other six) dhatu or ' constituent parts of the body.' 223 (3) Now the root ras means 'to go'; and the dhatu or 'constituent part' rasa or 'chyle' is called so, because it moves continually. But it stays in each of the (other six) constituent parts (of the body) for the space of three thousand and fifteen kalā. Hence it takes the chyle one month to turn into semen, or, in the case of women, into menstrual blood.224 [9] Hereon comes in (the following verse) :---</p>
+<p>Hence the total period is stated, in this (i.e., the author's own) as well as in other text-books, to be eighteen thousand and ninety (18090) kalā. [10] that the menstrual blood must be hot, in order to account for the hot quality of the womb. The ordinary blood is neither hot nor cold, for it is the joint product from the cold chyle and the heating bile, see §§ [1, 2]. So Cakrapāņidatta; but Dallaņa, who reads ārthavam çonitañ=ca, i.e., 'the menstrual blood as well as the ordinary blood,' holds that both kinds of blood are hot, the heat of the ordinary blood being inevitably involved in that of the menstrual blood. 223 Jīvānanda's edition here inserts the following verse [8]: "hence one should remember that man is the product of chyle, and, as a prudent man, preserve the chyle by careful attention to food and drink and ways of living." Neither Dallana nor Cakrāpaņidatta had it in their copies of Sucruta. 224 See ante, footnote 84. The calculation, according to BHĀ, is as follows: 30 kāstā make one kalā; 20 kalā and 3 kāstā (or 20 frac{1}{10} kalā) make one muhūrtta; and 30 mahūrtta make one ahorātrā or 'day of 24 hours.' Accordingly (20frac{1}{10} times 30 text{ or}) 603 kalā make one day. Now chyle takes 5 days or (603 times 5 text{ or}) 3015 text{ kalā} for each of its six successive transmutations (into blood, flesh, fat, bones, marrow, and semen or ova in the menstrual blood). Accord- This chyle pervades the whole body by a very subtle process, after the manner of the diffusion of sound, light and water. (4) Aphrodisiac medicines, when administered, act like (other) secretory agents,225 and cause, by dint of their own power and properties, the rapid secretion of semen. [11] Just as with regard to the bud of a flower one cannot say that there is any scent, nor that there is no scent; yet, considering that the true state of things is not yet perceptible, (it must be so that) there is scent; only, on account of its slightness, it cannot be perceived, but after a time, with the expansion of the petals and stamens, the scent is clearly perceived. Even so, with the advance of age, the semen of boys makes its appearance; so do the lines of hair (on the body) and the other signs of puberty, as ingly it takes one month or (3015 times 6 text{ or}) 18090 kalā (see § [10]) for the entire series of transmutations. One kalbar{a} = 2 minutes and 23_{pm 67} seconds; accordingly 3015 kalā = 5 days. BHĀ. mentions, however, also another theory. According to it, the period of transmutation varies : 6 days or 12 days or one month, according to the state of the digestion. BHA. further suggests: that this variation is intended to be expressed by the comparison of the process of transmutation to the diffusion of sound, light and water (see § [11]). These three things move with different degrees - of velocity, and thus indicate three different degrees of rapidity of digestion. Light is most rapid and signifies tiksna or 'brisk' digestion: sound is less rapid and signifies madhya or 'middling' digestion; water is the slowest and signifies manda or 'slow' digestion. NI. objects to this interpretation as untenable, saying that sound, light and water signify the transverse, upward and downward transmission of the chyle through the body. Neither interpretation, however, is probable; the comparison with sound, light and water seems to me only intended to convey the same idea as the phrase 'by some mysterions manner of action' in § 1, p. 88.-By ārttava is here meant strīnām cukra or 'the semen of women,' i.e., ova as excreted with the menstrual blood. So the commentaries. 225 The original has virēcana, which is the usual term for purgatives, but in ciro-virecana the word is used in its more general sense of a secretory agent.</p>
+<p>DESCRIPTION OF BLOOD. well as menstruation and the other marks of womanhood; and with the development of menstruation, an enlargement of the breasts, the womb, and the genitals takes place. Similarly, by reason of the body decaying through old age, chyle ceases to be a fostering agent for old people. (5) The above-mentioned [S [6]] (seven) dhbar{a}tu or ' constituent parts of the body' are called so because they make up the constitution of the body. Their growth and decay depends upon the blood. Hence we will now expound the subject of the blood. [12] When it is vitiated by air, blood is frothy, tawny, dark, thin, flows quickly and is indisposed to thicken.226 When it is vitiated by bile, it looks blue, yellow, green, and livid, smells like raw flesh, is not affected by ants and flies, and is indisposed to thicken. When it is vitiated by phlegm, it looks (pale) like a solution of red ochre, is oily, cool, thick, sticky, flows slowly and has the appearance of muscles. When it is vitiated by all three humours in combination, it has all the (above-mentioned) marks, and in addition it looks like kānjikā or 'fermented ricewater' and has a foul smell.227 When the blood is vitiated by any two humours at one time, it has the mixed characters (of blood deranged by those two humours).223 [13] When blood is in its natural (healthy) condition, it may be known from the fact of its showing the red colour of the cochineal insect, and of its being not thick nor in any way discoloured. 226 The original has askandi, which BRA. explains by asamhata or 'not thickened,' and NI. by styanatva-rahita or 'without thickness.' Dr. U. C. Dutt translates it "dries slowly," and Dr. Wise has "draws slowly," which practically express the idea. 227 Here Jīvānanda's edition inserts : "when the blood (of one part) is vitiated by the vitiated blood (of another part), it has the same marks as blood vitiated by bile and, in addition, is very black." Both BHA. and NI. notice this reading, but do not approve 228 Jivananda's edition here inserts: "of the blood of living beings we will speak elsewhere." BHA. knows nothing of this reading. NI. notices it only to reject it. It does certainly seem to be out of place. (6) Diseases which require blood-letting will be described elsewhere.239 Cases in which blood should not be extracted are swelling due to general anasarca or, in the case of a wasted male,230 to the eating of acids, and inflammatory swellings connected with morbid pallor, piles, abdominal enlargement, consumption, and pregnancy. [14]. (7) There are two modes of extracting blood by means of castra or 'cutting instruments' [see Chapter viii] : scarification and venesection. In making these, the instrument should be inserted with a quick movement and so as to avoid injuring any vital part, blood-vessel, nerve and joint, and the punctures (thus made) should be straight downwards, not too close together, very fine, in a straight line, not too deep, nor too superficial.231 When the operation is badly done, or done on an inauspicious or on a cold and rainy day, on a patient whose perspiration is checked (by the chill) or who has not had his meal, the blood, by reason of being thick, does not come out freely or does not come out at all. [15] Here comes in (the following verse) :--</p>
+<p>In the case of persons who are suffering from intoxication, fainting, or fatigue, or are troubled with retention of urine, fæces and wind, or are overcome with sleep, or are timid, the blood does not flow freely. [16] Vitiated blood, when it remains unextracted, causes itching, 229 I.e., in Chapter xxv, on the Eight Kinds of Surgical Operations. So the commentaries. 280 The original has ksinasya, which might have a more general meaning; but NI. qualifies it with pumsah, 'of a male,' which seems to refer the word to ' wasted virility.' 231 These directions refer to both scarification and venesection; SO BHA.; but N1. appears to refer them only to scarification, and this view has been adopted by Dr. U. C. Dutt. But BHA. is undoubtedly correct. BHA. explains that blood-letting by means of anucastra or 'accessory cutting instruments' having been described in chapter xiii, now blood-letting by castra or 'cutting instruments' is described. It further refers to Chapter viii, § 3 with respect to the mode of holding the instrument (e.g., the kuthārikā).</p>
+<p>DESCRIPTION OF BLOOD. swelling, redness, burning, suppuration, and pain. On a hot day, when a patient perspires much, or if the puncturing is overdone by an ignorant operator, the flow of blood becomes excessive. From such a discharge severe pains in the head, dimness of sight, ophthalmia, cataract, wasting of tissues, convulsions, hemiplegia, paralysis of a single limb, morbid thirst, burning, hiccough, cough, asthma, anæmia, and even death ensue. [17] Here come in (the following verses) :---</p>
+<p>Hence the physician should not extract blood either on a cold or a very hot day, nor from a patient who is either chilled or very heated, and he should operate on him after having given him repeatedly some gruel.232 [18] When, after flowing (some time), the blood shows a proper red colour and stops of its own accord, then the physician may know that the blood is purified and that the bleeding has been properly done. [19] (Further) symptoms of a bleeding properly performed are (a feeling of) lightness, relief of pain, a check to the progress of the disease, and cheerfulness of mind. [20] Those who are in the habit of having their blood extracted periodically are never subject to skin-diseases, varicose enlargements, swellings, and (other) diseases due to (disordered) blood.233 [21]</p>
+<p>(8) If the blood does not flow freely, any three or four of the under-mentioned ingredients, or all of them together, just as they may be available, should be reduced to powder, worked up into a paste with mustard-oil and salt,234 and rubbed on the 232 This according to NI., should be tila-yavāgū or 'gruel made of sesamum seed; ' or according to BHA., tila-tandula-yavāqū or 'gruel of sesamum and rice.' But NI. adds that according to others virala-dravā is intended, which is a gruel of any grain made with clarified butter. According to the commentaries the patient should have two or three meals of gruel, before being bled. The object of this is to warm up his system and thus induce the flow of blood. 233 Such as deep-seated abscesses, erysipilas, etc. So NI. 231 NI. reads here lavana-taila-pragādhair, i.e., ' made into a paste with salt and sesamum-oil.' The reading of BHA. is not apparent. scarified part, whereupon the blood will flow freely :---</p>
+<p>Elettaria Cardamomum (cardamoms).</p>
+<p>Elã</p>
+<p>Çîta-çiva</p>
+<p>Cinnamomum Camphora (camphor).</p>
+<p>Kustha</p>
+<p>Saussurea Lappa.</p>
+<p>Tagara</p>
+<p>Tabernæmontana coronaria.</p>
+<p>(Roots of) Stephania hernandifolia.</p>
+<p>Pāthā</p>
+<p>Cedrus Deodara (deodar).</p>
+<p>Bhadra-dāru</p>
+<p>Embelia Ribes (baberang).</p>
+<p>Vidanga</p>
+<p>Plumbago zeylanica (plumbago-root).</p>
+<p>Citraka</p>
+<p>The three acrids, ginger, long pepper and</p>
+<p>Tri-katuka black pepper.</p>
+<p>Agāra-dhūma Soot.</p>
+<p>Haridrā</p>
+<p>Curcuma longa (turmeric).</p>
+<p>Ārk-āŋkura</p>
+<p>Shoots of Calotropis gigantea.</p>
+<p>Seeds of Pongamia glabra.</p>
+<p>Naktamālāphala. (9) If the blood flows too freely powders of the under-mentioned drugs should be sprinkled slowly over the scarified part and pressed into it with the point of a finger :--</p>
+<p>Symplocos racemosa.</p>
+<p>Rõdhra</p>
+<p>Glycyrrhiza glabra (liquorice).</p>
+<p>Madhuka</p>
+<p>Aglaia Roxburghiana.</p>
+<p>Privangu</p>
+<p>Caesalpinia Sappan.235</p>
+<p>Pattanga</p>
+<p>Red ochre.</p>
+<p>Gairika</p>
+<p>* Resin of Shorea robusta.</p>
+<p>Sarja-rasa</p>
+<p>Extract of Berberis asiatica.</p>
+<p>Rasānjana</p>
+<p>Çālmalī-puspa Flowers of Bombax malabaricum.</p>
+<p>Conch-shell.</p>
+<p>Çankha</p>
+<p>Bivalve-shell.</p>
+<p>Çukti 285 NI. describes this as rakta-candana or 'red sandal,' which would be Pterocarpus santalinus. BHA. describes it as ku-candana or 'inferior sandal,' which is probably the Sappan-wood.</p>
+<p>This wood is whitish when freshly cut, but becomes red from exposure to air. It is by some Sanskrit writers included among the different kinds of sandal-wood, and is described as being of use to heal wounds and stop hæmorrhage. See Pharmacographia Indica, Vol. I, page 500.</p>
+<p>DESCRIPTION OF BLOOD.</p>
+<p>Phaseolus Roxburghii. Masa Yava</p>
+<p>Barley. Godhuma Wheat.</p>
+<p><em>Scan pages 73–106 of the <a href="https://archive.org/details/b21468746">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="blunt-instruments.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. BLUNT INSTRUMENTS.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. BLUNT INSTRUMENTS.
+</div>
+</div>
+</a>
+<a href="description-of-blood.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. DESCRIPTION OF BLOOD.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. DESCRIPTION OF BLOOD.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

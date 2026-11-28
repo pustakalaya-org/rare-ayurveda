@@ -1,0 +1,523 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21468746-text/preliminaries-for-surgery.html">
+<link rel="prev" href="the-contents-of-this-work.html">
+<link rel="next" href="blunt-instruments.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. PRELIMINARIES FOR SURGERY. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-preliminaries-for-surgery" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. PRELIMINARIES FOR SURGERY.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Suc̲ruta-samhita ̄ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-sucruta-first-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATION OF THE SUCRUTA. / FIRST SECTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-medical-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN OF MEDICAL SCIENCE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-initiation-of-a-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE INITIATION OF A PUPIL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-contents-of-this-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CONTENTS OF THIS WORK.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. PRELIMINARIES FOR SURGERY.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="preliminaries-for-surgery.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. PRELIMINARIES FOR SURGERY.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-preliminaries-for-surgery" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 PRELIMINARIES FOR SURGERY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="blunt-instruments.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BLUNT INSTRUMENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preparation-of-caustics.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PREPARATION OF CAUSTICS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-blood.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DESCRIPTION OF BLOOD.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-preliminaries-for-surgery" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 PRELIMINARIES FOR SURGERY.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-preliminaries-for-surgery">Chapter 4: PRELIMINARIES FOR SURGERY.<a class="headerlink" href="#chapter-4-preliminaries-for-surgery" title="Permanent link">&para;</a></h1>
+<h2 id="41-preliminaries-for-surgery">4.1 PRELIMINARIES FOR SURGERY.<a class="headerlink" href="#41-preliminaries-for-surgery" title="Permanent link">&para;</a></h2>
+<p>(1) There are three stages in the treatment (of diseases): the preliminary, the principal, and the after-treatment. These we shall describe separately in the case of each individual disease. In this work, surgery being the most important subject, I shall begin with describing the preliminaries for surgical operations and all the requisites for them. [2] (2) Of surgical operations there are eight kinds, namely, excision, incision, scarification, puncturing, probing, extraction, letting out pus, and stitching. (3) Now when a physician desires to perform any operation, he should first of all arrange in a handy place the following articles: blunt and cutting instruments, caustics and cautery, probes, a horn, leeches, a hollow bottle-gourd,63 a bougie,61 cotton, pieces of cloth, thread, leaves, bandages, honey, clarified butter, suet, milk, oil, refreshments and decoctions,65 liniments, pastes, a fan, cold and hot water, pans, and other useful things. should) also (provide himself with) trusty, steady, and strong assistants. [3] Then, on an auspicious tithi or 'lunar day,' karana or 'lunar half-day,' muhūrtta or '30th part of a lunar day,' and naksatra or 'lunar asterism,' after having worshipped Agni (i.e.,</p>
+<p>63 This is the Alābū (Lagenaria vulgaris), the shell of which is hard and ligneous, and when dried is much used in the East as a vessel for holding fluids of all kinds; also for making guitars and banjos. See Pharmacographia Indica, Vol. II, p. 67.</p>
+<p>64 The text has jāmbav-austha, lit. 'having jambu-like lips.' NI. explains that the bougie is made of a black stone the extremity of which is shaped like the fruit of the Jambu tree (the Jamun or Eugenia Jambolana).</p>
+<p>65 The text has tarpana and kasāya. According to the commentaries, tarpana means çaktu (flour of any parched grain) or milk or other substance mixed with water and given to the patient if he becomes thirsty. Kasāya is explained as the decoction (to one-quarter or one-eighth) of medicinal plants. the god of fire), Brāhmans, and (other) physicians with curds, whole (rice-)grains, food, drink, and jewels, offered oblations, and said words of lucky import and welcome, the patient, who must only have taken a light meal, should be set face to face with the physician and firmly secured. The latter, (taking care to) avoid any vital part, bloodvessel, nerve and ligament,60 joint, bone, or duct,60 should introduce the instrument in the direction of the hairs of the skin, till pus appears, and then at once and quickly withdraw it. (4) In large abscesses the instrument may be inserted to the depth of two fingers' breadth. [4] The marks indicating an abscess to be ready for operation are, that it has a large base, rounded form, uniform maturation, and a favourable position. [5] Here come in (the following two verses) :--</p>
+<p>An abscess with a large base, a rounded form, well-matured, and unconnected with any important organ,66 and (in short) one which is operated on at the proper time, will readily heal by the operation. [6] It will heal, if it is operated on by a physician, who is fearless and quick, whose instrument is sharp, who does not perspire or tremble, and who does not err (in his diagnosis.)67 [7] If on the first incision 68 the abscess is not emptied, it should 66 The term su-vibhakta is rather obscure, even in the commentaries. It seems to be here synonymous with sama in § 5 of the Sanskrit text, while in § 5 it seems to be synonymous with nirāgraija in § 6. 67 Or it may mean 'who does not faint (at the sight of blood).' So NI. 68 The Sanskrit text has vrana, lit. 'wound,' hence 'incision.' This word is used, in medical works, with two different meanings. It may mean either simply 'a wound,' or it may be equivalent with cotha or 'inflammation,' 'an inflamed sore or swelling.' Thus BHA. says here : cotho 'pi vrana-hētutayā vrana ucyatē, i.e., 'an inflamed swelling' may also be called a vrana, when it is caused by a wound or sore.</p>
+<p>PRELIMINARIES FOR SURGERY. bc carefully explored, and other incisions should be made. [8] Here comes in (the following verse) :---</p>
+<p>In whatever direction (a physician) perceives a sinus, and wherever there is (still) a collection (of pus), there he should 'make an incision, lest any pus should remain behind. [9] In the following places : eyebrows, cheeks, temple, forehead, eyelids, lips, gums, armpits, abdomen, and groin, a transverse incision is indicated. [10] A circular incision should be made on the palms and soles, and a semicircular, on the anus and penis. [11] Otherwise a bloodvessel or ligament or nerve may be divided, and thus excess of pain, and delay in the coalescing and granulating of the wound will be caused. In the case of complex labour, enlargements of the abdomen, hoemorrhoids, calculus, fistula-in-ano, and mouth-diseases,69 the operation should be performed (on the patient) in empty stomach. [12]</p>
+<p>(5) After the operation, the physician should revive the patient with cold water, and then press the wound all round with his fingers (to empty it thoroughly), smooth it down, wash it with an astringent decoction, wipe it with a piece of cloth, and insert into it a tent thickly smeared with a paste of sesamumseed, honey and clarified butter, and impregnated with (depuratory) drugs. Next he should cover it with a paste (of suitable drugs), place over this a thick pad,70 neither too wet nor too dry, tic (the whole) with a bandage, and fumigate it with pastils made of pain-killing drugs.71 He should also, for the patient's protection from dangers, pronounce mantras or 'charms' against evil spirits. [13]</p>
+<p>69 In the case of mouth-diseases the reason is that owing to the pressure of the operator's fingers, etc., or from disgust, the food is thrown up again, and the operation is interfered with. So NI. BHA. only gives the latter alternative. 70 The pad may be made either of the crushed bark and leaves of the Palāça (Butea frondosa), Udumbara (Ficus glomerata) and other trees; or of two or four folds of a soft piece of cloth; or of powder of parched wheat mixed with clarified butter. So NI., but BHA. only gives the first method.<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">1</a></sup> (14) Also the place should be fumigated 72 with pastils made of the powders of Indian bdellium, aloe-wood, resin of the Sal tree, (root of) Vachā (Acorus Calamus), and white mustard, mixed with salt and Nim-leaves, and done up with clarified butter. With the rest of the clarified butter (thus done up) the patient's vital parts (i.e., the heart, etc.) should be anointed. Then taking water from the drinking-water vessel, and sprinkling it (in the room), the physician should pronounce the subjoined protective incantation73. [14] (15) For the sake of warding off the malice of the Krtyās 74 and Raksasas, I am performing this protective rite. May</p>
+<p>Brahmā approve of it! [15] Nāgas, Piçāchas, Gandharvas, ancestral Ghosts, Yaksas, Rāksasas: 75 whoever of these may trouble you, may Brahmā and the other gods always kill them ! [16] May the spirits that walk at night in the earth and sky, as well as those that dwell in the four quarters and in the habitations of men, and whom I now salute, protect you. [17] May the Munis</p>
+<p>(or sages) keep you and Brahmā and the heavenly beings, and the Rajarsis (or royal sages) : also the mountains, and all rivers, and all seas ! [18] May Agni (or the god of fire) protect your tongue, and Vāyu (or the god of wind) your respirations.76 May Soma (or the god of the 78 For the purpose of deodorising the sick-room, as well as driving away blue-bottles and other flies which otherwise would breed maggots in the wound. So NI. 73 The following incantation is in verse. 74 Krtyā is a female Rāksasa or fiend, raised by the evil machinations of an offended sorcerer. So NI. 75 See ante, note 9. 76 The Hindus believe in five prāņas or 'vital airs': 1, prāņa whose functions are the respirations, also diglutination, and propulsion of the blood; 2, vyāna whose functions are all muscular and vascular movements; 3, apāna whose functions are every kind of secretion; 4, udana whose function is the production of every kind of voice; 5, samāna whose function is the whole of the assimilative process.</p>
+<p>PRELIMINARIES FOR SURGERY.</p>
+<p>moon) protect your movements, and the clouds your secretary functions. [19] May the lightnings keep your vocal functions, and the thunders your assimilative functions, and Indra, the lord of power, your strength, and Manu 77 your two cervical tendons as well as your intelligence.</p>
+<p>[20] May the Gandharvas prosper your desires, and</p>
+<p>Indra keep your good qualities, and king Varuna your knowledge, and the ocean your navel. [21] May the sun keep your eyes, the quarters your ears, and the moon your thoughts. May the lunar asterisms ever keep your figure, and the nights your appearance. [22] May the waters promote the flow of your semen, and the medicinal herbs the growth of your hair. May the sky keep your canals, and the earth your body. [23] May Vaiçnāvara</p>
+<p>(or the god of wealth) keep your head, Vișnu your energy, the best of men (i.e., Nārāyaņa) your manly vigour, Brahmā your vitality, and the polar star your eyebrows. [24] May (all) these divinities, each with respect to his own part of your body, for ever keep you,.</p>
+<p>and may you attain long life. [25] May the blessed</p>
+<p>Brahmā grant you welfare, and the Dēvas, as well as the sun and the moon, and both Nārada and Parvata.78</p>
+<p>[26] May Agni grant you welfare, and Vāyu, and all the Dēvas that attend on Indra. May the protectiongranted by Pitāmaha (i.e., Brahmā) procure you welfare and long life. [27] May all calamities of the season be mitigated for you, and may you ever be free from distress.</p>
+<p>Svāhā (or Amen). [28] By this vedic incantation, for the removal of all diseases caused by Krtya, your safety has now been secured by me. May you now attain long life! [29] 77 "Manu" here refers to Prajāpati (so NI.) or the primordial, 'man,' a son of Brahmā, the demiurge of the world, and father of the human race. 78 Nārada and Parvata are a pair of ancient, semi-mythical (devarsi) sages, descendants of Kanva, and authors of certain hymns in the Rgvēda. They are said to act as 'messengers of the gods.' (16) Then he should remove the patient, thus protected, into the house, and prescribe his regimen. Then on the third day, he should open the bandage and, after cleaning the sore, re-apply it. He should be careful not to change the dressing on the second day. [30] If the dressing is changed on the second day, the sore will granulate and consanesce only with much delay, and will become very painful. Thenceforward,79 he should give directions regarding astringents, liniments, bandages, diet and conduct, in accordance with the state of the humours, the (requirements of the) seasons and the strength (of the patient). Nor should he be in any hurry about causing an abscess to consanesce, if it still contain any pus; for even a slight irregularity in the treatment will cause a gathering within, and the abscess will form anew. [31] Here come in (the following verses) :---</p>
+<p>Hence (the physician) should allow an abscess talpha consanesce only when it is entirely depurated within as well as without. Even during the process of consanescence</p>
+<p>(the patient) should abstain from indigestible food, violent exercise, and sexual intercourse, and (avoid excitements from) pleasure, anger, or fear, until the wound has firmly healed. [32] In the seasons of Hemanta (December-</p>
+<p>February), Vasanta (February-April) and Prävrs (June-</p>
+<p>August) the physician should, as a rule, change the bandage every third day, but every second day in Çarad</p>
+<p>(October-December), Grișma (April-June), and Varșā</p>
+<p>(August-October).80 [33] In diseases of very rapid pro- 79 I.e., from the fourth day. So the commentaries. 80 The now current recension of the first half of this verse runs as follows : hēmantē cicirē c=aiva vasantē c=āpi moksayēt, i.e., 'in the seasons of Homanta (November-January), Çiçira (January-March) and Vasanta (March-May) he should, as a rule, change the bandage (every third day).' There is, however, another recension, which runs as follows : hemante ca vasante ca pravrtkālē ca moksayet, i.e., 'in the seasons of Hemanta (December- February), Vasanta (February-April) and Pravrs (June-August) he should, as a rule, change the bandage (every third day)." This recension is mentioned by both NI. and BHA., but both</p>
+<p>PRELIMINARIES FOR SURGERY.</p>
+<p>gress, the physician need not observe these directions.</p>
+<p>such a case, as with a house on fire, he must adopt swift remedial measures. [34] If, from the application of the reject it on account, as they say, of the heat which characterises the season of Prāvrs or the early rains. They explain that the reason of the injunction to change the dressing on the third and the second days is that the seasons of Hemanta, Cicira and Vasanta are characterised by cold, while those of Çarad, Grisma and Varsa are characterised by heat; now in a cold season there is no fear of any rapid suppuration setting in, while in a hot season there is that fear; hence arises the necessity of changing the bandage more frequently (i.e., every second day) in the latter seasons than (i.e., every third day) in the former. This reasoning I fully admit; nevertheless I am disposed to believe that the rejected recension is the correct one, and accordingly I have ventured to adopt it in my translation. From the next chapter (the sixth) it will be seen that there are two divergent systems of arranging the seasons, which I may call the civil and the medical. The following table will render these two systems clear.</p>
+<p>The civil arrangement of the seasons.</p>
+<p>Months.</p>
+<p>Months.</p>
+<p>Season. (1) Çiçira</p>
+<p>Māgha-Phālguna</p>
+<p>15th January-15th March (2) Vasanta</p>
+<p>Caitra-Vaiçākha</p>
+<p>15th March-15th May (3) Grīsma</p>
+<p>Jyēstha-Āsādha</p>
+<p>15th May-15th July</p>
+<p>Çrāvaņa-Bhādrapada 15th July-15th September (4) Varsā</p>
+<p>15th September-15th Nov. (5) Çarad</p>
+<p>Āçvina-Kārttika</p>
+<p>15th November-15th Jany. (6) Hemanta Margaçirsa-Pausa</p>
+<p>The medical arrangement of the seasons.</p>
+<p>15th February-15th April (1) Vasanta</p>
+<p>Phālguna-Caitra</p>
+<p>15th April-15th June</p>
+<p>Vaiçākha-Jyēstha (2) Grişma</p>
+<p>15th June-15th August</p>
+<p>Āşādha-Çrāvaņa (3) Prāvrs</p>
+<p>Bhādrapada-Ācvina</p>
+<p>15th August-15th October (4) Varșā</p>
+<p>Kārttika-Mārgaçīrsa 15th Oct.-15th December (5) Çarad (6) Hēmanta Pausa-Māgha</p>
+<p>15th Dec.-15th February It will be noticed that in these two systems the seasons overlap one another, and that while the civil system omits the season of Prāvrs, the medical omits the season of Çiçira.</p>
+<p>SEC. 1.</p>
+<p>instrument, the patient suffers severe pain, relief may be given him by the application to the part of tepid clarified butter mixed with liquorice. It will be also noticed that the recension which the commentaries reject follows the medical system, while the commentaries adopt the recension which follows the civil system. This can hardly be thought consistent. But further: Prāvrs or the early rainy season, which the commentaries reject on account of its heat, is as a matter of fact (and as the experience of any one who has lived in India will bear out) a comparatively cool season; any way, it is cooler than the admittedly hot seasons of Varsa (or later rains), Carad and Grisma, and also cooler than the Vasanta of the civil system, which the commentaries adopt; for that civil Vasanta runs from the 15th March to the 15th May, which includes the nearly hottest time in India. The recension which I have adopted is surely, in every way, the most consistent; it gives the Hemanta and Vasanta of the medical system which include the coolest time of the year (15th Dec. to 15th April), it also gives the Pravrs which is the comparatively coolest time (15th June to 15th August) within the Indian hot period of the year (April to November). I suspect the only reason which originated the other recension, adopted by the commentaries, is an apparent incongruity; viz., the interruption in the sequence of the seasons in the rejected recension, for here Prāvrs comes between Grisma and Varșa. For this reason, apparently, the commonly received recension follows the civil system, and thus, by rejecting Prāvrs and adopting Çiçira, establishes an uninterrupted sequence of seasons in its rule about changing of bandages. But thereby, as it appears to me, medical consistency is sacrificed .- The commentaries further explain that the expression 'as a rule' (in Sanskrit caiva or cbar{a}pi) permits a relaxation of the rule in the case of sores characterised by deranged bile (paittika). These require dressing every second day, or even every day according to the seasons.</p>
+<p>REGIMEN FOR THE SEASONS.</p>
+<p>THE SIXTH CHAPTER.</p>
+<p>REGIMEN TO BE OBSERVED IN THE DIFFERENT SEASONS. [1]</p>
+<p>(1) Time, in truth, is the great Self-existent Being,81 without beginning, middle and end. From it depend the destructionand production of all material objects82 and the life and death of men. (Hence comes its name kbar{a}la 'time'); for kbar{a}la is either that which never ceases for the smallest kalā or 'moment'; or it is that which sankalayati or 'composes,' or which kalayati or 'destroys' living beings.83 [2] (2) Time, considered as a year, is divided by the blessed Sun, through his own motion, in (periods called severally) aksinimēsa, kāsthā, kalā, muhūrtta, ahō-rātra, paksa, māsa, rtu, ayana, samvatsara, and yuga. [3] Now a nimēsa or 'wink of the eye' is the time required to pronounce a short syllable. Fifteen nimbar{e}_{bar{s}a} make a kāsthā. Thirty kāsthā make a kalā. Twenty kalā plus one-tenth of a kalā make a muhūrtta.84 Thirty muhūrtta make 81 The text has bhagavān Svayambhūh, which lit. means that time is identical with 'the Blessed Svayambhū' or Brahmā. Svayambhū means 'self-existent.' 82 The text has rasa or 'taste;' but both commentaries explain that here, by that term, are signified the dravya or 'material objects,' as being the seats of the tastes. 83 'Composing' refers to the five elements which make up the body and into which it is separated when it dies (see Chap. I, § 9). Kālayati is a denominative verb, formed from kbar{a}la, which means not only time but also death. 84 BHā. here points out that the equation 20frac{1}{10} kalā = 1 muhūrtta agrees with the subsequent statement, in the 14th chapter on blood, that the rasa or 'chyle' takes one month (or 30 days) to complete one circulation by staying 3015 kalās in each of the 6 elementary parts of the body. Accordingly it takes 5 days or 150 muhūrttas for each elementary part; hence 1 muhūrtta is equal to (frac{3015}{150} text{ or}) 20frac{1}{10} kalā. BHĀ. adds that this equation is founded on Aupadhēnava's treatise, (see chap. I, § 2.) It further says that the statement of Bhoja and Bhalluki that a muhurtta is equal to only 20 kalā, must be explained as a clerical error (lipi-doṣa). NI. only says that the equation of 20frac{1}{10} kalbar{a} = 1 muhūrtta is refuted by the commentaries (nibandha). an aho-ratra or 'the period (of a full day) comprising day and night.' Fifteen aho-ratra make a paksa or 'half-month'; this is of two kinds : the light and the dark.85 These two together make up a māsa or 'month.' [4] Next the twelve months, beginning with Magha, make up six seasons, each consisting of two months. These are Ciçira, Vasanta, Grişma, Varşā, Carad, Hemanta. Of these Cicira consists of the months Tapas and Tapasya; Vasanta, of Madhu and Madhava; Grisma, of Quei and Qukra; Varsā, of Nabhas and Nabhasya; Çarad, of Isa and Urja; and Hemanta, of Sahas and Sahasya, 86 [5] The foregoing division is from the point of view of winter, summer and rains; but from the function of the sun and moon as dividers of time, there result two Ayana or 'paths': a southern and a northern. Of these, the southern (path) consists of (the seasons) Varsā or 'the rains,' Carad or 'autumn,' and Hēmanta or 'winter.' In these (months) the blessed Soma or 'the moon' is very powerful, and the acid, saline and sweet tastes grow strong, and from month to month all living beings continue increasing in strength. The northern (path) consists of the months Cigira or 'early spring,' Vasanta or 'spring,' and Grisma or 'summer.' In these the blessed Arka or 'the sun' is very powerful, and the bitter, astringent and acrid tastes grow strong, and from month to month all living beings continue decreasing in strength. [6] Here comes in (the following verse):-</p>
+<p>The moon (lit. 'the cold-rayed one') moistens the earth ; and the sun (lit. ' the brilliant one ') dries it. The 85 Both commentaries observe that the position of the light before the dark half indicates that the author of the treatise followed the amāvasya mode of reckoning. But NI. adds that, according to another reading, the dark precedes the light half. 86 The more usual names of these months arc : Māgha and Phālguna; Caitra and Vaiçākha; Jyēstha and Āsādha; Grāvana and Bhādrapada; Āçvina and Kārttika; Mārgaçīrsa and Pausa. See below, § 9. For the identifications of the seasons, see ante Chap. V, § 16, note 80. Māgha runs from the middle of January to the middle of February. Similarly Phalguna is February-March, and so forth, Sahasya being December-January.</p>
+<p>REGIMEN FOR THE SEASONS.</p>
+<p>air, in conjunction with these two, maintains all living beings. [7] Again the two Ayana or 'paths' together make one year, and five of these (years) together make one Yuga or 'lustrum.' This whole series of divisions of time, from the nimesa or 'a wink' to the yuga or 'lustrum,' as it is always going round like a revolving wheel, is called by some the Kāla-cakra or ' the wheel of time.' [8] (3) Now with reference to the growth, derangement and rectification of the humours, the seasons may be also arranged thus : 87 Varsā or 'the rains,' Çarad or 'autumn,' Hēmanta or 'winter,' Vasanta or 'spring,' Grisma or 'summer,' and Pravrs or 'the early rains.' These seasons, beginning with the month Bhadrapada are also constituted of two months each, as follows: Varsa comprises the months Bhādrapada and Açvayuja; Çarad, the months Kārttika and Mārgaçīrsa; Hēmanta, the months Pausā and Magha; Vasanta, the months Phalguna and Caitra; Grisma, the months Vaiçākha and Jyaistha; Prāvrs, the months Āsādha and Crāvaņa. [9] (4) Now in the rainy season the annuals88 are young and weak in their sensific powers, and the waters are muddy and mostly full of dirty matter 89 fallen (into them) from the earth. From the use of these acidity of the stomach 90 is produced in 87 This is, of course, the medical division of the year, contrasted with the civil division previously explained. So, on the whole, both commentaries, though they give a more fanciful reason for pre-positing the civil year, because that year refers to the growth and strength of the rasa or 'tastes' which are the causes of the humours. BHA. adds (only to refute it) that according to Kacvapa the two systems of divisions are held to the north and south of the Ganges respectively, because there is more rain (hence two rainy seasons) in the South, while there is more cold (hence two springs) in the North. NJ. only mentions this theory, without naming its author, and says that Gayadasa refutes it.</p>
+<p>88 Such as wheat, rice, chickpeas, etc. So NI. The text has ōşadhi; see chapter I, § 12.</p>
+<p>39 Such as decayed leaves, dead and putrifying snimals. So NI.</p>
+<p>90 Here as well as below, the expression used in the text is</p>
+<p>SEC. L. men, whose digestion has become impaired through their air being deranged by cold, owing to their bodies being kept in a moist condition by living on ground saturated with the rains from the cloud-charged skies: and in consequence of the acidity of the stomach, they bring on an accumulation of bile. Then, in the autumn, when the sky clears up and the sloughs dry, the accumulated bile, diffused (through the body) by the rays of the sun, generates diseases which owe their origin to (deranged) bile. [10] In the winter, these same annuals, from the fulness of time, attain their full sensific powers, and the waters become clear. Thus they become emolient and heavy, and from their use dyspepsia90 is produced in men, whose bodies are affected by the frosts and (cold) winds due to the mildness of the sun's rays and in consequence, through their emollient, cold, heavy and sticky qualities, they bring on an accumulation of phlegm. Then in the spring, when the accumulated phlegm is diffused (through the body) by the rays of the sun, it generates in men, now less affected (by the cold), diseases which arise from (deranged) phlegm. [11] In the summer, the same annuals become dry, sapless, and excessively light, and the waters likewise. From the use of them, through their dry, light, and sapless nature, they bring on an accumulation of air in men, whose bodies are dry from the heat of the sun. Then, in the early rains, when men's bodies are kept moist by (living on) ground saturated with water, the accumulated air, diffused (through their bodies) by the chilly winds, generates diseases due to the (deranged) air. Thus it has now been shown how the accumulation of the humours is the cause of their derangement. [12]</p>
+<p>(5) Now the depuration of the humours which have accumulated severally in the rains, winter and summer should, as a rule, only be undertaken after their derangement has come to a head the same : vidāha or vidagdha, which literally means 'burning' or 'burned,' and figuratively, 'digested' as well as 'badly digested,' 'turned sour,' etc. BHA. explains it as "sluggish digestion due to the production of acidity." NI. explains it by amlapāka, lit. 'sour digestion'; and Dr. A. C. Dutt explaines it by am-ajirna or 'imperfect digestion.'</p>
+<p>REGIMEN FOR THE SEASONS. in the autumn, spring, and early rains respectively.91 [13] This done, the rectification of diseases may be undertaken in accordance with their respective nature ; that of diseases due to bile, in the winter; that of diseases duc to phlegm, in the summer; and that of diseases due to air, in the autumn. In the foregoing remarks the way has been fully described in which the humours accumulate, become deranged, and are rectified. [14] With reference to these points, the forenoon may be said to be the analogue of the spring; the noon, of the summer; the afternoon, of the early rains; the dusk, of the rains; the midnight, of the autumn ; and the dawn, of the winter. Hence with regard to the accumulation, derangement and rectification of the humours, the full period consisting of a day and night must be understood to be analogous to a year consisting of winter, summer, and the rains. [15]</p>
+<p>(6) Further, when the seasons are regular, the annuals as well as the water are also wholesome; and their use gives to people longevity, strength, energy and vitality. On the other hand, irregularity in them is owing to fate. Cold, heat, wind and 91 Both commentaries explain that the phrase "as a rule" (Sanskrit ca) shows that the direction is a permissive one and does not apply to very acute diseases which require instant remedial measures. They add that the sumcodhana or 'depuration' should be done, as a rule, after the lapse of the third month of the total period, i.e., in the second month of the respectively suitable season. Thus bile should be depurated in the month Margaçuşa; phlegm, in Caitra; and air, in Çrāvaņa. Вна. quotes from Bhațțāra Hariçcandra the following rule · vars-ādi-suncitān-dosān=tri-mās-āntaritān=harēt, i.e., 'the humours which have accumulated in the rains and other seasons may be removed after the lapse of three months.' The following table gives a summary :--</p>
+<p>Accumulation. Depuration.</p>
+<p>Humour.</p>
+<p>Rectification.</p>
+<p>Bile.</p>
+<p>Rains (4).</p>
+<p>Autumn (5),</p>
+<p>Winter (6).</p>
+<p>Mārgaçīrsa.</p>
+<p>Spring (1),</p>
+<p>Phlegm.</p>
+<p>Winter (6).</p>
+<p>Summer (2).</p>
+<p>Caitra.</p>
+<p>Early rains (3), Rains (4).</p>
+<p>Air.</p>
+<p>Summer (2).</p>
+<p>Çrāvaņa.</p>
+<p>The numbers refer to the medical system, see note 80. rain, when they are irregular,92 cause the annuals and water to become unwholesome, and their use produces all sorts of diseases, or even deadly epidemics. Hence the use of wholesome annuals and water (is to be recommended). [16] Sometimes even with regular seasons, the people of a country suffer through some sorcery or some curse or the wrath of evil spirits or the wickedness of men. When wind carries into a country the exhalations of the flowers of poisonous animals, its people are attacked with cough, asthma, vomiting, nasal catarrh, headache, or fever, without any particular reference to the condition of their humours (at the time), but simply owing to the (noxious) influence of the planets or lunar asterisms or to an inauspicious sign in one's house, or wife, or bed, or seat, or conveyance, or beast of burden, or jewel, or gem, or any utensil. [17] In such a case the impending evil may be turned into good by leaving the place, or by (performing) propitiatory or expiatory rites, or by (using) amulets, incantations, burnt-offerings, dedications, donations, salutations, devotions, asceticism, observances, kindness, charities, receptions of mantras or 'charms' and advice. Any of these means may be resorted to with reference to Devas (or 'gods'), or Brāhmans, or Gurus (or 'spiritual guides'). [18]</p>
+<p>(7) In the following (verses) we will describe the characters of the seasons when they are regular:—[19]</p>
+<p>In Hemanta or 'winter' a cold wind blows from the</p>
+<p>North, the atmosphere is charged with dust and smoke, the sun is obscured by mists, all pieces of water are covered with ice, [20] crows, rhinoceroses, buffaloes, rams and elephants are made bold, and</p>
+<p>Rōdhra</p>
+<p>(Symplocos racemosa), Prigangu (Aglaía Roxburghiana) and</p>
+<p>Punnaga (Ochrocarpus longifolius) bear flowers. [21] In</p>
+<p>Çiçira or 'early spring,' the cold is intense, and the atmosphere is full of rain and wind; for the rest its character may be said to be the same as that of the winter. [22]</p>
+<p>On the Malaya mountains, marked by the red-stained soles of the wives of Siddhas and Vidyādharas,93 and scented</p>
+<p>52 Either in amount or incidence.</p>
+<p>So NL<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">2</a></sup></p>
+<p>REGIMEN FOR THE SEASONS. through the womanly embrace of the sandal trees, [23] there blows, in Vasanta or 'spring,' a wind from the South which stimulates love, makes happy the lovers, and breaks down reserve between husband and wife. [24] In Vasanta or 'spring' the sky is clear; the groves are adorned with the flowers of the Kimcuka (Butea frondosa), Ambhōja (Nelumbium speciosum), Vakula (Mimusops Elengi), Cūta (Mangifera indica), Açoka (Saraca indica) and other trees, [25] the delightful music is heard of the Indian cuckoo and of swarms of bees, the wind blows from the South, and the country is charmingly adorned with fresh green. [26] In Grisma or 'summer' the sun's rays are hot, the wind blows unpleasantly from the South-west, the earth is scorched, the rivers are low, the sky is, as it were, on fire, [27] the Cakravāka-pairs94 wander about, and the beasts of the forest are distracted for want of water, the shrubs, grasses and creepers wither, and the trees drop their leaves. [28] In Prāvrs or 'the early rains,' the sky is covered with clouds, brought by the west wind and discharging heavy showers of rain with tremendous thunder and lightning, [29] the earth is covered with beautifully green young grass, and is bright with the cochineal insert, and gay with (the flowers of) the Kadamba (Anthocephalus Cadamba), Nipa (a variety of Cadamba), Kuțaja (Holarrhena antidysenterica), Sarja (Shorea robusta), and Ketaki (Pandanus odoratissimus). [30] In Varșā or 'the rains' the rivers are full of water and its banks (strewn) with uprooted trees, the reservoirs are radiant with full-blown white water-lilies and blue lotuses, [31] on the ground level land and holes cannot be distinguished, the fields are adorned with manifold crops, the rain falls without much thundering, and the sun is hidden by clouds in the sky. [32] In Çarad or 'autumn' the sun is ruddy and hot, the sky is clear and shows white clouds, the ponds arc pretty 94 The Anas Casarca, commonly called the ruddy goose or Brahmany duck.</p>
+<p>with water-lilies and geese sporting among them, [33]</p>
+<p>the ground, according as it is depressed or raised or flat, forms ponds or dry land or is covered with trees, and is beautified with the flowering Vana (Barleria cristala),</p>
+<p>Saptāhva (Alstonia scholaris), Bandhūka (Pentapetes phoenicea), Kāça (Saccharum spontaneum), and Asana</p>
+<p>(Terminalia tomentosa). [34] On the other hand, if there is any excess, or contrariety, or irregularity in the characters of the seasons, the humours of the body are deranged.</p>
+<p>[35] Phlegm should be depurated in the spring, bile in the autumn, and air in the rains, if it is desired to prevent the outbreak of any disease. [36]</p>
+<p>THE SEVENTH CHAPTER.</p>
+<p>DESCRIPTION OF BLUNT INSTRUMENTS. [1] (1) Of blunt instruments there are one hundred and one (varieties). Among these the hand must be accounted the foremost, for the reason that, without the hand, no instrument can be used, and that every surgical operations must be directed by it. [2] Foreign bodies are those that cause injury to the body and the mind : and the instruments are the means of removing them. They are of the following six kinds ; cruciform instruments, 95 pincer-like instruments, picklock-like instruments, 96 tubular instruments, pricker-like instruments, and accessory instruments. [3] 95 The text has svastika which is shaped like a Greek cross but with the ends of its arms bent rectangularly in the same direction. All instruments of this kind are made with two arms, moveable on a pin placed nearer to one end than the other, by which they are fastened, and on which they act crosswise like scissors. They as well as the sandamca or 'pincer-like' instruments are merely different varieties of the forceps. 96 The text has tāla which means a lock and key. The ordinary Indian key is merely a picklock or hook.</p>
+<p>BLUNT INSTRUMENTS. (2) Now there are twenty-four varieties of cruciform instruments, two pincer-like, also two picklock-like, twenty tubular,twenty-eight pricker-like, and twenty-five accessory. As arule, they are made of iron, but sometimes, in default of it,of other suitable materials.97 The generally resemble the faces of beasts or birds of prey. Hence they should be made so as to resemble them, following herein (the directions of medical) text-books, or (the verbal) instruction (of teachers), or (simply) imitating (other) instruments (of the same kind), and (withal) adapting them (to the requirements of each individual case). [4]</p>
+<p>They should be made just of the proper size, with theirends strong and polished;93 they should be also solid, well-shaped, and capable of a firm grasp. [5] (3) Now the cruciform instruments should be made of the length of eighteen fingers' breadth.</p>
+<p>Their ends should be shaped like the faces of the (following nine kinds of wild animals :) lion, tiger, wolf, hyena, bear, panther, cat, jackal, and deer, (and the following fifteen kinds of wild birds :) crow,heron, osprey, blue-jay, bhāsa,99 hawk, owl, kite, vulture, falcon,Krauñca (Ardea jaculator), fork-tailed shrike, Anjali-karṇa,100 Ava-bhañ jana,10 arms should be held together by a pin in the form of a Masūra (Ervum lens), and their ends should be curved like an elephant driver's hook. These (instruments) are intended for the purpose of extracting foreign bodies (impacted) in bones. [6] (4) The pincer-like instruments are of two kinds: with or without arms.101 They have a length of sixteen fingers' breadth, 97 The Commentaries mention ivory, horn and wood. 93 According to others "their ends should be gross (like a heron's beak) or fine (like a lion's teeth) " as the particular operation may require. So N1. 99 A kind of vulture that frequents cowsheds. So N1. 100 These two birds are of unknown identity, according to NI. BHA. explains none of the animals or birds. 101 As the commentaries explain, the one with arms is like that used by barbers for depilating the nose, while the armless and are intended for the purpose of extracting foreign bodies from the skin, muscles, veins, and nerves or tendons. [7] (5) The picklock-like instruments have a length of twelve fingers' breadth, and are shaped like the jaws of a fish.102 They are made either with one blade or two blades, and are intended for the purpose of extracting foreign bodies from the ears, nose, and outer canals. [8] (6) The tubular instruments are of various kinds and used for various purposes, and have a mouth either at one or at both ends. They are employed for the extraction of foreign bodies from the outer canals, for the inspection of (internal) diseases, for the suction (of fluids), and for the facilitation of (other) operations.103 In circumference and length they are adapted to the orifice of the outer canal or to whatever purpose may be in hand.</p>
+<p>The instruments (of this kind) are those used in the case of fistulain-ano, hæmorrhoids, tumours, abscesses, injections into the rectum and into the bladder, hydrocele, ascites, inhalations, stricture of the urethra and stricture of the rectum. Gourds and horns (used for capping) also belong to this class. All these instruments will be described in detail further on. [9]</p>
+<p>The pricker-like instruments (or probes) also are of various kinds, used for various purposes, and are made of various diameters and lengths according to the purpose in hand. Some of one is like that used by goldsmiths. The latter is made of two blades, soldered together at one end; while the former consists of two arms jointed crosswise on a pin. This, therefore, is really a variety of the svastika or 'cruciform' instrument, and would seem to be classed here only because of its different function. 102 The picklock is a hook or metal blade curved rectangularly at one end. Two of these may be jointed at the other end; the instrument then resembles the mouth of a certain fish. According to the commentaries this fish is the Bhēțuni or Bhēțuli or Bhēkaļī, the tips of whose jaws are hooked. Both BHĀ. and NI., however, give an alternative interpretation of the word tbar{a}la which they seem to prefer. They make it to mean matsya-calka or matsya-cakra, i.e., 'the scale of a fish.' BHA. also gives the<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">3</a></sup></p>
+<p><em>Scan pages 39–56 of the <a href="https://archive.org/details/b21468746">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p41-1">
+<p>The object of fumigation is to ward off flies, etc. So [Skt.]&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Two classes of supernatural beings, possessed of magical powers.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>alternative reading tālu ' palate ' for tāla. 103 Such as the scarification of piles. So the commentaries.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-contents-of-this-work.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. THE CONTENTS OF THIS WORK.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. THE CONTENTS OF THIS WORK.
+</div>
+</div>
+</a>
+<a href="blunt-instruments.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. BLUNT INSTRUMENTS.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. BLUNT INSTRUMENTS.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
