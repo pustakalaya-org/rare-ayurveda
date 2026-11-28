@@ -1,0 +1,537 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21164502-text/notes-and-explanations.html">
+<link rel="prev" href="observations-c.html">
+<link rel="next" href="../lib-b21351685-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES AND EXPLANATIONS. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-and-explanations_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES AND EXPLANATIONS.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Observations on the climate in different parts of America (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="observations-on-the-climate-in-different-parts-of-america.html" class="md-nav__link">
+<span class="md-ellipsis">
+Observations on the climate in different parts of America : compared w / the climate in corresponding parts of the other continent : to which a
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="observations-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OBSERVATIONS, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES AND EXPLANATIONS.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-and-explanations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES AND EXPLANATIONS.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-explanations_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND EXPLANATIONS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-explanations_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND EXPLANATIONS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-and-explanations">NOTES AND EXPLANATIONS.<a class="headerlink" href="#notes-and-explanations" title="Permanent link">&para;</a></h1>
+<h2 id="notes-and-explanations_1">NOTES AND EXPLANATIONS.<a class="headerlink" href="#notes-and-explanations_1" title="Permanent link">&para;</a></h2>
+<p>10201 NOTES AND EXPLANATIONS.<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">1</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">2</a></sup><sup id="fnref:p194-3"><a class="footnote-ref" href="#fn:p194-3">3</a></sup></p>
+<p>( 182 ) Westerly. Easterly.</p>
+<p>18 days 11 days 1767. January February March<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">4</a></sup></p>
+<p>( 183 )) At St. Petersburgh, in Russia, according to the account lately delivered by Dr. Gutherie, to the Royal Society of Edinburgh, the westerly winds, during the winter half year, or the six colder months, are to the easterly winds<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">5</a></sup></p>
+<p>( 184 ) Such is the prevalence of westerly free winds above those which blow from the eastward: In the city of Edinburgh the winds were observed to blow as follows:</p>
+<p>East 109 days.</p>
+<p>Anno 1797. West 256 days.</p>
+<p>( 185 mediately detached in quest of the Indians, whom they met in a short time. The onset was furious, but the Virginians were forced to retreat, having lost a considerable number. The whole army was soon brought into action.</p>
+<p>186 ) In the year 1790 Major Willis, a brave and experienced officer of the United States, was detached by General Harmer, at the head of eighty-seven men, regular troops, to the Miami village, where he was to expect the arrival of<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">6</a></sup><sup id="fnref:p199-2"><a class="footnote-ref" href="#fn:p199-2">7</a></sup><sup id="fnref:p199-3"><a class="footnote-ref" href="#fn:p199-3">8</a></sup><sup id="fnref:p199-4"><a class="footnote-ref" href="#fn:p199-4">9</a></sup></p>
+<p>( 187 ) When Harold Harfagre, in the ninth century, made</p>
+<p>188 ) and the soil of the country good. Here he discovered native grapes; whence he named the country Vinland. The adventurers erected houses, and spent the winter among the natives, who were small inoffensive men. They</p>
+<p>189 ) There is much reason to believe that the aborigines have been long in possession of this country, and have</p>
+<p>190 .) which includes ninety acres of ground, is formed with much labour and considerable art, regard being had to the inequalities of the ground. The walls are from ten to</p>
+<p>( 191 ) port. It may be observed, that the same custom of burning the illustrious dead prevailed among the Scythians, the supposed ancestors of our Indians, above three thousand years ago. The chief was buried, as we are told by</p>
+<p>192 ) they certainly had the use of copper. Those forts are doubtless of great antiquity. Certain utensils of the original inhabitants are found within the forts, four or five feet below the present surface of the ground. Many cen-</p>
+<p>( 193 ) posed of wood. There must have been a line of palisades, extending to the wall, from the flank of the battery. The garrison and inhabitants passed through wickets in the palisades. The line of palisades is marked by dots. A<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">10</a></sup></p>
+<p>( 191 )</p>
+<p>South of which and some orte T. Accorded and -committee. adress and the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the and show of the state of section the interest by state 2.2 contained on alle and mouth him the state of the state of and second its maintenance and the states allow the and a failing to lot o say I have been been at the same of</p>
+<p>Martin State</p>
+<p>6.00</p>
+<p>The shot Bulance and the party antipation and the</p>
+<p>A 44 4 22</p>
+<p>( 195 )</p>
+<p>N.0.1</p>
+<p>201</p>
+<p>( 197 )</p>
+<p>ten</p>
+<p>No 2</p>
+<p>0.04</p>
+<p>Source white at 2 10 marine, hire anyoned the synthesis and a set of the second second second second second second second second second second second second second second second second second second second second second second second second second second second se spiratal second include and the state of the</p>
+<p>-wolf vis stoll of anning of those 300 ber malimuter and</p>
+<p>States and stigo</p>
+<p>State Bly brand 181 or a mount of a then the stand of a set to while I willow show to our our stanger that i an errore wir ficht i Burg entitet bles ein in tenuchene radite melen mate river himner at mailt a french ins intely sent me it forreceivers of Poort I. And Soon Indiana man</p>
+<p>BATH BALLOW</p>
+<p>5/14</p>
+<p>And the second state in the</p>
+<p>Contraction of the lot 1000</p>
+<p>The hard to the state of</p>
+<p>Louis and head the more an another</p>
+<p>And and the the server and the Revent Person of all high track they there is a ball a ball a ball he river bland on division, where book is made and high, and it has a coust live it was the south and applied on the the part of the bank of the strengt the second of I down towner any four higher basis made margin and give starters and reading one of the low strong set of adding a description STATE BOOK STATE</p>
+<p>Real Property in were that throughout the</p>
+<p>Cart AS SEL to all and a particular spaces The second second of the second of the second second second second second second second second second second second second second second second second second second second second second second second second second second s wight we plat five birds the realise structure, we had provide an encountry and the weather and the second and provide MALL DE ALCONO TOLS COMPANY DESIGNATION</p>
+<p>In dealer and have been been been been been been been be and the state water and had added to</p>
+<p>Morr are other Committee is mailent town but sign to a be be about the short and</p>
+<p>This provides the mouse on a final to show the second and in rate he eligibies The productions in the set of a store would be add to be free to be a store that a store of the store of the store successed by the second price of a result of the stat and a state of the period with the set</p>
+<p>ADDA TO PARTY</p>
+<p>( 199 Some writers, as it is known, have advanced an opinion that the ancient walls in the western country were not intended for military defence. We are not surprised at such opinions, for there are few allegations that have not<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">11</a></sup> 1.7 1181 ofer w ofe IW<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">12</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0208.jpg" alt="Page 208 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 208.</strong> Page 208 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0209.jpg" alt="Page 209 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 209.</strong> Page 209 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0210.jpg" alt="Page 210 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 210.</strong> Page 210 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0213.jpg" alt="Page 213 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 213.</strong> Page 213 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0215.jpg" alt="Page 215 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 215.</strong> Page 215 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 194–215 of the <a href="https://wellcomecollection.org/works/vyp5yuuj">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p194-1">
+<p>The following register of the winds is extracted from a long detail of meteorological observations made in Pennsylvania, within two miles of the city of Philadelphia. The state of the barometer and thermometer was marked every morning between five and seven o'clock, and in the evening at three o'clock. The course of the wind was marked at the same time. In this extract no account is taken of the wind when it blew from the north or the south; nor is any account taken when it blew from the west and from the east in different parts of the same day. This register indicates the days in which the wind continued westerly or easterly through the day. The original register for the year 1748 was imperfect, for it did not begin with the year: neither was the register complete for the year 1749; but it was complete from the first of October, 1748, to the first of October, 1749, making a whole year, except for nine days after the 24th of November, 1748.</p>
+<p>Easterly.</p>
+<p>Via M</p>
+<p>Westerly.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>days&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-3">
+<p>days</p>
+<p>31111</p>
+<p>1748. October</p>
+<p>November</p>
+<p>December</p>
+<p>1749. January</p>
+<p>101</p>
+<p>February</p>
+<p>March</p>
+<p>April</p>
+<p>May</p>
+<p>June</p>
+<p>July</p>
+<p>August</p>
+<p>O [Skt.]</p>
+<p>September 13</p>
+<p>or nearly 31 to 1.</p>
+<p>213 April May June Fred. July August September 18 October 100 November 18 100 December 25 324 or nearly 25 to 1. 225 101 11.2 ister Joit, Line [Skt.] Westerly. Lasterly.&#160;<a class="footnote-backref" href="#fnref:p194-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>days 14 days 1772. January February</p>
+<p>year, except for nine d.21 afer. March 15</p>
+<p>April</p>
+<p>[Skt.]</p>
+<p>May</p>
+<p>June</p>
+<p>July</p>
+<p>August</p>
+<p>September 18</p>
+<p>October</p>
+<p>November 17</p>
+<p>December 24</p>
+<p>209</p>
+<p>105</p>
+<p>less than 2 to 1. From this register it appears that westerly winds do not prevail as much in the United States at present as they did sixty years ago.</p>
+<p>DE LE [Skt.] nearly as two to one. During the summer half year they are nearly as three to two; but their coldest winds, as Dr. Gutherie remarks, are to the southward of west. Winter half year at St. Petersburgh. Westerly winds 113 days. Easterly Summer half year. Westerly winds 110 days. Easterly In the city of Utrecht, in the United Netherlands, the winds have been observed to blow as follows: North&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>days.</p>
+<p>South</p>
+<p>S3 days.</p>
+<p>North-west 33</p>
+<p>South-east</p>
+<p>West</p>
+<p>East</p>
+<p>South-west 58</p>
+<p>North-east 43</p>
+<p>210</p>
+<p>155 Mr. Copland, a surgeon at Dumfries, in Scotland, observed the direction of the winds for seven years, and found them to be as follows, viz.</p>
+<p>Westerly</p>
+<p>Easterly Dr. Campbell, in Lancaster, England, in the course of seven years found the winds to be in this proportion</p>
+<p>216</p>
+<p>Westerly</p>
+<p>149</p>
+<p>Easterly The direction of the winds was observed at Dover for three years, and they were,</p>
+<p>321</p>
+<p>Westerly</p>
+<p>173</p>
+<p>Easterly East 115 1798. West 250 Trans. R. S. Edinb. In the year 1774 the Governor of Virginia found it necessary to undertake an expedition against the Shawanese and other Indians who had been very troublesome on the frontier. Col. Lewis, the commanding officer, with one thousand five hundred riflemen, encamped, about the first of October, on the south side of the Ohio, on a point of land that is formed by the junction of that river with the Great Kenhawa. In that position he waited for a reinforcement from Pittsburgh. The Indians had been informed of Col. Lewis's march, and they resolved to give him battle before he entered their country. The celebrated chief, who was surnamed Cornstalk, collected eight or nine hundred gun men, or warriors, for this purpose, and marched in quest of the Virginians. Having discovered where they lay, he formed the bold resolution of crossing the Ohio by night, and attacking them in their camp. The river was deep, and it was at least half a mile broad; but he passed his army, without boat or canoe, by the help of rafts made of logs, and approached within a mile of Col. Lewis's camp undiscovered: He chanced to fall in with two hunters from the camp at the dawn of day; one of them he killed, but the other escaped and alarmed his sleeping companions. A party of choice men were im- They formed a line behind the trees, and the Indians did the same. The battle became general before sunrise, and continued with unabating vigour and firmness until it was dark. The Indians, who had suffered greatly in the action, retired under cover of the night, and recrossed the Ohio, taking with them all their wounded and most of their dead. In the course of the action many Indians gave unequivocal proofs of the most daring courage. The conduct of their chief was able and conspicuous. During the day his tremenduous voice was heard through the lines, commanding or encouraging his troops. In the year 1781 a party of Indians committed some depredations near Estille's station, on the south side of Kentucky river, and retreated. Captain Estille, a woodsman of distinguished bravery, raised a party of twenty-three active riflemen, and pursued the Indians. On the following day he came in sight of them as they were fording a river. They were equal to his party in number. One of his men, who was in advance, fired upon the Indians, and two of them, wounded by the same ball, fell into the water. The other Indians, who had crossed, betook themselves to trees; but one of the wounded Indians called upon his companions with a loud voice, upon which they boldly recrossed the river, and offered battle. The action was supported with great firmness on both sides for more than an hour, when the Indians, perceiving that the white men did most execution in firing, charged with their tomahawks. Estille was killed, and the survivors of his party were put to flight. All Estille's men except seven, were killed or wounded, and the Indians, who had suffered more than the white men, were incapable of pursuit. two detachments of militia. The Major stationed his men on a piece of rising ground, in the midst of a large old field. He was discovered by a party of Indians, who immediately raised the war whoop, and advanced to the attack through the open ground, singing a war song. The action was decided in a short time. The Major was killed by the first fire, and five only of his party escaped. We could give other proofs without number of active courage, a quality the Indians are known to possess in a high degree, by those who are best acquainted with them. The Indians were never said to have been deficient in passive courage. There are cases in which they seem to have eclipsed the fortitude of Regulus." When the French from Canada, and their confederate Indians, invaded the country of the Five Nations, during the minority of the American colonies, an old Sachem of the Oneida Tribe was taken prisoner, for he scorned to fly. The Sachem endured with astonishing fortitude all the tortures to which his enemies exposed him. One of the Indians stabbed him with a knife; to whom he observed, "You had better make me die by fire, that those&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>French dogs may learn how to suffer like men. You In-&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-2">
+<p>dians, their allies, you dogs of dogs, think of me when&#160;<a class="footnote-backref" href="#fnref:p199-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-3">
+<p>you are in the like condition." Charlevoix. While the late General John Armstrong was destroying an Indian town, near the Ohio, the warriors betook themselves to a block-house; part of that house was set on fire, and the General called to the Indians to surrender and save their lives. Their chief replied, "You may burn the&#160;<a class="footnote-backref" href="#fnref:p199-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-4">
+<p>house, we can eat fire." Thus they were burned, pre-ferring death to what they counted a reproach. himself master of all Norway, which had formerly been divided into many small kingdoms, the Norwegian nobility, many of them impatient of a superior, fled to Iceland, Shetland, and the Orkneys. Ingulf, a nobleman of some consideration, removed to Iceland in the year 879, with a small colony. That island was sufficiently known, for it had been visited by fishermen, or sea rovers, who, for two or three hundred years, had covered the Northern Ocean. He found a wooden cross on the south shore, and a thick forest of birch trees, but no inhabitants. In the year 982 Erick, the son of Torwald, whose father had fled from Norway, being himself obliged to flee from Iceland, settled a small colony in Greenland, which had lately been discovered. The name given to this cold region was seductious, and the colony increased considerably, until the year 1348, when a great proportion of the inhabitants were cut off by a pestilential disease. The present savage inhabitants of Greenland have a tradition concerning that colony, and retain a part of their language. In the year 1001, Biarm, the son of Heriol, a Norwegian Icelander, sailing for Greenland without a pilot, the wind blowing at north for some days, fell in with land to the westward that was flat and covered with trees, on which he did not land, for it did not answer the description of Greenland. After his return to Iceland, having described the flat country he had seen, Leif, the son of Erick, who had discovered Greenland, sailed in quest of the land Biarm had discovered. He soon reached the coast, and running along it some days, he found a river, which he entered. The river abounded in salmon, the air temperate, had canoes only fit to hold a single person when he went a fishing. Some years after this discovery, Tonsin, a rich Icelander, with his wife, five other women, and sixty sailors, much cattle, provisions, and implements of husbandry, formed a settlement in Vinland. The natives traded with them, bringing furs, sables, and small white skins. Tonsin returned home after three years, with a valuable cargo of furs and raisins. The fame of his riches induced other adventurers to visit the new colony, and the intercourse between that country and Greenland, Iceland, or Norway, seems to have continued for many years. In the year 1121 Eric, a Bishop of Greenland, visited the colony, probably with little success, and since that time the civilized inhabitants of Greenland being lost, those of Iceland greatly reduced, and the northern nations weakened by pestilence and internal feuds, all remembrance of Vinland has been obliterated. It seems to have been the Labrador coast. Mallet's Northern Antiquities. Torfai Greenland Antiq. N. B. The small illiterate inhabitants of Vinland, Greenland, and Iceland, who were discovered there in the ninth or tenth century, had doubtless passed over from the old continent in the same manner that we have seen the Norwegians pass; but the memory of that event is lost by the want of letters. a well a few an an ala Garaga - antig of real light of the sector of the sector of the sector of the sector of CONTRACT IN [Skt.] OF CAUGHT- AND THE SECTION The state of the set of the state of the state of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set been very numerous. We find the remains of military works or fortifications in every part, from the Gulf of Florida to Lake Ontario. Those forts have been strongest. and most numerous where the soil was fertile; whence we infer that those people supported themselves chiefly by agriculture. That we may be enabled to form some estimate of the number of the former inhabitants, we shall take a short view of the forts they built upon the northern waters of the Ohio. Muskingum is the first considerable stream that enters the Ohio below the 40th degree of latitude, the next is Scioto, and the third is the Little Miami. There have been numerous and large forts upon the Muskingum. There is a chain of forts upon a western branch of that river, near two miles in length. The waters of the river Scioto have also sustained a crowded population. The town of Chillicothe is about sixty miles from the mouth of that river, and there are at least twenty fortifications within fifteen miles of that town. Some of those forts include one hundred acres of ground. Upon the river Miami the forts are equally numerous. We seldom travel ten miles on the banks of that river, or through that country, in any direction, without seeing a fort, or passing near one. In a word, the whole face of that fertile country is hacked and scarred with ancient fortifications, full as much as Flanders is hacked with modern ones. About nine miles from the mouth of the river there are two forts, on the opposite sides; one of them is very irregular, the other is a perfect square. There is a large fort as we ascend about twelve miles, upon a branch of this river, and another fort ten miles farther up that branch. This fort, fifteen feet high at present, and they measure thirty-three feet across. As much of the original wall has yielded to the inroads of time, it is presumed that the walls have been twenty feet thick at bottom, ten feet at top, and fifteen feet high. The whole length of the wall, with the batteries and other works, perhaps the citadel, is above six thousand yards. According to the dimensions stated, the works of that fortress contained above 150,000 cubic yards of clay, or so many loads for a horse and cart. Such a fort was not built without instruments of metal. There are forts, upon the same river, more than three times the size of this, but few of them so irregular, because they generally stand upon better ground. As the forts were commonly built upon an elevated plain, near a good spring, or the steep bank of a river, the natives secured a passage to the water by parallel walls, or by numerous batteries. Every fort had its tumulus or burying-ground, and some of those tumuli contain the bones of many thousands, men, women, and children, regularly deposited, but in different states of decay. The tumulus that belongs to a fortress in Chillicothe is composed of alternate strata of black mould and ashes, by which it would appear, that in some cases the natives burned their dead. There are some tumuli upon large plains at a considerable distance from any fort. These tumuli only contain the bones of grown persons, promiscuously heaped, and in a similar state of decay. They seem to mark the carnage of a field of battle. Some of the great tumuli, in that region, do not contain more than the bones of one person. Those tumuli have been the tombs of sachems or persons of distinction; for in every case the bones are attended by ornaments of brass, implements of war, and images or figures of doubtful im- Herodotus, with some of his most valuable effects, and over him was raised a vast mound of earth. We are also told, by Pallas and other modern travellers, that the country of the Calmuch and Mongul Tartars, and those great deserts that lie between the Amur and the Irtesh, abound in monumental tumuli. The bones of the dead in some of those tumuli have been accompanied by jewels and ornaments of gold. But the greater number of those tumuli, when opened, have disappointed the avarice of modern plunderers; the Scythian antiquities they contain have little intrinsic value. It is known that tumuli of this kind were found by the Spaniards in Mexico, who robbed them with the same avidity as they robbed the living. From the number and size of those western forts, we infer that the inhabitants of that region were very numerous, and that they supported themselves by agriculture; for men who support themselves by wild game are never prepared to endure a siege; nor was it ever known that men fortified a particular part of the earth who had no property in the soil. Although it cannot be questioned that the aborigines in those parts supported themselves by agriculture, we have not the means of determining what instruments of husbandry they used. As our ancestors did not find either horses or black cattle among them, it is not improbable that they had subjugated the buffalo. It may be observed that the outer wall of a fort is, in some cases, surrounded by a ditch; but we never find the remains of a ditch opposite to the gates. From this circumstance it is at least probable that quadrupeds entered the gates. It is not alleged that the aborigines ever had the use of iron, but turies are required to form such increase of soil from the annual decomposition of vegetables. What has become of that great and numerous nation by whom those forts were built? We can discover but one solution of this question. They were visited by the demon of discord, and destroyed one another by civil wars, deadly revenge, and unceasing hostilities. From the position and number of the forts it appears that the natives were defending themselves from a social, not a foreign enemy. Every part of the country was defending itself from every other part: even in the broken and barren parts of the country we find small forts. When we turn our eyes to some parts of Europe, and observe the numerous castles that were built during the prevalence of feudal misrule, when every little Baron waged war against his neighbouring Baron, we find the counterpart of Indian forts. The beginnings were nearly alike, but, happily for Europe, the issue was different; the regal power absorbing the baronial claims. When the Indians had nearly destroyed one another, the forts were deserted, and the survivors, few in number, supporting themselves by hunting, lost the arts, and became, what we found them, perfect savages. That the reader may form some idea of the manner in which the natives defended themselves, I have annexed drawings of three forts that were built upon the waters of the Little Miami. The dark lines show those parts that were made of earth. But the fortress could not be entirely composed of clay. The length of the batteries by which the gates were defended, and their distance from the line of the wall, indicates the need of some additional means of defending the port; that addition was certainly comgate, composed of wood, in a direct line with the earthen well, could not have been a safe defence; because the assailants, by advancing a pile of fagots, might have consumed it; but the line of palisades within the walls could not have been approached by fagots and fire. Whenever the gate opened upon a steep bank, a battery within was not required. In some forts there are parallel walls, the use of which is very uncertain. FORT No. 1. The walls of this fort enclose above 100 acres of ground. B A branch of the Miami river. a This wall, with the gate, is about 2100 feet long.&#160;<a class="footnote-backref" href="#fnref:p199-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>A valley. c A spring and covered way. d Low ground.</p>
+<p>[Skt.] No. 2 and 3. e This square fort encloses 60 acres, and stands on high</p>
+<p>ground. f The river hill. g The river bottom. h A redoubt, enclosing about five acres. k A round hill. m A steep bank, 50 feet high. n Between this fort and the several springs there is a</p>
+<p>steep bank and two covered ways. R Little Miami river.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>been disputed. A late respectable writer has ventured an opinion, that tides are not caused, as had been alleged, by the influence of the moon, but by the diurnal meltings of ice and snow in the northern regions. In answer to every opinion respecting the use of those walls, I shall only give a short account of an old Indian wall near the river Miami, of which a friend has lately sent me a correct survey. From the situation and construction of that wall it must have been a military fortress, or the builders of it had strange heads. The wall encloses one hundred acres of ground; and its situation is such, that it cannot be approached without great difficulty, except by a neck of level land, about twenty-five chains wide. It has the river Miami on the west, whose bank is steep and high; and it has a small river on the north, and another on the south. The bank of each rivulet is one hundred and twenty-six feet high. These small rivers form a narrow isthmus, a little to the eastward of the fortress. On the west, the north, and the south, where the access was made difficult, by the steep banks of the large and of the smaller rivers, the wall at present seldom measures above eight or nine feet high; but to the eastward, across the level isthmus, the wall now measures nineteen feet and a half in height, and it is seventy-two feet broad at the bottom. There are two tumuli to the eastward, at four hundred yards distance, and an artificial road leading to them. That such a wall was made for military defence can hardly be disputed. The prodigious strength of the eastern wall, when compared with the other walls that were defended by the steep banks of a river, seem to remove every shadow of doubt on this subject.</p>
+<p>THE END.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>Observations on the Climate in...America. Williamson, Hugh. New-York: T. &amp; J. Swords, 1811. National Library of Medicine Bethesda, MD 20894 CONDITION ON RECEIPT: The quarter paper and blue board binding was stained. dirty, worn, and deteriorated. The spine was cracked, and parts of the paper were missing. The front board was detached. The back joint and internal hinge were broken. The sewing was broken in places. The front flyleaves were detached from the text block. Two plates were bound into the back of the volume. Most of the pages were acidic and discolored. The exterior pages were marked in manuscript ink, graphite pencil, and stamp ink. The red crayon was soluble in water. A book plate was adhered over a notation in manuscript ink on the front pastedown. TREATMENT PROVIDED: The pH was recorded before and after treatment: before 4.0, after 8.0. The volume was collated and disbound. The inks were tested for solubility. The head, tail, and pages were dry cleaned where necessary; the pages were washed and then buffered (deacidified) with magnesium bicarbonate solution. Tears were mended and folds guarded where necessary with Japanese kozo paper and wheat starch paste. The bookplate and front pastedown were removed aqueously and incorporated in the new binding. The bookplate was adhered with Lascaux 360 adhesive. The volume was sewn on linen tapes with linen thread. The volume was case bound in handmade paper and titled using a gold stamped leather label. Northeast Document Conservation Center June 2001 DW/JN/&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="observations-c.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. OBSERVATIONS, &amp;c.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. OBSERVATIONS, &c.
+</div>
+</div>
+</a>
+<a href="../lib-b21351685-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
