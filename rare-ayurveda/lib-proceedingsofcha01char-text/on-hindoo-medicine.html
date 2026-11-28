@@ -1,0 +1,845 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-proceedingsofcha01char-text/on-hindoo-medicine.html">
+<link rel="prev" href="introductory.html">
+<link rel="next" href="in-the-shade-of-ygdrasil.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. On Hindoo Medicine - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-on-hindoo-medicine" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. On Hindoo Medicine
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The proceedings of the Charaka Club (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introductory
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. On Hindoo Medicine
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-hindoo-medicine.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. On Hindoo Medicine
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-on-hindoo-medicine" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 On Hindoo Medicine
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="in-the-shade-of-ygdrasil.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. In the Shade of Ygdrasil
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-hippocratic-doctrine-of-the-colleague.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. On the Hippocratic Doctrine of the colleague
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-the-man-who-wished-to-priests-should-wed.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Story of the Man Who Wished to Priests Should Wed
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hypnotism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Hypnotism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cult-of-aesculapius-his-statues-and-his-temple.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Cult of Aesculapius; His Statues and His Temple
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-contribution-to-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A Contribution to Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evil-spoken-of-physicians.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Evil Spoken of Physicians
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ophthalmology-of-the-greeks.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Ophthalmology of the Greeks
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-on-hindoo-medicine" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 On Hindoo Medicine
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-on-hindoo-medicine">Chapter 1: On Hindoo Medicine<a class="headerlink" href="#chapter-1-on-hindoo-medicine" title="Permanent link">&para;</a></h1>
+<h2 id="11-on-hindoo-medicine">1.1 On Hindoo Medicine<a class="headerlink" href="#11-on-hindoo-medicine" title="Permanent link">&para;</a></h2>
+<p>By B. Sachs, M.D.</p>
+<p>It would seem to be a foregone conclusion that a people so advanced in philosophy, in many of the arts, the ancient Hindoos as were and sciences several have been should possessed satisfactory also</p>
+<p>I was not aware, however, when system of medicine.</p>
+<p>for my own proposed look subject into this and of our for the small instruction benefit coterie, that comparatively little had been done this special</p>
+<p>English and French sanscritists, and study. line some British physicians, notably Royle and Wise, have been pioneers the attempt the resurrect the principles of medicine as practiced among the Hindoos of ancient and modern times.</p>
+<p>In 1837, Royle published of Hindoo a monograph on the Antiquity</p>
+<p>Medicine, and</p>
+<p>1845, Dr. Wise, of the Bengal Medical Service, wrote a commentary on the Hindoo System of Medi-</p>
+<p>This most appears the latter far cine.</p>
+<p>subject upon which important contribution the all have been compelled base writers their later researches.</p>
+<p>Wilson, essays</p>
+<p>Sanscrit his literature, at Oxford, Professor of Sanscrit has short lecture and medical the</p>
+<p>Hinthe surgical sciences<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup></p>
+<p>Some information does.</p>
+<p>can interesting culled monograph, from</p>
+<p>Zimmer's entitled "Alt</p>
+<p>Indisches</p>
+<p>1879, and from Weber's "Vor- Leben," published lesungen Uber Indische Literatur Geschicte.*</p>
+<p>I cannot hope to do more than to give the gist of last meeting we course our reading. brief sufficient proof—if proof were needed—that received our present system of medicine is closely allied to that</p>
+<p>We are still continuing to build on</p>
+<p>Hippocrates. the lines laid down by the Greek school.</p>
+<p>It is certain the Greek philosophers were aided by the wise that men in Egypt, who in turn appeared to have obtained much of their knowledge of the various sciences from some mysterious nation of the East.</p>
+<p>Whether or not of the Hindoos that has it was the influence left its imprint upon Greek philosophy in this indirect way no</p>
+<p>However, one ventures to is possible that assert. through the Egyptians and Arabs, the knowledge of</p>
+<p>Hindoos was</p>
+<p>European the transferred nations facts may many</p>
+<p>Whatever the centuries ago.</p>
+<p>of the Hindoos, regarding occult influence this that their sacred records contained a system certain for which they may of medicine claim antiquity beyond extending the heroic that age.</p>
+<p>far Because of their relative isolation from other people, may be interesting to note the fundamental principles</p>
+<p>*After the present article was written, my attention was attracted to the excellent work on Hindoo medicine</p>
+<p>(1901) by Julius Jolly, the famous Sanscrit scholar of Wuerzburg.</p>
+<p>Jolly has referred to the original sources</p>
+<p>He has and in point of thoroughness has far outranked all predecessors. surely well deserved the honorary title of Doctor of Medicine which the Goettingen University bestowed upon him for his researches, as embodied</p>
+<p>To my article as originally read, I have added much in this monograph. that I have culled from Jolly's treatise.</p>
+<p>as practiced by them, and it need of the healing art isolation we not be surprising that spite of their find some between resemblance the doctrines shall held by them and those maintained by other nations and races of a later age.</p>
+<p>Jolly called attention to a rather striking resemblance between the medical doctrines of the Hindoos and those of the North American Indians.</p>
+<p>is also statement responsible the that the for spite thousands of years that have elapsed since the Buddhistic period, the medical doctrines of the present day</p>
+<p>India are not very unlike those centuries ago.</p>
+<p>sentiments have Religious evidently prevented anyin Hindoo medical thing like a true scientific advance doctrines.</p>
+<p>As with other ancient races, so with the Hindoos, cannot be principles underlying healing the the art easily separated from religious tenets and sentiments religion and medicine was but alliance between this possibly closer among the Hindoos than among any is on account of other of the nations of antiquity.</p>
+<p>teachings among all medical the sacred character the Hindoos that a knowledge of the actual principles guiding them in the practice healing the has art</p>
+<p>With the been for all ages limited to a chosen few. eager study of Sanscrit in the first quarter of the last naturally made to analyze the attempt was century, carefully the medical doctrines of the Hindoos, though the earliest Sanscrit scholars feared to tread upon this ground for no other reason, as Wilson states, than that and "the not subject general that interest, requires a two-fold qualification not likely to be often found combined in the individual who embarks upon</p>
+<p>Such qualifications were evidently found united in Dr. Wise, who was the first to examine and translate</p>
+<p>Hindoo</p>
+<p>Even</p>
+<p>Hindoos medical the</p>
+<p>Shastras.</p>
+<p>the themselves appeared to have disregarded these medical writings, and such neglect was supposed to be due to the contempt with which the conquerers of Hindostan regarded the scientific knowledge of the Hindoos.</p>
+<p>study Wise disproved has statement that</p>
+<p>Mill's his</p>
+<p>" Medicine and even surgery, the cultivation which so obvious and powerful an interest invites, have scarcely beyond the degree of most uncultivated tribes attracted the rude understanding of the Hindoos."</p>
+<p>Among the Hindoos themselves there this day a great veneration for the medical principles which have been handed down from generation to generation. " I have had the happiness of knowing,"</p>
+<p>says Wise, 11 such a family of hereditary physicians, rich, indepen-</p>
+<p>Among such the ancient dent and much respected. medical works are so highly valued that the influence of station, rank and money will often be ineffectually some procuring these manuscripts. asserted is even to obtain permission to copy cases difficult such works at the owner's house, from a belief that all the good to be derived from their possession which God had bestowed upon the individual and his family the work being would or even vanish sold the precepts communicated to unauthorized individuals."</p>
+<p>Much thought was no doubt given at a very early period to the curing of the maimed and the possession</p>
+<p>One of the of such knowledge was duly appreciated. fourteen Ratnas or precious objects which their gods are believed to have produced by churning the ocean his renown was a</p>
+<p>But learned evidently physician. was due more largely to the successful curing of snake of those commoner bites than injuries or diseases our own day.</p>
+<p>In Arrian's Indian History, it is stated: " Nearchus tells us that the Greek physicians failed to cure snake bites, whereupon Alexander, having all the most skilful Indians about his person, caused proclamato be made throughout the camp that whoever tion might be bitten by one of the snakes should forthwith</p>
+<p>Royal</p>
+<p>These the</p>
+<p>Pavilion repair cured."</p>
+<p>have made Indian physicians other are also said</p>
+<p>" but as the inhabitants have a very temperate cures, to many they not subject climate are varieties if any one among them is much</p>
+<p>However, disease.</p>
+<p>apply their sophists (Brahmans), indisposed, they who by wonderful and even more than human means</p>
+<p>More whatever admit even cure the will modern physician could not ask of a credulous public.</p>
+<p>The</p>
+<p>Indian however, physician had, nobler pedigree than that of which the modern bluest-blood</p>
+<p>The Ayur Veda, as the medical writings may boast.</p>
+<p>and highest antiquity authority are collectively is considered to be a portion of the fourth or called, and work Atharva</p>
+<p>Veda, consequently the Brahma</p>
+<p>; by him it was communicated to Dakshu, and by him to the two Aswins or Sons of Surya, the Sun, who were it and they then became the instructed</p>
+<p>The</p>
+<p>Gods</p>
+<p>Gods.</p>
+<p>were medical attendants the in good health, so is to be supposed that always was the duty of the two Aswins to render surgical aid</p>
+<p>Gods and between the demons.</p>
+<p>the the battle According to some the Aswins instructed authorities Indra, and</p>
+<p>Indra was the preceptor of Dhanwantari, but others make Atreya, Charaka and others, predeces-</p>
+<p>Charaka's work is extant and is the sors to the latter.</p>
+<p>Hindoo</p>
+<p>Wise oldest on the medicine.* subject other works on twenty-one medicine gives a list which have been found</p>
+<p>Hindostan, but even the mentioned cannot these for fear titles most lamentable ignorance betraying</p>
+<p>Sanscrit spelling.</p>
+<p>As for the old, he was no</p>
+<p>Indian practitioner less than a offspring the the four direct first classes into which the human race was divided.</p>
+<p>The Brahmans of class, the emblems of wisdom, this first proceeded from Brahma's mouth, and their occupation</p>
+<p>These Brahmans was to pray, to read and to instruct.</p>
+<p>The to marry were allowed the other into classes.</p>
+<p>Brahmans with daughter offspring the the sprung from</p>
+<p>Brahma's were Baishya</p>
+<p>(those navel)</p>
+<p>The called Baidya, and their profession was medicine.</p>
+<p>medicine however, practitioner did not, trust his own unaided faculties, so he called to his assistance any one of a dozen or more Hindoo gods who were supposed to possess a special knowledge of the healing</p>
+<p>To invoke such aid was all the more natural from art.</p>
+<p>belief that sickness was a proof the of the guilt person so afflicted in the present or a former state of</p>
+<p>So that even of Alexander in the time existence. was considered disgraceful for the holy sophists to be sick, and "they put an end to themselves when they fell into that calamity " (Strabo).</p>
+<p>The Ayur Veda is supposed to have been written somewhere between the fourteenth and ninth centuries</p>
+<p>*The members of the to honor</p>
+<p>Club thought wise this earliest</p>
+<p>He became the instructor medical writer by naming the Club after him. «..f practitioners upon earth as the " Prajapati were in Heaven,"</p>
+<p>of one thousand sections of one consisted hundred stanzas each.</p>
+<p>Brahma, pitying the weakness and suffering of mankind and the impossibility of their learning so large a work, abridged and divided it into</p>
+<p>Fragments have been preserved the eight parts. works the arrangement of the of commentators, but</p>
+<p>\: The first is still discernible, and is as follows original is the art of extracting extraneous substances, division whether wood, metal, bone, grass, earth, etc., the human introduced accidentally violently into and with treatment inflammation body, the the suppuration thereby induced, and by analogy the cure</p>
+<p>The word all phlegmonoid tumors and abscesses.</p>
+<p>is a dart or arrow, and Salya, the title of this division, this branch of Hindoo science. points clearly to</p>
+<p>It is to note by comparison that the 'Iatros interesting the Greeks was derived from also meaning an</p>
+<p>'Ios, arrow or dart.</p>
+<p>The second division, or Salakya, is the treatment organic external afflictions, of diseases of the ears</p>
+<p>It is derived from a word which means any and nose.</p>
+<p>Wilson contends that thin and sharp instrument.</p>
+<p>in the same manner as Salya to the either applicable the morbid is borrowed active causes state generic name and from the the slender probes used needle operations the parts affected.</p>
+<p>first two divisions are the equivalent of modern These surgery.</p>
+<p>The third division is the application of the healing the body general, and analagon the art medicine proper.</p>
+<p>It treats of fevers, dysentery, hsematemisis, consumption, mania, epilepsy, leprosy, diabetes, gonorrhoea, etc.</p>
+<p>The of the fourth division restoration treats induced by from the disorganized faculties state possession — an mental demoniacal explanation derangement which has descended to us through the</p>
+<p>The enraged gods Greek and Arabic medical schools. could only be removed by prayers, medicines, ablutions and offerings to the offended deity.</p>
+<p>The is concerned with the division care fifth management and only includes not the infants, children from their birth, but the treatment of irregulactic secretions and puerperal disorders in mothers lar and between</p>
+<p>This suggests association nurses. obstetrics and pediatrics which might be maintained to advantage to the present day.</p>
+<p>The sixth division treats of the administration antidotes.</p>
+<p>The more seventh includes chemistry, correctly, alchemy, and elixirs that were to to the refers render health permanent and life perpetual.</p>
+<p>The eighth and treatise on the is a last division the human race, and here are pointed out increase the means by which tone was given the weakened of generation, when organs the these sensibilities parts became diminished or deranged.</p>
+<p>These divisions have been followed, so it appears, without much change in later writings.</p>
+<p>only, and surgery</p>
+<p>Susruta of surgery treated particularly commended by Dhanwantari as being the and</p>
+<p>" less the medical best sciences, likely first any than and other the conjectural fallacies pure perpetual inferential practice itself, its</p>
+<p>; a worthy produce of Heaven and certain applicability source fame."</p>
+<p>which, save possibly</p>
+<p>All the modern might</p>
+<p>Baidyas "purity itself"</p>
+<p>idea, endorse.</p>
+<p>It should be noted also that the sacred Ayur Veda contained a description of the structure of the human showing body from obtained the that dissection, Hindoos were more advanced in this one respect than were the Greeks.</p>
+<p>of some of</p>
+<p>Before proceeding to a consideration it may be of interest the principles of Indian medicine,</p>
+<p>Hindoo maintained note the old concept, the what medical present the pupil day, teacher, and the practitioner should be and do good falling upon teacher the rain like and germinating should seed possess the following knowledge perfect the</p>
+<p>Shastras qualifications joined to extensive practical knowledge and skill. should be kind and humble to everyone he should have no defects of body and should always be ready to good bad expose than the rather the qualities</p>
+<p>; he should be clean and neat in his person others his knowledge should always be increasing of books, and should neither be angered by the improprieties</p>
+<p>He should others nor fatigued by their importunities.</p>
+<p>his pupils and be able to be kind and considerate most complicated statements explain the the</p>
+<p>How many simplest and most perspicuous language." of us would be willing to be gauged by this standard ?</p>
+<p>Not everyone in those good old days was admitted to the profession, and few of us indeed could ever have hoped to meet the standards expected of the students.</p>
+<p>\: "The medical student should be the son of a It is said</p>
+<p>He should be inquisirespectable and ancient family. five and observant, not covetous, jealous or lazy should be a philanthropist, possess a generous heart,</p>
+<p>The and his disposition should be amiable and happy.</p>
+<p>such agreeable indications qualifications are voice, a small tongue and eyes, nose straight, with thin lips, short teeth which do not expose the gums, and thick hair which retains its vigor."</p>
+<p>practitioner who was</p>
+<p>But the the physician, proved noble exhibit the that descent qualities his</p>
+<p>" The must have had a particularly trying time of physician should possess a healthy body he should nails and his body pure keep beard short his his</p>
+<p>Should the practitioner not know clothes clean.</p>
+<p>his and cure the the disease tedious duty, will</p>
+<p>It will also be so when the pulse cannot be imperfect.</p>
+<p>neck and when the root the the senses felt such the should are cases practitioner affected.</p>
+<p>relations and always inform the friends the sick state he person the before prescribing. good physician continue his patients will visit diligently, examine them carefully and be not fearful, but give medicines always when patient can live.</p>
+<p>the But attempt the physician incurable treat and diminish reputation, friends disease, will his</p>
+<p>Such must doctrines attributed riches." fatalism which we modern physicians fortunately do not entertain.</p>
+<p>"And when has accomplished the physician all that could be expected him, he entitled to the a good performance usual the for gifts action. These vary with the rank and condition of the will</p>
+<p>Money recompense bestowed the patient.</p>
+<p>will by the friendship, reputation, increase of virtue, rich; prayers and gratitude</p>
+<p>His will be that of the poor.</p>
+<p>and esteem admiration the course insure will all</p>
+<p>He will be honored and respected men.</p>
+<p>a master, will go</p>
+<p>Should and death heaven.</p>
+<p>the after patient prove ungrateful after being cured, his holiness and good physician, but the fortune will pass the physician must avoid administering remedies to hunters</p>
+<p>Such people do not deserve great sinners.</p>
+<p>his</p>
+<p>While it would appear from all this that assistance."</p>
+<p>was medical adviser give the services his indisrich and poor and to shun only criminately the sinner and it was the hunter, the highest the aim, asked however, of every physician treat</p>
+<p>Among the more important duties of the Royal king. Physician was the task of superintending the cuisine and of preventing the poisoning of a royal personage. It was natural, therefore, that one earlier and of the medicine, Cakraddia, was most celebrated writers the son of a "chef " of a Bengalese prince.</p>
+<p>Having formed an estimate, however imperfect, of the Indian physician of antiquity, we may proceed to a of some and review the medicine principles</p>
+<p>Odd of them are, the study surgery.</p>
+<p>as these interest as showing the curious blending of religious fervor with a desire to aid mankind based entirely upon observation, and without empirical single trace what we should at the present time consider scientific</p>
+<p>The of Hindoo medicine entire system observation.</p>
+<p>dominated by the body the theory that contains phlegm—and humors— air, and three contains bile seven</p>
+<p>Disease is considered to be a essential parts.</p>
+<p>in any one disturbance of these three humors, while health denotes that all three are in a normal condition. Without bile and phlegm, well blood, the air,</p>
+<p>The air may be body cannot exist.</p>
+<p>dry, cold, light,</p>
+<p>Bile may movable, rough.</p>
+<p>clear fine, fatty,</p>
+<p>; and phlegm may be heavy, warm, acrid fluid, cold, firm and mucous.</p>
+<p>Through sweet, medimild, oily, cines or foods possessed of the very opposite qualities, these humors may be diminished or cured.</p>
+<p>Late life air is predominant in middle life, bile in infancy,</p>
+<p>The same relation was supposed phlegm.</p>
+<p>obtain as regards the predominance of these humors of one the middle the beginning the end, period, night, and at the the day, the different stages of the humors</p>
+<p>These permeate process digestion.</p>
+<p>the entire body, but the chiefly above located the air between and and the heart the navel, bile navel, phlegm above</p>
+<p>There were supposed the heart.</p>
+<p>One located the varieties neck, five air.</p>
+<p>was which supposed indispensable speech and to singing, and was particularly affected in diseases</p>
+<p>Another which were developed above the clavicle.</p>
+<p>air was located in the heart, emanating from form food and mouth, helping introduce the effecting produced asthma and disordered, respiration.</p>
+<p>Another form air was supposed similar diseases.</p>
+<p>in the stomach and bowels, which was to be present food, and indispensable the digestion disits its disorder, produced weakness of digestion, turbance, abdomen and was swelling the diarrhoea driving out the the instrumental the urine, faeces, the menses and the foetus, and if disordered semen, it produced dangerous affections of the bladder, of the the semen and the urinary rectum, of apparatus. The in the entire body and was fifth form circulated instrumental in the division of the various fluids of the to flow and body, producing sweat, causing the blood affecting locomotion, opening and closing of the eyes. If all five varieties of air were affected, general diseases were engendered which the patient necessarily succumbed.</p>
+<p>There bile and were also varieties five five different kinds of phlegm, but not be necessary it will to define each of these.</p>
+<p>The predominance of one of these special humors individual was supposed to give him his special in the characteristics and temperament.</p>
+<p>The seven essential of the body parts are chyle,</p>
+<p>A diminufat, bone, marrow and semen. blood, flesh, of these essential parts gives or increase tion rise the morbid changes</p>
+<p>Thus, for instance, in the body.</p>
+<p>of chyle produced heartache, tremor, the diminution</p>
+<p>The increase of hunger and the sensation thirst. this chyle produced nausea and salivation.</p>
+<p>In passing it is perhaps worth mentioning that flesh was supposed to be produced by air thickening the blood which</p>
+<p>The the body digested by air passes through heat. and being accompanied with the proper degree of heat forms large canals, divides the flesh into the different in which the vessels are lodged muscles that contain</p>
+<p>When the blood flesh with is digested in the blood.</p>
+<p>its essential parts produce flesh and the internal fires, its dregs produce the wax of the ears.</p>
+<p>In spite of the dissections which were made and of the three hundred bones which the body was said contain, we can see there is little actual knowledge the structure and still less of the functions of any organ</p>
+<p>It will be more of the body.</p>
+<p>for us to pass fruitful of some other from these considerations to a review sway which medical held over doctrines large this portion of mankind for many and many centuries.</p>
+<p>practitioner may be</p>
+<p>The wisdom</p>
+<p>Indian the if we for instance, the views held estimated consider, by him on the subject of consumption.</p>
+<p>is accompanied by many other diseases, but also ranks ahead of many others," and is spoken of as to make</p>
+<p>"king supposed diseases."</p>
+<p>its appearance with the waning moon it may be of four-exertion, suppression excessive physical fold origin of the natural secretions, diminution of the elementary such semen, substances of the body, forces, vital etc., and dangerous foods and</p>
+<p>According to drinks.</p>
+<p>consumption another caused theory, sexual advanced physical excesses, age, exertion, grief, usually long marches, fasting, ulcers and wounds in the</p>
+<p>The initial symptoms choryza, sneezing, are breast. mucus, sweet taste in the mouth, weakness of digestion and general physical weakness, loss of appetite, nausea, vomiting, diminution strength taking spite sufficient food, swelling of the feet and of the mouth, unusual pallor of the eyes, desire for sexual intercourse, for alcoholic drinks and for meat depression, unusual growth of the nails and of the hair.</p>
+<p>In his dreams the pursued by moths, snakes, apes and patient birds of prey, etc.</p>
+<p>The characteristic symptoms of consumption are the shoulder catarrh, asthma, cough, pains these and head, frequent but solid moveof appetite, loss ments, vomiting, pains the the disease side located the located fever there, joints. Susruta mentions, in addition, blood expectoration and a wound hoarseness.</p>
+<p>there the chest, supposed caused excessive exertion, the carrying of heavy loads, reading aloud, sexual excesses blood, pus and phlegm appear, and after and the like and coughing vomits the yellow, black patient red, brown substances painful, and his chest consequence of the heat in his body there is a disagreeable fetor from his mouth, his skin is pale, his voice feeble.</p>
+<p>And here again we come upon the curious view of</p>
+<p>A physician anxious to of the the duties physician.</p>
+<p>treat a consumptive who has secure fame should not the eleven characteristic symptoms, or even the follow-</p>
+<p>\: cough, diarrhoea, pain in the chest, hoarseness, ing six loss of appetite and fever</p>
+<p>; or even the following three</p>
+<p>But a physician may well fever, cough, hemorrhage.</p>
+<p>patient who good undertake strong has treat emaciated and long not not digestion, ill.</p>
+<p>many employed which were remedies the against consumption—probably as many in vogue are the present day—the Food of Cyavana was particularly food that was recommended, for it was said this have rejuvenated ancient consists this seer. butter and molasses, boiled with a number of different</p>
+<p>The were old</p>
+<p>India wise drugs.</p>
+<p>practitioners enough and emetics were claim purgatives that administered only strong the patient. the patient was emaciated they would act like poisons, They importance recognized the influencing also of the patient through pleasant the psychic condition remarks and intercourse with odors, music, cheerful</p>
+<p>The and women.</p>
+<p>Food</p>
+<p>Cyavana dear friends as most modern was probably remedies effective other methods and of treatment the very nearly</p>
+<p>So that as those practised wise at the present day.</p>
+<p>thousand consumptive ago was the three years not very much worse off than fellow his sufferer to-day, except that the sufferings of the more seriously affected would probably greater concern receive far and would be temporarily alleviated.</p>
+<p>Fever was recognized evidently concrete</p>
+<p>It was thought to be analogous to the worst disease.</p>
+<p>other animate disturbances objects nature, was hydrophobia inanimate.</p>
+<p>likened the trees, and to various dogs to the hollowing out of</p>
+<p>The common causes disturbances of the earth itself.</p>
+<p>were imprudent and drugs these use fever measures produce sweating kinds calculated all of wounds and loss of power fatigue injuries indi-</p>
+<p>; the odor of some herbs and flowers;</p>
+<p>; poison gestion</p>
+<p>; the evil influence of the stars or of the seasons grief mind demoniacal obscuration the possession. In the case of women, fever might be caused by severe during labor the injuries lying-in period, the first secretion of milk in the breasts.</p>
+<p>Others who gone have over the various kinds described by the ancient claim fevers writers and the intermittent remittent recognize type, also</p>
+<p>The ancient pneumonia and infectious fevers.</p>
+<p>practitioner was in the habit of starving his patient during first seven or ten days after the onset of the fever. the He was either to eat nothing at all, or only very weak</p>
+<p>; but water was to be given the broth patient, boiled or warmed</p>
+<p>; cold water would increase the fever and</p>
+<p>If fever came on immediately all drugs are harmful.</p>
+<p>As a general after eating, an emetic was to be given. rule, the patient was to fast at the beginning, sensible diet was to be instituted later on to promote digestion, drugs were and soon the given.</p>
+<p>last all fever had disappeared, purgatives were administered.</p>
+<p>and were purgatives emetics malarial fevers,</p>
+<p>When remedies other venesection order.</p>
+<p>failed, all</p>
+<p>The symptoms most was unfavorable done. of fever—and that case the patient should not be of by the physician— is when taken charge the senses state, when the not natural patient are their his extremities swell and fever remains the decrepit,</p>
+<p>; when during the greater part the night affected and when his mouth remains open with strabismus, when he cannot be roused from and delirious when cold on sleep there the feeling the his body and while hot outside the inside, danger, for in such case he in great so, the patient in delirium were as</p>
+<p>Evidently generally dies.</p>
+<p>fevers</p>
+<p>But recognized then they well are to-day.</p>
+<p>fortunately for fevering patients at the present day, the of him willing to retain charge physician is only too until both the delirium and the fever disappear.</p>
+<p>Were we to attempt the more thorough analysis of other medical doctrines there would be great danger it would lengthening approach review this until in size the excellent monographs of Wise and Jolly.</p>
+<p>In a general way the physician</p>
+<p>India availed everything himself observation alone could that diagnosis, we</p>
+<p>Thus with respect are yield.</p>
+<p>told that "the physician should attend to the chiefly fol-</p>
+<p>(1) The heat lowing objects:</p>
+<p>body, which of the must ascertain by it with his hands feeling its color, whether yellowish, the pale, blackish, etc.; speech, whether weak or loud</p>
+<p>(4) the eyes the whether black, green or yellow color the faeces, urine and the tongue.</p>
+<p>the color its all examined experienced these are attentively will soon physician they point out the nature of the disease."</p>
+<p>" Prognosis, whether favorable or unfavorable, to be formed by attention to the following symptoms danger when not the following favorable life when symptoms occur the patient takes medicines</p>
+<p>; when without aversion his voice remains unaltered when during days and well pulse his his clear when keeps perceptible himself while cleanly</p>
+<p>; when the hands and feet do not hang inertly asleep</p>
+<p>; when from him free and he does the respiration not expectorate too much phlegm</p>
+<p>; when he prostrates his god and noon adores himself morning, the</p>
+<p>; when and evening natural and especially his taste when he can distinguish between sour, bitter and sweet.</p>
+<p>circumstances we Under have these favorable to be apprehensive life, even reason if the patient</p>
+<p>And add should be very weak.</p>
+<p>the further this stars may statement</p>
+<p>"attention that the likewise give us considerable information respecting the fate of our patient."</p>
+<p>The symptoms of impending death are as follows sleep, a constant murmuring or unintelligible want of speak, want of memory, deep groaning endeavors to breath, staring, immovable eyes proneness to eat and drink many improper things spasmodic disquietude of the hands, feet and extremities contraction failure of the sight and pulse, which turns to unsatisfactory left when the is put upon it, and the right or finger</p>
+<p>The body becomes cold and the intermittent pulse.</p>
+<p>stare around dryness the breath the proeyes of the veins, especially those of the breast tuberance of the eyes and the gums of the tongue and the sides</p>
+<p>The scrotum swells, the excrements are become pale. dry and burned</p>
+<p>; the feet and the abdomen, especially total want the navel, swell is total costiveness</p>
+<p>; there constant coughing and yawning, extraappetite thirst and degree the sinking ordinary of the eyes.</p>
+<p>When a sick person expresses himself peevishly or hastily, a good physician is not thereby provoked to is mild, yet courageous, and cherishes a impatience cheerful hope of being able to save his patient's life. He is frank, communicative, impartial and liberal</p>
+<p>; yet ever rigid in exacting adherence to whatever regime or</p>
+<p>" Should rules he may think it necessary to enjoin. death come upon us under the care of a person of this it can only be considered as inevitable fate description, and not the consequence of presumptive ignorance."</p>
+<p>best and other words, doctor the his let let nature be responsible for the rest.</p>
+<p>Some curious views were entertained far off India on the question of menstruation and generation. Here again the ordinary facts were observed correctly enough, but whenever an attempt at interpretation was made we most can nothing but the find fantastic</p>
+<p>Menstruation starts in at about the age of reasoning. twelve; the menopause at fifty or thereabouts.</p>
+<p>In the male sex puberty begins at the age of sixteen</p>
+<p>; potency</p>
+<p>A young rarely extends beyond the age of seventy. man of twenty-one is to marry a girl of twelve at the his proper mate would be a girl of age of twenty-five if, at the time of conception, the father's age sixteen less than and twenty-one, mother's the than less the either die if the sixteen, foetus will utero, it will not live long and will be crippled, child is born weak or sickly.</p>
+<p>There must have been innumerable exceptions to rule, but nature sinned evidently the against this rule, so much the worse for nature.</p>
+<p>wife, especial care is to be directed selecting a family should be her the that free fact taints. Among these taints, hemorrhoids, consumption, indigesand mentioned.</p>
+<p>epilepsy others are especially tion, And odder still than the foregoing are the views regard-</p>
+<p>It was supposed to depend upon the ing conception.</p>
+<p>Semen union of the semen with the menstrual blood. is a form of chyle which is formed from well digested food which finally gets into the marrow just as butter is contained in milk, or sugar in the juice of the sugar cane, so semen is contained the seminiferous sub-stratum of the body, particularly in the marrow, in the</p>
+<p>The menstrual blood testicles and in the nipples.</p>
+<p>The supposed formed from chyle. also air expels the blood, which has been collected during the</p>
+<p>The semen and month, from the uterus and vagina. the menstrual blood must be normal if normal progeny</p>
+<p>The semen if deranged by is impotent is to result.</p>
+<p>it to be thin, foamy, brown, scanty, the blood, causing flowing slowly, or excessive in quantity, and not sinking impotency</p>
+<p>Incurable diagnosticated water.</p>
+<p>Some there is an odor of urine or faeces to the semen. of the legal writers demand that before marriage a test of potency be made by determining whether the semen</p>
+<p>The menstrual blood is said to be will sink in water.</p>
+<p>it looks like the blood of a hare, and when pure when it will leave no stain in newly washed garments.</p>
+<p>The Indian writers seem to have delighted in their of the behavior at the time of the wife descriptions</p>
+<p>The most appropriate most favorable for conception. time was supposed to be the twelve after the nights menses with exception onset of the the of the first</p>
+<p>A male would born conception child three. takes place on an even day—the fourth, sixth, eighth, child would be born tenth or twelfth day</p>
+<p>; a female odd</p>
+<p>Others conception takes place the days. would have it was for four days to wait it that best menstruation if powerful sons the cessation after to be engendered, and some authorities favored were</p>
+<p>Of these sixteen the waiting a period of sixteen days. first four were counted out, leaving twelve, and of these first three were to be omitted.</p>
+<p>It was the again the opinion that after the period favoring conception had passed that the uterus would not admit any semen, just end the flower the the lotos closes day. During days three menstruation every the first woman was from was abstain intercourse she</p>
+<p>She was neither to bathe nor to decorate herself. remain on a low couch and take nothing but light milk food, and during this period was to chastise herself in</p>
+<p>If she offended against the various ways.</p>
+<p>rules laid down for her, her progeny was to suffer.</p>
+<p>If she was to sleep during the day her child would be drowsy.</p>
+<p>If she used ointment for the eyes, the child would be blind she were to anoint her body with oil, the child would be if she talked too much, the child would be scrofulous deranged, and it would be deaf if she were listen of three days she to loud</p>
+<p>If after the course noises. had had taken usual cleansing put the bath, clothes, and adorned it was considered fresh herself, important she should soon cohabit that first man would her son resemble the for possible, whom she would have an opportunity of seeing after</p>
+<p>The husband was to mount the her cleansing bath.</p>
+<p>right and the wife with the marriage couch with the</p>
+<p>During the process coition the foot.</p>
+<p>air left body, semen supposed heat out drive the expelled through the union of heat and air, and on its with menstrual entrance the uterus unites the into</p>
+<p>If the semen preponderates, a male individual blood. is born if the menstrual flow preponderates, a female</p>
+<p>And because the menstrual blood was supposed child. to increase on the odd days, these were said to favor the</p>
+<p>The matter of twins or triplets birth of female children. was explained easily enough, for the air simply divided semen and menstrual the the blood, thus permitted more than one soul to enter into the womb. All of which is simple enough it were only true. would detain us too long if we were to review some the curious rules laid down for the care of the mother birth, or of the mode and living during child pregnancy.</p>
+<p>Inasmuch surgery was considered by far the more important branch of the healing art, and the one which had attained greater will be well dignity, add few remarks conclusion the surgical practices of the physicians in India.</p>
+<p>There is every reason to believe that at a very early period the Hindoo practitioners performed lithotomy fcetus, and the dead they extracted did also</p>
+<p>They did not attempt to cure all diseases laparotomy. by prayers alone, and even the old Shastras contained when admonition prayers the are that ineffectual,</p>
+<p>They recognized recourse must be had to the knife.</p>
+<p>procedure kinds eight surgical least different sounding, puncture, excision, scarification, incision, extraction, evacuation and suturing.</p>
+<p>Excision was to be practiced in cases of fistulse, in the bone tumors, hemorrhoids, foreign bodies the neck and other parts nodules ulcers, flesh, penis, tumors and swelling the body, of the sores the wisdom teeth.</p>
+<p>practiced</p>
+<p>Incision cases abscess, swelling the furuncles, disease the testicles, breasts, pustules on the penis, and cysts of the eyelids.</p>
+<p>is to be employed in inflammation</p>
+<p>Scarification case of some the throat, in the nodules, sores, ulcers, and hemorrhoids the tongue, other swelling swellings.</p>
+<p>The kinds the various swellings veins, hydrocele and dropsy, are to be relieved by puncture. Fistulse are to be probed to discover the presence is to be practiced particu-</p>
+<p>Extraction foreign bodies.</p>
+<p>teeth, a dead in the case in the of gravel, tartar larly foetus, or an accumulation of faeces in the rectum.</p>
+<p>ulcers on</p>
+<p>Abscesses, the lobe swellings, local and many tumors, the erysipelas elephantiasis, ear, other ulcers and eruptions are to be treated by evacuation or some form of expression.</p>
+<p>Fatty tumors after wounds and and have been they incised cleansed, movable are sutured. injuries joints suturing, material made of flax or hemp or other vege-</p>
+<p>The needle is fibres or animal hair to used. table to be two or three in length and round, fingers breath grooved, according the triangular part the body to be treated. When this is done, the parts are to to be strewed with be covered with cotton or linen, some healing powder, then to be bandaged.</p>
+<p>These surgeons old describe fourteen different kinds of bandages and had any number of instruments more or less well adapted their special purposes. They were acquainted with various methods well cauterization and the application of leeches seemed to be as much in favor as nearly two thousand years later in</p>
+<p>Only their methods of applyall European countries. ing leeches was somewhat different than those in vogue of the patient to whom the</p>
+<p>The skin in later days. leech was to be applied was to be rubbed with first cow some powder and with dung.</p>
+<p>Before dried its body was be rubbed with applying the leech mustard and placed</p>
+<p>In other respects the in water. leech was to be managed according to classical rules, if the leech would not let go, honey or pulverized only salt was to be strewed on its mouth.</p>
+<p>The instruments used by the surgeons of</p>
+<p>India were fashioned somewhat like those of the present day, and those interested especially will find sufficient of them</p>
+<p>Wise's System description</p>
+<p>Medicine, pages</p>
+<p>1 68,</p>
+<p>169.</p>
+<p>With skill which the old full admiration for the Hindoo had physician acquired, refreshing closing to note how he depended upon the deity for his success, as will be evident enough from a consideration of the following</p>
+<p>DIRECTIONS FOR PERFORMING OPERATIONS.</p>
+<p>When operation decided fortunate moment selected, and the Brahmins and the is to be</p>
+<p>A clean and surgeons are to be propitiated with gifts. well-lighted room is to be chosen in which the operation and be performed the leaves cloth, trees, different kinds honey, ghee, the juices thread, cold and hot water, and strong and milk, trees oil, hold persons readiness him, steady are</p>
+<p>Should is taken not to frighten the patient. while care the patient be very fearful of the knife, or very young, escharotics, the nail or a sharp piece of the bark of the bamboo may be the mouth</p>
+<p>; and substituted for or other rough leaves a kind of grass</p>
+<p>(goji) eyelids substituted by rubbing them may be over the part. The patient is to be placed with his face to the east, and the surgeon before him with his face to the west. The should wet water with before being knife used.</p>
+<p>The season for operating is when the sky is clear, during the rains and in the hot weather in the evenings should be and mornings.</p>
+<p>the operation possible new moon, is the most performed near the this much</p>
+<p>Should person the weak, suitable time. diseased, insensible, or when the disease has come on operation should be performed during the suddenly, the evening or morning when the weather steady propitious day and hour to be and seasonable</p>
+<p>Curdled milk, corn, etc., are to be found out.</p>
+<p>offered of the operation and the gods for the success Brahmins are to be propitiated.</p>
+<p>When a boil is to be opened, or the flesh divided, the part is to have certain escharotics rubbed over it to</p>
+<p>When diminish the vessel, joint, or sensitive pain. part is to be divided, first to be rubbed over oil</p>
+<p>The surgeon should hold the knife firm the if thrust into a boil and no pus follows, hand;</p>
+<p>is to</p>
+<p>If there be much pus be quickly withdrawn.</p>
+<p>the part, it may be opened several times if necessary boils are not to be considered dangerous if elevated upon a</p>
+<p>Should this not be the case, and the boil flat surface.</p>
+<p>rise, but extends, the diagnosis does not less favor-</p>
+<p>The surgeon is a proper person if he be strong able. and operates quickly his knife should be good, and he should neither perspire, shake, nor make exclamations. In performing such operations, the sensitive parts of the body are to be avoided as the palms of the hands and joints and the tendons, bones. soles vessels, feet, When near vital organs the knife should be held so as and any should such organ outwards, cut wounded pain, and it produces severe is cured with difficulty.</p>
+<p>When the foetus is dead in the uterus, in ascetics, piles, certain excrescences and swellings near the anus, which have existed upwards of a month</p>
+<p>; the patient and dinner the before the take operation, his be completed while withdrawing the operation</p>
+<p>Cold water is then to be applied to the knife.</p>
+<p>part, the persons spirits are to be kept up, the pus is to be squeezed out, and the part cleaned with tepid water. Lint smeared with honey or ghee is then to be put into</p>
+<p>The wound the wound to prevent is to be it closing. rubbed with honey or ghee and a bandage is then to be placed round the part.</p>
+<p>During the operation, care must be taken to keep the room in which sweet near the patient, fire scented substances are to be burnt, in order to prevent the entrance of devils by the wound.</p>
+<p>some holy water</p>
+<p>After the operation sprinkled over his body, and proper prayers repeated</p>
+<p>" Oh Brahma</p>
+<p>Do thou, as well such as the following as other Gods, order the serpents, Pishacha&gt; Gandharba,</p>
+<p>(spirits), Jakha, Rakhyasa, who Pitri are desirous desist from acting wickedly, to their intention, either any</p>
+<p>; and the direction that earth, sky, prophets may cure thou, oh Brahma this wound, do direct the planets, and rajah prophets, mountains, seas, the soul and bayu this body and retain rivers, to that they remain healthy by the influence of the rajah</p>
+<p>; opana Bayu by of the moon, and devata of the clouds odana-baytc by thunder, saman bayu by the lightning,</p>
+<p>Booan.</p>
+<p>strength</p>
+<p>Soloh, sense Indra; Sainudra (sea), the navel who know everything, retain</p>
+<p>; and thou sun retain the eyes and ears thy supplicant ears, moon</p>
+<p>Direct your correct retain your healthy.</p>
+<p>stars your body night your shadow, pure heat;</p>
+<p>fair;</p>
+<p>May medicine and water your semen healthy.</p>
+<p>retain your heart, while the sky will retain the elements of the</p>
+<p>Thy the body body and the earth in health, pure.</p>
+<p>Bramha</p>
+<p>(Parakramd), energy head, will retain</p>
+<p>Bramha</p>
+<p>Iswar energy the the male. healthy.</p>
+<p>; Dhruba eyebrow all the Devata will retain the spirit body healthy, and live long, Bramha and other Devata</p>
+<p>The sun and moon will do the same cure you. will also Narada; parbata prophets, fire, Bayu, thing,</p>
+<p>Bramha composed and Indra other</p>
+<p>Devata.</p>
+<p>this</p>
+<p>; may prayer, and will increase the age of the repeater it be propitious, and the pain will always disappear.</p>
+<p>11 Bramha and and</p>
+<p>Devata, preserve you, the</p>
+<p>May Chandra and</p>
+<p>Surjya you preserve you.</p>
+<p>live long, and be quickly restored to health."</p>
+<p>The patient is then to be taken to his own apartand ment, the physician give the necessary which should be very directions regarding his diet; light and spare, and the patient must avoid exercise, expressions of anger, pleasure or grief, laughing, etc. On the third day the bandages are to be opened and</p>
+<p>Should bandages ones the substituted. clean the wound opened second not be the day, will and cure, and retard the united, will sufficiently the should pain suffering;</p>
+<p>the increase patient's days, and be with heat continue several for severe, and the leaves plants are swelling, bitter</p>
+<p>When tents are used boiled and applied to the part. they should be removed every third day, and they are to be continued as long as pus flows from the part.*<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">2</a></sup> In the Shade of Ygdrasil.</p>
+<p><em>Scan pages 15–42 of the <a href="https://archive.org/details/proceedingsofcha01char">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>Read at a meeting of the Charaka Club, 1900.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>See Wise, pp. 184 and 185.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introductory.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Introductory">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Introductory
+</div>
+</div>
+</a>
+<a href="in-the-shade-of-ygdrasil.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. In the Shade of Ygdrasil">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. In the Shade of Ygdrasil
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

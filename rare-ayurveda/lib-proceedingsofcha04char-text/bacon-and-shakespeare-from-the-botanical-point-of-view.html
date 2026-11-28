@@ -1,0 +1,857 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-proceedingsofcha04char-text/bacon-and-shakespeare-from-the-botanical-point-of-view.html">
+<link rel="prev" href="antonio-scarpa.html">
+<link rel="next" href="medicine-in-england-in-chaucer-s-time.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-bacon-and-shakespeare-from-the-botanical-point-of-view" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The proceedings of the Charaka Club (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-proceedings-of-the-charaka-club.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PROCEEDINGS OF THE CHARAKA CLUB
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="record-of-papers-read-and-subjects-discussed-at-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+RECORD OF PAPERS READ AND SUBJECTS DISCUSSED AT THE MEETINGS OF THE CHARAKA CLUB SINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-vols-iii-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF VOLS. III, IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="professor-harnack-s-medical-data-from-the-oldest-church.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PROFESSOR HARNACK'S MEDICAL DATA FROM THE OLDEST CHURCH HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-medical-saints-cosmo-and-damian.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MEDICAL SAINTS COSMO AND DAMIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="literary-leanings-of-eighteenth-century-physicians.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LITERARY LEANINGS OF EIGHTEENTH CENTURY PHYSICIANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-university-of-alexandria.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE UNIVERSITY OF ALEXANDRIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-development-of-anatomical-illustrations-of-the-nervous.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE DEVELOPMENT OF ANATOMICAL ILLUSTRATIONS OF THE NERVOUS SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bent-hinge.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE BENT HINGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-elzevirs-and-their-medical-publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. NOTE ON THE ELZEVIRS AND THEIR MEDICAL PUBLICATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-fourteenth-century-english-manuscript-of-guy-de-chauliac.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. A FOURTEENTH CENTURY ENGLISH MANUSCRIPT OF GUY DE CHAULIAC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="antonio-scarpa.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ANTONIO SCARPA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="bacon-and-shakespeare-from-the-botanical-point-of-view.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-bacon-and-shakespeare-from-the-botanical-point-of-view" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="medicine-in-england-in-chaucer-s-time.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MEDICINE IN ENGLAND IN CHAUCER'S TIME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-costume-of-the-ancient-greek-physician.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE COSTUME OF THE ANCIENT GREEK PHYSICIAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-bacon-and-shakespeare-from-the-botanical-point-of-view" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-bacon-and-shakespeare-from-the-botanical-point-of-view">Chapter 10: BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW<a class="headerlink" href="#chapter-10-bacon-and-shakespeare-from-the-botanical-point-of-view" title="Permanent link">&para;</a></h1>
+<h2 id="101-bacon-and-shakespeare-from-the-botanical-point-of-view">10.1 BACON AND SHAKESPEARE FROM THE BOTANICAL POINT OF VIEW<a class="headerlink" href="#101-bacon-and-shakespeare-from-the-botanical-point-of-view" title="Permanent link">&para;</a></h2>
+<p>Point of View</p>
+<p>By George L. Walton, M.D.</p>
+<p>"Excellent herbs had our fathers of old</p>
+<p>Excellent herbs to ease their pain</p>
+<p>Alexanders and Marigold,</p>
+<p>Eyebright, Orris and Elecampane.</p>
+<p>Basil, Rocket, Valerian, Rue</p>
+<p>(Almost singing themselves they run)</p>
+<p>Vervain, Dittany, Call-me-to-you,</p>
+<p>Cowslip, Melilot, Rose of the Sun,</p>
+<p>Anything green that grew out of the mold</p>
+<p>Was an excellent herb to our fathers of old."</p>
+<p>unique</p>
+<p>This has contribution the distinction</p>
+<p>Nor not the of Shakespeare.</p>
+<p>quite identity settling presenting my own attempt, before special shall to more than hint at the contribution to the study, varied arguments upon a question which has occupied the attention of so many able men.</p>
+<p>Those interested in the question are already familiar with these arguments and those not interested are only bored by their</p>
+<p>It may as some contend, a matter of iteration.</p>
+<p>literary moment whether great the historical Shakespearean dramas, were written, were they written by actor, Shakespeare the</p>
+<p>Stratford,^ whether Shakespeare was a pseudonym.</p>
+<p>But to one of men and the ways their methods concerned with</p>
+<p>^ I adopt the conventional spelling rather than assume in advance that the question is settled because the name of the actor was not that of the poet.</p>
+<p>121 it is of some interest to decide of accomplishing results, whether heredity and environment may be negligible and and attainment, character-building factors whether genius can so far surpass education and literary that one born along conventional industry lines, in a small country town, where he illiterate parents till over twenty years of age, with little spends his life opportunity higher education, extensive later for travel, could have accomplished this result.</p>
+<p>It must remembered, estimating the too, dialects of England were then that the probabilities, so distinctive as to be mutually unintelligible—indeed, so wedded are the natives of Warwick to the old speech that it is in common use today, at least, so we are told by George Moreley, who,</p>
+<p>1900, quotes as writing an example the following remarks of a Harbury carrier: *'My ould man hev med a blue biggen for the an canna reckling yander.</p>
+<p>Tis nesh see, goo in closen wi'outen summats on yed whan the dag's</p>
+<p>This was to signify that his wife had made a fallin'." a cap for the child who was delicate and could not go</p>
+<p>We must bear this question of dialect out in the dew. in mind, then, when we realize that the works credited were</p>
+<p>Shakespeare not only</p>
+<p>Stratford written with frequent use of French, of Latin phraseology and derivatives, but with such mastery Latin of English as to prompt the claim that influence together their of Milton and the with that</p>
+<p>Bible standardized the language in a critical period.</p>
+<p>As Stoddard has pointed out his biography purged Shakespeare, supposititious there history,^<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">1</a></sup> seems to be nothing, in the printed or written evidence definitely connecting the dramatic poet of the time, further than showing that the with the actor latter took part in acting the plays of the former. tempting to form an opinion</p>
+<p>(I do not say to settle it may never be really settled), such the question, for lack of positive evidence for Shakespeare of Stratford throws us back then on argument and on such facts as may for argument, material excepting furnish far as we may rely on posthumous evidence, particufirst carefully collected at the end larly oral tradition, the seventeenth century</p>
+<p>(Hallowell-Phillips).</p>
+<p>Whether there is positive evidence for Bacon in the ciphers, and how much is genuine in the mass of cryptogamic utterance apparently unearthed in the dramas, I leave to those who have studied this branch of the subject more carefully than will limit myself in this connection citing a curious instance, directly showing connected with botany, that other writers than Bacon have been credited with playing linguistic pranks in that age, even of punning on their own names. The instance to which is found in Parkinson's</p>
+<p>I refer first published in 1629, which bears this enig- Herbal, matic legend</p>
+<p>This comprises seven which, purged</p>
+<p>"probably," Literature."</p>
+<p>pages, "we can imagine,"</p>
+<p>itself to hardly seven lines of fact, that etc., reduces less than one page.</p>
+<p>These facts are: (i) record of his birth;</p>
+<p>(2) his parentage; (3) his marriage and to whom;</p>
+<p>(5) the poverty of his parents,</p>
+<p>(4) his children; who lost their property;</p>
+<p>(6) their having made, on a conveyance, their marks</p>
+<p>(7) his departure for London where he attached himself in place of signatures;</p>
+<p>(8) that he became shareholder in two theaters; to a theater;</p>
+<p>(9) that he became wealthy and purchased for his family larger estates than had been</p>
+<p>(10) the purchase of New Place and 100 held before the days of misfortune;</p>
+<p>(11) he spent the majority of his time in London acres near his birthplace; occasionally visiting Stratford;</p>
+<p>(12) returned to Stratford in 1613;</p>
+<p>(13) died in 1616 at the age of 52, and was buried in parish church at Stratford.</p>
+<p>None of which ill the least connects the actor with the dramatic poet.</p>
+<p>Paradlsus</p>
+<p>"Paradlsl</p>
+<p>Sole</p>
+<p>Terrestris," of which the only satisfactory solution ofTered is that</p>
+<p>The a pun on his name, the author intended thus:</p>
+<p>Paradisus means word not only</p>
+<p>Paradise but</p>
+<p>Park; Paradisiin Soli may then be translated "of Park-in-son/'</p>
+<p>Taking up the general subject from the botanical point of view as an introduction to my own study of shown botany with the familiarity respectively Shakespeare and Bacon, among other natural sciences the writer of the Shakespearean dramas showed great knowledge and, day, matters interest for his botanical, and none should than better qualified botanists to judge whether a country boy, who comes to twenty-two, and from holding the city at the age of till by steadily advances horses the theater close application to business he acquires a very considerable property,^ or a town savant with a country residence, who comes of gifted stock and who from early youth knowledge, was shows universal insatiable thirst for the more likely to acquire wide information regarding plants, both at home and abroad, in addition to the branches pursuit diverse successful learning.</p>
+<p>of becoming an the matter authority on Indeed the established he was it has been</p>
+<p>(assuming local flora<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">2</a></sup> such an authority) would have been only a drop compared knowledge bucket the the natural history in general, of government, philosophy, travel, and ancient languages, foreign law, history, ethics, manners and customs in all grades of society exhibited in these dramas.</p>
+<p>In the absence of positive proof this line of thought little on his tends to jostle Shakespeare of Stratford a</p>
+<p>The same throne.</p>
+<p>reasoning tends the fortify various evidences, some strong, some weak, that Bacon, whom even the crusty Pope designated the wisest and brightest of mankind, w^as either sole or joint author of these dramas.</p>
+<p>methods</p>
+<p>Bacon's observation appreciate and study, and to realize how he could have stored his so much mind detail, one needs only read with his essays, particularly that *'0f Travel," where he says:</p>
+<p>sea-voyages where strange that there nothing to be seen but sky and sea, men should make diaries, but in land travel omit it"; he then enumerates observed—the courts and to be the things seen princes, the courts of justice and consistories ecclesiasand monuments, churches, monasteries walls, tic;</p>
+<p>havens and and harbors; fortifications, antiquities and disputations ruins;</p>
+<p>libraries, colleges, lectures; shipping and navies; houses and gardens of state and pleasure, etc.</p>
+<p>some or book always carrying card advises where and country one describing the travelleth, advises not only frequent change of city or town but the lodging from one part of the town to another to extend the acquaintance.</p>
+<p>To appreciate the fact that he could have all this one need knowledge ready use only writing, for consult his Promus, or collection of material for literary facts but</p>
+<p>This is not only stored with composition.</p>
+<p>and words with turns anecdotes.</p>
+<p>phrases, also</p>
+<p>To illustrate Bacon's opportunity for familiarizing himself with the plants of garden and farm,</p>
+<p>I quote in which Bacon's country place from Aubrey's Lives, is described:</p>
+<p>three parallell walkes: in the middlemost three coaches may passe abreast: in the wing-walkes two may.</p>
+<p>They consist like groweth and the severall stately trees height, viz.</p>
+<p>hornebeame, beach,</p>
+<p>Spanish-ash, elme, chestnut, cervice-tree, lordship much</p>
+<p>. His delighted himselfe under here: etc. every tree he planted some fine flower, or flowers, some whereof are there still (1656), viz. paeonies, tulips.</p>
+<p>"From this wood a dore opens into place big as an ordinary parke, the west part whereof is coppice-wood, where are walks cut out as straight as a line, and broad enough for a coach, a quarter of a mile long or better.—Here his lordship much meditated, his servant Mr.</p>
+<p>Bushell attending him with his pen and inke home to sett down his present notions.</p>
+<p>Here all manner of fruit-trees that would grow in England; and a was great number of choice forest-trees: as the whitti-tree (Viburnum sorbe-, (Mountain Ash), cervice-, -eugh." opulus),</p>
+<p>Among the parallelisms of Reed there are quite a number of which the botanist, interest will only quote three:</p>
+<p>Shakespeare.</p>
+<p>Bacon.</p>
+<p>"Idle weeds that grow</p>
+<p>"There certain cornflowers which come seldom or our sustaining corn."</p>
+<p>never</p>
+<p>Lear, IV, 4 (1608).</p>
+<p>other places unless they be set, but only amongst corn."</p>
+<p>Natural History (1622-1624). Again:</p>
+<p>Bacon.</p>
+<p>Shakespeare.</p>
+<p>"Take a cervice-tree, or a note Gtiid.</p>
+<p>That Grief and Patience, cornelian elder tree, know which have rooted in him, both tree, and mingle harsh binding spurs their fruits juice and set them near a vine together.</p>
+<p>Grow and see whether Arvir.</p>
+<p>Patience, tree, fig</p>
+<p>And figs will not be the grapes or the stinking let untwine the sweeter.</p>
+<p>elder,</p>
+<p>Grief,</p>
+<p>Natural History, 1622-1625.</p>
+<p>His perishing root, with the increasing vine.</p>
+<p>Shakespeare.</p>
+<p>Bacon.</p>
+<p>In his "Essay of Gardens"</p>
+<p>"Winter's Tale,"</p>
+<p>Per-</p>
+<p>Bacon mentions dita describes the flowers acpractically the same flowers, thus: cording to seasons, of which</p>
+<p>"There foUoweth shall only quote those of early the for summer.</p>
+<p>and</p>
+<p>January part latter</p>
+<p>February crocus vernus, both</p>
+<p>"daffodils. That come before the swallow the yellow and the grey; primdares, and takes anemones;</p>
+<p>the early roses; The</p>
+<p>March winds with tulippa; hyacinthus orientalis.</p>
+<p>For March, there come violets, beauty;</p>
+<p>violets, dim. But sweeter than the the especially single blue, lids which Juno's eyes.</p>
+<p>are the the earliest;</p>
+<p>Cytherea's breath;</p>
+<p>yellow daffodil; the daisy.</p>
+<p>pale</p>
+<p>April follow the double white primroses, That die unmarried ere they the the violet;</p>
+<p>wall-flower, can behold stock the cowslip, gilliflower, Bright Phoebus in his strength, and flower-de-luces, lilies a malady natures; rosemary flowers, all Most incipient to maids; bold the French the pale daffodil, oxlips, and honeysuckle." The crown imperial;</p>
+<p>lilies kinds. all The flower-de-luce being one."</p>
+<p>In further illustration of the parallelism, Reed has called attention to the fact that both were intimately garden but acquainted with that otherwise flowers of both had to do the vegetable studies general books than</p>
+<p>This with rather nature.</p>
+<p>violence British lore has not been equalled since the chief priest of the old religion in Edwin's time destroyed the idols. But study seems the statement, careful justify at least if we add to garden flowers those of the farm.</p>
+<p>comparing works with</p>
+<p>Shakespeare's those, for</p>
+<p>Wordsworth, whose poems teem example, with intimate reference to the mysteries of wood and field, the words rose and I have selected</p>
+<p>In Shakemoss. speare the word moss is used only six times, five times</p>
+<p>''idle moss" very example, disrespectfully, for the word rose appears nearly one hundred times, instance with the intimation that the wild rose</p>
+<p>Some references are definitely to the cultiis meant.</p>
+<p>indeterminate, and the remainder vated others rose, of York.</p>
+<p>the that of Lancaster ideal rose, Wordsworth, on the other uses the word moss hand, (and then most affectionately) more than he does the word rose^ and includes definite reference to the wild</p>
+<p>Curiously enough in the very verse sometimes rose. cited to show Shakespeare's familiarity with the wilds, he includes the musk rose, not introduced into England to be found therefore, after</p>
+<p>1590, likely, little till in the woods about Stratford as is the whole combination in the verse in question:</p>
+<p>I know a bank where wild thyme the blows,</p>
+<p>Where oxlips and the nodding violet grows,</p>
+<p>Quite overcanopied with woodbine, luscious</p>
+<p>With sweet musk roses and with eglantine.</p>
+<p>Midsummer Night's Dream.</p>
+<p>quotation from Ellacombe shows how large part assumption plays in the prevailing estimate of</p>
+<p>Ellacombe speaking Shakespeare.</p>
+<p>the flora,</p>
+<p>*'The number and omits must which says:</p>
+<p>(italics mine)—is also very large and well have known</p>
+<p>As examples are given the snow-drop, worth noting.'* and foxglove forget-me-not, lily-of-the- valley.</p>
+<p>describing what he assumes to be the wide further range of Shakespeare's personal observation he menbosky mountains, meads, tions</p>
+<p>''turfy acres, flat unshrubbed down, rose banks and hedges even pleached —but, notwithstanding these extensive rambles, Ellacombe naively adds that he could not have had much the broom or he would real acquaintance with not have sent his dismissed bachelor to ''broom groves."</p>
+<p>own study contribution the special this:</p>
+<p>With a view to studying the amount well interest shown of botanical knowledge and the kind by the writings of Shakespeare and Bacon as compared</p>
+<p>I have made with complete other authors, lists the botanical terms used, excluding such general terms like, and the generic name of tree, and the as bush, in common fruits and use on the vegetables table. I have not counted the different spellings, but in case two distinct names are given for the same plant, both are included.</p>
+<p>In Bacon</p>
+<p>186 such in Shakespeare find terms, of which the confutes the close race, result 180, made</p>
+<p>Grindon statement</p>
+<p>Shakespeare has that "more mention plants and than copious flowers any occurs not other professedly single writer, world has the technical, seen."</p>
+<p>illustration fair dogmatic statements that too often replace the facts in this controversy.</p>
+<p>That others may judge</p>
+<p>I find 97 used in common.</p>
+<p>included many whether these distinctive terms,</p>
+<p>(EL, G. and B.) I append the list; the abbreviations</p>
+<p>Ellacombe, designate used authorities, refer all of whom have written on the Grindon, and Bloom, Shakespearean flora:</p>
+<p>Alder, acorn, almond, anemone, applejohn</p>
+<p>(a kind ash, bay</p>
+<p>(Laurea delphica,</p>
+<p>Seager), birch, apple), burnet</p>
+<p>{Centaurea bluebottle cyanus), box, brakes, caraway (Poterium sanguisorha</p>
+<p>Sa^iguis.</p>
+<p>offic), chestnut, columbine, (kind of apple), cypress, cockle, crab (apple), codlin (a young apple), cowslip {Primula daffodil, damoscene (damson), date, dewberry, verts),</p>
+<p>{Bellis perennis), damask rose, duckweed, daisy elder,</p>
+<p>{Eryngium maritimum elm, eringo campestris)</p>
+<p>gilly flower {Dianthus, fleur-de-luce filbert, figs,</p>
+<p>{iris), gum,</p>
+<p>Europeus, gos</p>
+<p>{Ulex hazel,</p>
+<p>(gorse)</p>
+<p>etc.), heath</p>
+<p>{Calluna honeysuckle, hyssop, holly, vulgaris),</p>
+<p>{Polygonum heps knotgrass</p>
+<p>(hips), ivy, aviculare), lavender mint,</p>
+<p>(lime-linden), leek, line lilac, lily, marmallow, marigold ling</p>
+<p>{calendula),</p>
+<p>{calluna), joram</p>
+<p>{Origanum vulgare)</p>
+<p>mulberry, muskrose, mint,</p>
+<p>{Myrtus communis, myrtle narcissus, nettle dioica; Lamium album,</p>
+<p>Bloom), {Urtica oak, oats, olive, occhis (orchis), palm, pippin, pitch, pomgranate, pine, pink, plantain, poppy, primrose, rose, roserice, mary</p>
+<p>{Arundo</p>
+<p>{Ros marinus), reed pragmites, samphire</p>
+<p>{Crocus rush, rye, saffron sage, sativus), {Crithimum maritimum)</p>
+<p>(Rock Samphire), sedge</p>
+<p>(not simply carex but any water-loving plant, holly speargrass</p>
+<p>Triticum sedge),</p>
+<p>{millfolium, repens, violet, warden thorn, thyme,</p>
+<p>(a kind of thistle,</p>
+<p>Adams), woodbine periclymenum,</p>
+<p>{Lonicera pear), wormwood, yew.</p>
+<p>The terms found in Shakespeare but not in Bacon are as follows: aconitum {A, napellus), balm {Melissa balsam, barnacle barnacle</p>
+<p>(the tree officinalis, bramble bittersweet bilberry, apple), fable), of bramble in Sowerby^ twelve are varieties (there of the genus Rubus), bur, bulrush brier, bluebell, all scoparius, Adams)</p>
+<p>broom burdock,</p>
+<p>(Cytisus</p>
+<p>{Planta genista, EL), buttons^ (Double Buttercup? B.) {Lychnis sylvestris, G.), Carduus Benedictus, canker^ (Dog rose), crown chamomile, coloquintida</p>
+<p>(colocynth), imperial cuckoo-bud imperialis)</p>
+<p>(buttercup, {Fritillaria cuckoo-flower {Cardamine pratensis,</p>
+<p>{Centaurea</p>
+<p>Pratt) cyanus, G.), cupid's flower {Agnus castus</p>
+<p>?), costard (a kind of apple), crowflower (Ragged Robin) {Lychnis Flos-</p>
+<p>(any rank weed), dead men's darnel fingers cuculi),</p>
+<p>Hancock {Arum maculatum, masculay</p>
+<p>Orchis bud</p>
+<p>Dian's</p>
+<p>{Artemesia, dock, eglantine flax, fumi- {Rosa rubiginosa), fairy rings, fennel, fern, tory {Fumaria officinalis), furze {Ulex Europeus,<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">3</a></sup><sup id="fnref:p191-2"><a class="footnote-ref" href="#fn:p191-2">4</a></sup></p>
+<p>garlic, ginger (Zingiber furrow weeds, officinale) ^ golds (corn marigold, G.), hardock (Arctium), harebell (Scilla</p>
+<p>Campanula rotundifolia,</p>
+<p>Pratt), heart's nutans, hellebore, hemlock (conium</p>
+<p>(pansy), hawthorne, ease maculatum), henbane (Hyoscyamus holy-thistle niger), {Carduus Benedictus),</p>
+<p>(Ruta herb-of-grace graveoleus), hemp canabis), holm</p>
+<p>(holm oak), honey-</p>
+<p>(neckweed, horse-beans, insane-root</p>
+<p>(henbane?), stalk</p>
+<p>(clover), kecksie (hemlock. El.) (Anthriscus sylvestris—Cheveril, smocks</p>
+<p>(Cardamine lady's pretensis), laurel,</p>
+<p>El.) (Arum maculatum,</p>
+<p>(Orchis mascula, long-purples^ Hancock,</p>
+<p>(Delphinium), heels lark's leatherkind carob case apple), locust</p>
+<p>(fruit tree, Ceratonia</p>
+<p>(pansy), love-in-idleness siliqua, mandragora mandrake, kind apple), lordling (Mandrake, M. officinalis, Atropa officinalis? McBride), oak), Marybud manna, ^ mast</p>
+<p>(Marygold),</p>
+<p>(fruit</p>
+<p>(Primula oxlips mistletoe, osier</p>
+<p>(willow), elatior,</p>
+<p>Bruno's paradise</p>
+<p>(Paradisia liliastrum)</p>
+<p>lily),</p>
+<p>(Carum</p>
+<p>Conopidium pignut bulbo-casteneum, nudatum, Adams), parmaceti (Capsella Bursa-pastoris),</p>
+<p>(ripe shell of the pea and squash—young pea), peascod plane, pomewater</p>
+<p>(a kind of apple), popering (a kind rue reed,</p>
+<p>(ruta savory, stover pear), graveoleus), (any fodder), sweet marjoram, sycamore, tares (Vicia willow.</p>
+<p>vetch, sativa,</p>
+<p>The in Bacon but list found not in Shakespeare is as follows: amaranthus (amarantus-coxcomb, etc.),<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">5</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">6</a></sup> arum, barberry, borage {horago officinalis), basil, briony buUaces {Bryonia</p>
+<p>(kind plum), bugloss, dioica), bent bearsfoot</p>
+<p>(Agrostis vulgaris,</p>
+<p>(helleborus), etc.), carnation, colewort, coltsfoot, crocus, clematis, coriander</p>
+<p>{coriandrum parsley sativum, fam.), cornelians or dogwood), Dutch the cornel flower (fruit dragon (snap dragon?), flor de</p>
+<p>{fleur de lys)y lices fir, guiacum sanctium), hornbeam</p>
+<p>(hornbean), horseplum, hyacinth, holly-oak {quercus ilex), Indian tobacco, Indian maize (Indian corn), juniper, jew's-ear (a fungus often found on</p>
+<p>(of the loat-tree elder, loaceae, etc.), mezereon Cent.</p>
+<p>America?), larksfoot</p>
+<p>(larkspur), {Daphne mezereon), monkshood, melocotones (quince), myrobalm muscle-plum, maize, terminalia</p>
+<p>(fruit bellerica), mastisch tree {tymus mastichium)</p>
+<p>nectarine, origanum, nasturtium, oakapple, periwinkle</p>
+<p>{vinca), peony, penny-royal, pennyworth, poplar, rose campion, prunus black service-berry, spinosa, sloes</p>
+<p>(fruit thorn), spurge, sow-thistle, sugar-reed. Sweet William, satyrium sallow sweetbrier, orchis), squills, willow, trefoil, tarragon {artemisia dracunculus?)</p>
+<p>, tulip, whin watercress, vine-flower, wallflower, waterlily, {Ulex Europeus), wild vine {Bryonia dioica).</p>
+<p>The technical terms used by Bacon were as follows: Agaricus, Alga merina, Argostis, Bolitus, Cassia fistula, Chamairis frittalaria,</p>
+<p>Coeurcherry, Dranunculus, Egriot cherry, Faunos, Flos Africanus, Hyasynthus arintalis (?), Herba</p>
+<p>Lilium convallium,</p>
+<p>Nasmuscaria.</p>
+<p>Laser tree,</p>
+<p>Rosa</p>
+<p>Such turtium</p>
+<p>Ribes,</p>
+<p>Verdeccio, vetus, solis, terms would hardly be used in work of the character of Shakespeare's plays and poems, even if the author were familiar with them.</p>
+<p>In casting about for another writer of about that</p>
+<p>(whose work might used time comparison), for I selected Milton as the most promising (Burt's edition,</p>
+<p>The was about words).</p>
+<p>170,000 result follows:</p>
+<p>of botanical terms used by Milton .... Entire list in common with Shakespeare Used The following are those used in common with Shakesbalm, peare:</p>
+<p>cowslip, cypress, cedar, daisy, daffodil, fennel, gum, elm, honeysuckle, eglantine, hazel, ivy, muskrose, palm, myrtle, knotgrass, oak, osier, olive, sedge, thyme, pansy, pink, primrose, pine, reed, rue, violet, woodbine, willow, white-thorn, all are of the commonest, none in the least distinctive.</p>
+<p>The are among used by</p>
+<p>Milton following those independently: acanthus, asphodel, bells, cassia, citron, crowtoe, euphrasia, gourd, hyacinth, crocus, iris, fir, myrrh, nard jessamine,</p>
+<p>(spikenard), juniper, laurel,</p>
+<p>This sweetbrier.</p>
+<p>suggests choice nectarine, list made rather of poesy than from an for purposes in, and deep knowledge of the subject. terest</p>
+<p>Deeming carry the investigation interest have made study into times, similar earlier</p>
+<p>Oilman's Chaucer.</p>
+<p>(comprising nearly edition about the same length as Houghton 400,000 words,</p>
+<p>Mifflin's Bacon)</p>
+<p>find only 77 botanical terms of the kind we are considering, 47 in common with Shake-</p>
+<p>The list follows: acorn, agrimony, alder, aleys speare.</p>
+<p>almond, aspen, beech, (service birch, berries), aloes, brier, broom, box, bramble, bullace plums, centaury (century)</p>
+<p>, cetewale (valerian)</p>
+<p>, chestnut, clote (burdock)</p>
+<p>cummin, corn sweet cockle cornel,</p>
+<p>(cockel), cress, cypress, dogwood, cyperus, gaytres</p>
+<p>(buckthorn), elm, goos fennel, fumitory, haw, hawthorn,</p>
+<p>(gorse), hazel.</p>
+<p>hellebore, holm, hip</p>
+<p>(hep, fruit rose), laurel, iris, maple, leek lime-tree, linden,</p>
+<p>(lecky), licorice, lily,</p>
+<p>(fruit of oak, etc.), medlars, mint, moley (mounmast garlic), moonworth, myrrh, openers tain oak, olives, palm, medlar), paradise, (fruit ozier, pellitory,</p>
+<p>(a kind perionette periwinkle, pear), pine, plane, pomegranate, poplar, primrose, rose, rush, sage, spurge, tare, thorn, violets, willow, woodbine, yew. sycamore, list should have been someis possible that the through my what lengthened overlooking, spite of explanatory notes and of Skeat's Glossarial Index, certain unfamiliar names used in the fourteenth century, as cetewale for valerian, thus:</p>
+<p>"And he himself as sweete as is the root</p>
+<p>Of licorys or any cetewale."</p>
+<p>(The Miller's Tale.)</p>
+<p>Coming down more modern times find Wordsworth,</p>
+<p>(Warne the lake poet nearly edition, 400,000 words), using 95 of the terms we are studying, in common with Shakespeare, all everyday affairs. In fact, Wordsworth's botanical terms all have to do with the commonest plants, with the following local exceptions: cultivated plants: carnation, jessamine, jonsunny wallflower;</p>
+<p>south:</p>
+<p>the acacia, citron, quil, flower: Amaranthus palm;</p>
+<p>imaginary cypress, olive, of Milton, the flower that never fades.</p>
+<p>The appended:</p>
+<p>aspen, acacia, alder, ash, list, is amaranthus, bindweed, balm, bramble, birch, briarrose, bell, buttercup, box, brakes, beech, briers, broom, cuckoo chestnut, carnations, cowslip, flower, citron, cups cypress, celandine, cedar,</p>
+<p>(vermillion), daisies, dandelion, eglantine, elm, earth daffodil, nuts, elder, gowan.</p>
+<p>green foxglove, furze, gorse, fern, rings, fir, heath, hawthorn, honeysuckle, hyacinth, hips, holly, king jessamine, juniper, jonquils, cups, ivy, hazel, laurel, linden, lily, lime, lily of the vale, lichens, myrtle, thistle, marsh milk marigold, magnolia, maple, oak, osier, pollard oak, pine, pink, poplar, primrose, olive, palm, rush, speargrass, pansies, reed, rose, sedge, snowdrops, sweet sycamore, stonecrop, brier, thistle, thorn, thyme, violet, whortleberries, walnut, waterlily, woodbine, willow yew.</p>
+<p>willow, wallflower, flowers,</p>
+<p>This would be the sort of selection that might have been expected from the pen of one who culled botanical terms principally from his personal knowledge of the fields and woods.</p>
+<p>Upon the suggestion that the botanical similarity</p>
+<p>Bacon and might between</p>
+<p>Shakespeare perhaps due to a fashion of the times,</p>
+<p>I undertook to count the botanical expressions in the works of Ben Jonson. But after reading a large number of his dramas with the result of finding only about a dozen plants altogether, half of which were mentioned only in connection</p>
+<p>I deemed it hardly worth while with food or medicine, to complete the study.</p>
+<p>Jonson's botanical vocabulary, only or rather its absence, serves to accentuate the likeness of Bacon to Shakespeare.</p>
+<p>Cursory examinadeveloped promise other writers tion little materially modifying my results, that left off at this point a statistical study which might have been prolonged indefinitely.</p>
+<p>If we should as striking a parallelism in the find knowledge and between</p>
+<p>Bacon terms use other and Shakespeare as of botanical, and as great a variance from other writers, this finding would furnish an overwhelming, strong, argument of merely a instead for</p>
+<p>In point of fact, a cursory examination their identity.</p>
+<p>to show that the parallelism does not run tends</p>
+<p>For example, in the realm of the true in other lines. fauna, Seagar refers to some 240 names used by Shakespeare and this does not exhaust the list.</p>
+<p>(For example</p>
+<p>On the Seagar did not mention the word alligator.)</p>
+<p>hand, study</p>
+<p>Bacon's other careful</p>
+<p>''Essays,'* which would seem the most promising his works,</p>
+<p>28, a number which further search does reveals only not promise to stretch to proportions in the least de-</p>
+<p>This number gree comparable with Shakespeare's list. will easily be found in Chaucer's ''Canterbury Tales"</p>
+<p>that many and</p>
+<p>Wordsworth.</p>
+<p>alone birds alone, As for Milton, the monsters that he summons from the multitudinous and sometimes vasty deep are queer, thus:</p>
+<p>"As when a Gryphon through the wildernes</p>
+<p>With winged course o'er hill or moory dale,</p>
+<p>Pursues the Arimaspian."</p>
+<p>In the matter of the fauna, then, Shakespeare has far outdone Bacon.</p>
+<p>Carefully to complete this statisstudy than other the botanical directions tical</p>
+<p>I am able, would require more time and patience than inclined, spare.</p>
+<p>The conclusions I have drawn are as follows:</p>
+<p>Both Bacon and Shakespeare were interested had each vocabulary botanical subjects, large</p>
+<p>The and terms ready botanical familiar for use. character of these terms would indicate that the tellectual outweighed the practical familiarity, except as regards the plants of the garden and farm.</p>
+<p>About the same number of botanical terms were used by and by</p>
+<p>This number</p>
+<p>Shakespeare</p>
+<p>Bacon. was about double of Wordsworth, that nearly three times that of Chaucer and four times that of Milton.</p>
+<p>in common by The number</p>
+<p>Shakespeare and used Bacon the vocabulary equalled botanical entire Wordsworth,</p>
+<p>Chaucer and surpassed that nearly doubled that of Milton.</p>
+<p>This study adds another the sugparallelisms gesting the Baconian origin of the Shakespearean dramas, though is not conclusive, is not especially since fortified by a in the realm of the fauna.</p>
+<p>like finding</p>
+<p><em>Scan pages 181–198 of the <a href="https://archive.org/details/proceedingsofcha04char">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p182-1">
+<p>To realize the proportion of fact to fancy in the Shakespearian biography, we may take for a fair example that presented in Hallock's "History of English&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>Shakespeare of Stratford,</p>
+<p>besides the celebrated second-best bed, queathed about &#36;2,000 in cash, two houses in Stratford and one in London,</p>
+<p>stables, orchards, lands and tenements besides mentioning in his will barns,</p>
+<p>The in Stratford and elsewhere, jewels, plate and</p>
+<p>will, as has been</p>
+<p>leases. noted, though sufficiently detailed to mention his sword, makes no note either of manuscripts or library, or even a single book.</p>
+<p>In estimating the value of</p>
+<p>left, Hallowell-Phillips ("Outlines of the Life of Shakespeare") the property</p>
+<p>of Shakespeare's time may be estimated from a states that the currencies twelfth to a twentieth of money and a twentieth to a thirtieth of landed or house</p>
+<p>property.&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>It seems to the writer more probable that he referred to the fruit of a leguminous plant allied to alfalfa.</p>
+<p>These spirally curled pods take a circularform and somewhat</p>
+<p>Parkinson</p>
+<p>suggest</p>
+<p>buttons.</p>
+<p>(Paradisi</p>
+<p>Sole,</p>
+<p>i629)'</p>
+<p>of Medica</p>
+<p>or Barberry designates</p>
+<p>the</p>
+<p>vulgaris as</p>
+<p>"Snailes</p>
+<p>Cochleata</p>
+<p>fruit Buttons," and says: "The plant that beareth these pretty toyes for Gentlewomen is somewhat</p>
+<p>like unto a Threeleaved grasse or Trefoile."</p>
+<p>Shakespeare uses the word buttons thus:</p>
+<p>"The canker galls the infants of the spring.</p>
+<p>Too oft before their buttons be disclosed."</p>
+<p>Hamlet 1.3. 40.</p>
+<p>field poppy {Papavez&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-2">
+<p>It seems quite as</p>
+<p>likely that "Canker-rose" or Rhoeas) was meant in the lines:</p>
+<p>"To put down Richard, that sweet lovely rose</p>
+<p>And plant this thorn, this canker, Bolingbroke."&#160;<a class="footnote-backref" href="#fnref:p191-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>This term as used by more recent writers, as Tennyson, means Lythrum Salicaria, the "spiked," or "purple" loosestrife, not uncommon in this country.&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>A sugar exuding from manna ash in southern Europe, principally Sicily, gathered like maple sugar, yellowish.</p>
+<p>In Palestine from Mt. Sinai.</p>
+<p>Manna, from Tamarix mannifera from branches of which it falls to ground on account of punctures by insects; this forms a reddish syrup.&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="antonio-scarpa.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. ANTONIO SCARPA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. ANTONIO SCARPA
+</div>
+</div>
+</a>
+<a href="medicine-in-england-in-chaucer-s-time.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. MEDICINE IN ENGLAND IN CHAUCER&#39;S TIME">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. MEDICINE IN ENGLAND IN CHAUCER'S TIME
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

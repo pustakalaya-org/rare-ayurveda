@@ -1,0 +1,653 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-indianoperationo00elliiala-text/statistical.html">
+<link rel="prev" href="the-indian-coucher-and-his-habits.html">
+<link rel="next" href="pathological-anatomy-of-couched-eyes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. STATISTICAL - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-statistical" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. STATISTICAL
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Indian operation of couching for cataract (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-operation-of-couching-for-cataract.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN OPERATION OF COUCHING FOR CATARACT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-operation-of-couching-for-cataract.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE INDIAN OPERATION OF COUCHING FOR CATARACT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="couching-for-cataract.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. COUCHING FOR CATARACT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-history-of-couching.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE HISTORY OF COUCHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-technique-of-the-operation.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE TECHNIQUE OF THE OPERATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-coucher-and-his-habits.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE INDIAN COUCHER AND HIS HABITS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. STATISTICAL
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="statistical.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. STATISTICAL
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-statistical" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 STATISTICAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="pathological-anatomy-of-couched-eyes.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PATHOLOGICAL ANATOMY OF COUCHED EYES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diagnosis.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DIAGNOSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clinical.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CLINICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-statistical" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 STATISTICAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-statistical">Chapter 5: STATISTICAL<a class="headerlink" href="#chapter-5-statistical" title="Permanent link">&para;</a></h1>
+<h2 id="51-statistical">5.1 STATISTICAL<a class="headerlink" href="#51-statistical" title="Permanent link">&para;</a></h2>
+<p>IN the Indian Medical Gazette of August, 1906, the writer published a review of 125 cases of couching of the lens by Indian</p>
+<p>On March</p>
+<p>13, 1912, the total had swollen to 550, vaidyans. and an analysis all the cases was conducted on the same lines as those followed in the earlier communication.</p>
+<p>Subsequent to this, Major H. Kirkpatrick, the succeeding Superinof the Madras Eye Hospital, analysed 350 tendent cases the Mahomedan operation first 120 of which overlapped</p>
+<p>(the the series already dealt with by the writer) , and in forwarding them made the comment that " these statistics are remarkably similar to those of your series."</p>
+<p>In view of the consistency of the results obtained and of the large figures dealt with it seems safe to assume that reliable deductions can now be drawn.</p>
+<p>The main headings of these statistics will next be taken up. Before commencing to do so, it is of special interest to note that the methods observed by Colonel Drake-Brockman described by closely with other of India those parts tally Ekambaram the more</p>
+<p>Southern</p>
+<p>This</p>
+<p>India.</p>
+<p>readily understood when we remember that many of the operators in the South of India come from the north.</p>
+<p>This observation puts our cases on all fours with those published from other parts of India.</p>
+<p>is perhaps difficult to form an accurate opinion as to how far the figures before us represent the best results attained</p>
+<p>His apologists might urge that only his failures by the coucher.</p>
+<p>On the other hand, there would come to English hospitals.</p>
+<p>little doubt that quite a considerable number of eyes can be and from from are after panophthalmitis couching, lost, shrinkage of the eye following iridocyclitis.</p>
+<p>Patients in such conditions will often stay away from hospital owing to their</p>
+<p>; and even if they do resort to English treatvery hopelessness ment, they will stoutly deny that their eyes have been inter-</p>
+<p>Thus in both ways the records of such failures fered with.</p>
+<p>lost, making the net result appear better than are it really statistics, we were constantly on the collecting our lookout for all cases of couched lens, and have notes of a large number of patients who did not come to hospital for the eye in which reclination had been performed.</p>
+<p>Considerable interest attaches to the study of the column the Mahomedan that elapsed between showing the periods operation and the date at which the patient came under ob-</p>
+<p>6 '82 were within the servation.</p>
+<p>seen</p>
+<p>Only cent, first per month, and but 17-88 per six months.</p>
+<p>cent, within the first The following six months added only 5-65 per cent.</p>
+<p>The great mass of the eyes had been operated on from one to ten years</p>
+<p>This in itself would indicate that the previous to being seen. cases, from which our observations were made, were drawn from the mass of the people rather than from the coucher's failures alone.</p>
+<p>An argument in support of our figures of the reliability may be drawn from the extraordinarily widespread opinion, amongst both European and Indian that the practitioners,</p>
+<p>The writer had the opportunity vaidyans' results are appalling. of talking on the subject with a large number of men who practised in the parts where couching was rifest, and their</p>
+<p>Ekambaram, who testimony was unanimous.</p>
+<p>has already been freely quoted, has made these men's methods a special study, and, impressed by the wholesale destruction of eyes he had witnessed, made the request that the matter should be brought to the notice of Government through the Surgeon- General, which was accordingly done.</p>
+<p>Apropos of the figures wrote: "I now under</p>
+<p>Colonel Drake-Brockman discussion, have seen quite enough to convince me of the truth of Major Elliot's statement, and that his percentage of actual loss of eyes from is by no means exaggerated."</p>
+<p>this cause alone Major Smith has given his experience of the disastrous results of couching, and has gone so far as to say that even the best end followed absolute blindness. cases, long enough, With this last observation we cannot wholly agree, nor do our the south bear out that his statistics opinion partial is more frequent than dislocation the dislocation complete</p>
+<p>He is satisfied that a great in the hands of adepts in the art." majority of cases go bad immediately, either from suppuration or from iridocyclitis, and that a large proportion of the mainder are but imperfectly couched.</p>
+<p>Other surgeons, too, have testified to the disastrous nature of the vaidyans' results.</p>
+<p>Only 4*94 per cent, of the total number of cases lie below the age of 36, and nearly 69 per cent, lie between the ages of</p>
+<p>This is in accordance with what we know of senile 40 and 60.</p>
+<p>Of the fourteen cases which show an age cataract in India. of 30 or below, eight may be excluded as having probably given their ages too low; one was lost by suppuration after couching, and no deduction can be made as to the condition before operation; in two it seems probable that the cataract was secondary to syphilitic iritis</p>
+<p>\: they were two eyes of different in one patient the operation failed on both sides: persons; the eyes were congenitally imperfect, and in addition iritis was present as a complication in one of them.</p>
+<p>In the sixth the operator evidently burst the capsule and let out its semi-fluid contents; but the nucleus remained in situ and blocked is obvious that couching is an extremely unthe pupil. suitable it requires for this class for case;</p>
+<p>its operation easy performance a firm lenticular mass, but as will be seen when we come to discuss the morbid anatomy of the subject, it is quite possible to dislocate one of these fluid lenses intact. There is at least a presumption that in such cases the posterior operation has been performed, though, in view of the toughness of the capsules of not a few Morgagnian cataracts, one cannot say with certainty all such cases that the anterior operation has not been done.</p>
+<p>No table is more interesting than that which gives the state vision when patients came the under observation. only 10-59 Per cent, was the vision and upward.</p>
+<p>In another 11-05 per cent, the vision was to TV, in 9-64 per cent, it was</p>
+<p>-s, and in 7-05 per cent, it was a finger-count at 2 feet T(J to</p>
+<p>The in each case to the vision less.</p>
+<p>refer figures given corrected with lenses.</p>
+<p>If every case that got a vision of iV and upward be considered a success, the coucher can claim if anything from cent.</p>
+<p>vision the 21-64 per</p>
+<p>Again, ability to count fingers close to the face be counted as partial</p>
+<p>This is very success, the figure for this class is 16-69 Per cent. much more liberal treatment than would be accorded to the cataract statistics of any modern surgeon.</p>
+<p>A further light is thrown on the above figures by a study of the table showing the duration of vision after couching. the 45 successful cases, 23 of them, or more than 50 per cent., had been couched less than two years before</p>
+<p>; 9 more had been couched between two and three years, and n from three to</p>
+<p>In two this detail was unmarked.</p>
+<p>The great pre-ten years. ponderance of short histories in the cases of successful operation is significant.</p>
+<p>Against the vaidyans' figures we may place the statistics of the Madras Hospital, even so long ago as 1903, and before a rigid system of antisepsis had been introduced.</p>
+<p>Recoveries numbered 96 per cent., poor results 2 per cent., and failures</p>
+<p>These figures would indicate that the coucher 2 per cent. was losing 60 per cent, more eyes than the hospital did even</p>
+<p>If the vast number of eyes submitted to couching be then. taken into account, this 60 per cent, of avoidable loss totals</p>
+<p>Nor must we disregard the up to a staggering fact figure. that, even amongst the successes, the average vision obtained is greatly in favour of the Western surgeon.</p>
+<p>The table showing the causes of failure will repay a careful</p>
+<p>The figure for iritis and iridocyclitis comes to 35*76 study. per cent, of the total number of cases</p>
+<p>; glaucoma accounts for 11-05 per cent., imperfect dislocation of the lens for 8-94 per retinal detachment for cent., optic atrophy</p>
+<p>3-53 per cent., (including one case of optic neuritis supervening as a septic the for retinitis complication</p>
+<p>2-59 per cent., operation) pigmentosa and retinitis punctata albescens for 0*49 per cent., retinochoroiditis for vitreous per cent.,</p>
+<p>1-41 opacities for 1-18 per cent., and failure mittedly a very vague term) due to operation on a congenitally imperfect eye for 0-23 per</p>
+<p>; 3*53 per cent, are, unfortunately, unaccounted for owing cent. to deficiencies in the notes.</p>
+<p>In the great majority of cases ruined by iridocyclitis the inflammation made its appearance within a .few days after operation; but there were instances in which this complication was delayed for a long period. Our notes show three cases in which it came on from one and a half to three years after operation, one case after seven years, and one after ten years. There are also a few doubtful cases in which a history of three or four months vision preceded the inflammatory of useful</p>
+<p>In one case at least, sympathetic ophthalmia would apattack. pear to have destroyed the other eye two years after operation.</p>
+<p>Similarly, it was found in most cases of glaucoma that the access of high tension came on within a few days of operation. There were six exceptions to this rule, three commencing from two to ten months after the couching, one five years, one six</p>
+<p>From a clinical point of years, and one fourteen years after.</p>
+<p>onset of glaucoma in these cases is obview, the cause of the of them appear associated with</p>
+<p>Many scure.</p>
+<p>iridocyclitis, but we must leave this matter for the present. shall have occasion to deal with it much more fully under the heading of pathology.</p>
+<p>Imperfect dislocation of the lens accounted for failure all cases operated</p>
+<p>In such cases the 8 '94 per cent, suspensory ligament appeared to have been incompletely torn, result that the lens swung, as with the it were, on a hinge.</p>
+<p>lies above, and the cataract Sometimes this hinge falls quite of sight when the patient is recumbent, but out of the line flaps back to block the pupil when the erect attitude is assumed. In other cases, even when the hinge is laterally placed, the same thing may happen, but much more rarely.</p>
+<p>From a of view, detachment clinical point of the retina figures in only 3-53 per cent, of the total cases</p>
+<p>; but it is unlikely</p>
+<p>In a number of instances that this represents the true figure. an ophthalmoscopic examination was quite impossible, either because the pupil was blocked, or because no fundus reflex</p>
+<p>Our has shown could obtained.</p>
+<p>material pathological in many retina was totally detached, such that cases the whereas, in arriving at the figure above given, we were dealin which only with those instances the diagnosis was ing established by the aid of the ophthalmoscope.</p>
+<p>Ten in which failure was ascribed to optic of the cases atrophy showed no improvement vision after operation. Their histories indicate that the atrophic condition was present operation, and there seems to be a before fair presumption the coucher mistook the condition that for cataract,</p>
+<p>In one failed to recognise true nature. least its case acute optic neuritis appears to have supervened as a septic com-</p>
+<p>This throws an interesting light of the operation. plication pathological specimens in which a cone of exudate those seen passing from an inflamed is to optic nerve to the ciliary body.</p>
+<p>In six cases there was evidence of choroido-retinitis with</p>
+<p>Four of them showed no improvesecondary optic atrophy. ment whilst two were after improved operation, thereby; subsequently even these two lost their vision by the progress</p>
+<p>In the four cases the retinitic condition was of the retinitis. evidently antecedent to the operation, and was either mistaken for cataract or at least was not recognised.</p>
+<p>is impossible to say positively, from the history of the other two, whether it existed prior to operation, but it possibly did.</p>
+<p>one one case retinitis retinitis pigmentosa, punctata albescens, and in eleven of glaucoma, the vaidyan appears to have mistaken the condition present for cataract. At least, the vision was not bettered even temporarily by the operation in any of these patients.</p>
+<p>cases shown under</p>
+<p>Of the vitreous three five opacities, were obviously due to the inflammation of the uveal tract</p>
+<p>; two others were due to haemorrhage into posterior to the iris more would have the</p>
+<p>Many cases vitreous.</p>
+<p>undoubtedly shown vitreous opacities had the pupils been patent.</p>
+<p>Moreover, our pathological data show that not a few of the cases in which the fundus reflex was absent presented dense exudates</p>
+<p>This subject will be dealt with at into the vitreous cavity.</p>
+<p>The genesis of haemorrhage into the length under pathology.</p>
+<p>is obvious, and is more than probable that vitreous all the cases were seen at an early stage the figure for this complication would be much higher.</p>
+<p>From the foregoing notes, it is clear that the native coucher undertakes a certain number of what we should recognise as in many of them that cases. inoperable possible</p>
+<p>; but it is clear that his diagnostic secondary cataract is present</p>
+<p>He is a standing menace to the safety of the powers are low. public.</p>
+<p>It has from time to time been suggested that the presence of the lens in the vitreous chamber brings about retinal changes. The author is not, however, aware of any reliable evidence either ophthalmoscopic or pathological to support this view As far as possible, in Madras were submitted all cases seen to ophthalmoscopic examination, whether the couching had</p>
+<p>We were unable in success or to discover resulted failure. any characteristic change which could be attributed to the</p>
+<p>A large percentage of the fundi examined appeared couching.</p>
+<p>The most normal.</p>
+<p>absolutely frequent departure from normal was an undue distinctness of the choroidal vessels, which was evidently due of the pigment to the absorption of the pigmentary layer is probably of the retina.</p>
+<p>this phenomenon which has misled some into the belief that couching is followed by changes in the retina allied to those in retinitis pigmentosa sine pigmento.</p>
+<p>This absorption of retinal pigment is, however, well known to occur in other conditions, in high myopia;</p>
+<p>the for moreover, case instance, couched eyes, is not accompanied by the changes in the disc and vessels characteristic of retinitis pigmentosa, or by</p>
+<p>In searching the equally characteristic night blindness.</p>
+<p>for of this phenomenon, the explanation four solutions at once</p>
+<p>It might be, as has present themselves for consideration:</p>
+<p>it might be due to been suggested, a result of couching;</p>
+<p>refractive conditions under which the the alterations in the it might be a physiological abnormality; fundus is seen;</p>
+<p>it might be an accompaniment of, and a direct and result of pathological changes in the eye accompanying the development of cataract.</p>
+<p>The third suggestion is thrown out by our</p>
+<p>An important of normal native light has experience eyes. been thrown on the whole question by the observation that a similar change is found in quite a number of eyes which have been submitted to cataract extraction.</p>
+<p>This disposes of the first idea, that the presence of the lens in the vitreous would account for the phenomenon.</p>
+<p>Neither experience nor theory support the view that an alteration in refraction is responsible</p>
+<p>We are thus narrowed down to the confor the appearance.</p>
+<p>is an accompaniment clusion that the pigmentary change the development of cataract in a certain percentage of eyes, and is independent of the method of operation resorted to for the relief of that condition.</p>
+<p>this connection, two interesting observations deserve record, as they possibly throw an important sidelight on the</p>
+<p>Lenses extracted differ from question at in India issue: those met with in European practice, in the amount of colour-</p>
+<p>A very large percentage of them ing matter they contain. are stained with pigment, which is frequently of a deep tint. Many of them are dark brown, and a few are almost black.</p>
+<p>occurrence (2) Cyanopsia extraordinarily frequent a sequela during convalescence cataract extraction after Madras.</p>
+<p>Over 50 per cent, of the patients complain whilst only 2-8 per cent, suffer from erythropsia, and 1-2 per cent, from yellow or green vision.</p>
+<p>We thus find two very striking differences between Western and Eastern cataract experience, and there is, to say the least of it, a strong suggestion that the phenomena are closely connected with each other in other words, that the cyanopsia is a result of the retina becoming tired out for the perception of yellow by long exposure to a tropical light filtering through a brown or yellow lens.</p>
+<p>There is also a strong presumption that the coloration of the lenses is due to a migration of pigment, which takes place during the development of cataract in the East, a migration which is directed from the pigmentary retina, and probably from other parts as layer of the well, towards and above into the cataracts.</p>
+<p>the developing hypothesis is correct, we might assume that the retina is more in an adverse sense when likely to be functionally affected afforded by the its deprived protection ordinarily pig-</p>
+<p>In order to test this, the author some years mentary layer. ago made a systematic examination of a large number of eyes from which cataracts had recently been removed, with the object of ascertaining whether cyanopsia was complained which those cases the choroidal principally only, vessels were seen to stand out with unusual distinctness under</p>
+<p>The examination.</p>
+<p>discoloration depth ophthalmoscopic of the lenses was at the same time noted in each case.</p>
+<p>The results obtained appear to favour the views we have above were not but conclusive enunciated, they sufficiently</p>
+<p>It must be justify the formation of a decisive opinion. membered that, whilst a tinge of colour runs through most of the cataractous lenses removed in the East, there are very wide variations, not only in the depth of the pigmentation,</p>
+<p>Some of them are but also in the actual coloration present. yellow, some reddish-brown, some almost coal black, with every intermediate shade between.</p>
+<p>is possible that our investifor want with assistance the failed competent gations</p>
+<p>An interesting field for spectroscopic analysis of the lenses.</p>
+<p>That research metabolic here presented.</p>
+<p>deep-seated changes accompany the development of a cataract has been shown by J. Burdon Cooper, and it seems not unlikely that the apparent prevalence of lenticular opacities in tropical countries may be closely bound up with the metabolic changes we have described.</p>
+<p>is probable that the retinal pigment is not the only source of the deep discoloration of the layer</p>
+<p>A point in favour of lenses met with by surgeons in India. the argument we have been elaborating is that some years analysis by MacMunn ago McHardy the the published obtained from black the cataract. spectrum pigment This was found to be quite distinct from blood-pigment, and to be cell- pigment, which allied the coloration gives ectodermal structures in animals of the of the</p>
+<p>(Trans, U.K., 1882).</p>
+<p>To collect the 780 cases now under review has taken over years, and twelve indebted the writer</p>
+<p>Major deeply Kirkpatrick for his great generosity in allowing his 230 cases, the later ones of the series, to be made use of in this paper. Throughout all these years one definite purpose has been kept the value forefront ascertain the real lens viz.,</p>
+<p>After making allowance the for couching.</p>
+<p>every possible is a standing menace fact remains that he vaidyan, the and</p>
+<p>His methods should that society, suppressed. are crude, filthy, and dangerous; his results are so appalling that anyone unacquainted with the ignorance and credulity of the Indian ryot would think it impossible for him to continue</p>
+<p>His impudent lying includes not merely a grossly to exist.</p>
+<p>his own but statement extends exaggerated successes, to the most barefaced falsehoods as to the nature of the results</p>
+<p>It may be in European obtained permissible hospitals. quote one instance unfortunately, far from a solitary one in</p>
+<p>Some years ago a peasant, who had had Madras experience. a cataract removed in the Government Ophthalmic Hospital, and whose there were most treatment recollections his</p>
+<p>On the kindly, returned for operation on the second eye. steps of a temple, within a hundred yards from our operating this man, who had travelled several hundred miles theatre, for aid, was induced, by a tissue of impudent lies, to sit down</p>
+<p>A few days later he presented himand submit to couching. self at the out-patient room with panophthalmitis.</p>
+<p>There and branch disease treatment</p>
+<p>India ophthalmic which so profoundly impresses the Western surgeon's imagina-</p>
+<p>Remember that cataract strikes a man down tion as this one. in his maturity, at a period of his life when he has begun to earlier years of toilsome the benefits his reap industry. His pay and his home expenses are both alike at their maxi-</p>
+<p>He is treading the higher rungs of the official or business mum. ladder, and is endeavouring afford his children the best</p>
+<p>Few pictures are more education in his power.</p>
+<p>pitiful than that of such a man passing hopefully down an avenue of credulity and ignorance to a fate to which death itself is often pre-</p>
+<p>On the of a great and lifelong darkness. ferred, the horror other hand, Government, the protector of the stands poor, by powerless to interfere, and supinely watches this catastroof human energy.</p>
+<p>The cords that bind the phic waste dividuals are woven a million-fold together to tie the hands of the rulers more securely</p>
+<p>Every -civilized nation of tostill.</p>
+<p>its duty to as a principle, that day recognises first protect its people from avoidable harm, and that to deal with</p>
+<p>That men preventable blindness is one of its primary duties. and women, who ought to be burden-bearers, should be thrown instead as a burden on their relatives or on the is a</p>
+<p>State,</p>
+<p>One does not presume to social evil of no small magnitude.</p>
+<p>It would obviously be blame either the State or the people. idle and wrong to do so.</p>
+<p>The plain indication is to arouse the medical conscience of the country, to start men thinking of</p>
+<p>; and so to introduce a the evils which are so rife in the land ferment, as it were, into the medical mind of India, and then to leave it to do its work.</p>
+<p>It is not suggested that the country</p>
+<p>The legislation on the not for are subject.</p>
+<p>people ripe</p>
+<p>There aie, however, two distinct avenues along ready for which an advance may safely be made the viz., syste-</p>
+<p>Government matic dissemination knowledge through</p>
+<p>(2) the improvement of ophthalagencies amongst the people</p>
+<p>A movement in these two directions mic medical education. is already on foot, and in time it will bear much fruit. BEING THE HUNTERIAN LECTURES DELIVERED BEFORE THE</p>
+<p>ROYAL COLLEGE OF SURGEONS OF ENGLAND ON</p>
+<p>FEBRUARY ig AND</p>
+<p>21, 1917 THE material at our of 54 globes, the disposal consists great majority of which were removed in the Madras Ophthalmic Hospital in the period from 1911 to 1915, though some are of much</p>
+<p>They were placed in 5 per cent, formalin older date. immediately on removal, and were subsequently frozen and</p>
+<p>In a number of instances one half of the eye was bisected. submitted to microscopic examination after suitable sectioning. Each of the half-globes and a number of microscopic specimens have been photographed for purposes of illustration.</p>
+<p>It will be convenient to classify our observations under a number of separate headings. The Various Directions in which Dislocation of the Lens found to have taken place.</p>
+<p>Before considering this subject in the light of the pathois necessary to make certain logical specimens before preliminary statements</p>
+<p>1. Inasmuch as all our material is derived from blinded is obvious that we are dealing with the coucher's eyes, alone, and are excluding</p>
+<p>In a very failures his successes. large percentage of the latter the lens is seen, during life, to vitreous, apparently untrammelled in the floating freely by adhesions.</p>
+<p>2. The position in which we find the lens on bisection of the eyeball is not necessarily that into which it was thrust at the time of operation, for the changes which occur in the eye as a result of inflammatory action may profoundly alter the lens was forced by into which the the position originally</p>
+<p>Nor must we forget that in those globes, in which coucher.</p>
+<p>tethered by the not cataract adhesions, gravity tightly plays a part.</p>
+<p>Having thus cleared the ground, we may start with the statement that, though the lens may be displaced in any direcbackward within the tion sclero-corneal dislocations coat, are by far the most common, whilst forward ones were only found 4 times in the whole series of 54 globes.</p>
+<p>None the less, each of these latter cases possesses considerable interest.</p>
+<p>Forward</p>
+<p>Dislocations.</p>
+<p>the couching limbus, and strument passed through the the track of the wound can be plainly followed in microscopic sections.</p>
+<p>The ciliary body was pushed bodily away from the sclera, and the lens nucleus was forcibly thrust into the space formed by this is to be seen imbedded in a</p>
+<p>II., Fig. cyclodialysis mass of inflammatory exudate, whilst its capsule, with some of the cortex, lies in the normal situation.</p>
+<p>In No. 44 the capsule and the nucleus of a Morgagnian the vitreous chamber (PL seen cataract are floating</p>
+<p>During life the nucleus frequently passed backwards Fig. n). and forwards between the aqueous and vitreous cavities.</p>
+<p>The same phenomenon, though rare, has been observed in other couched eyes.</p>
+<p>(3) No. 6 1 is probably an instance of the same kind of thing having happened at an earlier period (PI. II., Fig.</p>
+<p>Now, however, the small dark Morgagnian nucleus is seen fixed in the lower part of the anterior chamber, into which it doubtless gravitated by its own weight, and there set up inflammatory mischief, which led to its adhesion to the surrounding parts, and to its becoming fixed in situ by the formation of organising exudate.</p>
+<p>In No. 108 the only evidence of lens material present was the capsule of a Morgagnian cataract, which lay impacted in the lower part of the anterior chamber (PI. II., Fig. 13).<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">1</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="968">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="968">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 41–54 of the <a href="https://archive.org/details/indianoperationo00elliiala">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p52-1">
+<p>The whole series of specimens has been presented to the Royal College</p>
+<p>The present chapter forms a descriptive catalogue of Surgeons of England.</p>
+<p>The original Madras numbers within the of the most instructive of them. bottles have been retained, and are here quoted for ready reference.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-indian-coucher-and-his-habits.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. THE INDIAN COUCHER AND HIS HABITS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. THE INDIAN COUCHER AND HIS HABITS
+</div>
+</div>
+</a>
+<a href="pathological-anatomy-of-couched-eyes.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. PATHOLOGICAL ANATOMY OF COUCHED EYES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. PATHOLOGICAL ANATOMY OF COUCHED EYES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
