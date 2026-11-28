@@ -1,0 +1,901 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-237575-text/appendix-v.html">
+<link rel="prev" href="appendix-iii-a.html">
+<link rel="next" href="appendix-v-d.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-v_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Report on Indian Labour Emigrating to Ceylon and Malaya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-indian-labour-emigrating-to-ceylon-and-malaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT ON INDIAN LABOUR EMIGRATING TO CEYLON AND MALAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-indian-labour-emigrating-to-ceylon-and-malaya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT ON INDIAN LABOUR EMIGRATING TO CEYLON AND MALAYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-malay-peninsula.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART II. – MALAY PENINSULA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III-A
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-v_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V (d)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V (e)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V (f)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-vi-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VI (b)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices-to-part-ii-malaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES TO PART II-MALAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (a)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (c)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (f)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-g.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (g)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xvi-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVI (a)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xvi-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVI (b)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xvii-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVII (a)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-v_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-v">APPENDIX V<a class="headerlink" href="#appendix-v" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-v_1">APPENDIX V<a class="headerlink" href="#appendix-v_1" title="Permanent link">&para;</a></h2>
+<p>(See paragraph 47 of Ceylon Report).</p>
+<p>ORDINANCE No. 9 OF 1912.</p>
+<p>An Ordinance to consolidate and amend the Ordinances relating to the medical wants of labourers in plasting districts. HENRY MCCALLUM. WHEREAS it is expedient to consolidate and amend the Ordinances relating to the medical Pramble. wants of labourers in planting districts : Be it therefore enacted by the Governor of Ceylon, by and with the advice and concent of the Legislative Council thereof, as follows</p>
+<p>CHAPTER I.</p>
+<p>Preliminary.</p>
+<p>1. This Ordinance may be cited as "The Medical Wants Ordinance, No. 9 of 1912."</p>
+<p>Short title.</p>
+<p>2. In this Ordinance, unless the context otherwise implies-"Medical Officer" includes any district medical officer and any officer of the Medical Definitions. Department charged with duties of supervision or inspection in connection with estates.</p>
+<p>"District Medical Officer" includes district medical assistant, visiting medical officer, and visiting apothecary."Estate" means any estate in which labourers are employed having ten acres of land actually cultivated in tea, rubber, coffee, cacao, cardamoms, coca, camphor, pepper, or cinchona."Government Agent" includes Assistant Government Agent.</p>
+<p>"Hospital" means any Government hospital. "Bispensary" means any Government dispensary."Labourer" means a labourer employed upon an estate and includes kangany and femalelabourer, and any child or other relative of a labourer resident upon the same estate."Immi 1909.</p>
+<p>"Prescribed" means prescribed by rules made under this Ordinance or, in the absence of such rules, by departmental rules or orders."Superintendent" means any person in the immediate charge of an estate.</p>
+<p>CHAPTER II</p>
+<p>Organization of Estates Medical Districts.</p>
+<p>3. It shall be lawful for the Governor, by order in Executive Council, to declare any district Governor of the Colony an estates medical district for the purposes of this Ordinance, and to define the estates limits of the district by reference to the estates comprised therein.</p>
+<p>medical districts.</p>
+<p>4. There shall be established for every medical district such hospitals and dispensaries as District hospitals and may be necessary for the medical wants of the estates of the district.</p>
+<p>dispensaries.</p>
+<p>District</p>
+<p>5. The Governor may appoint district medical officers and apothecaries for any estates medical district at such salaries as may from time to time be provided by the Legislature, and with such duties as he may from time to time determine.</p>
+<p>medical officers.</p>
+<p>CHAPTER III</p>
+<p>Duties of Medical Officers.</p>
+<p>6. It shall be the duty of a district medical officer for the purposes of this Ordinance-</p>
+<p>(a) Upon the written request of a superintendent, to visit any sick labourer upon his Duties of district estate;</p>
+<p>medical</p>
+<p>(b) To direct the removal to hospital of any such sick labourer whose removal he may officer. consider necessary;</p>
+<p>(c) To attend upon all such labourers who at the direction of a district medical officer or otherwise may be admitted to hospital. 7. It shall be the duty of every medical officer (being a duly qualified medical practitioner Duties of medical under sections 12 and 13 of Ordinance No. 2 of 1905) for the purposes of this officer as officer as toinspection of Ordinance from time to timeestates.</p>
+<p>(a) To visit the estates within his district, or any other estate which he may be specially directed to visit, and to inspect the sanitary condition thereof;</p>
+<p>(b) To examine the labourers on such estates for the purpose of ascertaining their condition of health, and whether they have been duly vaccinated;</p>
+<p>(c) To inspect all children under the age of one year resident upon such estates, and to give directions to the superintendent for their proper care and nourishment;</p>
+<p>(d) To direct the removal to hospital of any sick labourer whose removal he may consider necessary;(e) To draw the attention of the superintendent to any defect in the sanitary condition of</p>
+<p>(f) If any estate has an estate hospital or dispensary, to inspect such hospital or dispensary;
+(g) To report to the Principal Civil Medical Officer on all or any of the above matters.</p>
+<p>8. Any person who shall wilfully obstruct any medical officer acting in the discharge of his Obstruction of medical duties under this chapter shall be guilty of an offence against this Ordinance. officer an offence.</p>
+<p>CHAPTER IV.</p>
+<p>Rights, Duties and Obligations of Superintendents, etc.</p>
+<p>9. Any superintendent shall be entitled- Rights of superinten-dents.</p>
+<p>(a) To medical attendance by a district medical officer upon any sick labourer upon his estate:</p>
+<p>(b) To the reception at a hospital (subject to the accommodation of the hospital) of any labourer who in the opinion of a district medical officer ought to be admitted to the hospital;</p>
+<p>(c) To the free supply from the Medical Department for the purpose of any estate hospital or dispensary of all such prescribed drugs as he may require for the medical wants ofhis labourers to a value not exceeding fifty cents per labourer per annum;</p>
+<p>(d) To the supply at cost price from the Medical Department or from a Government dispensary of all such prescribed drugs as he may reasonably require for the medical wants of his labourers other than those authorized by the last preceding paragraph. Charges</p>
+<p>10. The following sums shall be payable by every superintendent in respect of medical payable byexperintenservices rendered under this Ordinance</p>
+<p>(a) In respect of every visit to an estate for the purpose of attendance on any sick dent.</p>
+<p>labourer, or labourers, two rupees and fifty cents;</p>
+<p>(b) In respect of the maintenance of a sick immigrant labourer in a hospital for each day's maintenance, thirty cents, or such other sum as may from time to time be prescribed.</p>
+<p>Provided that the liability in respect of such last-mentioned charge shall not extend beyond a period of sixty days.</p>
+<p>11. All amounts due under the last preceding section shall be a debt to the Crown recoverable from the proprietor of the estate, and shall constitute x charge upon the estate. Liability for oharges.</p>
+<p>12. (1) It shall be the duty of every superintendent— (a) To maintain the lines of his estate and their vicinity in a fair sanitary condition; Duties of superinten-dents.</p>
+<p>(a) To maintain the lines of his estate and their vicinity in a fair sanitary condition;
+(b) To inform himself of all cases of sickness on his estate, and to take such steps as he may deem best for the im</p>
+<p>(f) To supply at the cost of the estate every female labourer resident upon the estate, and giving birth thereon to a child, with sufficient food and lodging for one month after the birth of such child, and to take care that the female labourer be not required to work on the estate for one month, unless the district medical officer shall report sooner that she is fit to work;</p>
+<p>(g) To see that all children under the age of one year resident upon the estate receive proper care and nourishment, and to comply with all directions given by a medical officer under section 7(c)</p>
+<p>(?) Any superintendent who shall wilfully make default in the performance of any of his duties under this section shall be guilty of an offence against this Ordinance.</p>
+<p>13. (1) It shall be the duty of every kangany employed upon an estate to give information Duties of to the superintendent of every birth, death, and case of sickness in his gang.(2) Any kangany who shall fail so to do shall be guilty of an offence against this kanganies.</p>
+<p>Ordinance.</p>
+<p>CHAPTER V.</p>
+<p>Recovery of Charges.</p>
+<p>14. When any sum of money shall be payable- Government</p>
+<p>(a) In respect of drugs supplied under section 9(d); Agent to givenotice of</p>
+<p>(b) In respect of medical services under section 10it shall be the duty of the Government Agent to give notice in writing to the sums due.</p>
+<p>superintendent of the estate in respect of which the same is payable, requiring the payment thereof within one month after such notice.</p>
+<p>15. In default of such payment it shall be lawful for the Government Agent or any person Power to seize authorized by him in writing in that behalf to seize from time to time all the crops, live stockand implements, or any part thereof, found on the estate liable in respect of such sum, or any property indefault of payment.</p>
+<p>other article or thing whatsoever belonging to the proprietor or any of the proprietors of such estate, until the full amount due by such estate shall be recovered.</p>
+<p>Power to</p>
+<p>16. If there be no sufficient orop, live stock, or implements on such estate ito realize the seise timber amount due, it shall be lawful for the Government Agent or other person authorized as aforesaid and m atorial to cause the timber on-the said estate to be cut, or the materials of the buildings erected thereon of buildings. to be removed and to seize the same.</p>
+<p>Power to sell</p>
+<p>17. At any time after thirty days from the date of seizure, unless the sum due shall be property sooner paid, with the costs and charges incurred in respect of such seizure, it shall be lawful for seized. such Government Agent or any person as aforesaid to sell the property so seized by publicauction. Provided that perishable property may be sold at any time after the date of such seizure.</p>
+<p>18. No seizure shall take place under this chapter for any sum of money which shall have No seizure for arrears. been in arrear for a period of one year.</p>
+<p>Removal of</p>
+<p>19. Any property seized under this chapter may be removed for safe custody pending the property sale thereof, to such place as the person directing the seizure may think fit.</p>
+<p>seized.</p>
+<p>Possession of</p>
+<p>20. In the case of the seizure of any property which cannot conveniently be removed, it shall be lawful for the person making the seizure to place and keep a person in possession removable. thereof pending such sale.</p>
+<p>21. The costs and charges of seizure and sale shall also be payable from the proceeds of the costs of seizure and property seized, and they shall be as follows sale.</p>
+<p>(1) For cost of proceeding to the house or land of the party in default in order to seize property, a charge not exceeding eight per centum on the amount due.</p>
+<p>(2) For removal of the goods seized, in case such removal takes place, a charge not exceeding eight per centum on the amount due.(3) For keeping the same in safe custody in case of such removal, a charge not exceeding one rupee per day.</p>
+<p>(4) For keeping a person in possession, if the goods seized are not removed, a charge not exceeding one rupee per day.</p>
+<p>(5) For the expenses of sale, where any takes place, a charge not exceeding two and a half per centum on the nett proceeds of the sale. 22. It shall be lawful for the Government Agent or person authorized as aforesaid to break Building open or cause to be broken open in the daytime any house or building for the purpose of seizing may be property in pursuan broken open. house or building three clear days previously a notice of his intention so to do. 23. In the event of a sale of property seized, the Government Agent at whose instance such Beturn of seizure was made shall, after deducting the amount due by the defaulter, and also the costs and overplus charges payable the owner of the property sold. 24. Whoever shall wilfully obstruct any person in the performance of any duty imposed Obstruction of persons of this chapter, shall be guilty of an offence against this Ordinance. Obstruction of persons this chapter.</p>
+<p>of personsacting underthis chapter.</p>
+<p>पत्यमव जयत</p>
+<p>CHAPTER VI.</p>
+<p>Medical Wants Committee.</p>
+<p>25. There shall be established a Committee, to be called the Medical Wants Committee, Constitution of MedicalWants consisting of such members, official and unofficial, as the Governor may from time to time appoint. Provided that three of such members shall be persons whose names are submitted to Committee. the Governor by the Planters' Association of Ceylon.</p>
+<p>26. The Medical Wants Committee shall advise the Governor-</p>
+<p>Duties of</p>
+<p>(a) On the requirements of labourers as regards the construction of hospitals and dispen-</p>
+<p>MedicalWants saries;</p>
+<p>(b) On the annual statement prepared under section 30, and the estimate to be framed Committee thereon;</p>
+<p>(c) On the rebates to proprietors authorized by section 27;</p>
+<p>(d) On all rules made under this Ordinance;</p>
+<p>(e) Generally on all such matters relating to the administration of this Ordinance as the Committee may desire to bring to the notice of the Governor, or as the Governor may refer to it for advice.</p>
+<p>27. When the proprietor of an estate or group of estates has at his own cost made provision Power to to the satisfaction of the Principal Civil Medical Officer for the medical treatment of the labourers grant rebates employed on such estate or group of estates, the Medical Wants Committee may at its discretion proprietors and subject to rules made under section 32, allow to such proprietor a rebate of the whole or part of the duties paid under section 28 on the exportation of the produce of such estate or group of estates.</p>
+<p>CHAPTER VII.</p>
+<p>Financial Provisions. Expenses ofOrdinance to</p>
+<p>28. The Legislative Council may from time to time by resolution impose duties on the exportation of tea, rubber, coffee, cacao, cardamoms, coca, camphor, pepper, and cinchona, at such be met byexport duty rates as the Council may deem sufficient for the purpose of meeting the expenses of the adminis on certain tration of this Ordinance, in so far as the same are not herein otherwise provided for. products. Annual</p>
+<p>29. For the purpose of estimating the amount for which it may be necessary to make profinancial vision under the last preceding section, it shall be the duty of the Principal Civil Medical Officer statement.</p>
+<p>to prepare annually for submission to the Legislative Council a financial statement of the expenses of the administration of this Ordinance. Debit side of</p>
+<p>30. The said statement shall contain on the debit side of the account the following statement expenses</p>
+<p>(a) Any deficiency brought forward on the working of the account for the period of twelve months anterior to that covered by the statement.</p>
+<p>(b) A pro rata share of the actual expenditure (including salaries of staff) during the twelve months immediately preceding the date up to which the statement is made up of all hospitals in which immigrant labourers have been treated, based upon the proportion which the number of days passed by the said immigrant labourers in the said hospitals bears to the number of days passed by other patients in the same hospitals.</p>
+<p>(c) A pro rata share of the actual expenditure (including salaries of staff) during the same period of twelve months of all dispensaries at which immigrant labourers have been treated, based upon the proportion which the number of visits paid by the said immigrant labourers to the said dispensaries bears to the number of visits paid by other patients to the same dispensaries.</p>
+<p>(d) In the case of all hospital or dispensary buildings completed after the commencement of this Ordinance, which the Governor, with the advice of the Medical Wants Committee, shall determine to have been primarily constructed for the accommodation of immigrant labourers.</p>
+<p>such an annual amount as would be sufficient to liquidate the cost of construction of the said buildings, together with interest at four per centum per annum on any unliquidated amount, in twenty-five equal annual instalments, until the said cost of construction is so liquidated amount, in(e) In the case of all other expenditure properly chargeable to a capital account uponsuch hospitals and dispensaries, primarily maintained for the accommodation of immigrant labourers, an annual amount calcudated upon the same basis.</p>
+<p>(f) The cost price of all drugs supplied to superintendents under section 9(d) during the aforesaid period of twelve months.</p>
+<p>(g) All miscellaneous expenses incidental to the administration of this Ordinance during the same period.31. The said statement shall contain on the credit side of the account- Oredit side of statement.</p>
+<p>(a) Any surplus brought forward on the working of the account for the period of twelve months anterior to that covered by the statement;</p>
+<p>(b) The amount of all sums recovered as visiting or maintenance fees under section 10 during the twelve months preceding the date up to which the statement is made up;</p>
+<p>(c) The amount of all fines recovered in respect of all offences against the Ordinance during the same period;</p>
+<p>(d) The amount of all sums received as the cost price of drugs supplied to superintendents under section 9 (d) during the same period;</p>
+<p>(e) The amount of the export duty collected under section 28 during the same period;</p>
+<p>(f) An annual contribution out of moneys provided by the Legislative Council of an amount equal to fifteen per centum of the total expenses of the administration of this Ordinance during the same period, as shown by the debit side of the account.</p>
+<p>CHAPTER VIII.</p>
+<p>Miscellaneous Governor</p>
+<p>2. (1) The Governor in Executive Council may make rules regulating- Council may</p>
+<p>(a) The fees payable to district medical officers by superintendents and persons other make rules.</p>
+<p>than labourers engaged upon estates for medical attendance and for medicines dispensed at dispensaries;</p>
+<p>(b) The management of estate hospitals and dispensaries; (c) The supply of drugs to superintendents from dispensaries and from the Medical</p>
+<p>The management of estate hospitals and dispensaries;</p>
+<p>Department;</p>
+<p>(d) The powers and duties of hospital visitors;
+(e) The conditions subject to which rebates will be allowed under section 27, and the evidence which will be required in support of applications for rebate;</p>
+<p>(f) The form in which, and the time within which, applications for rebate should be made;</p>
+<p>(g) The manner in which such rebates shall be made, and generally on all matters - connected with the allowance thereof;</p>
+<p>(h) Any other matters necessary for the administration of this Ordinance that cannot be provided for by departmental rules and orders. (2) All such rules shall be laid as soon as conveniently may be before the LegislativeCouncil, and if a resolution is passed within forty days of their being laid before the Legislative Council praying that any rule shall be annulled, such rule shall thenceforth be void, but without prejudice to anything done thereunder. 38. The Legislative Council may, from time to time, by resolution amend the definition of Power of Governor in "estate " in section 2 by the addition of any agricultural product to the list of agricultural Council toproducts therein enumerated, or by the elimination of any agricultural product from the said amendlist, and any suc estate andlist of imposition of duty on exportation, as the case may be, under section 28.</p>
+<p>agricultural products.</p>
+<p>34. (1) Any person convicted of any offence under this Ordinance shall be liable to a fine Penalty for offences. not exceeding five hundred rupees. (2) Every such offence shall be triable by a Police Magistrate, and such Magistrate shall have power to impose the full penalty provided for by this section, notwithstanding any limitation of the ordinary jurisdiction of such Magistrate.</p>
+<p>35. This Ordinance shall come into operation on such date as the Governor, by Proclamation Commence in the "Government Gazette," shall appoint.</p>
+<p>ment of</p>
+<p>Ordinance.</p>
+<p>36. (1) Pending the imposition of the duties authorized by section 28, the duties authorized Transitory provis ons. by section 4 of Ordinance No. 9 of 1882 shall continue to be levied and applied as though the said Ordinance were unrepealed.</p>
+<p>(2) Any district appointed an estates medical district under any Ordinance hereby repealed shall continue as an estates medical district under this Ordinance, until provision is otherwise made under this Ordinance.</p>
+<p>(3) All medical officers and apothecaries acting as district medical officers or apothecaries for the purpose of any Ordinance hereby repealed (whether in pursuance of that Ordinance or otherwise) shall continue to act as district medical officers and apothecaries under this Ordinance, until provision is otherwise made under this Ordinance.</p>
+<p>37. The Ordinances enumerated in the schedule hereto are hereby repealed.</p>
+<p>Repeal</p>
+<p>Schedule.</p>
+<p>Ordinance No. 17 of 1880.</p>
+<p>Ordinance No. 5 of 1905.</p>
+<p>Ordinance No. 9 of 1882.</p>
+<p>Ordinance No. 12 of 1910.</p>
+<p>Passed in Council the thirty-first day of May, one thousand nine hundred and twelve.</p>
+<p>A. G. CLAYTON,</p>
+<p>Clerk to the Council.</p>
+<p>Assented to by His Excellency the Governor the eighteenth day of June, one thousand nine hundred and twelve.</p>
+<p>HUGH OLIFFORD,</p>
+<p>Colonial Secretary.</p>
+<p>APPENDIX V (b).</p>
+<p>[Extract from the "Ceylon Government Gazette" No. 6555 of April 4, 1913.]</p>
+<p>"THE MEDICAL WANTS ORDINANCE, No. 9 OF 1912."</p>
+<p>It is hereby notified, in terms of section 30 (e) of the Ordinance No. 9 of 1912, that His Excellency the Officer Administering the Government has been pleased, with the advice of the Medical Wants Committee, to declare the following hospitals and dispensaries to be primarily maintained for the accommodation of immigrant labourers. The notification dated January 29, 1913, published in the Gazette of the 31st idem, is cancelled :-</p>
+<p>Hospitals with dispensaries.</p>
+<p>Dispensaries.</p>
+<p>Western Province.</p>
+<p>Neboda.</p>
+<p>Central Province.</p>
+<p>Deltota.</p>
+<p>Gammaduwa.</p>
+<p>Dikova.</p>
+<p>Nanu-ova.</p>
+<p>Dimbula.</p>
+<p>Rangalla.</p>
+<p>Dolosbage.</p>
+<p>Wattegama.</p>
+<p>Kelebokke.</p>
+<p>Lindula</p>
+<p>Ma~keliya.</p>
+<p>Pussellawa.</p>
+<p>Ramboda.</p>
+<p>Uda Pussellawa.</p>
+<p>Hospitals with dispensaries.</p>
+<p>Dispensaries.</p>
+<p>Southern Province.</p>
+<p>Deniyaya.</p>
+<p>Elpitiya.</p>
+<p>Province of Uva.</p>
+<p>Haputale.</p>
+<p>Namunukula.</p>
+<p>Koslanda.</p>
+<p>Lunugala</p>
+<p>Moneragala.</p>
+<p>Province of Sabaragamuwa.</p>
+<p>Karawanella.</p>
+<p>(By His Excellency's command) COLONIAL SECRETARY'S OFFICE, COLOMBO,</p>
+<p>L. W. BOOTH,</p>
+<p>April 2, 1913.</p>
+<p>Acting Colonial Secretary.</p>
+<p>APPENDIX V (c).</p>
+<p>"THE MEDICAL WANTS ORDINANCE, No. 9 OF 1912."</p>
+<p>It is hereby notified that His Excellency the Officer Administering the Government, with the advice of the Executive Council, has, under and by virtue of the powers in him vested by section 32 (1) of "The Medical Wants Ordinance, No. 9 of 1912," been pleased to make the following rules.</p>
+<p>(By His Excellency's command) COLONIAL SECRETARY'S OFFICE, COLOMBO,</p>
+<p>L. W. BOOTH,</p>
+<p>February 20, 1913.</p>
+<p>Acting Colonial Secretary. Rules under section 32 (1) of "The Medical Wants Ordinance, No. 9 of 1912."</p>
+<p>A.-Fees payable to District Medical officers. By Superintendents and persons other than labourers engaged upon estates for medicalattendance and for medicines dispensed[at dispenseries :--(a) Visit and medical attendance at patients' own place of residence, for them illness).</p>
+<p>(b) For midwifery: Rs. 125, to include three subsequent visits.
+(c) Vaccination: Rs. 15.</p>
+<p>(a) Medical attendance at doctor's house or dispensary, or for prescription by letter: Rs. 3.75. 2. By Assistant Superintendents :--* (a) Visit and medical attendance at patients' own place of residence, for themselves,
+wives, and children : First visit, Rs. 7.50; subsequent visits, Rs. 5.25</p>
+<p>(b) For midwifery: Rs. 75, to include three subsequent visits.
+(c) Vaccination: Rs. 10.</p>
+<p>(d) Medical attendance at doctor's house or dispensary, or for prescription by letter: Rs. 2.50.</p>
+<p>3. By clerks, conductors, teamakers, carpenters, masons, kanakapillais, storekeepers, chauffeurs, domestic servants, and employés of similar status :------------------------------------ wives, and children : Rs 3 for each visit.</p>
+<p>(b) For midwifery: Rs. 15.
+(c) Vaccination: Rs 3, or free at the dispensary.</p>
+<p>(d) Medical attendance at doctor's house or dispensary, or for prescription by letter: Re. 1.</p>
+<p>Note.-The scale of fees for Medical Officers includes transport. The fee for vaccination includes the lymph.</p>
+<p>4. In the absence of an efficient private dispensary or drug store, prescriptions for the above 1, 2 and 3 may be dispensed at a Government dispensary at the same rate as for Government servants, viz. :-</p>
+<p>CENTS.</p>
+<p>Mixtures and draughts, per ounce ..</p>
+<p>Lotions, injections, gargles, per ounce</p>
+<p>Pills and powders, each<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">1</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">2</a></sup> 0.—The supply of drugs to Superintendents from dispensaries and from the Medical Department.</p>
+<p>5. Superintendents may obtain such drugs as those prescribed in Appendix A at cost price from Government dispensaries to the total value of Rs. 5 for cash with order, provided that no quantity of any one drug of the value of more than Re. 1 shall be supplied at any one time; and from the Civil Medical Stores, Colombo, to any amount, on application to the Superintendent on Medical Form 159 accompanied by a remittance. 6. Superintendents of estates having a dispensary with a qualified apothecary may havesuch prescribed drugs free of payment to the extent of 50 cents worth per head of the estate labour population per annum.</p>
+<p>7. The free drugs supplied to estate dispensaries by Government are for the use of estate labourers exclusively, and shall not be put to any other use whatever.</p>
+<p>8. In requisitioning for free drugs for an estate dispensary, Superintendents of estates must confine themselves to the list of drugs published in Appendix A.</p>
+<p>9. The half-yearly requisitions for free drugs, to be despatched within a month, must reach the office of the Principal Civil Medical Officer on or before the dates given below :--</p>
+<p>For estates in the Central Province on January 10 and June 10.</p>
+<p>For estates in the Uva and Southern Provinces on March 1 and August 1.</p>
+<p>For estates in the Sabargamuwa and North-Western Provinces on April 1 and October 1</p>
+<p>For estates in the Western Province on May 1 and November 1.</p>
+<p>Drugs required between the half-yearly requisitions shall be applied for by an intermediate requisition (Medical Form 166).</p>
+<p>10. Quinine and tincture of opium shall be applied for separately from other drugs, on Medical Form 166 for quinine, and on Opium Form No. 1 for tincture of opium. 11. All columns of requisition forms must be accurately filled up. The "Remaining" column must show the actual amount in stock at date of requisition. Requisitions shall be signed by the Superintendent of the estate, and be accompanied by a certificate as in Appendix B.</p>
+<p>D .- The Powers and Duties of Hospital Visitors. 12. Hospitals will be open daily at any time between the hours of 6 a.m. and 6 p.m. for the visits of Official and Un-official Hospital Visitors.</p>
+<p>13. The Medical Officer in charge of the hospital or, in his absence, the next senior officer of the hospital staff, shall accompany the Visitor on his inspection.14. It is desirable that Un-official Visitors should ascertain whether the patients have anycomplaints, and, if so, that they should inquire into them Book.</p>
+<p>15. The quality and quantity of the food supplied to the patients and the cleanliness and tidiness of the hospital and its surroundings are important subjects for inspection.</p>
+<p>16. The perusal of the official records does not necessarily come within the scope of the Un-official Visitor's inspection. 17. Visitors are not competent to give orders, and shall avoid offering criticism, except in the form of remarks and observations recorded in the Visitors' Inspection Book, which will be submitted to them, containing questions to which it is desirable that full answers should be recorded.</p>
+<p>E_{i}-Rules framed under section 32 (i) (e) for the guidance of Estate Proprietors desirous of qualifying for Rebate under section 27.</p>
+<p>18. New estate hospitals shall be erected in open clearings as far removed as possible from jungle and swamps. Where possible a space of not less than 100 feet all round shall be kept clear of jungle, and only ornamental cultivation should be permitted within that area.</p>
+<p>19. The accommodation required for the number of patients shall be in a proportion of not less than two beds for every 100 labourers employed, exclusive of wards for bowel diseases, which shall be to the extent of one per cent at least of the labour force, male and female. In the event of serious overcrowding occurring in an estate hospital, the erection of temporary accommodation may be permitted.</p>
+<p>20. Separate accommodation shall be provided for males and females. 21.* Estate hospitals, dispensaries and latrines constructed subsequent to these rules cominginto force shall be in accordance with plans approved by the Medical Wants Committee. Copies of type plans can be obtained on application to the Secretary, Medical Wants Committee,Colonial Secretary's Office, Colombo.</p>
+<p>22. A bed shall be provided for each patient, and the minimum superficial area allowed for each bed in ordinary wards shall be 60 square feet, and 90 square feet in wards for infectious o. dirty cases. The cubic space shall not be less than 900 and 1,200 feet respectively per bed.<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">3</a></sup> 23. Kitchen, mortuary, earth-closet and bathrooms shall be erected for each estate hospital at a suitable distance from the wards.</p>
+<p>24. A dispensary and quarters for the medical staff and servants shall be provided at each estate hospital.</p>
+<p>25. The beds for the patients shall consist of three separate hard wood planks each 10 inches wide, and of uniform thickness, resting on iron trestles.</p>
+<p>26. Efficient mosquito curtains or gnat-proofing in malarious districts shall be provided.</p>
+<p>27. Two suits of estate hospital clothing and one pillow shall be provided per bed, and cumblies or blankets in the proportion of three for every two beds. 28. Bed pans and other utensils shall be provided for patients unable to leave the wards.Enamelled iron chamber pots with covers shall be provided for all diarrhœa and dysentery cases. The excreta of all infectious bowel diseases shall be disinfected before being disposed of.</p>
+<p>29. All articles of equipment shall be cleansed as often as may be necessary. 30. The scales of diets and the quality shall be those set out in Appendix C,* but extraarticles of diet and medical comforts shall be provided as ordered by the Medical Officer in charge of the estate hospital.</p>
+<p>31. The medicines specified in Appendix A shall be kept in stock in each estate hospital with the necessary apparatus for compounding and dispensing.</p>
+<p>32. The instruments and appliances provided shall be in accordance with modern requirements, subject to the approval of the Principal Civil Medical Officer.</p>
+<p>33. The number of male and female attendants shall not be in a less proportion than one for every ward of twelve beds, and chobies and scavengers shall be employed in sufficient numbers.</p>
+<p>34. The officer in charge of an estate hospital shall live in the immediate vicinity of the building ; subject to supervision, he shall have the immediate care of all estate hospital patients, and shall see that all treatment ordered is carried out. 35. The officer in charge shall see that the estate hospital is kept clean and in good order.Each ward shall be swept twice a day, and the floor washed once a week at least. Latrines shallbe cleansed twice daily, and the manner. 36. The officer in charge shall see that the supply of medicines is sufficient, that poisonsare kept under lock and key in a separate place, and that the instruments and general equip-ment of the hospital are in order. H supplies and all extras.</p>
+<p>37. An attendance register of the staff shall be kept in every estate hospital.</p>
+<p>38. The admission and discharge book, temparature charts, and bed-head tickets shall be in the forms used in hospitals. Separate records shall be kept of out-patients treated, giving date, name and disease. 39. Monthly and annual returns shall be furnished to the Provincial Surgeon on the pre-scribed forms. The returns for each month shall reach the Provincial Surgeon not later than the 10th of the following month, and the annual returns not later than January 20.</p>
+<p>40. Every estate hospital must be inspected from time to time by the Principal Civil Medical Officer, Provincial Surgeon, or some other duly qualified Inspecting Officer not below the rank of District Medical Officer.</p>
+<p>41. There must be kept in every estate hospital a Visitors' Book, in which the Inspecting ' Officers must record their visits, with any remarks regarding the hospital.</p>
+<p>42. The Superintendent of the estate to which the estate hospital belongs shall be responsible that any recommendation, criticism, or complaint of any of the Inspecting Officers mentioned in rule 40 shall receive prompt attention.</p>
+<p>43. A sufficient supply of potable water shall be provided for the estate hospital, and the Medical Officer or dispenser shall see that there is no chance of contamination of the supply.</p>
+<p>F &amp; G.—The Form in which and the time within which Applications for Rebate should be made; the manner in which such Rebates shall be made; and generally on all matters connected with the allowance thereof. 44.† Applications for rebates shall be made in writing on the prescribed form (see Appendix D) within two months of the close of the calendar year, and be addressed to the Secretary, Medical Wants Committee, Colonial Secretary's Office, Colombo. Any claim made after the prescribed time shall be considered to have lapsed, and will not be entertained.</p>
+<p>45. The Medical Wants Committee on receipt of such application shall refer the application to the Principal Civil Medical Officer, who shall direct that the estate hospital in respect of which a rebate is claimed be specially inspected for report to the Committee.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">4</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">5</a></sup> 46. At the meeting of the Committee at which such application is brought up forconsideration the Principal Civil Medical Officer shall lay before the Committee the report above called for and any available returns relating to estate hospitals in respect of which s rebate is claimed.</p>
+<p>H.—Any other Matters necessary for the Administration of this Ordinance that cannot be provided for by Departmental Rules and Orders. 47. It shall be the duty of the Superintendent of every estate to provide a sufficient supply of potable water for his labour force. Such supply shall be free from contamination; and if inthe opinion of the Principal Civil Medical Officer the supply is deficient, inferior, or open to contamination, it shall be the duty of the Superintendent to provide a proper sapply to the satisfaction of the Principal Civil Medical Officer. Where wells are used, they must be covered and supplied with a pump, and be surrounded by a cement platform. All water pipes must be made of iron. Bathing places, where possible, shall be paved. 48. It shall be the duty of every Superintendent to provide proper welling accommodationfor his labour force, and sufficient clearing around the lines, and proper drainage, to the satisfaction of the Principal Civil Medical Officer.</p>
+<p>49. An estate dispenser shall request the Superintendent to send for the District Medical Officer in serious cases and for women in unduly prolonged labour. 50. An estate dispenser shall keep a register of patients treated, and a book in which heshall record all prescriptions compounded by him. He shall submit a monthly return to the Provincial Surgeon of the Province on Medical Form 5A.</p>
+<p>51. In the event of any Superintendent feeling aggrieved at any order or direction issued under the foregoing rules, he shall have the right to appeal to the Governor in Executive Council.</p>
+<p>Appendix A • (Rules 5, 8, and 31).</p>
+<p>Gum Acacia</p>
+<p>Salol Acid, Acetic</p>
+<p>Iodoform e. Acid. Borie. (1-8)</p>
+<p>Santoninum</p>
+<p>Borio</p>
+<p>Sennæ Fol.</p>
+<p>Ipecac.</p>
+<p>Carbolic</p>
+<p>Sodii Bicarb.</p>
+<p>Hydrochloric</p>
+<p>Jalap</p>
+<p>Liniment Saponis</p>
+<p>Salicylas</p>
+<p>Nitrie</p>
+<p>Spirit Ætheris Nitrosi</p>
+<p>Liq. Ammon. Fort.,, Ammon. Acct. Fort.</p>
+<p>Sulphuric</p>
+<p>Ætheris Sulph. Alum Pluv.</p>
+<p>Arsenicalis</p>
+<p>Ammonii Aromat. Ammoni Carbon.</p>
+<p>Sulphur Sublimat.</p>
+<p>Potass. Argenti Nitras</p>
+<p>„ Strychninæ Hydrochlor.Magn. Garb.</p>
+<p>Tinct. Belladonnæ Borax Pulv.</p>
+<p>Benzoin Co. Bismuthi Subnitras</p>
+<p>,, Sulph.Napthol Beta Tablets,</p>
+<p>Camphor Co. Caffeine Citrate mathbf{5}</p>
+<p>Catechu Camphora</p>
+<p>Digitalis Chlorodyne grains.</p>
+<p>Ferri Perchlor.</p>
+<p>Oleum Menth. Pip. Cholera Mist. c. Opio</p>
+<p>Hyosoyami</p>
+<p>Ricini Cinchonæ Cortex</p>
+<p>Iodin</p>
+<p>Terebinth Condy's Fluid</p>
+<p>Scillæ</p>
+<p>Phenacetin Copaiba</p>
+<p>Pil. Colocynth.</p>
+<p>Zingiber Creasotum</p>
+<p>„ Hydrargyri</p>
+<p>Ung. Calaminæ Creta ppt.Cupri. Sulphas</p>
+<p>Paraffin</p>
+<p>Rhei Comp. Emp. Cantharid.</p>
+<p>Plumbi Acetas</p>
+<p>Hydrarg. Nitras</p>
+<p>Potass. Bicarb, Pulv.</p>
+<p>operatorname{Resin}</p>
+<p>Resinæ</p>
+<p>Sulphuris Co. Ext. Belladonnæ Viride</p>
+<p>Bromidum „ Ergotæ Liquid</p>
+<p>Vin. Ipecac.</p>
+<p>Iodidum</p>
+<p>Zinci Öxid.</p>
+<p>Nitras</p>
+<p>Fillicis Liquid</p>
+<p>Tart. Acid. Pulv.</p>
+<p>Sulphas Ferri Carb. Sauch. Tablets, 5</p>
+<p>Zingiber Pulv.</p>
+<p>Pulv. Cret. Aromat. grains.</p>
+<p>Bandages, Cotton</p>
+<p>Doveri Ferri Sulphas</p>
+<p>Lint, Hospital</p>
+<p>Rhei Pulv. Hydrar. c. Creta</p>
+<p>Tow</p>
+<p>Quinine Sulph.</p>
+<p>Subchloridum</p>
+<p>Appendix B (Rule 11).</p>
+<p>I hereby certify that the above statement, to the best of my knowledge and belief, is correct, and that the medicines stated to have been expended were used for the resident estate labourers only.</p>
+<p>Superintendent.<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">6</a></sup></p>
+<p>Appendix D * (Rule 44 †). Application for Rebate of Export Duties imposed under Section 28 of “The Medical WantsOrdinance, No. 9 of 1912,” in respect of the Calendar year ended December 31, 191</p>
+<p>(N.B.-To be filled in by the Superintendent of the Estate).</p>
+<p>1. A ame of estate :--</p>
+<p>-3. District :-</p>
+<p>2. Area :-</p>
+<p>4. Owner ;_</p>
+<p>5. Nature of Estate Hospital or Dispensary Buildings on the Estate :--</p>
+<p>Dimensions of each Room or Ward .-</p>
+<p>Number of Rooms or Wards :-</p>
+<p>Number of Beds in each Room or Ward :____</p>
+<p>6. Name and qualifications of the Resident Medical Officer or Apothecary in Charge</p>
+<p>7. For the last Calendar Year :---</p>
+<p>Carda-</p>
+<p>Tea.</p>
+<p>Rubber.</p>
+<p>Cacao.</p>
+<p>moms. Acreage under cultivation Exported Sold in Colombo Sold on Estate</p>
+<p>Total Amount of duty payable on</p>
+<p>(a) Export</p>
+<p>(b) Sales</p>
+<p>Agents or Secretaries in Colombo</p>
+<p>9. Total Amount of Duty paid on all Produce</p>
+<p>(Signature of Superintendent or owner of Estate.) T)ate</p>
+<p>, 191 Note.- (1) The Medical Wants Committee will not entertain any application for rebate from estates on which no estate hespital or dispensary buildings of any sort have been provided.(2) The certificate of the proprietor or</p>
+<p>As amended by Notification dated February 10, 1915, in Gazette of February 12, 1915.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">7</a></sup></p>
+<p><em>Scan pages 55–64 of the <a href="https://www.indianculture.gov.in/rare-books/title=Report_on_Indian_Labour_Emigrating_to_Ceylon_an.../nid=237575">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p60-1">
+<p>Ointment, per ounce Liniment, per ounce Blisters, per square inch Suppositories, each ..."Drops," per drachm Concentrated mixtures and expensive drugs are to be charged for at cost price.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>This includes European employée such as governesses, etc.&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>As amended by Notification, dated 20th January 1915, in Gazette of 22nd January 1915.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>As amended by Notification, dated May 12, 1914, in Gazette of May 15, 1914.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Not printed.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>As amended by Notification dated January 8, 1915, in Gaussie of January 15, 1915.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>As amended by Notification dated May 12, 1914, in Gazette of May 15, 1914.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-iii-a.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX III-A">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX III-A
+</div>
+</div>
+</a>
+<a href="appendix-v-d.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX V (d)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX V (d)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

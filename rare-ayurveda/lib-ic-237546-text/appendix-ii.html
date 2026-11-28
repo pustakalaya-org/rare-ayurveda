@@ -1,0 +1,896 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-237546-text/appendix-ii.html">
+<link rel="prev" href="appendix-i.html">
+<link rel="next" href="appendix-b.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX II. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-ii_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Report of the Pilgrim Committee (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-pilgrim-committee-madras-1915.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT OF THE PILGRIM COMMITTEE, MADRAS. 1915
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-notes-on-the-various-places-visited-by-the-committee.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART II. NOTES ON THE VARIOUS PLACES VISITED BY THE COMMITTEE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madura.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MADURA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rameswaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. RAMESWARAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tiruchendur.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TIRUCHENDUR.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="palni.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PALNI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="srirangam.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SRIRANGAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kumbakonam.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KUMBAKONAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chidambaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHIDAMBARAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conjeevaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CONJEEVARAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tiruvanamalai.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TIRUVANAMALAI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="velangani.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. VELANGANI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nagore.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. NAGORE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udipi.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. UDIPI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tiruporur.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TIRUPORUR.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tirupati.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. TIRUPATI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kalahasti.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. KALAHASTI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-of-dissent.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE OF DISSENT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-ii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-ii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-ii">APPENDIX II.<a class="headerlink" href="#appendix-ii" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-ii_1">APPENDIX II.<a class="headerlink" href="#appendix-ii_1" title="Permanent link">&para;</a></h2>
+<p>GOVERNMENT OF MADRAS.</p>
+<p>LOCAL AND MUNICIPAL DEPARTMENT.</p>
+<p>G. O. No. 832-M., 22nd May 1909. Report of the Collector of Tanjore on the arrangements made during the Mahamakham festival at Kumbakonam in 1909. READ—the following papers :—</p>
+<p>No. A. C.-1903-4-151, dated Trichinopoly, the 11th March 1909.</p>
+<p>From-NEVILLE PRIESTLEY, Esq., Agent, South Indian Railway,</p>
+<p>To--The Chief Secretary to Government of Madras (Local and Municipal Department).</p>
+<p>Now that the Mahamakham festival is practically over, I desire to bring to the notice of the Madras Government the services of Mr. N. E. Q. Mainwaring, Superintendent of Railway Police, and of the Railway Police.</p>
+<p>2. At out-stations the force had been considerably weakened and a good deal of inconvenience was experienced on account of the number of men left being inadequate for the work. At Trichinopoly Junction and Fort this was especially noticeable, and the assistance of the District Police and of the local regiment had to be sought to help the Railway Police to control the crowd.</p>
+<p>3. At Kumbakonam the entire Police arrangements at the station were under Mr. Mainwaring's personal supervision, and when the return rush of traffic began, it was soon made evident that the Police force here also was inadequate, and that the presence of an European officer was necessary to control the crowds. The subordinate force was supplemented from the District Police, but the supervision of them was still left to Mr. Mainwaring alone.</p>
+<p>4. This threw on him personally an amount of work which he succeeded in carrying through only by most unusual exertion. I cannot speak too highly of the way in which he devoted himself to his work. 5. The entire force worked very well indeed and it gives me great pleasure to acknowledge their services generally and Mr. Mainwaring's services in particular.</p>
+<p>No. D. Dis.-1421-Rev., dated the 25th March 1909.</p>
+<p>From-J. P. BEDFORD, Esq., I.C.S., Collector of Tanjore,</p>
+<p>To-The Secretary to Government, Local and Municipal Department (through the</p>
+<p>Sanitary Commissioner with the Government of Madras).</p>
+<p>I have the honour to submit, with reference to the recent Mahamakham festival, (1) a report from the Chairman of the Kumbakonam Municipality, (2) a report from the District Superinendent of Police, with a covering letter from the Deputy Inspector-General of Police, (3) a report from the Sub-Collector, (4) a report from the Assistant Collector, (5) the enclosures and statements accompanying and explaining these reports.</p>
+<p>2. The magisterial and municipal arrangements were in Mr. Moscardi's charge though, as regards his judicial duties, he was assisted by the Assistant CollectorMr. Matheson. The Police (except those within the railway precincts) werecontrolled by Mr. Cardozo, subject to general superintendence and ported in detail on the arrangements in connection with their respective departments.</p>
+<p>3. The arrangements to be made in connection with the festival formed the subject of deliberation and discussion, stretching back to last June. Several conferences were held, attended, from time to time, by (1) the chief District and Municipal officials, (2) the Sanitary Commissioner, (3) Railway officials, (4) representative members of the non-official community of Kumbakonam. The conclusions finally arrived at were embodied in this office Circular No. R. C. 769-G. and B., dated 5th December 1908 (page 103 of this report), published in the District Gazettes for January and February 1909. Mr. Moscardi has followed the order of the circular in his report, and it will be observed that its provisions seem to have been adequate and were followed with hardly any deviation. It will therefore, I hope, be found to be useful, as a starting point, when arrangements have to be made forthe next festival in 1920. The same comment applies to the admirably conceived Police circulars and, I may say, to all general or subsidiary instructions issued in connection with the festival. It was an immense relief to us all to find how smoothly the circumstances adjusted themselves to our administrative frame-work.</p>
+<p>4. The chief objects were (1) to keep the town healthy, (2) to protect persons and property and to preserve order, (3) to regulate traffic (a) on roads, (b) on the Railway, (4) to keep the comfort and enjoyment of the visitors steadily in view throughout. As far as I can gather, these objects were achieved. There was practically no grave crime and not a single case of serious accident or illness.</p>
+<p>The streets were crowded to suffocation, but there was no confusion or disorder. I and the other European officials repeatedly walked through the town at various times of the day and night by ourselves, but never found the faintest suggestion of disorder or obstruction. Never in my past experience have I seen a mass of people at once so orderly, so considerate, and so set on pleasing and being pleased, under what would seem to be such singularly unpromising conditions. This, coupled with what I have been able to gather from correspondence and conversation, leads me to believe that our arrangements must have been popular. Had it been otherwise, resentment might have been disguised, but discontent could hardly have escaped notice.</p>
+<p>5. It may not be out of place, if I summarize what seems to me to be the chief administrative factors which contributed to results which none of us could have ventured to anticipate. First, as to the public health, the chief enemies tobe warded off were (1) plague, (2) cholera, (3) the malaise and predisposition to diseases of all kinds, which is the normal result of bad or insufficient food, insanitary conditions, extreme depression or discomfort, and so forth. Freedom from plague (which was epidemic at the time, within 200 miles of Kumbakonam) is mainly to be attributed to the decision of Government to prohibit the attendance at the festival of persons from infected areas (G. O., Mis. No. 27-P., dated 6th January 1909). The possibility of enforcing this prohibition with any degree of success depended on the existence of the general system of plague administration which characterizes this Presidency. I venture to doubt whether there is any other part of India where a concourse of 700,000 people could take place, without a violent outbreak of plague as an immediate sequel.</p>
+<p>6. As usually happens, the rules failed theoretically and succeeded in practice. There was some failure at first to realize the effect of the notification, and peoplebegan to appear in some numbers with punched tickets. Happily, this was discovered about the 18th of February, and wires were sent to all inspection stations. Some persons, however, evaded the rules and appeared with passports in the town. Persons with punched tickets could be and were re-booked at the railway station. Persons with passports could only be observed and prosecuted. Mr. Matheson's report deals with these cases. Exceptions had to be made in the case of (1) police constables, etc., on duty, (2) persons of rank. I also allowed access to persons bringing exhibits from Mysore to the local exhibition.</p>
+<p>7. The town mainly owes its freedom from cholera (a freedom seldom vouchsafed to it, even in normal conditions) to the forethought of its sanitary advisers-Major Clemesha and Mr. Morgan. The water-supply (described in detail by Mr. Moscardi) was perfect, and was highly appreciated by the townspeople. The prohibition to take water from the beds of the Cauvery and Arasalar caused that degree of temporary dissatisfaction which is inseparable from any derangement of use and</p>
+<p>The order was a necessary complement to the arrangements of the Sanitary wont. authorities and was quickly accepted. That all these arrangements should have been of a purely temporary character is distressing, though inevitable. Mr. Moscardi notes that cholera has broken out again, coincidently with the renewal of the bad old practice of taking water from the river-beds. Had the distinguished residents of Kumbakonam, who petitioned Government to relax these prohibitions, had their way, cholera would, by this time, have been spread over the length and breadth of India. It is worth mentioning, in this connection, that the absence of cholera was as un-expected as it was welcome. I have heard of many persons who were kept awayfrom the festival by their fear of an epidemic. I may add that were established at ten points all round the town, to hold up cases of suspicious sickness. Details as to this part of the arrangements will be found in Mr. Matheson's report, which is illustrated by a map. These inspection stations served a subsidiary purpose, in regard to the registration of arrivals by road. Similar arrangements were made to check arrivals by rail, but these will be touched upon in another connection.</p>
+<p>8. The original arrangement, as mentioned in my circular, was that the Cauvery should be kept dry for the first eight days of the festival, but allowed to flow on the 5th and 6th of March. As a fact, it remained dry throughout the whole festival. One newspaper stated that this caused some dissatisfaction; but I heard no hint of this from any other source. The change of programme was deliberate. On the 3rd or 4th of March, the Executive Engineer informed me that, do what he would, nothing but a trickle of water would reach Kumbakenam. I thereupon asked him to keep the river dry. Cholera was then prevalent at Tiruvadi, a few miles up the river. A sluggish and insignificant stream of water coming from an infected source involved possibilities of reciprocal contamination, which I did not dare to face. I speak under correction, but my information was and is that there is no special ceremonial importance attached to a bath in the Cauvery, as the sequel to a bath in the Mahamakham tank. For the rest, I do not ignore the religious and sentimental associations bound up with the Cauvery; at the Mahamakham of 1897, another (and, perhaps, the most powerful) motive for a bath in the Cauvery was furnished by the fact that the Mahamakham tank on that occasion was a mass of black mud, which formed a thick caked surface on the bathers. Under such conditions, the pleasure of a subsequent bath in the river (which was in full flood in 1897) is explainableenough. This year, the tank had been completely cleared, and the pilgrims were stepping on sand or rock, instead of churning up 6 feet of mire. I submit, therefore, that the best course to be followed in future festivals is (1) to keep the tank clean and (2) to keep back the river, unless a full flood can be ensured.</p>
+<p>9. Before I touch on the measures taken for ensuring the general health, it will be desirable to indicate the general circumstances which the authorities had to face. From the middle of February, the town began to fill up but only gradually, and people began to predict that the festival would be a failure; but, from the first of March onwards, the rush of pilgrims increased in a sort of geometrical progression, until on the 6th they reached a total of nearly seven lakhs, that is to say, about ten times the normal population of the town. For two or three days, the streets were a serried mass of people, the houses and verandahs were packed to overflowing and a misty dampness hung over the whole town. Plainly, no arrangements can ensure health in such conditions. In 1897, drenching rain fell at the height of the festival. This must have caused untold misery and discomfort. Warned by the knowledge of this, we made all arrangements, with a view to this possibility; but, happily, there was no rain, with the exception of a smart shower, about the 20th of February. Two points engaged special attention: (1) conservancy, (2) food-supply. Of the work of the conservancy staff, I cannot speak too highly. Throughout the festival, the town was a model of cleanliness and decency. The general scheme mainly represented the result of the Sanitary Commissioner's wide experience and expert knowledge; the execution mainly fell to Mr. Moscardi, whose enthusiasm communicated itself to his assistants and subordinates, with the gratifying results which he has described in his own report. The general plan, having been found to be adequate, may be safely recommended for adoption for future occasions of the kind.</p>
+<p>10. I may touch here on the work of the Special Magistrates. From the start, I had deprecated any but the most sparing use of their magisterial powers and, in practice, their chief duties were to see to the cleanliness of houses and backyards and the proper quality of the food-supply and to warn all concerned of the necessity for sanitary habits and conduct. They performed their duties in a quiet unostentatious way and seem to have done much to promote the health and comfort of the visitors. It also says much for the honesty and public spirit of the local merchants that there should have been no attempt to fleece the pilgrims by putting inferior</p>
+<p>Some provision had food on the market or by attempting to raise prices unduly. been made against such a possibility, but it proved unnecessary to resort to any official pressure. To the plentiful supply of good food, I largely attribute the general good health and cheerfulness. The pilgrim-sheds deserve notice in this connection. They accommodated 10,000 people. None of them were put onlow-lying ground. This detail is worthy of note, as a guide for the future, for not only is it a precaution against possible rain, but it is also a sound measure, with reference to the general health of the occupants. The sheds were crowded throughout.</p>
+<p>11. I may add a word in this connection as to the tank itself. From the 1st of March, it was disinfected nightly with chloride of lime (liquor), under the personal supervision of the Sanitary Commissioner. This proved most effective. I may add that this procedure met with no opposition, from the point of view of popular feeling. One old lady was heard explaining to a friend that it was good sort of stuff and "just like soap." The description is not very happy, but was clearly meant friendly. At the close of the 6th, the tank was distinctly offensive to the sense of smell. It has since been cleaned out again. It will be well to note here that strong engines are necessary for getting the water down to its proper leveland keeping it at that level, especially now that the silt has been cleared awayand the springs are exposed. The Municipal engine, augmented is worthy of note, with reference to future festivals, as an untimely rise of the water in the tank would make bathing highly dangerous, if not impossible, and thus mar the whole festival. The excellent work done by the Municipality in originally clearing the tank has been dealt with in G. O., No. 1833 M., dated 7th November 1908. One result of the cleaning of the tank was to expose the wells in the bed. With a view to averting accidents, the wells were boarded over and their situation indicated by flags. Groups of pilgrims could be seen going round from well to well, performing their devotions at each in turn; great sanctity attaches to these wells. The enthusiasm of the pilgrims led to the flagsbeing wrenched away from time to time and having to be replaced. I would suggest that, at the next festival, it would be well to have these wells stronglyfenced round, as well as indicated by flags. From a purely administrative pointof view, the simplest thing would be to have the wells fille alternative would be more in accordance with popular feeling. In any case, an accident from falling into them is a serious matter, which needs to be guarded against.</p>
+<p>12. Coming now to the measures taken for the public safety, I may note that (1) there was hardly any grave crime, (2) that nuisance and other petty cases were far fewer than usual; it follows that the magisterial work, strictly so called, was very little. The credit for this eminently satisfactory state of things must be given to the Police. The behaviour of the force formed the subject, not only of enthusiastic commendation, but also of undisguised astonishment. One local publication remarks that, for the first time, the Police behaved “like LondonPolice.” The comparison is apt enough ; for, instead of bustle, self-importance and roughness, we saw constables directing wayfarers, helping the aged and infirm, telling children where to find their mothers, telling mothers where to find their children, and all this with a degree of urbanity and quiet dignity, of which the famous Metropolitan Police Force need not have been ashamed. Beyond all doubt, this attitude on the part of the Police helped to infuse a general spirit of order and respect for law. The way in which the people worked out a rule of theroad was most remarkable. I have heard stories of the crushing in 1897 being so great that European officials were carried off their legs and whirled this way and that; but on this occasion any one could approach the tank at any time and from any side without inconvenience.</p>
+<p>13. That Mr. Robertson, Mr. Cardozo and the Deputy Superintendent, Mr. Manickavasaka Nadar, should have been able to infuse so commendable a spirit into an heterogeneous body of men, brought together from all over South India, is a remarkable achievement, of which I venture to think they may be justly proud; their hands were immensely strengthened by the orders of Government under which the force were fed and housed free and their comfort looked after in every possible way. I submit that this seems to point a moral, with reference to future Mahamakhams and also perhaps other large gatherings of people.</p>
+<p>A big fair or festival means high prices and scanty accommodation; if no special provision is made for the constable who comes from a distance, his special duty means, not only that he is heavily fined, but also that he has to fight for bare subsistence; and he has fatal facilities for doing so. Hence, oppression and false cases ; hence, smouldering discontent, which, under favourable conditions, may flare out into serious rioting. I may note, in this connection, that some of the district subordinates, who had come from other places, were provided with food (raw or cooked, according to circumstances) from the local chattrams under District Board management.</p>
+<p>14. The details of the administration of the Police force are dealt with in the Superintendent's report, but I would add a word as to the carriage regulations. For the last four or five days of the festival, all carriage traffic was prohibited along the main streets, though they had to be used as crossings. For one day, there was some misunderstanding as to the scope of the orders; this was remediedby their publication, through the agency of the Municipal Chairman and the Secretary of the Local Club; but one or two of the more distinguished residents and visitors continued to manifest resentment at the restrictions, one gentleman calling on me, armed with a surprising suggestion that 10,000 flags on bamboos should be put up at street corners at a day's notice, with some undefined object. Selfishness is not likely to die in twelve years; I therefore beg to place on record that the traffic regulations imposed on this occasion were absolutely indispensable in the interests of the vast majority of the visitors, and did actually conduce to the general comfort and satisfaction. As regards the arrangements at and near the tank, the District Superintendent of Police and I had the advantage of Mr. Mainwaring's experience of the previous festival. The arrangeadvantage of Mr. Mainwaring's experience of the previous festival. The arrange-ments adopted as to barriers on this occasion differed very slightly from thoseadopted in 1897 and proved adequate. The cleaning out of the t in practice. These groups may well have been the nucleus from which the rule of the road, mentioned above, eventually evolved. One other element which conduced to order and prevented accidents was the excellent lighting ofthe town by the Municipal authorities. The lighting continued throughout the whole of every night, the moon being (very properly) ignored from this point of view.</p>
+<p>15. It remains to say a few words in regard to the railway arrangements. These formed the subject of several discussions with the railway authorities, who showed all possible readiness to comply with suggestions made from a police or sanitary point of view. In general, however, their arrangements called for admiration rather than criticism, neither money, ingenuity, nor hard and unremittingwork being spared, where the comfort or safety of the pilgrims was concerned.On the whole, I am glad to think that these efforts received th which they deserved. Such complaints as I came across, came, not from pilgrims, but from local persons, who seemed to expect that the conveyance of 50,000 pilgrims a day was no excuse for delay in providing them on demand with first or second class accommodation. What I have said of the regular police applies to the Railway Police (also fed and lodged at Government expense), except that their work was rougher and more of a physical strain, lasting without intermission, day and night, for four or five days. It would be pleasant to enlarge on this subject, as the railway compound, from the 6th to the 9th, was a most impressive sight, but this aspect of the matter hardly falls within my province. I would only add that (1) it was generally recognised that the railway officialswould have been saved a good deal of trouble, if there had been more exits than one to the temporary waiting-sheds (barriers within the sheds might also haveeased the strain), (2) the Railway Police force proved too small a body for an emergency of this kind. Mayavaram, Tanjore and Trichinopoly junctions were found in the event to require almost as much attention as Kumbakonam itself. At Kumbakonam, the Railway Police were augmented from the 7th onwards by 100 of the District Police.</p>
+<p>16. Medical inspection was arranged for at Kumbakonam, as well as at Mayavaram and Tanjore, the object being the same as that described in the concluding portion of paragraph 7 above. The staff at Kumbakonam was also used to turn back persons with punched tickets (vide paragraph 6 above). In this connection, I am under obligations to Mr. Neville Priestley, the Agent of the Railway, (1) for modifying his exit arrangements, so as to suit the convenience of the inspecting staff, (2) for kindly allowing me to build quarters for the staff within the railway precincts.</p>
+<p>17. In paragraph 4 above, I included a separate heading, in regard to the provision for the comfort of the visitors, but, in commenting on the various arrangements from other points of view, I have exhausted all that I had to say on this aspect of the subject. I would only add that the Municipal Council proved itself of great assistance, as an agency for popularising and explaining our measures and objects. Mr. Moscardi has mentioned the names of several councillors in his report. I would single out the name of Mr. N. Krishnaswami Aiyangar, the Vice-Chairman, in this connection. His co-operation with the officials and his uniformly wholesome influence on the popular temper supplied a most valuable link in the chain of administration.</p>
+<p>18. For almost all the local officials, the festival was a time of storm and stress, as well as anxiety. The functions assigned to each officer are indicated, either in the course of this report or in the reports which form enclosures thereto. The chief responsibility fell on Mr. Cardozo and Mr. Moscardi; I have alluded to the excellence of their work in paragraphs 9 and 13 above; but, where all did their duty and did it in the right spirit, it is difficult to single out names. We local officers are all under obligation to Major Clemesha, the Sanitary Commissioner, for guidance and encouragement at every stage. I had reserved for myself the rôle of rectification of errors and general supervision, but found my post almost a sinecure.</p>
+<p>19. A list of the enclosures to this report is appended.</p>
+<p>List of Enclosures to the Report on the Mahamakham Festival.</p>
+<p>1. Report No. R. O. C.-108-E.C.R. of 1908, from the Chairman of the Kumbakonam</p>
+<p>Municipality, dated 13th March 1909.</p>
+<p>2. Report No R. C. 858-Genl. of 1909, from the District Superintendent of Police, dated 15th March 1909.</p>
+<p>3. Letter No. R. O. C.-568-Genl. of 1909, from the Deputy Inspector-General of Police,</p>
+<p>Coimbatore, dated 19th March 1909</p>
+<p>4. Report No. R. C.-645-E.C. of 1909, from the Sub-Collector, dated 20th March 1909.</p>
+<p>5. Report No. R. C.-7-A.C. of 1909, from the Assistant Collector and Magistrate, dated</p>
+<p>13th March 1909.</p>
+<p>6. Map forming an enclosure to the Assistant Collector's report.</p>
+<p>7. Collector s circular R. C. No. 769-G. and B. of 1908, dated 5th December 1908.</p>
+<p>9. Notice, dated 28th January 1909, under section 144 of the Criminal Procedure Code, regarding the regulation of water-supply.</p>
+<p>10. List of tanks and wells reserved for particular purposes.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">1</a></sup> time the number of pilgrims by far exceeded that on the previous occasion and the original anticipations. The railway brought in 230,000 between 25th February and 6th March and the account at toll-gates from 1st to 6th March works out to 5,88,000, making a total of 8,18,000 in round numbers.</p>
+<p>2. The festival commenced on the 25th February and closed on the 6th March, the tenth day of the festival. The special arrangements were started on the 15th ultimo and continued till the 15th instant and are carried on by the Municipality under the guidance of the Collector, who has been camping here since the day when the special arrangements were organised. The arrangements, which on this occasion included the thorough clearance of the Mahamakham tank of the accumulated silt of many generations-vide G. O., No. 1833-M., dated 7th November 1908at a cost of Rs. 16,000, and the supply of drinking water from the central artesian boring for a population of nearly 15,000 at a special expenditure of about Rs. 5,500, have been estimated to cost nearly Rs. 43,000 against Rs. 25,360 of 1897. This extraordinary strain on the Municipal funds was relieved by the benevolent help afforded by Government, who have till now made a grant of Rs. 22,290 on account of sanitary arrangements-vide G. Os., No. 1025-M., dated 29th June 1908, and No. 270-M., dated 23rd February 1909,-and have further requested the District Board, Tanjore, to report whether it is prepared to make any contribution towards the cost of the arrangements in the town. A full and complete report of the expenditure on account of the festival will be possible only in April, as the arrangements themselves are to continue till the 15th of March, and all disbursements. on that account have to be made on claims preferred and on bills checked and passed after that date.</p>
+<p>3. The festival has a hold on the minds of the people which is not equalled by any other in the Southern Presidency. The centre of holiness is the sacred Mahamakham tank, which, as tradition goes, is the spot where the nectar pot contain-ing the fruit of past universes and the seeds of future humanity rested after floating down from the top of the sacred Mount Meru in the Great Deluge. Its waters on this occasion when Jupiter enters Leo are considered to possess power to purify the holy waters of the Ganges and similar rivers which, though able to absolvethose who plunge in them from all slus, cannot wash off their own except by a bath in the Mahamakham tank. Such is the sanctity of the tank, which attracts. thousands of people at the auspicious time.</p>
+<p>The arrangements made may be conveniently described under the various headings dealt with by the Collector in his Circular R. C. No. 769-G. &amp; B., dated 5th December 1908.</p>
+<p>4. I. Sanitary--(a) Water-supply.-The beds of the Cauvery and the Arsalar on either side of the town were kept completely dry during the festival. The water-supply consisted of-</p>
+<p>(1) fourteen sanitary tube wells sunk on the sides and flood banks of the rivers</p>
+<p>(2) thirty-five Municipal wells reserved for drinking alone, the best of them, twelve in number, being fitted with pumps and zinc tubs with three discharge cocks, and the rest with Municipal buckets; and</p>
+<p>(3) the central artesian boring which was worked with success and opened on 4th March to public use. The artesian spring water came up into a well sunk to a depth of 28 feet below ground level, and water was pumped from this well into four iron tanks placed 16 feet above the surface, by a Merryweather fire engine from the Public Works</p>
+<p>Stores. The pressure was sufficient and the supply at all the twelve taps was equal to the demand, in spite of much waste. The tube wells and the Municipal wells already mentioned had a watchman each and the wells fitted with pumps had two each in view of the constant demand for water. Private wells in houses supplemented the above supply and the town was thus equipped as far as possible with an uncontaminated supply of water throughout the festival. The public were warned by tom-tom and by free circulation and posting of leaflets against the danger of drinking the river and channel water; and the</p>
+<p>Collector also issued a notification under section 144, Criminal Procedure Code, prohibiting the public from taking away water fromthe Cauvery for any purpose (except temple Abishegam purposes).</p>
+<p>There was a little discontent at the prohibition at first, but it gradually wore out and was forgotten before the end of the festival, and the efforts of certain persons to make a public grievance of it proved quite unsuccessful. It is to this prohibtion, and to the sufficiency of the police to enforce it, that the town owes its freedom from cholera during the festival. In ordinary years cholera is inevitable at this time of the year, owing to the use by the public of the water which stagnates under the dry sand of the river beds; and this year too the withdrawal of the special arrangements to prevent the use of such water has been followed (up to date) by two cases of cholera in the neighbourhood of the Cauvery. Special ponds were reserved for the use of cattle and were guarded against use by people. Certain wells and ponds were closed and fenced and watchmen posted to prevent their being used. The tanks and wells reserved for bathing were notified and their proper use watched. The water of the Mahamakham tank was baled out and the level reduced to 3 feet, 3 days before the last day of the festival. The Sanitary Commissioner conducted the disinfection of the tank by chloride of lime which was commenced on the 1st March and vigorously continued till the 6th, the Mahamakham day. The Pottamarai tank level was alsoreduced to 3 feet before the festival commenced, but no disinfection of the water was attempted, as the Sanitary Commissioner was of opinion that anything spent on it would only be a waste in view of the semi-solid state of the green liquid. No water-pandals were erected by the</p>
+<p>Municipality, nor was any necessity felt for them as private charity was more than equal to the demand. No efforts were spared to see that the water sources arranged by the Municipality were always kept in good order and satisfied the public requirements.</p>
+<p>Ward Names of Councillors. 1. M. R. Ry. T. S. Subramaniya Aiyar</p>
+<p>Conservancy.—The sanitary</p>
+<p>Avargal arrangements were in charge of the Civil 2. M. R. Ry. A. C. Narayanaswami</p>
+<p>Apothecary aided by the Municipal Secre-</p>
+<p>Aiyar Avargal 3. M. R. Ry. R. Chackrapani Chettiar tary and carried out subject to the in-</p>
+<p>Avargal structions of the Sanitary Commissioner 4. M. R. Ry. S. Krishna Aiyar Avarand the direction of the Chairman and the gal 5 M. R. Ry. G. Narayanasami Aiyar</p>
+<p>Vice-Chairman.</p>
+<p>The marginally noted</p>
+<p>Councillors were requested to help the</p>
+<p>Chairman and the Executive in the super-</p>
+<p>III vision of the sanitary arrangements in 7. M. R. Ry. S. Sivagurunatha Chettiar Avargal their wards noted against each.</p>
+<p>Thev 8. M. R. Ry. R. C. Gurunatha PillaiAvargal 9. M. R. Ry. M. K. RamachandraClusting American readily responded and were of great service.</p>
+<p>The Chief Sanitary Inspector with two</p>
+<p>Chettiar Avargal mounted orderlies and the seven Sanitary 10. M. R. Ry. U. Lalkhan Sahib Avar-</p>
+<p>Inspectors of the seven wards of the town gal11. M. B. Ry. C. K. Strinivasa Aiyancarried out the instructions thoroughly, gar Avargal ...12. M. R. Ry. M. C. N. Muthukomara helped by the 17 maistries of the 17 blocks into which the wards were divided</p>
+<p>Chettiar Avargal 13. M. R. Ry. Rao Bahadur S. Appu as below :--</p>
+<p>VII</p>
+<p>Sastri Avargal 14. M. R. Ry. T. Krishnaswami Aiyan-</p>
+<p>VII gar Avargal..</p>
+<p>Blocks.</p>
+<p>Ward No. I mathbf{2} mathbf{2} mathbf{2} mathbf{2}</p>
+<p>VII</p>
+<p>Total</p>
+<p>6. Besides the 17 block maistries the additional menial staff consisted of 34 peons, 2 mounted orderlies, 85 sweepers and 160 scavengers. The additional plant was composed of 51 rubbish carts, ten nightsoil carts, ten nightsoil hand carts and 100 nightsoil buckets.</p>
+<p>7. The number of toties originally arranged was found inadequate to meet the demands which suddenly came to notice from the Police camp and from the camping places of heads of mutts, Zamindars, etc., and from the public eating places. This resulted in a further indent for 50 more scavengers and 50 buckets. All the addi-tional menials were supplied by M. R. Ry. N. Seshadri Raju, the Madras Conservancy Agent, and it should be here recorded that all the people he supplied wereinvariably found useful and equal to the work given them. This was very satis-factory and beyond expectations. The recruitment was from Nell places and the success of the selection reflects much on the capacity of the Conservancy Agent.</p>
+<p>8. Forty additional latrines of bamboo mat tatties were provided in places carefully selected and were largely used. The floor of each latrine was covered with 8 inches of sand and a heap of sand was also stored close by. Each latrine had one or two toties according to the necessity and every time the floor was used, it was cleaned by the toties stationed beside. Each latrine was also provided with a wooden tub always kept full of water, a zinc bucket, and a tin vessel for washing. special light was posted near each latrine. A urinel was put up near the Big Bezaar Street with four tarred iron drum buckets and the urinel was frequently emptied by the toti into the sewage carts. An adequate supply of disinfectants and other materials was got ready in time and the latrines were frequently disinfected and sprinkled with deodrants. All the important roads and streets were thoroughly watered by a special establishment.</p>
+<p>9. The cholera observation establishment was greatly useful in constantly patrolling the streets to detect any infectious diseases, in inspection of backyards and in keeping the rubbish and nightsoil depôts in good order throughout.</p>
+<p>10. Rules were framed in consultation with the District Medical and Sanitary Officer, for the guidance of the conservancy staff and they were correctly observed.</p>
+<p>11. The District Magistrate issued a notification under section 144, C. P. C., calling on all owners and occupiers of houses, etc., (1) to whitewash their buildings both inside and outside, (2) to clear their backyards of all rank and noxious growth, (3) to keep their premises and backyards and the surroundings free from dirt, and (4) to keep all wells in the backyards fenced and the water thereof uncontaminated. This, coupled with a very large number of notices issued by the Municipality for the improvment of backyards, resulted in effecting and maintaining the cleanliness of the town to a remarkable degree. The clean streets and backyards, the thorough conservancy of latrines etc., the white frontage of dwelling houses and the regular and unfailing conservancy arrangements evoked the unqualified appreciation of the public. Even the tremendously large accumulationson the last two days of the festival did not unsettle the arrangements and the disciplined staff was quite equal to the occasion. Throughout, the work of the conservancy staff and of the Municipal subordinates, whose duty it was to supervise the work, was remarkably good and thorough.</p>
+<p>12. (c) Accommodation.—Relatives and friends of local residents manage invariably to accommodate themselves in their houses, and the choultries, matams, etc., afford sufficient accommodation to others on the occasion of the ordinary festivals. But at the Mahamakham time every available square foot of space is occupied. Twenty spacious pilgrim sheds were provided at convenient places, selected with due regard to the sentiments of the pilgrims who always desire to live, if possible, near the various temples or the sacred tank. Each shed though constructed to contain about 250 people, sheltered double the number on the last days of the festival. In the most popular ones by the side of the Tank road there was barely sitting place for those underneath. Pilgrim sheds are a novel feature in these parts and it is a matter for satisfaction that they were eagerly made use of without any sort of scruples even on the part of Sannyasis and such people, who might be expected to be particular about their lodgings.</p>
+<p>Each shed had a watchman, a special lantern within and in several cases wonder lights outside and a tube well or other good source of water-supply close to The sheds thus became attractive and served their purpose well.</p>
+<p>13. (d) Medical.—In addition to the Main hospital and the Branch dispensary five temporary dispensaries were opened in convenient parts of the town and were equipped with the necessary staff, appliances, etc. A cholera hospital with 24 beds was opened in a suitable locality just outside the town. There was, however, no opportunity to use it, cholera having ceased a few days before the festival commenced. Five stretchers with 10 bearers were placed at the disposal of the Civil Apothecary who was in immediate charge of the medical arrangements in the inner circle under the supervision of the District Medical and Sanitary Officer. His report on the arrangements is separately submitted.</p>
+<p>14. II. Police and Magisterial.—The Deputy Inspector-General of Police, Southern Range, and the District Superintendent of Police, Tanjore, were present during the festival and the special arrangements made by them will form the subject of a special report by the District Superintendent of Police. Twelve barricades. were erected on the northern and western sides of the tank, besides a long one at the north-western corner stretching to a point in the middle of the junction of the streets, which served to regulate the crowds moving towards the tank. No accident or danger to life and safety was reported and it was extremely satisfactory to observe the mass of humanity marching in perfect order and harmony and moving in naturally formed lines up one side of a street and down the other. The sympathetic and helpful attitude of the police seems to have made a good impression on the public. A life-boat was provided on the Mahamakham tank, for the use of which, however, there was no occasion. One very satisfactory arrangement of the police was "a lost children office" for the temporary detention and feeding of children who were separated from their parents; and the management of the office was considered admirable by the public. Six additional second-class Magistrates and one first-class Magistrate were drafted to Kumbakonam. The additional six and the Stationary Magistrate were each in charge of a ward of theMunicipality for sanitary purposes. Their ambition to prevent rather than topunish crime, was fully realised. The first-class Magistrate wa arrangements outside the town.</p>
+<p>15. III. Railway.-Considering the enormous crowds that gathered and left, the railway arrangements could not have been better.</p>
+<p>16. IV. Miscellaneous-Lighting.-The town was lit up all night for one month from the 15th ultimo. Twenty small Washington lights and 80 ordinary lights were added to the existing number of 12 arc and wonder lights and 756 ordinary lights. Six of the Washington lights were put up by the side of the Mahamakham tank and others were distributed at important parts of the town. Lighting left nothing to be desired and was described by a correspondent as superb.</p>
+<p>17. Each grade of the executive, sanitary and conservancy staff was given a suitable badge to distinguish them; and signboards were provided to mark off the several dispensaries, latrines, camps, reserved tanks, wells, etc.</p>
+<p>18. Saturday the 6th was declared a holiday for the district in lieu of the last Saturday but one in the same month.</p>
+<p>19. The town enjoyed perfect immunity from any sort of epidemic. The arrangements for detaining and turning back pilgrims arriving from plague infected places at the railway station by six special Hospital Assistants with the existing two passport issuing officers have been dealt with in the Civil Apothecary's Medical Report. Necessary buckets, hooks and other materials for prevention of fire were entrusted to the police and here again there was happily no opportunity for their use.</p>
+<p>20. The silt cleared wells in the Mahamakham tank were temporarily covered by planks under sand bags to prevent accidents and their positions shown by flags.</p>
+<p>21. V. Conclusion.—The Municipal executive have had a very anxious time; the outbreak of cholera immediately after the festival in 1897 was a lesson to them and no efforts were spared to prevent a similar occurrence now. The festival arrangements were a success all round and the various officers concerned worked with zeal and in harmony with each other and perfect good feeling prevailed allround. The thorough silt clearance of the tank, the convenient conservancy and police arrangements, the efficient lighting, and the avoidance of epidemics of any kind and the absence of any accidents, were facts which seem to have made a good impression on the public.</p>
+<p>The Mahamakham tank water, which has now turned black with dirt, is being baled out so as to completely expose the sand bed once more and allow the clean spring water to rise.</p>
+<p>Finally, although the Collector is personally aware of the manner in which all the arrangements for the health and convenience of the public were carried out, I cannot leave the subject without a word of praise for the Municipal officers of all grades. The Civil Apothecary and the Municipal Secretary are two officers who can always be relied upon; to say that they did their duty is nothing remarkable. But among the subordinate staff, from the Sanitary Inspectors to the toties, no single case of shirking came to the knowledge of the Vice-Chairman or myself, in the course of our general supervision of the work. This refers to the temporary as well as to the permanent staff; the work of all was satisfactory.</p>
+<p>C. R. No. 744, dated 20th March 1909.</p>
+<p>Endorsement by the Sub-Collector. Forwarded to the Collector. As this is my report, I have no remarks to make on it.</p>
+<p>No. R. C.-858-Gl., dated the 15th March 1909.</p>
+<p>From-F. B. M. CARDOZO, Esq., Superintendent of Police, Tanjore,</p>
+<p>To-The Collector of Tanjore.</p>
+<p>In reply to your R. C. No. 769 of the 8th instant, I have the honour to enclose my report on the working of the Police during the late Mahamakham festival.</p>
+<p>SUB-ENCLOSURE.</p>
+<p>Report on the Working of the Police.</p>
+<p>The festival of Mahamakham fell, on this occasion, on the 6th March 1909. Its preliminaries commenced on the 16th February 1909 and the festival practically closed on the 10th March 1909.</p>
+<p>2. Police arrangements were submitted by Mr. Lane in September 1908 on lines similar to those of the occasion of 1897. He suggested the division of the Tanjore district into three circles :----</p>
+<p>A.-the inner circle, representing the Municipal limits of Kumbakonam town.</p>
+<p>B.—the outer circle, comprising the villages within a radius of seven miles of Kumbakonam, and</p>
+<p>C.---the outermost circle consisting of the remaining area of the district.</p>
+<p>On reconsideration, proposal 'C' was knocked on the head as a superfluity, the existing system of patrols having been considered sufficient for all practical purposes, and proposal 'B' was given up in favour of a system of outposts on the outskirts of the town and at intersections of roads within the approaches of the town in all its directions.</p>
+<p>Proposal 'A' was adopted with only one modification in that the police station in the railway premises provided for in the programme for the last occasion was transferred to the Railway Police.</p>
+<p>2 (a). For the performa ce of the multifarious duties that devolved on the Police, a force of 10 Inspectors, 100 head constables and 1,050 constables was drafted into Kumbakonam on the 16th February 1909 from-</p>
+<p>District.</p>
+<p>Constables.</p>
+<p>Inspectors.</p>
+<p>Head constables. Trichinopoly</p>
+<p>100 Salem</p>
+<p>100 Madura</p>
+<p>100 Tinnevelly</p>
+<p>100 Coimbatore</p>
+<p>100 North Arcot</p>
+<p>100 South Arcot</p>
+<p>100 Tanjore ..</p>
+<p>350</p>
+<p>Total</p>
+<p>100</p>
+<p>1.050</p>
+<p>2 (b). The Municipal limits were divided into seven sections with investigating centres at-</p>
+<p>(1) Principal station on the bank of the Pothamari tank under 3rd class</p>
+<p>Inspector K. S. Karpagavinayagam Pillai of Kumbakonam Town, assisted by Sub-Inspector Kunjithapadam Pillai of C. 1. Town.</p>
+<p>(2) Mahamakham tank under 3rd class Inspector P. Subramania Aiyar of</p>
+<p>Shiyali.</p>
+<p>(3) Pettai under 4th clsass Inspector T. R. Srinivasa Aiyangar of Porayar.</p>
+<p>(4) Mela Iyen Street under 4th class Inspector D. Srinivasa Rao of Coimbatore.</p>
+<p>(5) Bhagavath Padithorai under 2nd class Inspector Dorairaghavachari of Tinnevelly.</p>
+<p>(6) Arasalar under 4th class Inspector Krishnaswami Aiyar of North Arcot.</p>
+<p>(7) Melacauvery under 4th class Inspector Subramania Pillai of Arantangi.</p>
+<p>The limits of each investigating centre were placed under the jurisdiction of a Sub-Magistrate.</p>
+<p>Ten out-posts were established with medical subordinates in charge, in view to the examination of pilgrims coming in by the road, and to the detection of persons suspected of plague, cholera or any other seriously contagious or infectious disease. They were-</p>
+<p>(1) The junction of roads Nos. 14 and 15.</p>
+<p>(2) The junction of road No. 13 and the Randankatlai village road.</p>
+<p>(3) The Sekkankanni road at its junction with Tepperumanallur village road.</p>
+<p>(4) Road No. 2 at its junction with the Ammachatram and Tirunageswaram road.</p>
+<p>(5) Junction of roads Nos. 5 East and 48.</p>
+<p>(6) Road No. 11 at Arasur.</p>
+<p>(7) Road No. 59 at Innambur.</p>
+<p>(8) Road No. 2 at the eastern limit of Swamimalai.</p>
+<p>(9) Road No. 5 West at the junction with the Mangudi village road.</p>
+<p>(10) The Pattiswaram village road near Pattiswaram.</p>
+<p>There were four constables at each of these out-posts. This formed a separate police division under 3rd class Inspector Venkataramana Aiyar of Salem aided by Sub-Inspector Sivarama Aiyar of Tanjore Town.</p>
+<p>2. (c) Annexed is a tabular statement showing the disposition of the force and the nature of duties assigned to the several detachments.</p>
+<p>Summarized, the force was distributed :---</p>
+<p>Station.</p>
+<p>Inspectors.</p>
+<p>Head</p>
+<p>Constables.</p>
+<p>constables. Principal station</p>
+<p>134 Mahamakham Pettai Mela Iyen street Bagavath Padithorai Arasalar .. Melacauverv Out-posts ..</p>
+<p>Special Duties. Four fire-brigades ... Orderlies ... Mahamakham tank Pothamarai tank Camp guards mathbf{24} Extra orderlies and Lost property office Reserve force</p>
+<p>240</p>
+<p>Total</p>
+<p>100</p>
+<p>1.050</p>
+<p>3. Accommodation.-There were three spacious camps erected in the Mahamakham station limits for the accommodation of the policemen ordered into the town; another camp accommodating the reserve was erected at Pettai.</p>
+<p>The Government having sanctioned the feeding of all constables employed in the festival duty, kitchens, with feeding sheds attached, were erected in Pettai, and the number of policemen fed there is as follows :-</p>
+<p>One thousand and twenty on the 16th and 17th February and 1,031 on each of the days between the 18th February and the 8th March 1909.</p>
+<p>4. Each policeman was given a printed memorandum of instructions as to what his duties were. A copy is enclosed (Marked A).5. "Lost property office " and " Lost children office " (instructions given to the officer in charge are enclosed, marked B and C), were new institutions on this occasion, in charge of Sub-Inspector R. Krishna Aiyar of Nachiargudi.</p>
+<p>There were ten cases registered in the former and 211 in the latter.</p>
+<p>A few utensils and a few trinkets were unclaimed and they were sent to the Magistrates concerned for disposal. Of the 211 children received, 105 were males and 106 females, of ages ranging from two to eight years.</p>
+<p>All these children were claimed by their parents or guardians. 6. There were only six cases of theft during the festival from the 15th February to the 10th March 1909. The thieves were arrested in all the cases, three of which ended in convictions and the remaining three await disposal, pending enquiry into the antecedents of the culprits. Property worth Rs. 647 was lost and property worth Rs. 622 recovered. 7. Thirteen policemen were punished for petty delinquencies. InspectorDorairaghavachari of Tinnevelly did not work satisfactorily. He was the onlyofficer who did not behave well. He was the cause of unpleasant frictionb the 6th he and his men ceased work until brought to their senses by the Deputy Superintendent. His halting allowance is recommended to be withheld as a punishment.</p>
+<p>8. There was no casualty among the police force. 9. Special features on the occasion were the total absence of “disease” and the almost total absence of “crime.” There was not a single complaint against the police during the whole festival. 10. Wheeled traffic was placed under restriction in the principal streets onthe important days of the festival, but there was misapprehension which gave rise to complaints on the first day. The misapprehension was removed at once and with it, the cause of complaint. District Superintendent of Police from 16th February 1909 to 11th March 1909 (both days</p>
+<p>11. It is requested that halting allowinclusive).</p>
+<p>ances may be accorded (vide list per Deputy Superintendent from 8th February 1909 to 13th March 1909 (both days inclusive).Inspectors and Sub-Inspectors from 16th Febmargin) for the whole period of their necessary stay in Kumbakonam as was ruary 1909 to 11th March 1909 (both days indone on the last occasion. This sanction clusive). Note.-Inspector Dorairachavachari's halting is necessary to meet the Accountantallowance not recommended---vide paragraph 7.</p>
+<p>General's objections. Note.-Government has already passed orders on the subject of the men.</p>
+<p>12. Proposals for future festivals as suggested by the experience gained are---</p>
+<p>(a) The feeding arrangements should be located at a more central place than Pettai. Mahamakham lines site would be more suitable.</p>
+<p>A good drinking-water well is absolutely essential. It should besunk to a considerable depth and well protected against contamination. This should be considered an urgent work as it is required in ordinary circumstances to supply drinking-water to the inhabitants of the permanent police lines at the spot.</p>
+<p>(b) "Lost children office" should be located in Mahamakham tank station instead of at the principal station. It is on the bank of the Mahamakham tank that most of the children stray or are left uncared for, while the parents or guardians bathe. It would be a boon to the public if a Mantapam on each bank of the tank be set apart for the temporary custody of children, while their relations are engaged in ablution. This was carried out to a certain extent on this occasion and the public fully appreciated the attention.</p>
+<p>(c) Men on duty at the out-posts should not be fed at the Government shed on the next occasion, as it takes them away from their postsfor a considerable time. They complain of the long distances they have to walk. They should be given double batta and they can easily make arrangements for feeding themselves locally.</p>
+<p>13. I cannot close my report without paying special tribute to the very good work done by Deputy Superintendent Manikkavasaga Nadar who was sent to Kumbakonam on special duty. Throughout, he was indefatigable in his attention to the behaviour and well-being of the men under his charge and it is very largely due to him that the arrangements made were properly carried out and I am certain that it was his unfailing tact and resourcefulness that explains the entire absence of complaints against the police. All the Inspectors with the exception already mentioned did their work admira ly. I have special cause to praise the work done by Inspector P. Subbier of Trichinopoly and Inspector K. S. Karpagavina-yagam Pillai of Kumbakonam. These two officers were from the 6th onwards placed at the disposal of the Railway Superintendent of Police to assist his staff.Two hundred men from the reserve were also told off to assist the Railway Police until the rush at the railway station ceased.</p>
+<p>I estimate the total number of people attending the festival at from 600,000 to 700,000.</p>
+<p>No. R. C.-568-Genl., dated the 19th March 1909.</p>
+<p>From-H. DOUGLAS ROBERTSON, Esq., Deputy Inspector-General of Police, Southern</p>
+<p>Range, Coimbatore,</p>
+<p>To-The Inspector-General of Police, Madras.</p>
+<p>I have the honour to forward the accompanying interesting report on the Mahamakham festival from the Superintendent of Police, Tanjore.</p>
+<p>I visited Kumbakonam on the 13th January and went through the police arrangements, which had been carefully worked out by the Superintendent. I also camped at Kumbakonam from the 26th February to 9th March and personally superintended the management of the festival, but everything went off so smoothly that my duties were comparatively light.</p>
+<p>Mr. Cardozo's report speaks for itself. The absence of disease, crime, accidents of any kind, or complaints against the police, testify to the excellence of the Police arrangements and the care and tact with which they were carried out by Mr. Cardozo, ably assisted by the Deputy Superintendent, Mr. Manikkava-saga Nadar. Both officers deserve, I think, to be heartily congratulated onthe success of their labours.</p>
+<p>The '' Lost children office '' proved most useful, as shown by the number of children (211) who were reclaimed through it, with as little anxiety as possible to their parents and guardians. It should, on a future occasion, be located at the Mahamakham tank station.</p>
+<p>The feeding sheds should also next time be located at a more central place than Pettai. The difficulty was to find a suitable site where there was also a good water-supply. As pointed out by the Superintendent, a good drinking-water well is urgently required at the Mahamakham lines and if one is made there, this would be the best site for the cooking sheds.</p>
+<p>The conduct of the men was excellent and among the Inspectors first-class Inspector P. Subbier and third-class Inspector K. S. Karpagavinayagam Pillai deserve special mention.</p>
+<p>In the case of second-class Inspector N. Dorairaghavachari, halting allowance may be withheld for reasons stated by the Superintendent. For the other officers on duty, halting allowances should be sanctioned for the whole period of their necessary stay at Kumbakonam.</p>
+<p>In conclusion, I beg to add that our warm thanks are due to the District Magistrate, Mr. Bedford, for his kind help and support in carrying out all the police arrangements.</p>
+<p>R.O.C. No. 568-Genl., dated 20th March 1909.</p>
+<p>Copy forwarded to the Superintendent of Police, Tanjore, through the District Magistrate, for information.</p>
+<p>H. DOUGLAS ROBERTSON,</p>
+<p>Deputy Inspector-General of Police.</p>
+<p>No. Ref.-645-E.C., dated the 20th March 1909.</p>
+<p>From-A. F. G. MOSCARDI, Esq., I.C.S., Sub-Collector, Kumbakonam.</p>
+<p>To--The Collector of Tanjore.</p>
+<p>With reference to your R.C. No. 769-G. and B. of 1908, dated 8th March 1909, I have the honour to submit herewith a statement showing the cases tried by the special Sub-Magistrates during the Mahamakham festival and another showing their respective jurisdiction.</p>
+<p>2. They entered on their duties on the 15th February 1909 and were relieved of them on the 15th March 1909. All of them except the Stationary Sub-Magistrate, Kumbakonam, had very little to do by way of magisterial work.</p>
+<p>The bulk of this work lay on the Stationary Sub-Magistrate, who had four sittings in a week to dispose of all Bench cases under the orders of the District Magistrate.</p>
+<p>3. All the Sub-Magistrates were chiefly occupied in carefully attending to the sanitation of the town both morning and evening.</p>
+<p>This work they attended to with regularity, and were of great service.</p>
+<p>4. As the Magistrates acted according to the District Magistrate's instruction, that their ambition should be to prevent rather than to punish crime, there were not many cases taken to their file under the Municipal and Town Nuisance Acts.</p>
+<p>5. The Sub-Magistrate, Kumbakonam firka, has reported that about 1,30,000 people during the period visited the Swamimalai temple, that the local police made the necessary arrangements for their convenience and that some special police force would be necessary during the next Mahamakham festival. I would also suggest that a similar police force would be necessary even at Tiruvadamarudur during the next festival as a large crowd of people wentto the temple there. He has further reported that prompt steps were taken by him to disperse a cattle fair held at Sarukkai and that he had also to disperse one which was going to be held at Perumalkoil and that steps have been taken to prosecute about a dozen persons responsible for it.</p>
+<p>6. The low percentage of grave crimes may be attributed to the vigilance of the Railway Police and also of the local Police in watching the K. Ds. of other districts and arresting some of the leading men of such gangs sufficiently early under sections 54 and 523 of the Criminal Procedure Code and eventually charging them under the security chapter.</p>
+<p>7. The work done by all the Sub-Magistrates may be regarded as satisfactory.</p>
+<p>SUB-ENCLOSURES. Statistics of cases tried by the Special Sub-Magistrates during the Mahamakham festival of 1909.</p>
+<p>NUMBER OF CASES.</p>
+<p>Sub-Magistrate.</p>
+<p>Under the</p>
+<p>Under the</p>
+<p>Under the</p>
+<p>Municipal</p>
+<p>Nuisance</p>
+<p>Penal</p>
+<p>Total.</p>
+<p>Disposed</p>
+<p>Pending.</p>
+<p>Act.</p>
+<p>Act.</p>
+<p>Code.</p>
+<p>158</p>
+<p>227</p>
+<p>207 Stationary Sub-Magistrate, Kumbakonam (Ward No. 1). Sub-Magistrate of Kudavasal (Ward No. 2). Sub-Magist ate of Arantangi (Ward No. 3). Sub-Magistrate of Mannargudi (Ward No. 4). Sub-Magistrate of Tiruvadi (Ward No. 5).</p>
+<p>of Vedaranniyam Sub-Magistrate (Ward No. 6). Sub-Magistrate of Tiruvadamarudur (Ward No. 7).</p>
+<p>161</p>
+<p>231</p>
+<p>211</p>
+<p>Total<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">2</a></sup> Statement showing the jurisdiction of the Sub-Magistrates deputed for the Mahamakham festival.</p>
+<p>Jurisdiction.</p>
+<p>Name of Magistrate.</p>
+<p>Designation.</p>
+<p>Ward No.</p>
+<p>M. R. Ry. C. P. Raghavachari ..</p>
+<p>Stationary Sub-Magistrate, Kumbakonam.</p>
+<p>M. R. Ry. S. Venkata Rao</p>
+<p>Acting Sub-Magistrate, Kudavasal.</p>
+<p>Acting Sub-Magistrate, Arantangi.</p>
+<p>M. R. Ry. T. S. Muthuswami Aiyar</p>
+<p>Acting Sub-Magistrate, Mannar-gudi.</p>
+<p>M. R. Ry. E. Singaravelu Mudaliyar.</p>
+<p>M. R. Ry. M. Sabhapathi Mudali-</p>
+<p>Sub-Magistrate, Tiruvadi.</p>
+<p>yar.</p>
+<p>M. R. Ry. C. R. Venkatarangiah</p>
+<p>Acting Sub-Magistrate, Vedaranni-</p>
+<p>Navudu.</p>
+<p>yam.</p>
+<p>VII</p>
+<p>M. R. Ry. G. S. Vaidyanatha Aiyar</p>
+<p>Acting Sub-Magistrate, Tiruvadamarudur.</p>
+<p>No. R. C. No. 7-A.C., dated the 27th March 1909.</p>
+<p>From-D. R. MATHESON, Esq., M.A., I.C.S., Assistant Collector of Tanjore,</p>
+<p>To-The Collector of Tanjore.</p>
+<p>With reference to your R. C. No. 769-G., and B. of 1908, dated 8th March 1909. I have the honour to submit herewith a tabular statement showing the number of cases disposed of by me in connection with the festival. They are all cases of breach of the plague regulations. In addition, I took on file 14 cases. These, however, had no particular connection with the festival and most of them relate to offences committed before the commencement of the festival and all would probably have arisen even if there had been no festival. In fact one may say that there were no ordinary first class magistrerial cases arising out of the festival.</p>
+<p>2. With regard to point 2 mentioned in your letter under reference, I have the honour to state that, in accordance with the circular, ten inspection stations were fixed on the main roads leading into Kumbakonam. The sites were selected by the Local Fund Department in consultation with the Civil Apothecary. In some cases, there was difficulty in finding a site for the sheds. But this difficulty was overcome in all cases except No. 10 at the junction of the Madras and College roads. Herethere was no site available. Eventually a shop was obtained on a rent of Rs. 25, which commanded a view of both roads and in it the hospital assistant and the guard were stationed. There was also some difficulty with regard to labour and material owing to the large amount of similar work being done in and around Kumbakonam. However, by means of working both day and night for the last three days, the sheds were completed by the 15th February, the date from which the special regulations in connection with the 'festival took effect. The staff at each of the stations consisted of a hospital assistant, a compounder, a lascar, two toties and four constables. The accommodation at each of the stations is detailed at the foot of the accompanying sketch which shows the position of the several stations. In the case of No.10, where there was no cholera shed, arrangements were made to convey any patient to the hospital. Fortunately, there were, as far as I know, no cases and the hospital sheds were never used. The staff at the inspection sheds were asked to make an enumeration of people coming in by road to Kumbakonam. A table is appended giving the particulars for each station from 1st March 1909 to 6th March 1909, both days inclusive. These figures can only be approximate. The total number, as given, is 587,780. Of these 473,824 came in on the 5th and 6th. Few, if any, of these who came in on the 5th would leave until they have bathed on the 6th. Of those who came in from the 1st to the 4th, it is probable, I should think, that at least 80 per cent. may have returned to their villages. Taking one-fifth as remaining in the town for the 6th, the total for that day comes to 495,315 or nearly half a million.</p>
+<p>SUB-ENCLOSURES. Statement showing the number of people that arrived by all the ten outer stations at</p>
+<p>Kumbakonam from 1st to 6th March 1909.</p>
+<p>2nd lst</p>
+<p>3rd</p>
+<p>4th</p>
+<p>5th</p>
+<p>8th Name of station.</p>
+<p>March</p>
+<p>March</p>
+<p>March</p>
+<p>March</p>
+<p>March</p>
+<p>March</p>
+<p>Total.</p>
+<p>1909.</p>
+<p>1909.</p>
+<p>1909.</p>
+<p>1909.</p>
+<p>1909.</p>
+<p>1909.</p>
+<p>989</p>
+<p>629</p>
+<p>1,981</p>
+<p>6,060</p>
+<p>21,219 Asur</p>
+<p>5,664</p>
+<p>36,512<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">3</a></sup></p>
+<p>CIRCULAR.</p>
+<p>R.C. No. 769-G. &amp; B., dated 5th December 1908.</p>
+<p>MAHAMAKHAM FESTIVAL, 1909.</p>
+<p>The Mahamakham festival commences on the 25th February 1909 and the programme of the festival observed in the several temples in the town is contained in Appendix A.</p>
+<p>2. The arrangements in and outside the town of Kumbakonam will be classified under the following major heads :---</p>
+<p>(a) Water-supply.</p>
+<p>I. Sanitary</p>
+<p>&lt;math display="block"&gt; begin{array}{c} (a) text{ Police.} (b) text{ Magisterial.} (c) text{ Traffic.} end{array}</p>
+<p>II. Police and Magisterial</p>
+<p>III. Railway.</p>
+<p>IV. Miscellaneous,</p>
+<p>3. The arrangements will be confined to the undermentioned two areas :------------------------------------</p>
+<p>A.-Inner circle (comprising the town of Kumbakonam within municipal limits).</p>
+<p>B.—Outer circle (comprising the inspection stations).</p>
+<p>A.-INNER CIRCLE.</p>
+<p>I. SANITARY ARRANGEMENTS.</p>
+<p>(a) Water-supply.</p>
+<p>4. Rules regarding the regulation of water-supply are contained in Appendix B. Arrangements will be made to keep the Arasalar river dry throughout the festivaland tube wells will be sunk in the bed. The river Cauvery will also probably be without water, except on the 9th and 10th days of the festival. Every endeavour should be made to warn the public of the danger of drinking river water, should it be running during the festival. Notices to this effect will be circulated and posted in conspicuous places in the town. Norton's tube wells will be sunk on the riverPadugai at convenient intervals. Special ponds will be reserved for the use of cattle; the wells and ponds noted in Appendix C will be closed and fenced and watchmen posted to prevent their being used.</p>
+<p>Notices specifying what wells, tanks, etc., have been reserved or closed will be affixed in conspicuous places, throughout the town. No water shall be removed for any purpose from tanks reserved for cattle. All tanks likely to be used for bathing will be disinfected with chloride of lime (liquor) two or three days before the commencement of the festival and, at intervals, thereafter as may be found expedient.</p>
+<p>5. In accordance with the instructions of the Sanitary Commissioner, a few of the most popular public drinking wells will be fenced off during the festival and provided with three Brahman well-drawers each. Arrangements will be made to supply as much of the town as possible with water from a central boring by meansof pipes and hydrants. The Mahamakham tank will be disinfected every night of pipes and hydrants. with chloride of lime (liquor), the process of disinfection being commenced a few days before the festival. The erection of water-pandals will not be undertaken by the Municipality, but will be left to private charity.</p>
+<p>(b) Conservancy.</p>
+<p>6. The local Civil Apothecary (Mr. Wright) will be in charge of the sanitary arrangements of the town, subject to the instructions of the Sanitary Commissioner. The Municipal Chairman will be requested to depute one or more councillors resident in or near each ward to see that the sanitary arrangements are carried out strictly but without avoidable harshness.</p>
+<p>7. The chief Sanitary Inspector will be responsible for seeing that the instructions of the Sanitary Commissioner are carried out throughout the Municipality, and will be assisted by two mounted orderlies. For each ward there will be a Sanitary Inspector. The seven wards in the town will be divided into seventeen sections as follows :----</p>
+<p>Sections.</p>
+<p>Ward No. I</p>
+<p>III mathbf{2} mathbf{2} mathbf{2}</p>
+<p>VII</p>
+<p>Total</p>
+<p>8. The conservancy of each section will be in immediate charge of a maistri working under the Sanitary Inspector of the ward. Each maistri will have two peons working under him. Three rubbish carts and five sweepers will be attached to each section. The staff engaged by the Municipality for purposes of conservancy will consist of-</p>
+<p>(a) 3 sanitary inspectors.</p>
+<p>(b) 17 maistries.</p>
+<p>(c) 34 peons.</p>
+<p>(d) 2 mounted orderlies.</p>
+<p>(e) 85 sweepers.</p>
+<p>(f) 100 street toties.</p>
+<p>These numbers are exclusive of the regular municipal staff, who will have their own work to do.</p>
+<p>9. There will also be----</p>
+<p>(a) 51 rubbish carts.</p>
+<p>(b) 60 latrines (40 within the town and 20 in the open country).</p>
+<p>(c) 10 latrine carts.</p>
+<p>These numbers are in addition to those ordinarily in use.</p>
+<p>The floor of each latrine will be covered with 8" of sand. A toty will be attached to each latrine and will be required to clean the floor, whenever the latrine is used. This will gradually reduce the depth of sand on the floor. A substantial heap of sand must therefore be stacked by the side of each latrine. Each latrine will also be provided with a tub, which must be always kept full of water.</p>
+<p>10. The Chairman will be requested to frame, in consultation with the District Medical and Sanitary Officer and subject to the final approval of the Sanitary Commissioner, a set of subsidiary rules for the guidance of the conservancy staff.</p>
+<p>11. A notice will be issued by the District Magistrate, under section 144, C. P. C., requiring all owners and occupiers of houses and buildings occupied, or intended to be occupied as dwelling houses within the Municipality, to whitewash their houses, to clear their backyards of all rank and noxious vegetation and to keep their premises neat and clean in all respects.</p>
+<p>(c) Accommodation.</p>
+<p>12. About 20 temporary sheds to accommodate (say) 250 people each, so as, as far as possible, to accommodate different castes separately, will be provided at convenient places in the town, selected by the Municipal Chairman, in consultation with the Civil Apothecary. The Tahsildar will be responsible for having materials ready to erect more sheds giving as much accommodation again, in case people show a disposition to use the sheds already put up.</p>
+<p>(d) Medical.</p>
+<p>13. In addition to the hospital and its dispensary, five temporary dispensaries, with staff, appliances, etc., will be erected at different parts of the town. A cholera hospital with 24 beds will also be opened and equipped with the requisite staff and medicines. The Tahsildar will be responsible for having materials in readiness to double the cholera accommodation in case of emergency. Five stretchers and 10 stretcher bearers have been provided for. The South Indian Railway authorities are arranging for the examination and removal from the train at Mayavaram and Tanjore of any person found to be suffering from cholera or any other infectious or contagious disease. Detailed instructions will be issued in this matter, in consultation with the Agent of the South Indian Railway and the District Medical and Sanitary Officer. The District Medical and Sanitary Officer will be requested to issue a set of rules for the guidance of the subordinate staff. The Local Civil Apothecary will be in immediate charge of the medical arrangements in the inner circle, under the supervision of the District Medical and Sanitary Officer.</p>
+<p>II. POLICE AND MAGISTERIAL.</p>
+<p>(a) Police and (c) Traffic.</p>
+<p>14. The Deputy Inspector-General of Police, Southern Range, and the District Superintendent of Police, Tanjore, will be requested to arrange to be present at Kumbakonam during the festival, as on the last occasion. Special arrangements will be made on the northern and western ghauts of the Mahamakham, and Pottamarai tanks and at the approach at the north-western corner of the tank, so as to min mise danger to life and safety. A boat will be provided on the Mahamakham tank itself. Arrangements will be made with regard to the bathing in the Cauvery, with the object of preventing water used for bathing from being used for drinking. No water can be taken from either river, except on passes.</p>
+<p>15. Arrangements will be made by the District Superintendent of Police for the temporary detention and feeding of children, whose parents or guardians cannot be found. There will be a central lost and unleaimed property office at the Principal Police Station, Kumbakonam, during the festival. All Magistrates will remand lost or unclaimed property that may be sent to them to the Magistrate holding office at the Principal Station.</p>
+<p>(b) Magisterial.</p>
+<p>16. As on the previous occasion, six Second-class Magistrates and one First-class Magistrate will be drafted to Kumbakonam. Separate rules will be issued prescribing their distribution and duties. Each of the six Second-class Magistrates and the Stationary Sub-Magistrate of Kumbakonam will be given jurisdiction over a ward for sanitary purposes, both morning and evening, without prejudice to their duties as Courts, which should ordinarily be confined to the period between 11 A.M. and 4 P.M., each working day. Their ambition should be to prevent rather than to punish crime. All Magistrates will have concurrent jurisdiction throughout the whole taluk of Kumbakonam and will be invested with powers accordingly by the District Magistrate, but each of the seven Second-class Magistrates mentioned above will be in charge of a ward, the Firka Sub-Magistrate being responsible for all work outside the town throughout the taluk.</p>
+<p>III. RAILWAY.</p>
+<p>17. The Agent of the South Indian Railway is deputing the Chief Medical Officer to be present at Kumbakonam throughout the festival and is providing an adequate supply of waiting rooms and latrines for the use of passengers. Six temporary booking offices are being provided within the station yard, for the convenience of pilgrims on their return journey. The Company is arranging to have sub-ways on the eastern and western sides of the station. The station building has also been extended and remodelled.</p>
+<p>IV. MISCELLNEOUS.</p>
+<p>18. One hundred temporary lanterns will be put up, in addition to the existing number. All lights in the town will be kept burning all night throughout the festival and for 10 days before and after that period (one month in all), except on</p>
+<p>The Municipality will arrange to nights when there is bright moon-light. provide suitable badges to distinguish each grade of the Executive, Sanitary and Conservancy staff and will also provide sign-boards to mark off the several dispensaries, camps, latrines, etc.</p>
+<p>B.-OUTER CIRCLE.</p>
+<p>I. SANITARY.</p>
+<p>19. At the suggestion of the Sanitary Commissioner, arrangements are being made by the President of the District Board for the establishment of ten inspection stations at suitable points on each of the principal roads leading to the town, in view to the examination of pilgrims coming by road and to the detention of persons suspected of plague, cholera or any other seriously contagious or infectious disease. Each inspection station will be in charge of a Hospital Assistant. A compounder, a lascar and two toties will also be attached to each station. Four constables will be on duty at each station, under the direct orders of the Hospital Assistant in charge of the station.</p>
+<p>20. Small cholera sheds will also be attached to each inspection station, and sick people detained therein will be attended to by the Hospital Assistant on duty. These arrangements will commence ten days before the festival and will last for ten days after its conclusion, i.e., one month in all.</p>
+<p>II. MAGISTERIAL.</p>
+<p>21. All Magistrates specially deputed for festival duty will have concurrent jurisdiction throughout the taluk as well as the town; but, in practice, it will be primarily the duty of the special First-class Magistrate and the Firka Sub-Magistrate to try cases from outside the town.</p>
+<p>22. The Tahsildar of Kumbakonam will keep an eye on the inspection camp from time to time and submit suggestions, when necessary, to the Divisional Officer and the Collector.</p>
+<p>J. P. BEDFORD,</p>
+<p>Collector.</p>
+<p>सत्यमेव जयत</p>
+<p><em>Scan pages 92–113 of the <a href="https://www.indianculture.gov.in/rare-books/title=Report_of_the_Pilgrim_Committee,_Madras/nid=237546">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p97-1">
+<p>Notice, dated 30th January 1909, under section 144 of the Criminal Procedure Code,</p>
+<p>requiring all owners and occupiers of houses to whitewash them and to keep the</p>
+<p>premises neat and clean in all respects. 12. Circular, with police instructions in regard to the Mahamakham festival. 13. Rules for the working of the Railway Police during the festival. 14. Rules for the guidance of the sanitary and medical staff during the festival. 15. Appendix.</p>
+<p>[Skt.] No. R. O. C.-108-E.C.R., dated the 13th March 1909. From-A. F. G. [Skt.] Esq., I.C.S., Chairman, Municipal Council, Kumbakonam, To-The Secretary to Government, Local and Municipal Department (through the</p>
+<p>Revenue Divisional Officer, Kumbakonam, and the Collector of Tanjore). I have the honour to submit my report on the Mahamakham festival just closed. This is the most important religious festival in Southern India, and attracts pilgrims from all parts of India, though chiefly from the districts south of Madras.</p>
+<p>mathbf{This}&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Under the Indian Penal Code.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>2.283 1.822 2,213 Swamimalai 6,495</p>
+<p>37,649</p>
+<p>17,048</p>
+<p>67,510 Shacottai 7,200 3,757 6,150 15,150 102,500</p>
+<p>10,000</p>
+<p>144,757 277 249 461 2,218</p>
+<p>13,550 Tirunageswaram</p>
+<p>3,011</p>
+<p>19,766 Inambur 1,369 868 1,605 3,193 10,523</p>
+<p>24,093</p>
+<p>6,535 Ammachatram 1,502 807 3,767 50,410 2,529</p>
+<p>8,594</p>
+<p>67,609 3,604 Mangudi 1,108 1,820 3,450 25,100</p>
+<p>19,690</p>
+<p>54,772 Kuppangulam 463 275 637</p>
+<p>2,787 446</p>
+<p>8,294</p>
+<p>12,902 Toll-gate 2,416 2,347 4,365 9,696 60,575</p>
+<p>27,467</p>
+<p>106,866 Pattiswaram 3,000 1,880 1,987 2,898 31,988</p>
+<p>11,220</p>
+<p>52,973 Total</p>
+<p>587,760 Statement showing the number and nature of cases tried in connection with the Mahamakham festival at Kumbakonam during 1909. Number in which further Number Number proceedings recomin which Number Number Number mended were orders are actually mathbf{stopped} of cases acquit-</p>
+<p>[Skt.] for solicited. received. convicted. under ted. withdrawsection 249, Civil Procedure Code.</p>
+<p>mathbf{7} mathbf{24} Out of 24 in column 6, no summonses could be issued in 6 cases as nodefinite address in Kumbakonamwas given. In the case of the re-maining 18, the summonses issued are returned with the endorsement that the persons referred to haveleft Kumbakonam and gone elsewhere. The permanent addresses of the persons are given in the complaints. All these cases except onewere cases of disobedience to the Government notification prohibit-ing persons from coming to Kumbakonam</p>
+<p>from</p>
+<p>plague-infected parts of the country. The exceptional case was one where the accused, in addition, evaded observation.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX I.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX I.
+</div>
+</div>
+</a>
+<a href="appendix-b.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX B.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX B.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1097 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-240921-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Advice to Officers in India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advice-to-officers-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Advice to Officers in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Chapter I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advice-to-officers-in-india-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Advice to Officers in India (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>19. PAY.—The pay of an Assistant Surgeon at. a j half batta station, is C. R. 225 12 per month, and at a full batta C. R. 256 10, and if in medical charge of a regiment, C. R. 165 is added as staff allowance, medical officers , in charge of depart­ ments, are allowed C. R. 12f rupees for every 100 natives per month, and 25 per cent, for Europeans. A ll stations within 200 miles of Calcutta, are con­ sidered as on half batta, and the difference o f an assistant’s pay between half and full batta, is C. R. 30 a month.</p>
+<p>The following table will show the rates of pay of surgeons and assistants in the different branches of the Service. MONTHLY ALLOWANCES OF MEDICAL OFFICERS, BENGAL.</p>
+<p>ta 1</p>
+<p>1.11<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">1</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">2</a></sup><sup id="fnref:p33-3"><a class="footnote-ref" href="#fn:p33-3">3</a></sup><sup id="fnref:p33-4"><a class="footnote-ref" href="#fn:p33-4">4</a></sup><sup id="fnref:p33-5"><a class="footnote-ref" href="#fn:p33-5">5</a></sup><sup id="fnref:p33-6"><a class="footnote-ref" href="#fn:p33-6">6</a></sup><sup id="fnref:p33-7"><a class="footnote-ref" href="#fn:p33-7">7</a></sup><sup id="fnref:p33-8"><a class="footnote-ref" href="#fn:p33-8">8</a></sup><sup id="fnref:p33-9"><a class="footnote-ref" href="#fn:p33-9">9</a></sup><sup id="fnref:p33-10"><a class="footnote-ref" href="#fn:p33-10">10</a></sup><sup id="fnref:p33-11"><a class="footnote-ref" href="#fn:p33-11">11</a></sup><sup id="fnref:p33-12"><a class="footnote-ref" href="#fn:p33-12">12</a></sup><sup id="fnref:p33-13"><a class="footnote-ref" href="#fn:p33-13">13</a></sup><sup id="fnref:p33-14"><a class="footnote-ref" href="#fn:p33-14">14</a></sup><sup id="fnref:p33-15"><a class="footnote-ref" href="#fn:p33-15">15</a></sup><sup id="fnref:p33-16"><a class="footnote-ref" href="#fn:p33-16">16</a></sup></p>
+<p>ADVICE TO OFFICERS</p>
+<p>From the preceding table it may appear a very simple matter to know what one’s allowances are, but experience will show that it is indeed a very perplexing one and subject to many anomalies. A ll accounts of pay, must sooner or later have the sanction of the Military Auditor General. In general, these accounts do not come under his eye for a year or two after their disbursement and retrenchments are made upon pretexts most un­ looked for, and upon interpretations of orders, assented to no where but in the audit office.</p>
+<p>The audit office is a sort o f Court of Chancery, as well known in India as Doctor’s Commons is in England, where equal skill is brought into play to ward off the just claims of its constituents by prolonged litigation, until forced to disgorge by an appeal to the Governor General in Council.</p>
+<p>The Auditor-General’s hand is in every man’s pocket, and the good intentions of a liberal Government are often thwarted by the vexatious despotism of this official.</p>
+<p>Few officers have passed through the service without at one time or another feeling aggrieved by these retrench­ ments.</p>
+<p>20. PRIVATE PRACTICE.—Yomig men come to India with the idea that they will soon make their fortunes by private practice, but generally speak­ ing, fees arc rare.</p>
+<p>Now and then a well paid staff-officer or a civilian gives something handsome, but even such are much rarer than they wont to be. Regimental surgeons have no right to demand I a fee from any officer o f the regiment or for his family, but Government have passed an order that civil surgeons have a right to remuneration for attendance on the families of civilians.</p>
+<p>As for native practice virtue alone is often its own reward.</p>
+<p>The natives are bad payers, and those who make anything of consequence by it, obtain it only by haggling and getting paid in advance, a system that few officers can submit to.</p>
+<p>Now and then their gratitude is expressed by a bunch of plantains or a fat kid, but that virtue is o f a very evanescent character.</p>
+<p>At one time, Government prohibited Europeans fromreceiving fees from natives, but that restriction has now been withdrawn.</p>
+<p>In most cases, the natives prefer their own countrymen as their medical attendant s, and take the advice of Euro­ pean skill only in extreme cases or where they hope to profit by the influence o f their medical attendants.</p>
+<p>To one not initiated in the customs of the East, the mode of attendance on native ladies of rank must appear very absurd.</p>
+<p>The doctor is rarely, indeed, allowed to see his fair patient face to face. In most cases, the lady throws the door slightly open and extends her hand through the slit for him to feel her pulse, or in the event of his being admitted into the Harem, the patient lies in bed</p>
+<p>ADVICE TO OFFICERS I shrouded in curtains and exposes the tongue or the seat of disease through a hole in the curtain made expressly on purpose.</p>
+<p>Nor is this modesty confined to the young and the beautiful, but the old, and for what is known to the contrary, the also are equally shy in exposing their person.</p>
+<p>In Calcutta, private practice forms the principal source of income, and though thq pay of a presi­ dency surgeon is far below that of -a regimental one, yet their appointments are eagerly sought for. 'File scale of remuneration varies with the income o f the family attended, and runs from 200 to 800 rupees annually, or one week’s pay of the head of the family.</p>
+<p>Formerly, all surgeons at the presidency had the privilege o f having the prescriptions for their patients, whether of or not of the service, made up free of expense at the Government Dispensary. O f late, this boon has been withdrawn, the doors of the dispensary have been closed against all dispensation and the wants of the sick are supplied by numerous druggists who drive a very flourish­ ing trade in consequence.</p>
+<p>V ery few practitioners not in the service, contrive to maintain a favour­ able position in practice in Calcutta unless through their capacity of druggists.</p>
+<p>C H A P T E R I I.</p>
+<p>1. MEDICAL FUND. — The object of this fund is jj to afford every year seven annuities of £300 each to all surgeons who have completed a period of seventeen years’ service in India, as also to increase promotion by withdrawing so many annually from the higher grades of the list.</p>
+<p>It was established in 1833 and was joined by every member of the medical service with only a few exceptions. its prospects improved most of the dissentients gave in their adherence, and now only ten or twelve are non-subscribers, for all assistants who joined subsequent to its establishment, were by orders of Government obliged to join the fund.</p>
+<p>Iso surgeon is allowed to claim an annuity until he has paid at least C.R. 15000* (interest at 6 per­ cent, upon the amount of his donations and subscrip­ tions liberally allowed by Government included) dhe demand for annuities has o f late years been about three times greater than the supply, and none have hitherto got one in less time than 25 years standing.</p>
+<p>The average applications of the last 5 years, have been about 20, the greater</p>
+<p>15917 V % jr ;.y g ^ 2 6</p>
+<p>ADVICE TO OFFICERS IJ number being men in the prime of life.</p>
+<p>The subscriptions and donations vary according to rank, that of assistants being recently raised to 89 13 1 rupees, and of surgeons 69 10 11 rupees per month, regularly deducted in the pay office and placed to account in the Treasury, at 6 per cent, interest. The subscriptions and donations though heavy are paid with alacrity, and the most improvident are forced to make a provision for their declining years, After all, the annuities are got at only half their actual value, the lapsed subscriptions making up for the other half.</p>
+<p>The annuities are paid half-yearly at the India House.</p>
+<p>The Medical Fund is now in a flourishing con­ dition and is of the very utmost importance to its members, for without it their prospects would indeed he forlorn.</p>
+<p>At present the number of annuitants amounts to 101.</p>
+<p>2. MILITARY F U N D .-T h is is a very valuable institution and every officer in the service is obliged to subscribe to it.</p>
+<p>O f late years its finances have become embarrassed, and to adjust these, considerable additions have been made to the subscriptions.</p>
+<p>Its chief intention is to provide for pensions to widows, and assist young and poor officers when obliged to return to England on medical certificate. An assistant on joining the fund, if single, must pay a donation of C.R, !202 8, and a subscription T f i * £ l o f 5 10 per month; a further donation of C.E. 75 j j on promotion, and a further one of C.Il. 225 on marriage and subscription of C.E. 12 8. Surgeons if single pay C.E. 9, and if married C.E. 20 per month.</p>
+<p>All subscribers proceeding to Europe on sick Certificate and not possessed of property to the amount of 5000 rupees are entitled to 1200 rupees to provide a passage home.</p>
+<p>They are also allowed 400 rupees for equipment if not possessed o f pro­ perty to the amount of C.E. 2000. Assistants are further entitled to £50 a year while in Europe, if not possessed o f an income exclusive of pay to that amount.</p>
+<p>The wide w of a n assistant-surgeon is allowed 1200 for passage to England, and an annuity of £102, and if deceased has subscribed as a Captain, a Major or a Colonel to £136, £205 and £342 respectively.</p>
+<p>I his fund is not so well managed as could be wished; the managers are constantly changing, the votes are irregularly collected and given with­ out due consideration; charity and benevolence seem to guide the voters, rather than that stern sense of duty exacted by the actuaries, and hence disbursements beyond their calculations, and embarassments beyond the resources of the fund. 3. ORPHAN FUND.- A l l medical officers are obliged to subscribe to the Orphan Fund, assistant- ^ 2 ^ 5 ^ 2 3</p>
+<p>ADVICE TO OFFICERS j[ surgeons pay 3 18 subscription and surgeons 6, whether married or not.</p>
+<p>From this fund, the orphans of all subscribers are provided for either with their relations in England, or at the schools at Kidderpore and Alipore near to Calcutta; Ividderpore is the asylum for the orphans of officers only; a spacious and elegant building, in an extensive park, where the orphans, both boys and girls, have a comfortable home and the means of a good education.</p>
+<p>The allowance for each child remaining under the care of its mother or guardian, is C.R. 20 a month while under five years of age, and C.R. 35 after that age.</p>
+<p>4. LAWRENCE ASTLIJM. - Great as are the advantages of the upper and lower orphan schools of Calcutta, yet it is a subject of regret that they are not greater.</p>
+<p>Children horn in India and brought up to puberty in the relaxing climate o f Bengal are poor weakly creatures, without energy either of body or mind and fit only to blow a fife and beat a drum or sit at a desk as a’ section writer, and these are the professions gene­ rally aspired to by the scholars.</p>
+<p>A very philan­ thropic and noble example is now before tiie public in the Lawrence Asylum at Sunawur a mongst the Himmalayahs well worthy of imitation. There, in a climate altogether European, nearly 200 boys and girls o f a class similar to the pupils</p>
+<p>IN I N D IA. of the orphan schools, are being brought 'up, j imbued with English ideas by an English method o f education, full of English health and energy, and likely to become’efficient members o f society, remarkably contrasting with their unfortunate compatriots of Kidderpore and Alipore.</p>
+<p>I feel assured that a greater blessing could not be con­ ferred upon these orphans than by transferring both schools to the hills, and that the service at large would willingly subscribe to meet the ex­ pense of removal.</p>
+<p>5. LORD CLIVE’S FUND.-T h is fund is supported by a sum of money presented to Lord Clive, but set apart to provide pensions for officers wounded or worn out and unfit, for service before they have completed their time for regular pension, as also to provide annuities for the widows of such officers. I ts advantages are open to all officers, and without subscription.</p>
+<p>Assistant-surgeons unfit for service receive per annum</p>
+<p>Surgeons ditto ditto</p>
+<p>The widows o f medical officers receive one-half o f the above sums.</p>
+<p>To be entitled to the above annuities, assistants must make affidavit that they do not possess pro­ perty to the amount of £1000, and surgeons o f £ 2000.</p>
+<p>6. PENSIONS, Regular.-T h e following retir-</p>
+<p>ADVICE TO OFFICERS j j ing' pensions are now in force without reference to rank as formerly.</p>
+<p>Years’ Service.</p>
+<p>Per Annum. Medical officers after</p>
+<p>£191</p>
+<p>250 0</p>
+<p>300 0</p>
+<p>365 0</p>
+<p>500 0</p>
+<p>700 0 Officers of the Line after 23</p>
+<p>191 15</p>
+<p>292 4</p>
+<p>365 5 Without reference to the rank attained.</p>
+<p>7. WOUND PENSIONS.- Government are most liberal in granting pensions for wounds received in action.</p>
+<p>Every officer severely wounded, is allowed compensation or “ blood money” proper­ tionate to the extent o f his wound, and those who have lost an eye, an arm, or a limb, or injuries equivalent to such a loss, receive extra pensions for life.</p>
+<p>After every general action, a medical committee is assembled to report upon the nature of officers’ wounds. At one time the medical com­ mittee was allowed to recommend the amount of compensation, but that privilege has of late been withdrawn, and they are now restricted to giving a circumstantial account of wounds, leaving the amount of compensation to be settled by higher authority.</p>
+<p>Gratuities for severe wounds less than the loss of an eye or a limb, vary from three to eighteen months full pay of the regimental rank of the officer wounded.</p>
+<p>Pensions for the Iocs of jj an eye or a limb are also regulated by the rank of the wounded officer; Lieut. Generals receiving £400, Colonels £300, Majors £200, Captains and Surgeons £100, Lieutenant and Assistant-surgeons £70 per annum for such, injury.</p>
+<p>OFFICERS KILLED IN ACTION or dying of wounds within six months after an action.— The widow and legitimate children of such offi­ cers, or failing them the mother, or failing her the sisters of such deceased officers, on whom? they depended for support, shall, in addition to pensions from other funds, receive the following pensions:— The mother or sister of a colonel, £00 ; of a major, £70 ; of a captain £ 5 0 ; and o f a lieu­ tenant, £40 per annum.</p>
+<p>The above pensions do not debar them from donation batta in the event of such being granted to the troops for actions in which the officers fell. 9. DONATION B A T T A - In most campaigns six or twelve months’ donation batta -is allowed to all officers ; that for a Surgeon for six months, being C.R. 1095 12, for an assistant C.It. 710. 10. INVESTMENT &amp; REMITTANCE OF MONEY. — It may be well for the young officer to know that when he has any spare cash he can at any time and without trouble deposit it through the paymaster in the Government Treasury, where it will accumulate by interest without risk of bank-</p>
+<p>ADVICE TO OFFICERS XI Tupt-cy; and that all officers are allowed to remit home to near relations a limited sum, annually payable at the India House. Surgeons are limited to £100, and assistants to £70 per annum.. This may also be done through the paymaster with but little trouble and no risk, and in general at a favourable rate of exchange.</p>
+<p>DEBT.—I would strongly.advise every young officer to lay it down as a sacred maxim not, if possible, to live beyond his pay; and at first he will be able to do so only by great moderation and economy, but if he can escape that rock at first he may expect an easy course thereafter. Nothing is more tempting than the possession o f rich plate, a handsome Arab, or a stylish buggy ; no pleasure is so fascinating as entertaining one’s comrades at frequent champagne parties, or taking a lead in the expensive gaieties o f the fashionable w orld; and nothing is more easy than to raise money for such purposes; but all these be must deny lumself for a. time till be can afford them, if he would preserve bis independence.</p>
+<p>Some are so far deluded as to hope to make money by horse dealing, horse racing, cards, and billiards.</p>
+<p>Per­ haps one man in a hundred may succeed, but his notoriety is most unenviable !</p>
+<p>It is a lamentable fact that a large proportion of Indian officers are deeply involved in debt, and that the monthly stoppages made from their pay Vs ®rin the pay-office to meet bank loans, leaves them j j but a scanty sum on which to exist.</p>
+<p>The banks are always open to the contract of loans on the security o f two other officers.</p>
+<p>A B and C are hard up for money, and agree to give mutual security.</p>
+<p>A borrows 1,000 rupees from the Simlah Bank, giving B and C as his securities; B borrows 1,000 from the North Western Bank, giving A and C as his securities; C borrows a 1 &gt;000 from the Agra Bank, giving A and B as his securities, all binding themselves to pay ten per cent, interest till the loan is paid off.</p>
+<p>Soon after, perhaps, A dies, and B is killed in battle, and their estates being insolvent, C is made liable for their debts when struggling to get rid of his own.</p>
+<p>Nothing is more injurious to an officer’s character than to be constantly summoned before a Court of Requestsj and taking the benefit of the insolvent act disqualifies for further service.</p>
+<p>Borrowing money from soldiers or native sub­ ordinates in public offices is a crime, liable to be tried by court martial.</p>
+<p>12. W ILLS AND ESTATES. — When an officer dies in India, a committee of adjustment, composed of tlnee officers, is immediately assembled to search for a will, to make an inventory of the property, sell off the live stock, and pay all regimental debts. Should the deceased have made a will, and the estate be solvent, the executors carry out the wishes j j expressed in the will. Should no will be found, the estate falls under the administration of the regis­ trar of the supreme court, whose duty it is to ad­ minister to all intestate estates, and withhold a per-centage for his trouble. Unfortunately, great delay takes place in this mode o f administration, the funds may lie for years in the hands of the ad­ ministrator ; and hence the urgent reason for every officer to make his will, and appoint two or more of his brother officers his executors.</p>
+<p>13. FURLOUGH.—Great alterations have lately taken place in the new furlough regulations, but as these are still in a state of transition and may still undergo modifications, it would he premature to enter into particulars.</p>
+<p>However, the old rules by which officers were allowed three years’ furlough to Europe after ten years’ service in India, are still open to officers who were in the service previous to the introduction of the new rules. Every officer ought to take his furlough as soon as he can get it, even though his health he unim­ paired.</p>
+<p>A return to Europe will enable him to renew associations with home, to rub off the rust of the tropics and bring his experience and know­ ledge up to the standard of the times.</p>
+<p>Three years judiciously spent on furlough, ought to be considered the three best years of one’s life.</p>
+<p>14. E.-t. U. SERVICE CLUB.-Before closing this chapter on the institutions of the service, the Club is entitled to a few remarks; already the j j subscription list amounts to upwards o f 2,000, and its daily visitors on an average to 150; the situa­ tion is most convenient, and all the luxuries and comforts o f London Club life are there.</p>
+<p>It is very agreeable to the stranger, otherwise lost in the wil­ derness o f London, to find a habitation and a home immediately after his arrival, and to feel that he is as much at ease in the Club as in his own mess- ■» room&gt; where he meets so many old friends with fellow feelings and associations; from the member ot council to the junior magistrate; from the major-general to the ensign, from the member of the medical board to the assistant-surgeon.</p>
+<p>It is to be regretted that more officers in India do not belong to the Club, for only a fourth part o f the United Service have joined it.</p>
+<p>This is not quite consistent with the esprit de corps so generally met with in Indian officers.</p>
+<p>The club house with all its advantages, is how­ ever only a family mansion and is but a humble representative o f the Indian army compared to the club palaces of the Royal United Service in its immediate neighbourhood.</p>
+<p>The managers would very willingly have a better house, but, with due regal'd to the finances of the club, their best inten­ tions are neutralised by the want of funds to enable them to meet the expenses of a worthy re­ presentative o f the East India United Service. 3fl</p>
+<p>ADVICE TO OFFICERS</p>
+<p>C H A P T E R I I I.</p>
+<p>1. DATE OF RANK AND P A Y .- Government make no allowance for passage out to India, nor does the pay commence nor the service count till the arrival is reported to the town major at the presidency.</p>
+<p>The sooner, therefore, the officer gets on board ship the better.</p>
+<p>Another induce­ ment is that the rank in the army is dated from the sailing o f the ship, and a day or two lost at this period might greatly retard his promotion at a future time. W hen two or more officers embark in the same ship, their rank is regulated by the seniority of the director who presented the ap­ pointments. 2. PASSAGE.— Though most officers sail from the port, of London, there is no objection to their sailing from any other port, as Liverpool, Glasgow, or Cork.</p>
+<p>There is now no inducement to make a long voyage of four or five months round the Cape of Good Hope, so much time being lost both as to service and pay.</p>
+<p>The passage money is so very little less, that even upon that score there is hiit little saved.</p>
+<p>I would rtW</p>
+<p>IN ISDIA. therefore recommend all young officers taking JJJ the overland route, which they will make in five or six weeks.</p>
+<p>This will ho a much better intro­ duction to the world than a long monotonous voyage at sea.</p>
+<p>Medical officers may occasionally get a free passage on condition of performing the medical duties of a ship or a detachment of recruits, par­ ticulars of which he will learn at the India House, and he will find the passage-money saved and the head-money of the recruits (15s. a-head) o f great assistance on his arrival in the country. 3. WABDEOBE.-lIe ought to be careful not to overload himself with baggage.</p>
+<p>There are few things that cannot he got as cheap or even cheaper in India than in England at convenient opportunities.</p>
+<p>lie cannot go wrong in taking a well-filled wardrobe; and as to uniform, a forage cap, a shell jacket, blue surtout, and red-striped pantaloons, with sword and belt, patterns of which he can see at any house ot agency in London, will answer his purpose till he is certain of his regiment and of its uniform. Lately a standing uniform was ordered for medical officers of all branches; but orders in dress are in India so very variable that it is not easy to anticipate them even for a few months.</p>
+<p>All will do well to leave their measure and establish a correspondence with some re-a r v io e to o ffic e rs j jj spertable London tailor, from whom they can procure clothes at half the enormous prices charged by tailors in India. 4. INSTRUMENTS.—Government furnish for the public service all instruments and medicines of the best description, from a lancet to an amputating knife* from calomel and opium to arrow-root and tapioca.</p>
+<p>A ll medical stores are kept in the presidency dispensaries, with branch depots at convenient places in the interior.</p>
+<p>All instruments and the greater part of medicines are imported from England. However, the Assistant-surgeon will do well to provide himself with a complete pocket dressing case and a small port­ able medicine chest, which he will find Very useful when unattached, and when he has no access to the public stores; and if he has good mecha­ nical hands, a portable tool chest will be of great service. 5. BOOKS.-A select little library of the latest medical books should not be forgotten.</p>
+<p>Books on general literature he will find cheaper in India than at home; and as for periodical lite­ rature, he will find a book-club in every station and in every regiment, well supplied with the latest information.</p>
+<p>Civilians and officers of engineers, of artillery, and cavalry, will do well to be guided as to their particular equipment by some officer of their own</p>
+<p>TN INDIA. particular branch; opportunities of consuming j jj whom will frequently occur after their nomination.</p>
+<p>WIFE.—There still remains one part of equip­ ment on which to say a word, a w i f e ; it is rather a delicate subject, and I have, on many occasions, been twitted by fair spinsters for my opinions on early matrimony, and as they are the same now that they were when the first edition of this work was published, I must run the same gauntlet again. Nevertheless, my advice upon this head has been in viiin.</p>
+<p>Young fathers, and young mothers, and large families, on slender means, now teem in every regiment, and young widows, and young orphans have increased in due proportion.</p>
+<p>Their numbers have far exceeded the computation of the actuaries of our Military and Orphan Funds. Their finances have been overdrawn to supply pensions, and they were, not long ago, saved from bankruptcy only by large additions to the sub­ scriptions. Again insolvency threatens these noble institutions, and it is now in contemplation to re­ duce the pensions of the widow and the orphan no less than 10 per cent.</p>
+<p>It the young officer has the means of support­ ing a wife, with all the comforts and luxuries indispensable in India, by all means let him marry the object of his affections; but if he has not, let him remain single, for he must unavoidably get into debt, tlxe greatest curse that he can inflict</p>
+<p>ADVICE TO OFFICERS I [ J upon liimsclf and family.</p>
+<p>In no country are the advantages of female society more appreciable than in India, for much time is necessarily spent at home which, without a companion, would be dull and lonely ; and with a wife and family all that could he desired.</p>
+<p>But, with more ample resources than his pay, not one young officer in a hundred can live (free from debt), as he and his wife would wish to live.</p>
+<p>Let him, therefore, re­ serve his hand till after he has been some years in the country, till he has secured himself some staff appointment equal to the support of the ma­ trimonial state,</p>
+<p>Even then there are many draw­ backs to married life peculiar to India.</p>
+<p>The children arc obliged to he sent to England before they are eight years of age, as few thrive well after that age.</p>
+<p>The parents are bereft of their offspring at a time when they were most dear and interesting, and they may not see them again till they are bearded men and maidens fair, with many o f the paternal ties loosened or broken, and mutually unknown to one another on their re­ union.</p>
+<p>Should the mother fall sick, she too must be sent to England, leaving the father in a state of widowhood, and unavoidably involved in expenses which almost no young officer can afford.</p>
+<p>EMBARKATION.— The day of embarkation is an eventful one in tile caicei of all mon* and to many pregnant with sorrow and regret.</p>
+<p>One feels j jj an indescribable anxiety and impatience to be away, apparently at variance with the domestic ties that, bind him to home; one feels like a thriving sapling tom up by the roots and about to undergo the period of transplantation; all the tendrils o f his family circle—the twigs of his acquaintance— the buds of affection, and the full blown blossoms of youthful friendship, arc dried up and withered; the channels o f his kindred associations are contracted, and the very heart seems to labour in passing the vital current through the system.</p>
+<p>The past is all a dream, the present a chaos of doubts, and hopes, and perplexities— and the future beyond the scope of his comprehension.</p>
+<p>He feels himself in a state of transition between the past and the future and till he takes root in the land of his adoption, and puts forth new roots, new branches, and new foliage, he will not he himself again.</p>
+<p>There is a time when the remotest point of our native land beams upon the eye of the absentee with joy and delight, and the more hardships and adversities he has undergone, and the greater the dangers and escapes from the winds and the waves, the rocks and the shoals, he may have encountered on his return, the higher he appre­ ciates the blue headland looming in the distance. But there is also a time when our native shore</p>
+<p>ADVICE TO OFFICERS jjj haisgs upon the eye with wearingss and pain: when one has wound up his resolution to be­ come a wanderer and an exile, when with a tear on his cheek, but no word on his tongue, he has looked a long and a last adieu to all that were dear to him ; any cause of delay is borne with impatience, and he could almost wish his beloved isle transported to a more remote quarter of the Northern hemisphere.</p>
+<p>8. PLEASURES OP E X IL E .-B u t let him not despond, he has, from the weighing of the anchor, enrolled himself as a citizen of the world, and carries his home and all its associations like the penates of the ancients, encased in his bosom. He will find that these will protect him in all his wanderings, that exile is not so bad a thing as he anticipated; nay, that the exile has an enjoy­ ment of his country, that the gentlemen of England who live at home at ease know nothing of.</p>
+<p>The hospitable man who would gain most upon the good opinion of his guests, places before them some national dish of cookery; the favourite picture in the drawing room o f the amateur is some homely landscape, descriptive of the days of his boyhood; the most admired character at a fancy ball is some old costume of the bygone time.</p>
+<p>I have seen the man who was indifferent to the higher compositions of music, struck with delight at hearing a pet bird whistle six or eight notes (being</p>
+<p>I N I N D I A. all it knew) of some old Scottish song.</p>
+<p>I Lave J J j seen the eye of the veteran as he lay at anchor on the shores of the Irrawaddy, fill with tears of ecstacy, on listening to a once familiar tune, played by one he knew not, in a boat floating down the stream.</p>
+<p>1 have seen the son of the mountain and the flood, burst into a transport of jo y on espying the snowy peaks of the Himmalayah after long years of residence in the plains, and hail them as the friends of his boyhood.</p>
+<p>Such concentrated essences of enjoyment are worth years of the maudlin sentimentality that often creeps through the sensorium of the stay-at-home, and no sweeter incense is offered on the altar of patriotism, than by the-exiled wanderer in a tropic land.</p>
+<p>VOYAGE BY THE CAPE OF GOOD HOPE.- A fine ship, a first, class Indiaman of 1-500 tons, is by no means so cribbed and confined a place as the uninitiated would suppose, nor is the voyage round the Oape so very monotonous.</p>
+<p>One’s ideas become wonderfully accommodated to peculiar circumstances; he who on shore would not be satisfied without two good airy rooms, would, on board ship, think himself well off with a cabin nine feet square and high enough to stand in with his hat off.</p>
+<p>Streets of cabins, below and above, are inhabited by an extensive society of beauty and fashion ; the cuddy tabic is the place of rendezvous three or four times a day, in good fellowship and</p>
+<p>ADVICE TO OFFICERS III hannony, if they are so disposed, and like members oi the same family.</p>
+<p>The poop or the quarter-deck affords ample space for air and exercise; the forecastle and the top contain interesting studies of character, while tin farm yard, the poultry yard, the piggery, the dairy, may each be made to enliven an idle hour.</p>
+<p>In general, much shyness and reserve prevail amongst the passengers on first starting, and probably a good deal of this may prevail during the voyage, but this, when not based upon unfriendliness; or a desire to give offence, is likely to contribute more to the comfort and good understanding of the shipmates, than too much familiarity. Misunderstandings and personal quarrels, and party feuds are no uncommon things on board ship, and the outward voyage is more remarkable'for these, than the homeward.</p>
+<p>When there is such a disparity in the years, and pursuits and associations of the passengers, a certain degree of discretion and reserve is almost desirable, and like the envelopes in a case of oranges, or the dunnage of the cargo, prevents incompatible ele­ ments from chafing one another, and keeps every one in his proper place. The changes in the weather, the shifting of the sails, the calms, and breezes, and storms and hur­ ricanes vary the scene, if they don’t add to the pleasure.</p>
+<p>Different latitudes have their varieties of fish or fowl, or something else.</p>
+<p>Showers of flying fish, shoals of dolphins, the sun fish, or the j j j swoi d fish, or the leviathan whale; boobies roost­ ing on the yard arms and getting caught; Mother Carey’s chickens fluttering under the stern, and giving us warning of a coming storm, or the stately albatross soaring along from horizon to horizon without once flapping his wing.</p>
+<p>The aspect of the sky and the sea has each its own peculiar attraction.</p>
+<p>Brooding hurricanes, burst­ ing water - spouts, rolling thunder, drenching showers.</p>
+<p>In southern latitudes, the sunset pre­ sents a sight of wonderful beauty and magnifi­ cence, representing the most picturesque land­ scapes in the most gorgeous,colours, which but for their evanescence might be mistaken for reality.</p>
+<p>Even the starry vault of heaven has undergone a sea change.</p>
+<p>Our old familiar con­ stellations have sunk beneath the wave and new clusters have taken their place, of equal splen­ dour.</p>
+<p>Besides, trifles light as air fortunately at­ tract attention.</p>
+<p>A passing sail, a distant head­ land, a branch of seaweed, or a floating spar, all contribute to the amusement of the party. who has a taste for study, and a desire to improve himself, may turn his time on board ship to very good account.</p>
+<p>He ought to devote a portion of every day to revising his professional studies, to reading works on general literature, and those bearing upon India.</p>
+<p>Should any of his fellow</p>
+<p>ABTTCB TO OFFICERS [ j f passengers acquainted with Himlostanni he will­ ing to oblige him with a little assistance, he cannot spend two hours a-day better than in acquiring the language of the country o f which he must soon become a resident.</p>
+<p>10. OVERLAND ROU TE.-- The overland route differs altogether from the voyage round the Cape, instead of being one o f a family, the voyager becomes one of a multitude, composed of all professions, and of all nations, and bound for every port o f the Eastern hemisphere.</p>
+<p>The stu­ pendous vessel screws her course# dropping ten or fifteen here, and twenty or thirty there, and picking up equal numbers, so that on arriving in Calcutta the party, though not diminished in numbers, is completely changed.</p>
+<p>The overland route is full of interest, and he who has not made it has yet to see the most wonderful epitome of human life in the world.</p>
+<p>11. THE PENINSULAR &amp; ORIENTAL COMPANY. — The fleet of steamers of the Peninsular and Oriental Steam Navigation Company, of the P. and 0. as it is known by, is, I believe, the largest and the most splendid and the most efficient mercan­ tile marine in the world, officered by men of tire highest qualifications, and furnished with the most improved m, chin cry, and affording accommodation to one or two hundred passengers.</p>
+<p>The saloons me ornamented with everything the fine arts can supply; and though the sleeping berths are very J[[ circumscribed, one becomes reconciled to them if the occupants are well suited to one another. It appears to me that, generally speaking, the sleeping berths have not received that considera­ tion to which they are entitled; that they are deficient in a few necessary fittings-up that would contribute much to the comfort of the passengers, such as fixed seats, hooks for clothes, shelves, drawers, and epecially a strong hook in the deck over the bed to swing in by.</p>
+<p>How ladies contrive to get into the upper berths and down again, unless upon the shoulders of their cabin-mates, is to me a mystery.</p>
+<p>It ten shillings a-head were ex­ pended in such conveniences, it would be well bestowed.</p>
+<p>Complaints are occasionally made re­ specting the table; but it must be remembered that there is a continued series of eating and drinking from morning to night; one party sitting down as another rises u p ; each party having its own meal separately cooked, and all of them being cooked in the same caboose of 8 feet by 6.</p>
+<p>The wonder is that such dinners can be supplied so good as they generally are, considering all the difficulties to be encountered.</p>
+<p>Passengers sometimes forget this 1</p>
+<p>ADVICE TO OFFICERS</p>
+<p>C H A P T E R</p>
+<p>1. AR RIVA L IN HOOGLY. — Dreary as the passage may be, and frequently as be may have wished it at an end,yet, when the voyage draws to a close the voyager often wishes it were otherwise, and feels averse to quit the dear old ship ; he will feel that he has become a member of a new' family; that he has contracted new ties and new' associa­ tions, the strength of which he was not aware of, till they were put upon the stretch. The stranger awakes some morning and finds the colour of the ocean changed ; the azure blue is gone, the wake is muddy as a duck p on d ; a gaudy butterfly is seen resting upon his cabin window's ; and one or two land birds may be flitting around the shipyet no land is in sight.</p>
+<p>As the morning clears a sail i.- seen, hull down to the northward, every tele­ scope is brought to bear upon it ; it is the pilot brig hove to with ensign at the peak, and the triumph of navigation is complete.</p>
+<p>Every stitch of canvas is now stretched upon the old ship, she closes with the little brig, a boat is lowered, the weather-worn, and yet well-worn pilot comes on hoard, and takes command of the ship, and’ the j y captain, late t,ie despot of the deck, is superseded, lops Oi palm-trees soon begin to show themselves, pinnacles of light-houses and land-marks resting on the watery horizon. Onward sails the ship for ' °Ur8’ yot 110 *an&lt;* *s seen ; the channel narrows, the shore for the first time becomes visible, and ie finds himself in one of the numerous mouths of , tile Sreat Ganges the Hoogly. On nearing Ked­ geree, the post-boat comes alongside and distri­ butes its welcome budget of letters, fishing bouts and fruit boats, laden with cocoa nuts, pine apples, bananas, and pummaloes, and pomegranates, attach themselves to the stem, and their grotesque crews, in nearly primitive nakedness, attract attention. A Sampson steamer ranges along side, an engage­ ment is made, the two ropes are made fast, and swift the vessel glides into the interior on the flood tide, saluting the numerous homeward bound ships anchored in the stream.</p>
+<p>The channel now narrows till the natives can be distinctly seen on either side, groves of many sorts of palm trees fringe the shores. An alligator may be seen back­ ing on the mud like the dry trunk of a tree, pos­ sibly a tiger sneaking about in the distance, and dead bodies excite his horror as they float by, forming rafts for the vultures that are devouring them.</p>
+<p>Native music, and noise of dance and revelry resound from a village bazar. The houses</p>
+<p>ADVICE TO OFFICERS { y are mere wigwams of reeds and thatch, shrouded in bamboo foliage, and loaded with immense water melons.</p>
+<p>The people are almost naked, or clothed in muslin robes, with silver rings on their wrists .ad ancles, their fingers and their toes, and golden ornaments in their ears and noses, and their caste and rank painted or enamelled on their foreheads, like escutcheons over a gateway.</p>
+<p>The stranger is agreeably surprised to find them so fair, and even so handsome, with more regular and finer turned features than those of his own countrymen; graceful in their gait, easy and polite in their manners, and in their intercourse with one another highly polished and civilized; speaking in an unknown language yet making themselves under­ stood ; kneeling in prayer along the highways, regardless of turmoil around them, or pouring out libations into the sacred stream.</p>
+<p>Garden Reach, with its suburban villas, now heaves in view, and the ship soon anchors off Fort William, with Cal­ cutta and its palaces all before him.</p>
+<p>2. LAN DIN 9 AT CALCUTTA. — The stranger now lands houseless, homeless, friendless, com­ panionless, and partly helpless, a stranger for the first time on the shores of a foreign land. The strand is crowded in the extreme with natives bathing, the coolies pounce upon his baggage like robbers, yet with no intention of stealing it; the palanquin-bearers rush into the water, fighting for the honour of conveying him tcf his j y destination, and his want of power to make him­ self understood perplexes him sadly; and he will, therefore, be fortunate if he can land under the protection of some one of experience.</p>
+<p>Should he have invitations to live with a friend, he will find his friendship doubly valuable; should he .not, the best thing he can do is to go to Spence’s Hotel, where he will be comfortable and can mature his plans for the future.</p>
+<p>I f a cadet, he will be taken under the protection of the superin­ tendent of cadets in Fort William, have quarters assigned him in the fort, and have a good mess to go to with other cadets as mess mates.</p>
+<p>On the day of his arrival, he must wait, in sword and surtout, upon the Town Major, the Assistant Ad­ jutant General and report his arrival, and if an Assistant Surgeon, on the Secretary of the Medi­ cal Board, the Superintending Surgeon, and the Surgeon of the General Hospital.</p>
+<p>He must not expect much condescension or fellow feeling on such occasions, nor anything more than formal civility.</p>
+<p>What is the most important act of a young soldier’s life is an every day occurrence to an old one in office.</p>
+<p>I have known sensitive young men hurt at the coldness o f such recep­ tions, and returning to their hotels in disgust. There have been bears in public offices, hut such a generation has now passed away, and if a hear</p>
+<p>ADVICE TO OFFICERS j y is by chance fou nd, he is at least a tame one. officers, h old in g such appointm ents, k n ew the com fort im parted to a G rift, b y a kind dem eanoi, they w ould not be n iggardly o f such trifles.</p>
+<p>Cadets are seldom allow ed to rem ain lon g in Calcutta, but arc ordered up to Benares or some upper station to do duty and pass their drill, preparatory being posted to a regim ent. T h ey are generally placed under charge o f some senior officer, and their passage is provided at the public expence.</p>
+<p>Assistant Surgeons are for the most part ordered to do duty at the G eneral H ospital for three or four months.</p>
+<p>Civilians are also detained in Calcutta to study and pass in the languages.</p>
+<p>3. SOCIETY. — M ost y ou n g officers on arriving in Calcutta see but little o f its society, and they m ay think themselves fortunate in having the entree to som e fam ily circle.</p>
+<p>N o b o d y knows a stranger unless he m akes the first advances, and calls;</p>
+<p>and this is so novel and so repu g­ nant to m odest youn g m en, that they often prefer livin g aloof rather than obtruding upon the residents’ notice. M oreov er, no society undergoes a greater fluctuation than that o f Calcutta.</p>
+<p>M ost people are birds o f passage, and the greater num ber are frequently changing appointm ents, to be rep laced b y others from the M ofussie (as the interior is called), that in a few years the society is completely changed.</p>
+<p>Ilcnce, even among the residents, many are indifferent about cultivating acquaintances that they are liable to be always losing; and certainly less sociality exists than would be the case were all perma­ nently settled.</p>
+<p>Calcutta may be aptly compared to a grand hotel, where travellers meet not only from all parts of India, but from all parts of the world. There assemble the young cadet, high in hope and eager to launch out into the career he ex­ pects to conduct him to glory and to fortune ; the veteran, wearied with the weight of honours, grey and worn out before his time, panting to return to the land of his boyhood; the invalid— with the.1 hectic flush upon his cheek, his sinews unstrung, and his raiment a world too wide for his shrunk shanks, preparing to embark for a more congenial climate; the spinster with the rose of England still upon her cheek, bent upon conquest; and the maiden, all forlorn, dispirited and despondent, after an unsuccessful campaign under the banners of Cupid; and there may be seen the young w idow in her weeds and in her teens, and the fartherless orphans in mourning and in smiles, preparing for the homeward voyage; and there may be seen the Mofusselites taking their annual spell of re­ creation ; some sending children to England that they may never again see; others receiv-</p>
+<p>ADVICE TO OFFICERS j y ing ; children they sent home fourteen years ago, that on first seeing they do not recognise; some parting with sick wives, others receiving wives whose plighted troth they had received ere they left their fatherland.</p>
+<p>4. LETTERS OP INTRODUCTION.—In few things is the stranger more deceived than in the returns he receives for letters of introduction, or tickets for soup, as they axe called.</p>
+<p>He will do well never to calculate on more results from them than a little formal civility— and at most a dinner; and where more than that is forthcoming, he .should consider it as surplus gain.</p>
+<p>N or can he be surprised, that this is the case, considering how letters of introduction are usually got u p; that they are mere attempts to transfer interest from one to another, through the influence of a third party, perhaps, unknown to the hearer, that like hills of exchange, they are often over­ drawn, and when presented for acceptance, no assets are found.</p>
+<p>In fact, I. consider most letteis as dampers to genuine hospitality; the resi­ dent gives the stranger a good dinner as a tiling almost imposed upon him without the gratification of thinking it a free g ift; and the stranger receives it, not as a proof of any quality of his own having given rise to the compliment, but as a debt trans­ ferred to him by some other person, perhaps, only known by name, I by no means wish to insinuate that Indian ] society is deficient in hospitality. On the contrary, no part of the world excels it in this virtue j and the frankness with which it is extended is one of the most agreeable features of the country. This is particularly conspicuous in the interior, where, from the scarcity of inns, such is most needed. The door of every house is open to the traveller, and a hearty welcome is found within.</p>
+<p>Indeed, most people esteem it as a compliment to have a draft made upon their hospitality.</p>
+<p>5. PATRONAGE. — A ll military patronage is divided between the Governor General and the Commander-in-Chief; hut the line of distinction is not easily discerned.</p>
+<p>All civil appointments are filled up by the Governor General, or the Lieutenant Governors, with a line of demarcation equally obscure to the general observer.</p>
+<p>Patronage in India, as in most parts of the world, is too often dispensed, not according to merit, but according to the interest, in the ordinary sense of the word, possessed by the candidate for preferment.</p>
+<p>Nepotism is the most certain means of getting on; strong letters from influential parties at home is another; some are promoted for talent; some by mere accident, and some con­ vert their brass into gold by their impudence and importunity; patronage is a sort of property, and the holders o f it are as sparing of it as if it advice to officers y were so much hard cash.</p>
+<p>It is quite amusing to see the fluctuations of interest upon a change of a Governor General or a Commander-in-Chief; the blasted hopes of some, totally irrespective of any transgression; and the improved prospects of others, equally irrespective of any claim to pro­ motion.</p>
+<p>But such things have influenced the distribution of patronage in all countries and in all ages, and the stranger must not expect human nature in the tropics to form an exception; he, who would pioneer his own way to preferment, may console himself with the conviction that merit, is more likely to meet with reward in the Company’s service than in any other public Ser­ vice. and he will find that the greatest ornaments of their armies have been men who by their own talents rose to fortune and renown, and carved out their own patronage.</p>
+<p>6, SERVANTS— Should the young officer enter into quarters, he will find it necessary to entertain the following servants, viz., a bearer, or footman, at seven rupees a month, akidmutgar, or table atten­ dant, on seven rupees, a mussalehee, or cook, on four rupees, a washerman on six rupees, a watercarrier, on five, and a sweeper on four, costing him thirty-three a month.</p>
+<p>Though this is the smallest possible establishment of servants it will no doubt appear a good deal, yet the curse of caste renders such unavoidable.</p>
+<p>Each man has liis particular duty to which ho adheres most re- j y ligiously,</p>
+<p>One man will brush boots and shoes, but would not wash a plate though threatened with a drawn sword.</p>
+<p>He who cleans knives and forks would think it an unpardonable outrage to be obliged to sweep the floor; and the washer­ man and the water carrier would think it equally outrageous to be obliged to do any indoor work. They are in general honest in the weightier matters of the law, but most of them will cheat a little; and not be satisfied unless they pocket six. or eight per cent, of all the cash that passes through their hands.</p>
+<p>It is customary to trust the bearer with all the spare cash of the month ; the master seldom sees a rupee, but keeps a running account and closes it twice a week.</p>
+<p>Besides keeping the cash, the bearer keeps master’s keys, wardrobe, and almost everything else, and very rarely, indeed, betrays bis trust. His washerman he will find a very serious evil, arid that his pay is a trifle compared to the damage he docs monthly. H e will bring home the linen white as snow and dressed to perfection, but before it has passed four times through his hands it will be in rags. On inquiry into the cause, he will find that his doby washes his clothes by battering them with all his might on a grooved plank or a smooth stone, and so effectually as to ruin a wardrobe sewed English fashion in twelve months.</p>
+<p>Such</p>
+<p>ADVICE TO OFFICERS j y is the inveteracy of the native character that though every one once a-week protests against the damage done, yet no one has been able to effect reform,</p>
+<p>I need not say how unadvisable it is to beat native servants, as some irritable young men are apt to do.</p>
+<p>This practice should be seriously avoided, as it is certain sooner or later to get him into trouble.</p>
+<p>I have on many occasions known natives killed by a blow that was intended only as a chastisement, and courts martial on a charge of .manslaughter the consequence.</p>
+<p>7. .GENERAL HOSPITAL. - The Assistant-sur­ geon may expect to be two, three or four months in Calcutta, with little or no duty to perform, but merely to accompany the Surgeons of the General Hospital in their visits, and gain expe­ rience in the diseases peculiar to the country. He will have one or two rooms allotted to him as quar­ ters, but entirely unfurnished. He must therefore buy a small set of camp tables, two chairs, a brass basin and stand, a bed, a few pots and pans, and some crockery, and set up a bachelor’s establish­ ment.</p>
+<p>H e must now consider himself in the vortex of Indian society; must conform to the manners and customs of his compatriots ; must submit to the numerous prejudices o f caste amongst the natives, and be contented. H e will be somewhat disappointed in the small number of ^ X i ^7</p>
+<p>1N IN:D1A• patients in the general hospital, and wonder why jy such magnificent buildings and so large an esta­ blishment are not turned to more account. will find the Native Hospital and Medical College Hospitals well worthy of frequent visits, as also the meetings of the Medical, and Asiatic, and Agricultural Societies.</p>
+<p>But he should weigh his income well before he becomes a member of either.</p>
+<p>He should not fail to attend all other public meetings ; for though they may not be quite in his line, they are good schools for initiating him in the customs of the country and rubbing off the shyness and reserve not uncommon amongst young men fresh from school.</p>
+<p>PROBATION OF ASSISTANT SURGEONS.-It is a subject of regret that the time spent by Assistant Surgeons after their arrival is not turned to ^better account.</p>
+<p>Doing duty at the general hospital is a mere misnomer; for they have no duty to perform, further than to kill time, beyond a discretionary attendance at the morning visit; and they generally leave it as imacquainted with the practical duties of their profession as when they left the university.</p>
+<p>A reform here is much wanted.</p>
+<p>The surgeon of the general hospital, with but little duty to perform, ought to have as active and efficient superintendence over young. assistants, as the superintendent of cadets in Fort William has over young officers of the line; and</p>
+<p>ADVICE TO OFFICERS</p>
+<p>Government would find it their interest to Have a mess and establishment at the hospital corres­ ponding with that tor cadets. Daring their period of probation, they should attend as regularly as they did when at college the following institutions, for four or six months, viz., the General Hospital, and the hospital of the royal regiment there placed, the College Hospital, the .Lunatic Asylums, European and native, and the Alipore Great Jail and Hospital, besides devoting two hours daily to the study of Hindostanni, under a Moonshee appointed for that purpose.</p>
+<p>At the expiration of the allotted course, they ought to undergo a regular examination, and if satisfactory, be allowed to enter upon the active and responsible duties of the profession, and not till then !</p>
+<p>The Great Jail at Alipore ought to he a model jail; ought to be under the superintendence o f a medical officer, where prison discipline, penal, industrial and financial, in the most improved manner, ought to he studied by the assistants preparatory to their performance of Zillah jail duties.</p>
+<p>At present, that enormous institution is, I believe, never visited, and its great advantages as a preparatory school are lost to Government, they should, further, be obliged to attend all courts martial, courts o f inquest, and committees assembled in Fort William, in which medical evidence is concerned; and all corporal punish-</p>
+<p>XN INDIA. merits; clue notice of which would readily be given IV by the town m ajor; and further, all coroner’s inquests in the city, due notice of which would be given by the coroner.</p>
+<p>To enable officers to give the desirable attend­ ance at these institutions, it would be necessary to give them travelling allowance of sixty rupees a month, the regulated hire of a palkee carriage. Most Assistant Surgeons spin out their time in Calcutta/and see very little of its society; there are so many big wigs, that the tyro is lost in their shade.</p>
+<p>Nobody knows a stranger, unless the stranger makes the first advances, and calls; and this is so repugnant to the feelings of young men, that they prefer living aloof. They, there­ fore, often lead a solitary life, and before their time of probation is over, are glad to get off to the interior.</p>
+<p>This is the time to become acquainted with the native language ; and if at this period ho neglects it, he will in future repent of it.</p>
+<p>It is a humilia­ ting thing not to he able to speak Hindostanni fluently, and not be able to make oneself understood in the general routine of duty.</p>
+<p>Let him, therefore, engage a Moonshee, and devote four hours a-day to study.</p>
+<p>ENNUI AND HYPOCHONDRIASIS.-The first six months is the most trying period of an Assistant-surgeon’s career, perhaps the most cria d v i c e t o o f f i c e r s j y tical of his life.</p>
+<p>Hitherto, he has been kept in a state of agitation — every hour has presented to his wondering eye something new and some­ thing gratifying; he has been sated with variety almost to intoxication, and has had only one drawback to complete his happiness— the want of some dear friend or companion to enhance his enjoyment, by socially sharing it with him. But the novelty of his arrival has now passed away; the flood-tide of excitement has turned, has ebbed, and neaped— left him stranded upon the sands of ennui.</p>
+<p>H e sees every one around him busy hut himself; every one too eager in the pursuit of his own affairs to pay any attention to a stranger.</p>
+<p>He has delivered his letters of intro­ duction, and some of the addressed have left their cards at his quarters, or invited him to a dinner; and there the acquaintance has been suspended. He feels himself idle, indolent, solitary, and un­ friended, and becomes unsettled, dispirited, per­ haps home-sick and miserable.</p>
+<p>There is a tide in the spirits of men as there is a tide in the affairs of men.</p>
+<p>There are in the sensorial oce an as many fluctuations as in the great Atlantic; the spring-tides of prosperity, and the neap-tides of adversity; the currents of self-interest, and the counter-currents of others’ inte­ rest ; the tornadoes of passion, and the calms of contemplation ; the electric flashes of excitement, and the dark clouds of melancholy ;— and each, j y .tnd all o f these, are so much affected by passing events, revolving in eccentric orbits, that the mental capacity is, as it were, churned into foam by the commotion, effervesces and evaporates, leaving the brain dry, the sensorium a moral quagmire, a hotbed of morbid phantoms and metaphysical miasmata, that poison the springs of life.</p>
+<p>On a careful examination, it will he found that most people’s .spirits rise and fall with the bare­ meter a dull day or a clear day equally affect them; and perhaps every glimpse of sunshine, and every passing cloud, make some corresponding impression on our sensorium.</p>
+<p>It would he very instructive to peruse a faith­ ful journal of the various emotions which glance through the mind, even of the best-regulated in­ dividual, for one single day.</p>
+<p>How often would he be unable to assign any substantial reason for a flow of good spirits or a fit of the blues.</p>
+<p>What trivial events would he found to kick the beam of his mental equilibrium, from one extreme to the other.</p>
+<p>How often would he find that one portion of his intellectual faculties is preyed on by the other, as if the real ills that flesh is heir to wer e not enough to embitter sufficiently the cup of life, but that he must needs conjure up the Creations of a morbid fancy and transpose his position, un-</p>
+<p>ADVICE TO OFFICERS j y consciously comfortable, into one beset with all the infirmities of humanity.</p>
+<p>So far is this uncontrollable propensity carried, that I believe we are more afflicted by ima­ ginary and preconceived evils, than by those that actually befall us.</p>
+<p>In so fax as we are per­ sonally concerned, there are two fixed points between which our anxiety is constantly vibrating, viz., our worldly prosperity and our bodily welfare. When we are in perfect health, how often do we apprehend misfortunes that never happen, reverses of fortunes that never have occurrence, and fret ourselves into an actual fever in consequence. When our worldly affairs are most prosperous, then we grow diffident to our health, and imagine the seeds of the most formidable diseases of the country, sown in our constitution, and these embryo ideal creations we watch with utmost circumspection, till some other, more palpable symptom of some other disease engrosses our atten­ tion, to be in its turn displaced by some equally visionary and deceptive.</p>
+<p>This is an endemic under which a large proper­ tion of medical students labour, and from long experience, I believe it to be more common amongst new-comers, than at any future period of. their career.</p>
+<p>While a proper degree of precau­ tion is absolutely necessary, too much nursing and anticipation of nature’s mysterious laws is often injurious.</p>
+<p>I have seen this carried to ridiculous [ y extremes; one was ‘afraid to walk off the high road, lest he should tread upon a cobra, another, would not eat a mango lest it should give him dysentery, nor drink a glass of wine for fear of fever, nor sleep in the hottest weather with a door open for fear of rheumatism, nor sit under a punkah with Fahrenheit at 90, for fear of catching cold, nor bathe in the Gauges for fear of alligators. Nothing is more common than for them to construe a slight cold into a galloping consumption, a head­ ache into the commencement of remittent fever, a bilious diarrhoea into cholera, ringing of the ears into threatened apoplexy, and a spasmodic twinge under the ribs into inflammation of the liver. fact, every trifling tumefaction is magnified into a mountain; but the mountain instead of being partu­ rient of all the evils of Pandora’s box, generally ends in misconception, or in bringing forth nothing but its legitimate mouse.</p>
+<p>Such mcagrims are very natural, at least they are very prevalent, and they will leave the stranger with increased experience, hut he may save him­ self a deal of anxiety by being forwarned of their approach. I don’t mean to plead exemption from such nonsense.</p>
+<p>On my first landing in India, I had also my share of them, but never knew them end in anything serious.</p>
+<p>The most formidable illness I ever had, was a jungle fever.</p>
+<p>It came</p>
+<p>ADVICE TO OFFICERS j y upon me in camp like a thief in the night without any premonitory symptom, and when fast asleep. I had as narrow an escape with life as possible, yet I have looked forward to the issue of some trifling ailment with as much concern.</p>
+<p>Experience will show that too much solicitude about one’s health is seldom of any service.</p>
+<p>One is never so apt to catch a cold, as when guarding most against predisposing causes, and it is a well ascertained fact that none are more frequently victims o f cholera than those who are always taking precautions against it. Another great error strangers are liable to fall into, is the habit of taking medicine, and drugging themselves into a state of disease.</p>
+<p>Not contented with letting nature take her own way they force her to take a way of theirs, and drive her so hard in their ncwr regime, that she in time forgets her own, and only recovers her normal functions with great difficulty.</p>
+<p>THE VIS MEDICATRIX NATURE is an imperious dame that won’t hear dictation, and seems to resist any officious interference •with her constitution; a regular coquette, not to be won by direct addresses and straightforward courtship.</p>
+<p>Ask her for sleep at a given hour, and she will most likely deny it, and perhaps perversely pester you with it at a time when most wanted ; when you are most thirsty you will be farthest distant from the well, when</p>
+<p>(i7 K-7M^ i</p>
+<p>INDIA. most hungry you will have a long hour and a h;&gt;lf [ y to wait for dinner, and when most fatigued you will have still a “ gude long bittock” to travel. On the contrary, this vis medicatrix is never more provident than when accident takes us by surprise. If a grain of sand fall upon the eye, a gush of tears is instantly discharged which washes away the offending b od y; if any extraneous substance be received into thewindpipe,violentcoughing ensues and ejects i t ; if any dangerous poison be taken into the stomach, it will most likely be thrown,out again by vomitings</p>
+<p>I f a man lose the sight of one eye, or the hearing of one ear, the sense of the remaining one will become much more acute; people horn deaf and dumb have generally remark­ ably good eyesight, and the senses of hearing, touching, tasting and smelling of the blind, strike us with astonishment at their perfection.</p>
+<p>Nature is a good surgeon as well as a good physician, and will amputate a limb, or unite a fracture, or salve a wound, or close a bleeding vessel with very creditable skill.</p>
+<p>She even goes far beyond physic and surgery, for if an animal lose a member on which it is dependent for its existence, she now and then supplies a new oue; a new claw to the lobster, a new tail to the lizard, new teeth to the alligator, new claws to the leopard. W e cannot make a stumble without being con­ scious of her efforts to avert a fall; and if we do</p>
+<p>ADVICE TO OFFICERS j y fall, she will so arrange matters as to make the fall as soft as possible; and should we be exposed to great hardships and privations, she will enable us to surmount them with impunity, when under ordinary circumstances they would be followed by the most untoward consequences, or perhaps with death.</p>
+<p>11. STANDARD OF HEALTH, — It would no doubt be a very desirable thing to lay down a standard of perfect health with which to com­ pare the cases of one’s patients as he would compare their lineaments and proportions with those of the Venus de Medici and the Apollo Belvidere, and be able to demonstrate their different anomalies.</p>
+<p>But every man has a sliding scale of his own, by which his health must be measured, and which would be inapplicable to every other.</p>
+<p>One man may have a pulse ten beats above the average and another ten beats below the average, and yet both may be in per­ feet health.</p>
+<p>An indulgence that is conduc ive to the health of one man would he the cause of cer­ tain disease in many another.</p>
+<p>One man may smoke his thirty cheroots a-day, drink his dozen of beer, and yet for years live, laugh at the doctor and get fat upon it, while another -would sink under a fourth of these allowances.</p>
+<p>One man may require some drain upon his constitution to preserve him in health that would be detrii n IN D IA. mental to most of his acquaintances enjoying §s |y good health as he.</p>
+<p>On arriving for the first time in a tropical cli­ mate, the stranger must be prepared to expect some trifling complaints, but temperance and dis­ cretion are his best directors.</p>
+<p>Above all things, let him be on his guard against the epidemic of new comers— hypochondriasis — as the greatest enemy to health and happiness, as the mildew that nips the bud o f his new existence in its opening. But more let him guard against idleness, as the parent of hypochondriasis.</p>
+<p>It is essential to the enjoyment o f a sound mind in a sound body that both- be kept in constant exercise; and if duty be light, other resources must be brought into play. Nothing is more common than for official men to complain of the irksomeness of duty; but a month’s idleness generally makes them glad to be back at their desks.</p>
+<p>12. INDISCRETIONS.- M a n ’s own indiscretion is perhaps as frequent a cause of bad health as climate.</p>
+<p>One man gets coup de soldi shooting snipe in the heat of the day; another catches fever beating the jungle for heavy game; another gets mauled by a tiger or a bear; and another breaks his leg hunting.</p>
+<p>Some drink themselves, some eat themselves, some sleep themselves, some gam­ ble themselves, some drug themsel ves into a state</p>
+<p>ADVICE TO OFFICERS IV of disease; yet the climate gets a great part of the blame.</p>
+<p>The passions o f manhood and the penalties entailed upon their gratification are causes of more broken constitutions than all other indis­ cretions put together.</p>
+<p>Lties everywhere abounds and occupies a large figure in every sick report. This is the Scylla of European life in India; the Charvbdis is left-handed alliances with native females ; and the “ medio tutissimus ibis” is either through the Straits of Continence or of Matri­ mony.</p>
+<p>If sickness should supervene, the young Assis­ tant-surgeon should take the advice of his seniors. .Few medical men are good patients, and they are still worse prescribes in their own cases.</p>
+<p>They are very liable to run into extremes either to underdo or to overdo, and rarely have that com­ posure of mind, that impartiality of judgment, that uncompromising system of treatment which would guide them in similar cases entrusted to their own care.</p>
+<p>Should he, as will often happen, have no one near to consult, then he must, if possible, divide himself, the intellectual from the corporeal, and endeavour to weigh matters impartially and correctly; neither putting off necessary operations that may he painful, nor procrastinating the taking of medicine that ought to be taken without delay. v 5</p>
+<p>71 k &gt; ,A i</p>
+<p>13. RISK OP LIFE.- T h e risk of life in India j y is very considerably greater than in Britain; and three per cent, premium above the English rate is required on the insurance of lives.</p>
+<p>The average rate of mortality amongst European troops is five or six per cent, per annum, and of native troops, only one or two per cent.</p>
+<p>The mor­ tality amongst medical men in all climates is greater than that of most others, and from authentic tables it is ascertained that of 100 medical men only 24 attain the age of 70 ; of so many lawyers, 29 ; and of so many clergymen, 42.</p>
+<p>The risk of life amongst new-comers is no doubt higher than amongst those inured to the country, and that risk is greater amongst those arriving late in life than amongst those of the age of puberty.</p>
+<p>Hence a reason why the stranger should be more cautious in his whole economy than the acclimatized.</p>
+<p>The climate o f India is very inimical to children; most parents that can afford it send them to Europe about the age of six.</p>
+<p>The offspring of Europeans born and bred in the country is weakly and un­ healthy— each successive generation becomes de­ generated— even when the British blood has been kept pure, and unless re-invigorated by a Euro­ pean climate, the whole race would, before the fourth generation be extinct or good for nothing. How fallen from the status of their ancestors are</p>
+<p>ADVICE TO OFFICERS j y the descendants of the old Portuguese since their* first sojourn on these shores.</p>
+<p>It might be expected that I should lay dow n a few practical hints for reference by officers not of the profession; but to do that in a way so as to be useful would be incompatible with the present book.</p>
+<p>A little learning is a dangerous thing in medicine even more so than in other departments. Besides officers, even when travelling, are never far removed from the reach of good advice.</p>
+<p>So much for a first consultation !</p>
+<p>in in» ia.</p>
+<p>C H A P T E R V.</p>
+<p>1. CLIMATE AND SEASONS.-This is a very e x -y tensive subject to handle» and from the immense extent of the Bengal presidency alone, no one description would be applicable to all its parts. I shall, therefore, dwell more particulary upon its four grand divisions,— Bengal (proper), the North­ western Provinces, the Punjaub, and Burmah.</p>
+<p>Much difference of opinion exists respecting the climate of the lower and the upper provinces. This most probably arises from some idiosyncracy, rendering a sojourn in the one or the other pre­ judicial to health.</p>
+<p>One man may enjoy better health in the one than the other, and vice versa. I f I could command a choice I should prefer Bengal in the summer season, and the ^north­ western provinces in the winter.</p>
+<p>Bengal is less debilitating in summer, but less invigorating in winter.</p>
+<p>Those who have resided long in the upper provinces are strongly prepossessed in their favour, and on visiting Calutta, their robust per­ sons and ruddy countenances contrast strongly</p>
+<p>ADVICE TO OFFICERS y with the sallow complexions and unstrung sinews of those long resident in Bengal.</p>
+<p>It is somewhat curious that strangers do not feel the heat so oppressive for the first year after their arrival as they afterwards do, a proof that their constitution becomes enervated; and, on the same principle, an invalid is more overcome by the heat than a man in good health.</p>
+<p>On the other hand, it is generally believed that Indian residents on returning to England are not so sensitive to the cold as those who have never left their native shores.</p>
+<p>This has been quaintly ex­ plained by supposing a quantity of latent heat, absorbed during their broiling in India, acting as a sort of Promethean fire which, until dissipated, protects them from the cold.</p>
+<p>Whatever may be the cause, I think I can affirm from personal ex­ perience that it is a fact.</p>
+<p>Public health is often affected by epidemics without any apparent change in the locality ; and stations generally healthy sometimes change their nature and become so sickly as to be abandoned. Kurnaul is a remarkable example o f this ; the abuse of irrigation converting the neighbourhood into a marsh.</p>
+<p>OF BENGAL.—The seasons throughout Bengal are divided into the Hot, the Rainy, and the Cold. The hot season in Calcutta may be considered to begin about the middle of March, increasing in intensity during April May and June.</p>
+<p>The rains y generally begin about the 30th June, and end with September.</p>
+<p>The 20th October may be taken as the beginning of the cold weather.</p>
+<p>The best season to arrive in India is Decem­ ber, January and February, and it is desirable not to enter the country before the 15th November, nor after the 15th March.</p>
+<p>O f course, circum­ stances will oblige many to arrive at all seasons, but the hot season is a very fiery ordeal to a new­ comer, and to be avoided.</p>
+<p>In Calcutta during April, May, and June, the thermometer is seldom under 80° at any hour, and in the afternoon is as high as 90° or 100° in-doors, and 120° or 130° in the sun. During the day this is found very oppressive, but a fine sea-breeze generally sits in about eight o’clock in the evening, and blows cool and refreshing all night.</p>
+<p>At this season there are occasional north-westers, accom­ panied with rain and sometimes with hail, which cool the air for a day or two, and allay the dust, and are as welcome and as grateful as an oasis in a desert.</p>
+<p>Great care shoxdd be taken to avoid exposure to the direct rays of the sun, for few people, unless called upon by duty, go out of doors during the heat of the day.</p>
+<p>Carriages of all sorts ought to have a thick cover of white, quilted with cotton to shield them from the sun ; and the rider or pedestrian .m a x</p>
+<p>ADVICE TO OFFICERS y when emergencies require it, will do well to protect himself by a double umbrella and a warm great coat, for the same means that are necessary to keep off cold are equally effective in keeping off heat.</p>
+<p>The thermometer, though a correct register of heat, is by no means correct as to our feelings. One feels more oppressed in a stagnant atmo­ sphere with a temperature of 80° than, in a breeze with it at 90°, as, on the other hand, one is moreaffected with cold in a windy day with the ther­ mometer at 32° than in a calm day at 22°.</p>
+<p>It is very remarkable how small the range is between what is agreeable and what oppressive, not more than 5° or 7° cater is paribus; all heat under 80 is pleasant, at least not complained of, but all above 86 oppressive.</p>
+<p>Prickly heat is very generally felt in the hot season.</p>
+<p>It shows itself in form of a rash or papilliary eruption on all parts of the body most liable to perspiration, with a very uncomfortable disposition to scratch.</p>
+<p>Though very annoying, it is consoling to think that it is one of the best cer­ tificates of good health.</p>
+<p>The nature of the wind also modifies our feelings verymaterially, though the temperature remains the same.</p>
+<p>Of all winds, the east is the most oppress! ve when the thermometer stands high, as it is also felt the coldest when the thermometer is low. This is the wind that blows nobody any good, and</p>
+<p>IN IN DIA. it must be an ill wind.</p>
+<p>It has little or no effect y in cooling a tattie.</p>
+<p>Convalescence is retarded by it, putrefaction hastened by it, and animals as well as vegetables are acutely sensitive to its baneful influence.</p>
+<p>A horse perspires in half the time when at work in an east wind than he would do in any other wind, and the leaves bang flaccid on their stems as if heated by steam..</p>
+<p>The electric state of the atmosphere has no doubt a great effect upon the constitution, though its mode of action may not be well ascertained.</p>
+<p>The moon in all countries is blamed for her evil eye, but heat and electricity must exert an equal influence, and the moon is blamed for all; predictions of the weather founded upon the phases of the moon are vague and uncertain, and I think that her effects upon public health are equally difficult to he anticipated.</p>
+<p>During the months of May and June there is seldom a fleecy cloud upon the sky to screen the inhabitants from the intensity of the solar ray. A tide of flickering exhalations is seen streaming from the plains, assuming the fantastic forms of the mirage; resembling lakes where no water exists, and trees and forests where no vegetation exists. 'The earth is parched up, rent and riven as if baked over a volcano; the luxuriant leaves and gigantic flowers upon the trees are collapsed and suspended from the branches, as if they had been some hours lopped from the parent stem.</p>
+<p>Not a</p>
+<p>ADVICE TO OFFICERS y breath is in motion, and one becomes conscious of an increased frequency of inspiration to make up for the rarefaction of the atmosphere.</p>
+<p>The slightest exertion fatigues on e; streams of perspiration trickle down the hack while sitting writing at table, and at night the very bed clothes are wet, notwithstanding the indispensable punkah.</p>
+<p>Appetite fails one, food becomes loathsome, sleep deserts the couch, strength leaves the muscle, life is an existence little better than a vegetation, and as B ishop-------has been heard to express himself from the pulpit “ one feels like a boiled cabbage.”</p>
+<p>The European now shuts up his house to keep out the heat as carefully as the Laplander does his, to keep out the cold ; and not content with that, he shuts out the light of day also, allowing no more to enter than suffices to read or write by, and spends a good part of the day recumbent. After dark he throws open his doors as a besieged garrison throw open their gates when an invading army has withdrawn, and luxuriates in the welcome sea-breeze that whistles delightful music to his ear as it rustles through his chamber.</p>
+<p>OF THE N. W. PROVINCES.-In the Upper Provinces, Contrary to what might he expected, the hot weather is ranch more intense than in Bengal.</p>
+<p>The hot winds blow with all the ardour of a blast from a furnace, and, what adds to their</p>
+<p>1N IMDIA.</p>
+<p>79 k -, A J annoyance, so laden with dust, that it insinuates y itself by every crevice, and encrusts every article of furniture ; the tables are very convenient for teaching children their letters: the nostrils become encrusted with it, the lungs themselves are open to its deposit, and frequent expectoration is neces­ sary to get rid of it.</p>
+<p>The doors now warp, the furniture twists and cracks as if exposed to the heat of a fire; and if iced water he poured into a glass, it is as liable to break, as if boiling water in a cold temperature were poured into it.</p>
+<p>Nothing can exceed the sterile, burnt-up appearance of the country; during the prevalence of the hot winds the trees keep their foliage, hut the earth is stripped of all herbage as if a flood of lava had flowed over it, drinking its rivers dry and leaving it calcined and strewed with ashes.</p>
+<p>As the wind generally lulls at night, the house is heated to a degree not to be endured, and many have their beds carried out of doors under the open sky with no other covering but the starry firmament. regiments move at this season unless under great emergencies,and if amarchis made,manyfatalcases are unavoidable.</p>
+<p>With all the inconveniences of the hot winds, troops in cantonments are more healthy than in the cooler season of the rains which succeeds them.</p>
+<p>Fortunately, the hot winds carry their own antidote along with them and</p>
+<p>ADVICE TO OFFICERS y tbfcii action upon a wet tatty, keeps the house comparatively cool.</p>
+<p>THE FUNJAUB.-The climate of Lahore is very different from that of the Central Provinces along the Ganges, and is quite uninfluenced by the monsoon.</p>
+<p>The prevailing ivind during the hot season is from the east, its cooling properties on a tatty are very feeble, and the delicious cool­ ness and comfort derived from tatties in Upper India are little known at Lahore.</p>
+<p>Aft occasional shower, perhaps once in eight, ten, or fifteen days, falls during April, May and June, and though it cools the atmosphere for a couple of days, yet, the dampness it engenders prevents the action of the tatty.</p>
+<p>The heat is con­ sequently very great, arid the thermometer ranges from 85" to 95°, or even 100°, in the best houses, rendering punkahs, both night and day, indis­ pensable.</p>
+<p>The hot weather, really distressing hot weather, however, does not commonly com­ mence till 15th April.</p>
+<p>The dust is something incredible.</p>
+<p>People in England, or even in the Upper Provinces, will not believe, that for days and weeks together the azure vault of heaven, with not a cloud upon it, is as completely eclipsed by impalpable dust as during the densest London fo g ; and when the wind is high, an elephant might pass by unseen only a few yards away.</p>
+<p>The slightest wind wises y it in clouds, a string of camels darkens the horizon, a cavalry parade obscures the whole hemisphere lor hours alter; once or twice in a month, in a week, or sometimes in a day, a storm of dust takes place that baffles all description; yet, the following transcript from my note book may give some idea of i t :—</p>
+<p>“ The weather had been unusually calm and sultry for some days previous; during theforenoon the sky was heavily overcast, a slight breezes only was fanning the date trees at intervals, and nowand then a magnificent column, like a vidette of the ap­ proaching hurricane, wheeled spirally over the pa­ rade, and with its foot upon the earth, and its head in the heavens, disappeared upon the horizon. The thermometer was only 85°; the weather-door was left ajar to invite in a gentle current of air; the punkah was hanging motionless from the ceiling; the tatty reclining dry and dusty against the pillars of the verandah; and the pmrkahwalla and the bheestie were taking their araum in the open air, and plying their hookah. Old tyrant Sol never looked so bewildered before, he could not show his naked face anywhere; one could form no conception of his locality : no shadow fol­ lowed his footsteps; his standing orderly, the sundial, had a perfect sinecure of it, and stood at ease all day long.</p>
+<p>It might have been morning *</p>
+<p>ADVICE TO OFFICERS y or evening twilight for any evidence he gave to the contrary, and one felt a sort of independence and impunity in stalking about under a sola topic at noonday, without the dread of being stared into night blindness, or knocked to the ground by one of bis vertical beams.</p>
+<p>About 2 p.m. the breeze had died away to a perfect c.dni; not a leafle t was in motion ; but a low dark arch of dust be­ came perceptible on the northern horizon, gra­ dually approached the zenith, and descended the squthern hemisphere without being felt below. The hum of the crowd hurrying to their homes portended a coining storm; and man and beast were seen running for shelter in all directions. On came ail army of clouds rolling, reeling and tumbling over one another in silent yet stupen­ dous grandeur.</p>
+<p>Now it began to blow, increasing to a perfect hurricane, so laden with dust that neither man nor beast could stand against it, nor see to move a step ; but lay down on the ground or in a ditch, where they happened to be.</p>
+<p>Day seemed suddenly changed into night; candles w ere lighted to see one’s way across the room; on blew the wind for an hour, and on seemed to run a horizontal stream o f dust: on looking out of the window the sky, if such could be called sky, presented a lurid blood-red hue as if it were charged with red-hot dust and ashes.</p>
+<p>Such might have been the last days of Pompeii and Hercu-</p>
+<p>IN India.</p>
+<p>0&lt;,lk^/JLJ laneum, and had the same quantity of material fallen from the heavens that drifted along with the wind, Lahore would no doubt long ago have shared the fate of these celebrated cities.</p>
+<p>Not a flash of lightning illuminated the darkness, not a clap of thunder broke the monotony, not a drop of rain nor a hailstone fell, and even the wind was silent, as if stealing a march on some distant province 5 the storm sank exhausted towards evening, and the night became cool, calm, and serene.</p>
+<p>Next morning every article of furniture was. embedded in dust, and if it had had adhesion enough, it woidd have furnished correct casts of domestic economy.</p>
+<p>The besom of destruction seemed to have swept the earth of every particle of dust, leaving only coarse gravel, konkur and brick hats, and one felt inclined to hope that mat­ ter for such another storm could not be pounded up for a month thereafter.</p>
+<p>But the sun of the Punjaub, and the sons and daughters of Lahore produce dust enough for such a storm once or twice a week.</p>
+<p>The roads of the old regime are ankle deep in dust, it plunges under the horses feet like so much water, a carriage moving along at an easy pace reminds one of the old paintings of Aurora, the wheels enveloped in clouds and the rider only free.</p>
+<p>Whirlwinds are very common in these arid regions ; and in a calm day, when not a breath of</p>
+<p>ADVICE TO OFFICERS y air is stirring, four, six. or more of such columns may in; counted at one time.</p>
+<p>A spiral column of dense dust' first makes it appearance on the ground, with abase of ten or twelve feet diameter, and gyrations from twenty to forty in a minute. Every light body is caught in its eddies, and twisted up with great velocity to the sky.</p>
+<p>Its onward motion is crooked and irregular, perhaps only one or two miles an hour, and the noise as it advances resembles the crackling of a large fire. The atmosphere beyond the gyrations is not in the least agitated ; and one may walk in company with it, only a few yards apart, and watch its phenomena without being sensible of its force or sprinkled with its dust.</p>
+<p>After traversing the earth for a mile or two, it gradually becomes ex­ pended, and its tract remains on the sky for some time after all is quiet on the ground.</p>
+<p>I feel at a loss to account for such winds by any known theory, though the cause is probably the same as that of the waterspout.: they occur only in calm weather, and are not known in a stormy day, nor does either thunder or lightning accompany them, or any change of weather follow them.</p>
+<p>These whirlwinds strikingly exemplify the lately-discovered law of storms, though only in miniature; and I have no doubt if their scientific authors were in the Punjaub, they would he able'to makemost. valuable notes in their horn book.</p>
+<p>The mirage is also seen in great perfection in y the Punjaub, and an arid waste of sand is appa­ rently as if by magic transformed into a beautiful lake, fringed with foliage.</p>
+<p>Meteors are very frequent, with a degree of splendour a nd duration seldom equalled; thunder and lightning are less frequent and less vivid than in other parts of India.</p>
+<p>The rains that afford so much relief in the Central Provinces, and are looked forward to as an oasis in the desert, are merely nominal at Lahore, and very little more falls during July, August and September than during the three previous months.</p>
+<p>Withal the rivers rise high, owing to supplies from the mountains, and if two or three days’ rain take place, when it is so swollen by the snow, a large part of the country is inun­ dated, as the following extract from my Note Book of July, 1847, will show:—</p>
+<p>“ A change is now come o’er the spirit of the dream; the rebellious dust that wont to fly into every body’s face is now become a kneaded clod, a plastic mass of clay, fit for the mould of the brick~makcr, or the trowel of the sculptor; the windows of heaven have been opened wide, and copious showers of welcome rain have fallen upon the fevered earth and the no less fevered inhabi­ tants.</p>
+<p>The Ravee is full to overflowing, and has extended its dimensions up to the city walls and a d v i c e t o o f f i c e r s y entered some of its gates; every ditch is now become a canal, every hole a pool of water, every hollow a placid lake ; islands, isthmuses and pe­ ninsulas have started into existence, and given new forms and features to the arid landscape, otherwise so tame and dreary.</p>
+<p>Large boats navi­ gate the public thoroughfares, and excite nearly as much curiosity as an alligator or a dolphin would d o ; and if the water rises only three feet higher the whole cantonment of Anarkullee will be under water, and become a peopled jeel."’</p>
+<p>Again, on the 13 th July, I find—-</p>
+<p>“ A week only has passed since a heavy fall of rain took place, yet the weather has become oppressively hot.</p>
+<p>The thermometer 87° to 90; the atmosphere is loaded with vapour, so that objects cannot be seen a mile off.</p>
+<p>One feels as if in a vapour bath; and when sitting on a chair under a punkah, the perspiration trickles down the back in streamlets.</p>
+<p>I have no strength nor spirits to do any thing, both being below zero, and roll upon a couch most of the day.’J</p>
+<p>B y the middle of September the heat begins to moderate, and by the 1st October the weather is temperate and agreeable.</p>
+<p>By the 1st November the temperature is delightful, sharp and frosty, and until the middle of April nothing could sur­ pass the climate, yet six or eight months pass away without an inch of rain falling.</p>
+<p>Much cloudy weather occurs in the cokl season, sorpe- y times for weeks together, every day betokening rain, but it either ends in a dust storm or a few drops.</p>
+<p>The peculiarity of the climate of Lahore, I may say of the Punjaub, is the extraordinary drought that exists throughout the year, so that where artificial means are not used to irrigate the soil. the country becomes a desert, hence the excessive aridity, the dust and heat.</p>
+<p>It has lately become a speculation whether the absence o f vegetation and forest is a cause of drought, or whether in the event of these being increased to a large extent, rain would be more copious.</p>
+<p>That they stand in the relation of cause and effect, I think most cer­ tain, hut which takes precedence, I imagine it is very difficult to decide.</p>
+<p>I have studied the phe­ nomena of clouds and rain jn the Himalayah, but have not been able to trace any difference between what fell on a bare range of mountains and what on a range covered with forest; both seemed to partake of ft alike according to their elevation; the higher the mountain the more cloud and rain; not the greater the forest the more rain.</p>
+<p>Still we have well authenticated instances, where the cutting do wn o f extensive forests greatly reduced the average fall of rain, hut we want the counter argument to prove that the extension of forests added to the humidity of the climate;</p>
+<p>ADVICE TO OFFICERS y nevertheless, the presumption is that it would, and were it possible to overrun the Punjaub with forest or vegetation more rain would fall, and the climate would he cooler.</p>
+<p>As to the seasons of the Punjaub, they are nearly similar to those in upper India. Xhe crops of wheat and barley, &amp;c. being cut down in April, and those of the hot season in October.</p>
+<p>The climate of the Punjaub does not seem fa­ vourable to animal life, especially of those parasite classes that frequent large cantonments in the north­ west provinces. Mosquitoes are few, as well as fleas and hugs, wlite-aats, and ants in general; lizard.-, scorpions, jackdaws, hawks, vultures, jackalls, are far below the average; but flies, (the com­ mon black-fly), five-flies, sand-flies, and crickets, swarm in every house.</p>
+<p>By means of good chicks the house-fly may be kept at bay, but the sand-fly abounds in every room.</p>
+<p>Though mere phantoms of material creatures, imperceptible to the ear and nearly so to the eye, and best discovered by their own shadow on the wall, and so fragile as to he broken into pieces by the stroke of a horse s hair, yet their bite is like the prick of a red-hot needle ; and so venomous that the part swells to the size of half a cherry, remaining for days in­ tolerably itchy, and requiring the greatest self-restraint to refrain from tearing it open : without noise, their assaults are unheard ; their size enables them to enter curtains where a mosquito y would not penetrate.; and a thin covering of silk, or cotton or woollen gives no protection, for their fangs penetrate them all;</p>
+<p>A mosquito is a trifle to it, a bug or a flea easily repelled in comparison. More sleep is lost by this little wretch than by al 1 other domestic plagues put together, and nothing but a punkah gives one a chance of a night s sleep.</p>
+<p>Next to the sand-flies, the crickets are the great annoyance ; they keep up a deafening chatter all night lon g; nor arc they free from offence, hut gratify their palates upon most things that lie - about the room; hoots and shoes, brushes, combs, backs of books and leather and cloth of most kinds; nay, I believe, they attack the very nails of our toes and fingers, for I never could account for the notches being made in any other way.</p>
+<p>Next in precedence of annoyance comes a species of insect known from their shape by the name of “ fish.”</p>
+<p>They arc equally modest and retiring as the sand-fly and the cricket, hut do not prey upon humanity.</p>
+<p>Their particular taste lies in dress coats and warm clothing, paper, and pastry w ork. and furriery; and, unless the owner is constantly on the-alert and musters his wardrobe, he will most likely require a new outfit next cold season, when he comes to stand muster himself.</p>
+<p>5. OF BTJRMAH.—The climate of Burraah resem-</p>
+<p>ADVICE TO OFFICERS V bles a good deal that of Bengal Proper, the country within the delta o f the Irrawa ddy being equally flat and liable to inundation; but the monsoon sets in much earlier, generally about the 12th of May, the rains continuing with occasional glimpses of sun­ shine, until the middle of September; during the rains the atmosphere is so excessively moist that every article in the house becomes mouldy, and unless dried once a week over a charcoal fire, one’s clothes would rot in their trunks.</p>
+<p>Hence, every careful man, who consults ' his health and his economy, has a standing brazier of burning char­ coal with a large frame of basket-work, to place over it, which he uses as a kiln to dry his clothes and everything else of value.</p>
+<p>For a month previous to the monsoon the heat o f the day is very great;</p>
+<p>every article is of a tem­ perature above blood-heat, and on sitting down on a chair one has the idea that some playful person has been heating it as a practical joke. However, the nights are at all seasons cool and admit of a sound night’s sleep.</p>
+<p>Though most of the trees shed their leaves and remain bare .during the cool weather, yet fires are unknown, and an Alpaca coat is warm enough even in what is called winter.</p>
+<p>THE RAINS.— During such an ordeal, as the hot season, the rains are looked for with intense interest, and the exile awaits their approach as</p>
+<p>91 k...1 * ' J the captive does the tread of the deliverer that is y to set him free, and hails the first nimbous cloud upon the horizon as the traveller does the oasis in the desert— as the cast away mariner does the coming sail.</p>
+<p>The first roll of the thunder is welcome to his ear, as the signal gun of approach­ ing assistance to the almost despairing warrior, and the first drops are as refreshing as a cup of cold water to a feverish patient, as auspicious as the first dew of perspiration on his burning fore­ head.</p>
+<p>In Bengal, about the 20th of June, a change; comes o’er the spirit of the atmosphere, and symp­ toms indicate the approach of the South W est, monsoon.</p>
+<p>The view is circumscribed with mist and haze : the air feels damp, and the tatty loses its cooling properties, the punkah is insisted on more urgently; the system feels more relaxed, the perspiration more clammy and profuse, and prickly heat more annoying.</p>
+<p>A nimbous cloud, with a fine cauliflower head, is seen on the western hori­ zon, gradually ascends, accompanied by a whole army of others, which soon occupy the whole hemisphere.</p>
+<p>portentous stillness prevails ; the leaflets upon the trees hang motionless;</p>
+<p>the cattle of the field startle hom e; the birds of prey soar far aloft above the clouds; the natives are seen running for shelter in all directions, and the hum of the multitude in the bazars denotes active</p>
+<p>ADVICE TO OFFICERS V preparations being made for a coming storm. Soon the forked lightening flashes among the clouds, the thunder rolls high over head, the sun eclipsed with dust, and darkness prevails, rendering candles in the house indispensable.</p>
+<p>The storm now breaks with great fury, un­ roofing houses, upsetting carriages, tearing up trees by the roots; the electric fluid not unfre­ quently striking the earth and causing loss of life. The first drops of rain hop upon the' dust like globules of mercury, and hailstones, as large as pigeons’ eggs, come tumbling down like grape shot.</p>
+<p>Now the monsoon is begun in real earnest, and the arid soil drinks deep of its abundance by its thousand fissures.</p>
+<p>Few people can contain their joy upon this occasion, and many rush out bareheaded into the shower, and saturate their clothes to the skin before they return.</p>
+<p>The thermometer which wont to stand about 90° or 96° now falls 10°, and if the rains continue abundant, seldom rises above 80° at sunrise and 85° at noon.</p>
+<p>Strangers are apt to believe that during this season the rain pours down incessantly by night and day.</p>
+<p>But so far is this from being the case, that it seldom rains for twelve hours in succession, and on an average seldom more than six hours out o f the twenty-four.</p>
+<p>The forenoons are generally dry.</p>
+<p>The greater part of the rain falls in the afternoon or at night, and two or three days of continued rain do not happen above y four or five times during the monsoon.</p>
+<p>Withal, the quantity ot rain that falls is almost incredible in some provinces amounting to no less than eighteen or nineteen feet.</p>
+<p>7. INUNDATION. — The Ganges now rises from forty to fifty feet, overflows its bardis and inun­ dates the country, like a sea.</p>
+<p>Boats pursue their course through the interior of the country, over corn fields and orchards, along the highways, or through lately populous streets, the streams of population being replaced by muddy water.</p>
+<p>The natives embark their goods and chattels to keep them dry, and tie their boats to the door posts; where the oxen lately trod out the corn, they swim across to higher pasture ; the timid deer is dri-on from its haunts and glad to claim protec­ tion m a cow-house; the elephant and the wild hog swim from island to island and are often captured in the transit; and even the sulky tiger, tamed of his ferocity, has on such occasions sneaked into a cottage, and, docile as a dog, laid himself down an unwelcome guest in a corner.</p>
+<p>Contrary to what might be expected, these inundations carry little devastation and no care nor despondency along with them.</p>
+<p>In proportion to the inconvenience suffered now is the abundance of the coming harvest; according to the height to which the waters rise, so high rise the hopes of</p>
+<p>ADVICE TO OFFICERS y the husbandman: for a copious sediment of rich alluvial earth is deposited on the lately cropped soil, which requires only to be stirred and sprinkled with grain to return fruit, some thirty, some sixty and some a hundred fold.</p>
+<p>The earth "how teems with vegetation; the arid soil becomes a jungle; the growth of plants may almost be watched with the naked e y e ; and tender shoots run up into stems sixty or eighty feet in height in one season. Animal life is equally prolific; the soil is literally encrusted with toads and frogs and creeping things o f every description, and the noise of insects is quite deafening.</p>
+<p>The rains are more and more scanty and irre­ gular towards the north-west.</p>
+<p>In the Punjaub very little falls during the hot season, and beyond the main chain of the Himalayah the monsoon is unknown.</p>
+<p>8. THE COLD W E A T H E R .- About the middle o f September the rains begin to intermit; about the 1st of October there is only an occasional shower; about the middle of October the mon­ soon generally changes, often with as much violence as it set in w ith; the wind settles in the north-east;'and the weather becomes calm, cool and clear.</p>
+<p>B y the 1st of November the tempera­ ture is very congenial, and till the middle or end o f March no climate in the world could surpass it, especially in the north-western provinces. The thermometer ranges from 40° to 60°.</p>
+<p>The invalid y leaves his couch; the convalescent rapidly recruits his condition; the European feels new health and vigour diffused through his frame; enters upon a new lease of life, and feels a buoyancy o f spirits and an elasticity of gait that is most delightful; ho now glories in his strength; exercise is the greatest enjoyment; he becomes in a great mea­ sure reconciled to the fiery ordeal from which he escaped, and thinks it was all worth enduring to obtain such heavenly weather.</p>
+<p>The climate of the north-west provinces is, from 15th October to 15th April, unsurpassed ,by any region in the world.</p>
+<p>ADVICE TO OFFICERS</p>
+<p>C H A P T E E V I. 1. MODE OP TRAVELLING.—Before the Assistant-surgeon has been two months in Calcutta, he will be glad to leave it, and most probably will be ordered to some of the large stations of the upperprovinces, Benares, Cawnpore, Merut, Umballa, Lahore, or Peshawar, to do duty under the Superintending-surgeon.</p>
+<p>This is the best thing that could happen to him, his pay will be increased to 256 a month,“ and he will be granted boat al­ lowance, or have a free passage provided in one o f the river steamers.</p>
+<p>2. BOATING ON TEE GANGES,-T h e best sort of boat for the river is a small beauleali or budjerow, with eight or ten oars ; this contains two comfort­ able cabins, and a fiat planked roof, where one can take exercise.</p>
+<p>A larger boat is generally unwieldy and too heavy for the crew allowed it. Up-countrymen are always preferred to Bengalese, and Hindoos to Mussulman.</p>
+<p>Before engaging a boat, examine if she is sound, well found in cables sails, ropes, and a good iron anchor.</p>
+<p>Boats are engaged by the month or by the trip, the latter is the best way.</p>
+<p>A written agreement should be ^ [ made, and not more than one-third paid in ad­ vance, the rest by instalments at different parts of the voyage.</p>
+<p>Those not experienced in boating ought to allow the boatmen to have all their own way; for though the stranger may be convinced of their doing many things wrong, yet he will be a loser in time and temper by attempting to intro, duce improvement.</p>
+<p>The most important thing to he attended to is the place of spending the night.</p>
+<p>They should always, if possible, be made fast in a creek, where shelter may be got in the event of a storm; for a boat made fast on a leashore, with a great extent of water to windward, especially if the wind be against the current, is sure to be swamped.</p>
+<p>The means in use for as­ cending the river are sailing and tracking.</p>
+<p>When the wind is fair and strong enough, sail is set, and thirty or forty miles are sometimes made good in one day.</p>
+<p>When there is no wind, the crew walk along the shore, and drag the boat on by a long rope made fast to the top of the mast.</p>
+<p>In this last way ten or twelve miles a day is good work. When, neither sail nor tracking can be had re­ course to, the boatmen take to their oars, or push along with bamboos at the rate of only one mile an hour.</p>
+<p>To one not acquainted with the navigation of large rivers, a voyage up the Ganges in country</p>
+<p>A1&gt;TIC* TO OFFICERS y j boats may possibly be considered a mere pleasuretrip ; but much experience convinces me that it is full of risk both to person and property. The rate of insurance for a four month’s voyage on the Ganges is about the same as that from Calcutta to London.</p>
+<p>Indeed, the management of a boat during such a voyage, and with the appliances in use, is more precarious than that of a fine ship to England.</p>
+<p>One might imagine that nothing more was necessary than to continue to ascend and descend the stream, and he cannot go w rong; hut the whole country is for three or four months of the year covered in a great measure with water and is more like an inland sea than a river without current or permanent landmark, where old chan­ nels are filled up every year, and new ones are formed ; where the hanks that resist the sapping of the river appear under so many different shapes; where at one time a large thriving town is created, and a month thereafter not a stick of it remains; in two or three months more an exten­ sive tract is found covered with slime and al­ luvial deposit,, and a month thereafter the vil­ lagers return and reconstruct their city of fresh reeds and bamboos as before.</p>
+<p>Even in the dry season, the Ganges is divided into so many chan­ nels and islands that it resembles a net, and renders it very difficult to determine the navigable channel.</p>
+<p>Then the voyager meets with rapids, ■where all the strength of his crew is insufficient to y j drag the boat up stream, and often in such rapids the tracking rope breaks, when there are only two or three persons on board; the boat descends the Stream like an arrow at the mercy of the current; perhaps it; strikes upon a bank and upsets, or it may he that a mass, large as an elephant, tumbles from the high bank and swamps it.</p>
+<p>Then there are storms and lea-shores, and dashing waves equally formidable to the crazy, craft and the primitive crew, as to a ship well manned at sea, and, what is worse, the boatmen on any emer­ gency become panic-struck and desert the boat and the voyager at bis utmost need, and corse still, the inhabitants on shore will render him no assistance. In the event of his boat’s going to the bottom they will not allow him to enter their huts, no, not even their cow-houses, and he is driven to the shift of taking up his quarters in some un­ inhabited ruin.</p>
+<p>The natives o f India with all their gentleness and inoffensiveness are probably the most inhospitable race on the face of the globe to all hut those of their own caste.</p>
+<p>When wrecked, the stranger will run no risk of being injured in person or robbed of his property, but he must calculate on no fellow-feeling for his destitute condition.</p>
+<p>But travelling by country boats, especially up 100</p>
+<p>ADVICE TO OFFICF.KS V I stream, is now very rarely practised ; and I shall introduce the stranger to the river steamers.</p>
+<p>JMVEB STEAMERS,—There are many steamers regularly running up the Ganges from Calcutta to Allahabad, hut neither the Jumna nor the Ganges admits of their going beyond it.</p>
+<p>Govern­ ment first took the lead in internal steam naviga­ tion, but now the greater number of their vessels have been withdrawn to Pegu, and the river is in a great measure left open to private speculation. The voyage from Calcutta to Allahabad is made in from fifteen to twenty days, and no better op­ portunity can bo found of seeing Indian life and scenery than in such a trip.</p>
+<p>The stranger not pressed for time, cannot do better than engage a passage in one of the steamers.</p>
+<p>He will have a comfortable cabin to himself, as much tonnage as he requires, he will have a good table, plenty of society, a spacious deck to exercise upon; every evening the steamers anchor; and at most stations they halt a few hours, admitting o f a run on shore, and an inspection of what is best worth seeing in the neighbourhood.</p>
+<p>MWKING.—There are no mail coaches in Bengal, but there are several transit companies, where one can take his passage along the grand trunk road almost to the banks of the Sutlej.</p>
+<p>The carriages are compact oblong ones, made to carry</p>
+<p>IN JKD IA.</p>
+<p>1 0 1 two passengers, one in front and one behind, with y j an intermediate frame to fit in between the seats, so as to admit ot the recumbent position.</p>
+<p>Most people prefer paying extra, and having a carriage to one’s-self.</p>
+<p>Enough baggage is allowed to sup­ ply one’s wants on the journey.</p>
+<p>Travellers may either run along night and day, at the rate of seven or eight miles an hour ; or they may halt a few hours at the numerous staging bungalows upon the route, paying a charge of one rupee for the accommodation.</p>
+<p>These bungalows are placed at from ten to fifteen miles distant along the whole trunk road.</p>
+<p>They all contain two or four suites of apartments, with an establishment of servants, and the means of getting comfortable meals at moderate rates.</p>
+<p>The first eighty miles are now pei formed by railway, which is open as far as Itancegunge.</p>
+<p>Journeys off the line of the trunk road are per­ formed by palanquin daw k; arrangements can be made with the postmaster at every station. The traveller provides his own palanquin, and Government the bearers, at the rate of eight annas a mile.</p>
+<p>He is allowed two men to carry his bag­ gage, and can either move along continuously, at the rate of three or four miles an hour, or halt at staying bungalows, as may be convenient; for there die bungalows at convenient distances on the route to every station, even off the trunk line. 102</p>
+<p>ADVICE TO OFFICERS V I ^di8 is the easiest mode o f conveyance, and best adapted for an invalid, and admits of his having a comfortable bed, and a nap all the way.</p>
+<p>Travelling, throughout Bengal, is attended with as little risk, either to person or property, as in any country in Europe ; and ladies and children travel from Calcutta to the Indus without escort, and without apprehension, either from robbers or from wild beasts; and even the accidents from native horses or breaking down of carriages are not greater than the average on all roads.</p>
+<p>MARCHING.—On ordinary occasions, when there is no harry, long journeys are made by marching ten or twelve miles a day, either from bungalow to bungalow or by means of tents.</p>
+<p>One tent is sent on in the evening to the new ground, where it is found ready to receive its owner next morning.</p>
+<p>The sleeping tent and the heavy bag­ gage follow their master at daylight, and generally arrive about noon.</p>
+<p>O f all modes o f carriage, camels are the best, and carta or hackeries the worst: the latter are constantly liable to accidents; and it is no unusual thing for one to come up late in the afternoon, having been detained by an axletree breaking and the cutting down a tree to make a new one.</p>
+<p>HOTELS are rarely to be met with in India, and only at larger stations, such as Allahabad, Cawnpoor, Agra, Meerut.</p>
+<p>103</p>
+<p>7. POSTAGE—The rate of postage is as rapid y j in Bengal as in most countries where it is not con­ veyed by rail.</p>
+<p>The pace along the trunk road is nine and ten miles an hour; and a letter travels from Calcutta to Peshawur in about twelve days. The boon of cheap postage is now extended to all India; and one may send a letter from Simlah to Cape Comorin for half an anna, which a few years ago would have cost eighteen or twenty annas.</p>
+<p>8. ELECTRIC TELEGRAPH.—The electric tele­ graph is now open all over India.</p>
+<p>The events at any one presidency are known at any other presi­ dency an hour or two after they have taken place; and messages can he transmitted by the public at large at the rate of one rupee for sixteen words. 1 0 4</p>
+<p>ADVICE TO OFFICERS</p>
+<p>C H A P T E R V I I. VI I</p>
+<p>1- CANTONMENTS. - It is time that I should introduce the stranger to the life of cantonments in the interior; and I cannot do that better than by following the career of an Assistant-surgeon.</p>
+<p>I he disposition of the Bengal army consists o f eight, divisions, each under a general officer, viz., that of the Presidency, Dinapore, Benares, Cawnpore, Meerut, Sirhind, Lahore, and Peshawur, subdivided into minor brigades,regiments, wings, or companies, cantoned at convenient distances apart from the head quarters of the division.</p>
+<p>The European troops are all quartered in barracks erected by Government, the native in huts of mud and mats and thatch, partly at their own expense, partly at that of Government. The officers live in houses, either their own property, or rented at from thirty to sixty rupees a m onth; but in garrisons they have public quarters assigned them at a moderate rate.</p>
+<p>The extent of a large can­ tonment is surprising to a stranger, being from six to eight miles in extent. 2. EUROPEAN BARRACKS. - The European barracks and hospitals are all of the most spa- y JJ cious size, with walls of brick and mortar, floors of tiles or flags of stone, or of a composition of mortar and brick dust, boat up when wet into a consistence as hard as stone, called p u c k a h ; the roofs flat, and made o f the same material— puc­ kah— sometimes tiled and sometimes thatched. The consumption of timber in such buildings is enormous, requiring a whole forest of saul and teak ; and the destruction by the white-ant is so great and so rapid that annual surveys to detect their ravages, annual withdrawal of beams, and substitution of new ones are necessary ; thus en­ tailing an immense expense to Government that might be avoided.</p>
+<p>When making a recent tour in Palestine wheretimber fit for building is unknown, I was struck with the ease and economy with which the roofs of houses were arched over with pottery — little conical pots, about six inches long and two to three inches in diameter, being used in the con­ struction of the arches, and covered over with puckah and made waterproof.</p>
+<p>It struck me that the roofs o f all houses in India ought to he constructed of such materials; they would be impregnable to the white-ants. Good clay is everywhere abundant.</p>
+<p>The ori­ ginal construction would he much less than buildings of timber roofs and the annual repairs</p>
+<p>ADVICE TO OFFICERS n would be avoided; the roof would lie a better non-conductor with such a series of air cells. will be said that the rampart barracks o f Fort William, with its arched roofs, are the least desirable quarters in the fort, the echo alone being an intolerable n u i s a n c e b u t the echo might be easily avoided by facading the arches in the Moorish or Italian style, thus combining elegance with economy.</p>
+<p>No barrack better adapted to India could be constructed than one with a centre line of arch­ way and two side ones — a nave and two aisles, combining strength and elegance, light and ven­ tilation, coolness and convenience, and no roof could be constructed, combining greater coolness and economy.</p>
+<p>3. NATIVE BARRACKS. — These are of a very inferior description, being long lines of mud * huts, covered with thatch or tiles, just high enough, to stand in, and just long enough and. broad enough for a bed either way.</p>
+<p>Being on a level with the ground, the floors and walls are excessively damp, and the unhealthiness is in­ creased by exuberance of vegetation in the lines.</p>
+<p>I he penurious economy of the native character ;' earned to the utmost extent by the sepoys. Every pice is begrudged in the construction of their huts; and though Government, on every change of a regiment, grant w hat is called hutting</p>
+<p>107 money to repair the lines, yet this does not seem y j { to he expended on the houses.</p>
+<p>The present sys­ tem of cantoning native troops is an antiquated one, and Government would save the expense of better accommodation by reducing their invalid and pension list.</p>
+<p>4, MODE OF LIFE,—On arriving at a large Sta­ tion, such as Agra, Meerut, or Umbaila, he must wait upon the Superintending-surgeon, the General commanding the division, and the Brigadier com­ manding the station, and report his arrival; and ■will, most likely be ordered to do duty in the hos­ pital of some European.corps.</p>
+<p>The medical staff generally attached to a European regiment is a Sur­ geon and two or three Assistants. At such division stations there may be four or six or more regi­ ments cantoned, a European regiment of the line, a regiment o f native cavalry, two, three or more regiments of native infantry, and a considerable body of artillery, each having its own medical establishment.</p>
+<p>The mode of life is rather mono­ tonous ; duty is in general very light and occu­ pies but a small portion of the day; and balls, con­ certs, races, hunts and theatricals are valuable resources for spending time. There is less general sociality than might he expected. Each regiment, forms its own little section of society; and it often happens that one half of the residents remain strangers to one another, though meeting daily, ^ -y y ^ 108</p>
+<p>ADVICE TO OFFICERS V II for months or years.</p>
+<p>N or is this much to be wondered at, considering the great extent of a large cantonment; the houses being scattered over an extent of six or eight miles, and the difficulty of keeping up acquaintance in hot weather at such distances ; for all visits, even in the hottest wea­ ther, are made during the heat of the day, and all new arrivals are expected to make the first visit.</p>
+<p>The signal for rising is the . morning gun which is fired at day-break.</p>
+<p>Then every one starts to his feet, performs a hasty toilet, has his cup of coffee, or tea, or chocolate, mounts his horse, and takes his constitutional ride, goes to parade, or visits his hospital.</p>
+<p>About eight the officers of the regiment assemble at the mess-house, have a cup of coffee, read the newspapers, discuss the politics of the day, or the events of cantonments, or play billiards.</p>
+<p>About nine o’clock they retire to their own quarters, have a cold bath and break­ fast.</p>
+<p>During the day they may have to attend courts-martial, courts of requests, courts of en­ quiry, courts of inquest, boards of survey, com­ mittees of examination, &amp;c., &amp; c.; or should none of these require their attendance, they spend their time at home.</p>
+<p>About sunset every one, ladies and all, turn orrt upon some public course well watered on purpose, and exchange recognizances with their friends ; or assemble round some regil O M mental band; then, at dusk, home to dinner, and y ] [ about ten o’clock refire to bed.</p>
+<p>The expence of living, compared with that of England, is very considerably greater.</p>
+<p>Though income, and window, and road tax, and wheel, and horse, and dog taxes are unknown; arid though the staple articles of food are extremely cheap, yet every article of European produce is at least cent, per cent, above the home tariff, and it requires considerable economy for any officer, under the rank of captain, and not of the Staff, to live well on his pay.</p>
+<p>5. EUROPEAN REGIMENTS. — On joining a European regiment the Assistant-surgeon will be issued into an extensive society of officers, have the entrie to a well found mess; sit down to an excellent dinner, served up in elegant style, when politeness and decorum preside.</p>
+<p>He will not he long connected with the regiment until he learns that the majority of cases in hospital are directly or indirectly caused by intoxication, induced in many cases, by the dull, listless, routine of a bar­ rack life.</p>
+<p>There is, in fact; a constant struggle between the men rushing to their graves and the Surgeon trying to keep them out of it— and Ins best intentions are often defeated.</p>
+<p>I f officers, with all the resources of a refined education, and all the indulgences of easy circum­ stances, so often fall victims to ennui, what must</p>
+<p>ADVICE TO OFFICERS .iV ^X 1 1 0 y j j be the situation of the private soldier, whose life during half the year, is little better than solitary confinement.; whose duty is little more than a plausible pretext to keep him out of idleness; whose idle hours are wearisome and monotonous to an excessive degree, owing to a general inca­ pacity for intellectual pursuit. It is not surprising that men so situated become listless, gloomy, and melancholy; that they should cultivate the seeds of disease ; chop off their fingers j put out their eyes; and malinger incorrigibly, in the hopes of getting invalided; that they should drown their senses in intoxication, and die o f delirium tremens; that they should commit some act of felony with the express object of being emancipated from military duty by transportation; or, failing in attaining their object by any of the above means, that they should put an end to their sufferings by commit­ ting suicide.</p>
+<p>Much has been done to improve their condition. Excellent barracks have every where been erected without regard to expense; supplied with both punkahs and tatties';</p>
+<p>cricket grounds, racket courts, and skittle alleys, are open for the playful, schools for the illiterate, libraries for the learned, temperance societies for the temperate; theatres for the comic ; chapels for the devout; promo­ tion and rewards for the well conducted, and dry rooms and solitary cells for all offenders.</p>
+<p>The best hospitals arc open to the sick, supplied with y j j every comfort that science or humanity could suggest for their recovery, and when these fail, the sanataria on the hills are had recourse to.</p>
+<p>W ith all these, much still remains to be done to render the life of a soldier in India an agreeable one.</p>
+<p>The canteen system is, by many, looked upon as the source of many miseries, but its abolition would, I fear, be more correct in theory than in practice.</p>
+<p>Many of the men have learned intemperate habits before joining the army, and, needing more stimulus in India than at home, will get spirits somewhere; and if they cannot get good grog from the canteen they can always contrive sonie means of getting bad grog from natives about the lines.</p>
+<p>Even in the canteens a great improvement has been made by the in­ troduction of wholesome beer and porter, which lias greatly reduced the consumption of ardent spirits, and impro ved the tone of health and the conduct of the men.</p>
+<p>But the grandest field for improving the condition of the soldier remains still untilled, and that is their mind.</p>
+<p>An effec­ five medical establishment is, no doubt, a good tiling, but a prophylactic mental establishment would be a better.</p>
+<p>Exercise is valuable, but when combined with what is agreeable and inter­ esting, it would hi doubly more so.</p>
+<p>A system of recreation should be organized as regular as V ^ 2 3 ^ &gt; y il2 advice to officers</p>
+<p>V j l ^ i y j£ their regimental drill. Some may say that amuse­ ment, ■when compulsory, is no longer amusement; but there is a wide difference between being com­ pelled to amuse ones’self and having no amusement at all.</p>
+<p>Every European regiment should have its gymnasium under cover and protected from sun and rain, where the men might play rackets, bowls, billiards, concerts, comedies, &amp;c., at all hours of the day.</p>
+<p>I f the racket courts, in almost every cantonment, were covered with roofs, they might be made much more useful than the} arc at present when without roofs.</p>
+<p>Soldiers in all countries assist in the construc­ tion of public works ; more especially those con­ nected with their own cantonments‘or barracks. Fatigue duty is common in other British colonies, even in hot ones, as Malta, Corfu, and Gibraltar j hut in India, unless at some urgently required field-work, it is unknown.</p>
+<p>There the British soldier does nothing for himself but clean his accoutrements-—e very thing else is done for himwhilst, like an unused musket, he becomes rusty and enervated by sheer idleness.</p>
+<p>6. SOLDIERS’ GARDENS.— Perhaps the best way of giving exercise and occupation to the soldier would be the establishment of regimental vege­ table gardens, and telling off a certain number to gardener it.</p>
+<p>These institutions would be useful in two ways; they would afford healthy exercise</p>
+<p>113 to a large number, and wholesome vegetables to y j j the whole regiment; and where vegetables are scarce, as in the Puivjaub, would check the pre­ disposition to scurvy, a disease more common in India than is generally believed. A very excellent example of what may be done by such gardens is to be seen at Lahore, constructed under the superintendence of Sir Henry Lawrence, C. 13., where an extensive native garden, overgrown with weeds and brushwood, was converted into a place of public resort for the amusement and in­ struction of the European soldier; where they could spend the day in the shade, or read or play at all sorts of gymnastic games according to their tastes.</p>
+<p>I had lately an opportunity of seeing what sol­ diers could do, and I have no doubt did of their own accord, especially in the camp of the Royals at Komara, and in the French camp before Sebas­ topol; ornamental, and even useful, little gardens filled with flowers arid wholesome vegetables were common amongst their hell tents; and in the fertile valley of the Tchernya, the Zouaves had very extensive ones of a more substantial character. Many a weary hour must have been pleasantly beguiled in the construction of such gardens, though the sowers had so many chances against<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">17</a></sup> 1 1 4</p>
+<p>ADVICE TO OTFICEWS V J be found, and such "works constructed, what might not be done in a quiet cantonment in India. There is abundance of waste land in the neigh­ bourhood o f every European cantonment.</p>
+<p>Ihe only expense would be the wells and the tools. 7. NATIVE REGIMENT.— After doing duty with an European regiment for a few months the Assistant-surgeon may expect to be posted to the medical charge of a native regiment at some out station.</p>
+<p>This is a desirable change for a young officer, and he may now, for the first time after his arrival, consider himself settled ; lie will become a member of the regimental community, an adopted son in a large family, and consider the commanding officer as his father, and each other officer as his brother; and lucky will he be if he finds all things going on harmoniously.</p>
+<p>But he may find all things the very reverse ; he may find many of the officers at variance with one another, a civil war raging in the cantonment, and find it no easy matter to preserve his neutrality. But this he must do if possible, and it is possible, by great discretion, listening to all but repeating nothing. Everything should be confidential where all sides toll their complaints; as confidential as the professional complaints o f his patients, h should he sacred.</p>
+<p>A regiment of Native Infantry consists of 1,000 men, partly Hindoos, partly Mussulmen,</p>
+<p>1.15 O - L - l — the former preponderating',— all men of high caste, and proud of their profession.</p>
+<p>The Eu­ ropean officers attached to it are, ] colonel, 1 lieutenant-colonel, 1 major, 6 captains, 10 lieu tenants, 5 ensigns, 1 surgeon, or assistant.</p>
+<p>Such is merely the nominal strength; there are seldom more present than 1 lieutenant-colonel or major, commanding ; 2 or 3 captains, 3 or 4 lieutenants, and 4 or 5 ensigns; the rest being absent on staff employment. There are corresponding grades of rank amongst the natives as among the Euro­ peans.</p>
+<p>Sepoy corresponds with private, naik with corporal, havildar with sergeant, jemmadar with lieutenant, and subadar with captain, the last two are called commissioned officers, but rise from the ranks, and are subordinate to the junior en­ sign.</p>
+<p>A European quarter-master, sergeant, and sergeant major are also attached to each regiment and a numerous band.</p>
+<p>In most regiments there is a well regulated mess, at which most of the bachelors d in e; also a good hook club, a band, and a billiard table. It is somewhat remarkable that it is not compul­ sory on all officers, when present, to join the mess, for nothing contributes so much to the good-fel­ lowship of a regiment as a well ordered mess, and when there is no mess, or when that is attended by only a few, there must be something wrong. A great reform has of late years been effected .urt*/ t 1 n lib</p>
+<p>ADVICE TO OFFICERS y j j in the convivial habits of messes ; and it, is a veryrare thing to see an officer in a state of intoxica­ tion j and he who so far forgets the respect due to himself and others as to get drunk at the mess table, will, sooner or later, be called to account. What is not tolerated in general, will be unpar­ donable in a medical officer, who may at any moment be called upon to save a patient from death, and, if drunk on such an emergency', nothing can save his commission.</p>
+<p>In the interior, especially at small stations, there are no barracks, but each officer rents a house of his own, or buys o n e; the latter is the best system, as the owner may inmost cases sell it for as much as it cost him, and thus live rent free.</p>
+<p>How­ ever, in the event of the station being abolished, the owners of houses are allowed no compensation for the loss of property, the allowance for tentage being considered equivalent to meet all contin­ gencies.</p>
+<p>There is one part o f the establishment of a house which newcomers find very' annoying, that is, being obliged to entertain one or two watch­ men to prevent being robbed.</p>
+<p>These are called chokeydars, in most cases members of a caste of thieves ; their -wages are a sort of black mail im­ posed upon the residents, and, provided that is paid regularly, there is very little risk of being robbed.</p>
+<p>When such is the custom, I would ad-</p>
+<p>IK I N D I A.</p>
+<p>117*— vise every one to follow it.</p>
+<p>The natives, when y j j inclined, are the most expert thieves in the world; to remove tiie contents of the bed-room in which the master is sleeping is considered an easy mat­ ter, to steal the sword from his side, or the revolver from under his pillow requires but the dexterity of a journeyman, and an accomplished artist will succeed in stealing the very bed clothes from under him, leaving the chill of the night to apprise him of his loss.</p>
+<p>1 he uniform o f officers of Is ative Infantry is almost the same as that of II, M. service, the chief distinction being in the button and the red stripe of the trouser.</p>
+<p>! hat of the medical officers was formerly the same as other officers o f the regiment, but of late a fixed uniform has been assigned the service, the same in all branches, a. great improve­ ment upon the old system, which imposed a new uniform upon every change of regiment, and a great extra expense.</p>
+<p>Still there is something wanting in the dress of medical officers to identify them in action ; but of this a non.</p>
+<p>IMPORTANCE OF MEDICAL OFFICERS.- T o a right thinking man, few positions in life are more serious or more responsible than that of a medical officer in charge of an out station, with the lives o f two or three thousand individuals entrusted to his care, where he may, at any moment, be called to attend cases of imminent danger without time ^S^5ry IIO l lo</p>
+<p>ADVICE TO OFFICERS VII for deliberation, with no other to consult or assist him with advice, or aid him in an opera­ tion.</p>
+<p>Nevertheless, the doctor, under ordinary circumstances, is sometimes looked on as an idler — as one that does but little for his allowances. His pursuits, private as well as professional, remarkably different though not the less impor­ tant, meet with but little sympathy ; nay, in some degree isolate him from the rest of the officers; and though linked in the same regimental chain, he often forms an extreme link—as a hook or an eye.</p>
+<p>The young surgeon must not expect to get on without occasional annoyances.</p>
+<p>will be importuned for sick certificates when his own conscience tells him such were not required, and if they are refused resentment may follow.</p>
+<p>He may detect a skulker in ma­ lingering, and his commanding officer may shield him from punishment.</p>
+<p>H e may give a certifi­ cate to an officer to go to the hills, and the commanding officer, jealous of such power, mayvent his jealousy in petty spite.</p>
+<p>The commanding officer may be so indiscreet as to meddle in the performance of his medical duties, and this he mast respectfully decline.</p>
+<p>He must not expect to please all parties, but the mens conscia recti must console him for such rare exceptions. However, opportunities will arise when he will be amply repaid for occasional petty annoyances;</p>
+<p>l l f h X l - J to rescue the young, the brave, and the beautiful, y j j from an untimely tomb, and restore them to the society of their afflicted friends; and their use­ fulness to the world is no small source of self-congratulation ; and it is the most gratifying re­ trospect of my service in India, that I never lost a lady patient, and that I passed through the late Burmese tvar without losing an officer of my charge.</p>
+<p>When some scourging epidemic crosses the frontier, enters the camp or the cantonment, panic strikes the little community, thins the ranks of the soldiers, crowds the hospitals with sick, and threatens to sweep away the native and the European, indiscriminately, to an unexpected grave, the doctor will be looked up to as the guardian of the public health, as the protector, to whose skill one and all may soon be indebted for the preservation of their lives. Then is the time to have his merits duly appreciated; then all his professional, science is called into action ; then all his physical energy, and all his moral courage, find full scope;—then is the time to gather in a rich harvest of good opinions, that will afford food for envy, malice, and all uncharitablencss for years thereafter, and lay a solid foundation for bis professional character.</p>
+<p>Should he himself be attacked by the malady, fortunate will it be for him if he retain his reasoning powers unimpaired, and be able to conduct his own case to a success- 1 2 0</p>
+<p>ADVICE TO OFFICERS Y U ful issue.</p>
+<p>And if it should he his fate to fall a victim, he will have the consolation of dying in the cause o f humanity, in the protection of his friends, and the service of his country. No small share of courage is required to en­ counter an attack of cholera; yet the world seldom give medical men credit for it.</p>
+<p>The officer who heads a successful attack against a powerful enemy, or sustains their charge unflinchingly, is looked upon as a hero, and rewarded, as he de­ serves, with honour and promotion.</p>
+<p>The physi­ cian, who with no less courage encounters the assault of death, when scores of stronger men than himself fall around him, is too often passed over unheeded, unhonoured and forgotten. 9. HOSPITAL ATTENDANCE—The hospital visits are made at sunrise and sunset.</p>
+<p>A ll medicines should, if possible, be taken in presence of the surgeon ; and, with proper arrangement, this, in the majority of cases can be done, by having a stock of doses likely to he required ready pre­ pared and carried round in a tray, each patient having his lota or katora ready to receive it- Sepoys have a prejudice against drinking out of a glass; hut they will not object to the contents o f the glass if poured into their own vessel, and by a man of good caste. The authority of the Surgeon is paramount in his hospital, and though the commanding officer</p>
+<p>I IN D IA. inaj inspect, yet lie is forbidden by standing order* y j j b-om any official interference in medical duty.</p>
+<p>Sepoys are in general very tractable patients, and the best possible subjects for either physic or suigery.</p>
+<p>1 heir diseases are fewer than those of European troops, much more manageable, uncom ­ plicated with excess m either eating or drinking. The low state of their constitutions is most favour­ able for the treatment o f bodily injuries, and their recoveries are quite wonderful.</p>
+<p>Xliey are quiet, orderly men, most temperate in their living, cleanly in their habits, well-formed and well-featured, and far above the standard height of Europeans; respectful to their officers, proud of their profession, but most bigotted to their reli­ gion and most intolerant o f all interference.</p>
+<p>The young Surgeon must therefore learn to respect their prejudices and their superstitions, for they are the fundamental principles of their faith, and as sacred in their own eyes as the Ten Command­ ments are in his.</p>
+<p>He must even consider himself an unclean being, and not venture to touch with bis own hands the medicines he prescribes. all things, lie must guard against coming near them when cooking.</p>
+<p>Every man cooks his food with his own hands, generally out of doors ; and to guard against contamination, marks out a circle about six feet in diameter, in the centre of which he cooks and eats.</p>
+<p>Even in the hospital, the</p>
+<p>ADVICE TO OFFICERS V [| sepoys make their own arrangements for their meals; and if too sick to cook for themselves, one of their comrades is allowed to wait upon him. Medical comforts only, such as wine, sago, arrow-root, sugar or tea, &amp;c., are supplied at the public expense,</p>
+<p>A greater outrage could not be offered them, than by stepping into this tabooed circle; and were even the commanding officer o f the corps to do so, a strict Hindoo would consider his meal polluted and cast, it to the dogs.</p>
+<p>I have seen, a poor villager stop in the midst of his repast and scatter his morsel of rice upon the ground, be­ cause I inadvertently passed so near that my shadow fell upon it.; and I have witnessed an old woman returning from the Ganges with a jar of water on her head, pour it out as an abomination, because I suddenly met her on the foot-path. He must not be annoyed, if now and then some patient, in articulo mortis, distrusts his prescrip­ tions and prefers being treated by charms and sacrifices in Ids own w ay; for in extreme cases they are very apt to return to their birth-right notions, and invoke the aid of some of their nu­ merous deities. In fatal cases, the Surgeon must dispense with autopsy, as sepoys have the most inveterate pre­ judice to that being done; and consider such an<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">18</a></sup></p>
+<p><em>Scan pages 33–134 of the <a href="https://www.indianculture.gov.in/rare-books/title=Advice_to_Officers_in_India/nid=240921">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p33-1">
+<p>RANK.</p>
+<p>J /g g</p>
+<p>Total.</p>
+<p>Surgeons&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>75</p>
+<p>300</p>
+<p>306 11&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-3">
+<p>91</p>
+<p>863 O S3</p>
+<p>Assistants&#160;<a class="footnote-backref" href="#fnref:p33-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-4">
+<p>50</p>
+<p>194 6 0 60&#160;<a class="footnote-backref" href="#fnref:p33-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-5">
+<p>0</p>
+<p>365</p>
+<p>Surgeons</p>
+<p>300</p>
+<p>267&#160;<a class="footnote-backref" href="#fnref:p33-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-6">
+<p>0 91</p>
+<p>733&#160;<a class="footnote-backref" href="#fnref:p33-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-7">
+<p>0 O S3 o rs,</p>
+<p>Assistants ..</p>
+<p>154 14 0 60&#160;<a class="footnote-backref" href="#fnref:p33-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-8">
+<p>0</p>
+<p>265 12</p>
+<p>Surgeons&#160;<a class="footnote-backref" href="#fnref:p33-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-9">
+<p>75</p>
+<p>300</p>
+<p>306 11&#160;<a class="footnote-backref" href="#fnref:p33-9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-10">
+<p>91</p>
+<p>863</p>
+<p>Assistants&#160;<a class="footnote-backref" href="#fnref:p33-10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-11">
+<p>50</p>
+<p>194&#160;<a class="footnote-backref" href="#fnref:p33-11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-12">
+<p>0 60&#160;<a class="footnote-backref" href="#fnref:p33-12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-13">
+<p>0</p>
+<p>365</p>
+<p>»■£. Surgeons</p>
+<p>300</p>
+<p>249&#160;<a class="footnote-backref" href="#fnref:p33-13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-14">
+<p>0 91</p>
+<p>715 6 .0</p>
+<p>Assistants ..&#160;<a class="footnote-backref" href="#fnref:p33-14" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-15">
+<p>65</p>
+<p>145 12 0 GO&#160;<a class="footnote-backref" href="#fnref:p33-15" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-16">
+<p>0</p>
+<p>421 10 Members of Medical Board,</p>
+<p>C. K. 2109 13 per month. Superintending Surgeons, upper provinces,</p>
+<p>1600 Ditto</p>
+<p>ditto, Bengal,</p>
+<p>1266</p>
+<p>per cent.</p>
+<p>12J&#160;<a class="footnote-backref" href="#fnref:p33-16" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>their surviving to reap the fruits of their labour. If, under such difficulties, such recreations could&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>act an affront and disgrace inflicted upon the sur­ viving relations.&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Contents
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Chapter I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Chapter I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
