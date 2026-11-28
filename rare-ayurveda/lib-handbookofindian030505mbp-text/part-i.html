@@ -1,0 +1,1003 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-handbookofindian030505mbp-text/part-i.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="part-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. PART I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-part-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Handbook Of Indian Agriculture (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="handbook-of-indian-agriculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+HANDBOOK OF INDIAN AGRICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS' NOTE TO THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS' NOTE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. PART I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PART V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PART VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PART VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-part-i">Chapter 1: PART I<a class="headerlink" href="#chapter-1-part-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-part-i">1.1 PART I<a class="headerlink" href="#11-part-i" title="Permanent link">&para;</a></h2>
+<p>PART I.</p>
+<p>SOILS.</p>
+<p>CHAPTER I.</p>
+<p>GEOLOGICAL STRATA. [General character of strata, how formed ; Order definite ; Stratified and unstratified rocks ; Strata from below upwards, Lower and Upper Magma;</p>
+<p>the Azoic rocks ; the Vindhyan system ; the Mesozoic and Neozoic epochs ; Recent strata ; Laterite. Strata from top to bottom. Sirnimary.J</p>
+<p>IF we make borings into the earth or study railway cuttings by hill-sides, we find the earth and rocks exposed are of different character and consistency, and we notice, as a rule, well-marked stratifications both in the loose earth and the hard rocks so exposed. The deepest mine is only about half a mile in depth, and so we can study the soils and rocks only of the outer crust of the earth. As the rocks, however, do not always occur in horizontal layers, and as the crust of the earth has evidently undergone violent contortions, we are able actually to study rocks situated down to a depth of about twenty miles, on the very surface of the earth. In other words, there are rocks on the surface of the earth which would have been buried twenty miles deep had not violent eruptions brought them up to the surface. The evidences for such eruptions are numerous. We find the temperature of the crust of the earth increases by about one degree Fahrenheit for every fifty-six feet of depth. The deeper we go down in a mine, the warmer it is, and we can only imagine how hot it is twenty miles below the surface of the earth. It is over 2000°F., a temperature at which all minerals and rocks must be in a fluid and disturbed condition. We have further evidence of this internal heat in hot-springs, earthquakes and volcanoes. Earthquakes and volcanic eruptions were very much more violent in past ages than they are now. Take, for instance, the Deccan trap formation, two hundred-thousand square miles in area and as much as six thousand feet deep in some places. The volcanic outbursts that resulted in this deposit must have been most fearful. But all over the earth's crust we have evidence of contortions and dislocations of the strata that form the outer crust of the earth, which point to very great heat acting from within the bowels of the earth. This heat gradually becoming less, in other words, the earth getting cooler and cooler, the disturbances on the earth's surface have also become less and less. At one time the heat and the disturbances in the shape of earthquakes and dislocations were so great that no plant or animal could have lived on the surface of the earth. Gradually the surface getting cooler and quieter, plant and animal lives made their appearance. But thousands and perhaps millions of years elapsed before the surface of the earth became fit for human habitation. It is supposed that our planet was originally a portion of the sun, and that it was spitted out by the sun by a violent centrifugal action. This nebulous or fluid mass of burning and revolving matter has been gradually getting cooler and cooler and solidifying from the surface downwards. The composition of the whole of the solid crust of the earth can be studied and even of a portion of the fluid ' magma, ' as it is called, lying underneath the crust, as volcanic action has exposed to the surface not only the solid strata but also the liquid magma below.</p>
+<p>Geologists have found out in the midst of all the contortions and dislocations to which the outer crust of the earth has been subjected for ages past, that the strata forming the crust occur in a certain definite order all over the earth's surface. In England these strata occur in beautiful regularity from south-east to north-west, the newer formations at the south-east and the older formations at the north-west. In other countries although these strata do not occur in such regular succession exposed to the surface, a similar order can be traced all over the surface of the earth.</p>
+<p>If we study the character of the rocks so exposed in succession, either vertically in cuttings or horizontally as we pass from field to field, and district to district, we find two classes of rocks, stratified and unstratified. Unstratified rocks are igneous in origin, i.e., thrown up from the burning bowels of the earth. The stratified rocks have been formed by the action of rivers, lakes, or the sea. When rocks formed by such action have been afterwards changed, by heat or by great pressure, they are called metamorphic rocks.</p>
+<p>Studying the geological strata from below upwards, we find the following order prevailing in the deposition of these strata : —</p>
+<p>Tht fir&#36;tf that is, the lowermost stratum, may be called the Lowtr Magma. This consists of basic rocks rich in earthy bases and oxides of iron. Volcanic4 action has exposed this deep liquid layer to the surface of the earth in the form of Basalt and similar rocks. Greenstones and Basalts generally are called trap-rocks as they occur in the form of steps on hill-sides. The solidification of the Lower Magma has usually taken place after volcanic eruption on the surface of the earth, and therefore they occur chiefly as volcanic rocks. Many of the eruptions which have formed these rocks took place in, geologically speaking, fairly recent times, and hence the rocks often lie over others, sedimentary and metamorphic, which were formed at an earlier date. All over the plains of Deccan occur trap-rocks, usually in horizontal layers of six to ninety feet, each layer being a separate lava deposit evidencing a succession of volcanic eruptions. The total depth of these successive deposits of trap reaches in some places to 5,000 or 6,000 feet, and the total area covered by these trap-rocks is about 200,000 square miles. Soils formed from "decomposition of trap-rocks are naturally very fertile, being rich in silica, alumina, iron, lime, magnesia, potash, phosphates and soda. * The celebrated blackcotton-soil or Eegur of Southern and Central India was formed chiefly out of trap-rocks.</p>
+<p>2nd. -The Upper Magma -resting on the Lower Magma is lighter and is more largely composed of silica. This stratum is therefore called the siliceous or acidic magma. It is mainly plutonic, that is to say, solidified by slow cooling under pressure, and occurs in conseqiience, in the form of coarse-grained crystals compacted together in the form of granite. The presence of plutonic granite is an indication of the earliest geological formation. They usually intrude into gneiss and it is sometimes difficult to distinguish between intruded dykes or veins of granite and the older metamorphic schists. Veins andr"dykes of granite occur throughout the vast metamorphic (or gneissose) rocks of India, all along the Himalayas, in the Arravali hills, and also in the Deccan. Granite consists of quaitz, mica and felspar, in varying proportions. Quartz and mica are not of much value as fertilizers, but felspar is. Soils formed out of granite are therefore less fertile than those formed out of Basalt. But there are whole hills of feldspathic granite near Rajmahal, at the foot of which are some of the most fertile tracts of land suitable for rice, melons and mustard.</p>
+<p>The acidic rocks contain sixty to seventy-five per cent, of silica, the basic rocks less than fifty per cent. The acidic rocks are light, and more infusible, while the basic rocks are very heavy and of fine texture, and they are not so infusible. The principal acidic rocks are : — Granite, Felsite, Obsidian, Pumice, Syenite, Trachyte and Pophyrite. The principal basic rocks are Basalt, Dokrite, Diorite and Gabbro (containing Diallage and Labradorite).</p>
+<p>3rd — The Azote or metamorphic rooks. — These consist of gneiss, mica-schist and clay-slate, formed by the joint action of sedimentation in water and compaction by heat or pressure. They are called azoic because no trace of life has been discovered in them. There are three distinct systems of azoic rocks which from above downwards may be called the Vindhyan, the Sub-metamorphic and the Metamorphic. The Vindhyan system consists of sandstones, limestones, shale and iron pyrites, and the fernlike (dendritic) markings of earthy manganese oxide which may be easily mistaken for fossil plants, are characteristic of this system. The Sub-metamorphic system consists of quartzite, sandstone, slate, shale and limestone of more crystalline appearance. The older and still more crystalline rock which abounds in Southern India is called gneiss. More than half the Peninsular area is on gneiss. From Cape Comorin to Colgong on the Ganges, a distance of 1,400 miles with a mean width of 350 miles or an area of nearly 500,000 square miles, the land is composed of gneiss or soils formed mainly out of gneiss. Patches of newer strata occur here and there on the gneiss. The Bundelkhand gneiss is the oldest of all. Gneiss also occurs in the Himalayas, in the Chutia Nagpur Division of Bengal and in Assam. It is composed of quartz, felspar, hornblende, chlorite and mica, all or only two of which minerals may be present. Lead, silver, garnet, corundum and diamond are occasionally found in azoic rocks. The lead-ore or galena of Bhagalpur contains silver. Lead-ores occur in Chutia Nagpur also. The greatest depth of the azoic system is 26,000 feet. The soils are somewhat better than granitic soils, but micaschists which contain no felspar, but only quartz and mica, are poor. Quite recently apatite has been discovered in the mica mines of Hazaribagh — a fact which is of considerable agricultural importance.</p>
+<p>4th. — Above the Vindhyan system which represents a transition between the true metamorphic gneiss and the true sedimentary rocks of the Lower Silurian system which are marked with ripples, come the Pateeozoic rocks. The Palaeozoic period is characterised by the first appearance of life, though the remains of very few animals have been discovered in the older of these rocks. ~A few zoophytes, trilobites and graptolites and some shells called Oldhamia are the fossil remains found in them. The greatest depth of the Lower Silurian rocks, as these older rocks are called, is about 30,000 feet, and of the Upper Silurians about 108,000 feet. The Lower Silurian rocks consist of shales, sandstones, limestones and conglomerates. This system is scarcely represented in India. Lower Silurian beds are found overlying the Himalayan gneiss. The Upper Silurian system consists of the Old- r^-sandstone (dO,000 feet), the Carboniferous rocks (15,000 feet) and the Permian group (3,000 feet) or the New-red-sandstone. Of these the carboniferous rocks are chiefly represented in India. These consist of limestones, shallow beds of sandstone, and coal measures. The coal measures of Bengal are of great importance, and coal in them being associated with iron and limestone, their possible importance as centres of manufacture is evident* Coal exists in an igneous or* crystalline form in the ftlder metamorphic formations, for instance, ia the district of Sambalpur, in the more ordinary form in carboniferous rocks and in the later tertiary formations also and in the recent formations as peat. Feat can be dug out of a depth of only twenty feet in places south of Calcutta. The coal of Bengal is characterised by the usual fossils of the carboniferous systems, viz., lepidodendron and calamite. The Raniganj coal-fields embrace an area of about 500 square miles, the Barrakar coal-fields about 220 square miles and the Jheria coal-fields about 200 square miles. The depth of some of the Raniganj coal seams is seventy to eighty feet. The Bengal carboniferous rocks come under what is called the Gondwana system. The soils of this system are indifferent, better than granite soils, but poorer than basaltic and alluvial soils. There is not much to choose between the gneissose soils of Chutia Nagpur and the soils of the coal-fields of Burdwan and Manbhum. As a rule, they are indifferent soils. f: i U ft fe&lt; ftj</p>
+<p>Gond wan a system. — The upper strata of the Palaeozoic and the lower strata of the Mesozoic groups in India (i.e., from Jurassic down to Carboniferous rocks) are included under the Gondwana system. They have been probably deposited by rivers and are chiefly composed of sandstones and shales. Plant remains are common but not animal remains. The Eajmehal hills, the Damodar Valley, the Tributary Mehals of Orissa and Chhatisgarh, Chutia Nagpur and the Upper Son Valley, and the Satpura range at the Grodavery basin, are the localities representing the Gondwana system.</p>
+<p>5th.— The Mesoxoic Epoch. — Air-breathing animals which first made their appearance at the close of the Paleozoic epoch appeared in abundance at the Mesozoic epoch. The lowest group of this epoch is called the Triassic group (about 2,300 feet in maximum thickness). The next higher is called the Oolitic (about 4,500 feet in maximum thickness) and the topmost group is called the Cretaceous (maximum thickneSvS, 11,000 feet). Fossil remains of Labyrinthodon reptiles have been discovered in the Damodar Valley above the coal-fields of the Panchet hills. These are characteristic of the Triassic period. They have been also discovered in the Central Provinces of India : but Triassic rocks occur chiefly in the North- Western Himalayas, where they occur to the thickness of 1,000 to 2,000 feet. The Oolitic group of rocks is subdivided into (1) Liassic, (2) Jurassic and (3) Oolitic proper. Monstrous reptiles (Icthyosaurus, Plesiosaurus and Pterodactyle) were the characteristic animals of this period. The ammonite and belemnite of the Himalayas are Oolitic* The shales and limestones of the Himalayas are both Liassic and Oolitic. The Bajmehal hills which abound in fossil plants are Jurassic. The cretaceous system is not represented at all in Bengal, though portions of the Nizam's dominion and of the Bombay Presidency and also of Assam belong to this system. Tracts rich in fossil remains are very fertile, also those where gneiss and limestones meet.</p>
+<p>6th.— The Neozoic epoch follows the mesozoic, and at this epoch for the first time we come across remains of animals and plants allied to those of the present time. The trilobite of the Silurian period, the peculiar bony-armoured fish of the Red-sandstone, the large club-mosses and reeds of the carboniferous system, the huge reptiles of the Oolite, the ammonites of the Lias and the chalk, give place to new forms of life. Only from three to four per cent, of the tertiary plants and animals of the earliest strata are modern ; about eighteen per cent, of the plants and animals of the middle tertiary period are modern, and there is no distinct gap between the close of the tertiary period and the recent period. The lowest tertiary period is called Eocene when the existing forms of life are first seen. The middle period is called Miocene, and the upp3rnmst tertiary period is called Pliocene. The nummulitic limastone formations of the Himalayas, often attaining a height of 16,000 feet, are marine and belong to the eocene period. Mammals appeared first in the miocene period, and the extensive fossil remains of the Siwalik range belong to this period. The Sivatherium deer is the characteristic fossil of this period. Gigantic crocodiles and land turtles of modern times also occurred, and a huge but extinct species of tortoise, a shell of which can be seen in the Indian Museum. In the Pliocene period man first made his appearance, and agate knives have been discovered in the Upper Godavery characteristic of this period. The greatest depth of the Tertiary or Neozoic group of rocks is 9,000 feet.</p>
+<p>7th. — Between the Indus and the Brahmaputra there lies a vast alluvial plain which consists mainly of miocene and pliocene tertiary deposits. These aie the Recent Formations, the commencement of this period being coeval with the first appearance of man. In Bengal, though some of the other systems are represented, as we have already indicated, we aie mainly concerned with these alluvial post-tertiary and recent deposits.</p>
+<p>8th.— Laterite. — The origin of laterite and its position in the geological system are subjects of some dispute. Laterite is porous argillaceous rock much impregnated with iron peroxide, some containing as much as 25 to 35% of iron. The iron exists chiefly as limonite or hydrated peroxide. The surface of laterite after exposure is covered with a brown or blackish brown crust of limonite, but the rock when freshly broken is mottled with tints of brown, red and yellow and a considerable proportion consists of white clay which contains no iron. Examples of all these forms are to be met with at Garhbeta in the district of Midnapur. The exposed surface is pitted with hollows and irregularities caused by washing away of softer portions. The rock has a scoriaeeous and volcanic appearance, especially as it is associated usually with basalt and other igneous rocks * But it is now usually believed to be of detrital origin produced from other rocks, igneous and sedimentary. The high-level laterite of Central and Western India does not appear to be detrital in origin as the iron is not sandy. The low-level laterite of Bengal is mixed up with sand, quartz, pebbles, ferruginous sandy clay and gravel. The high-level laterite always caps the highest lava flow, which makes the subject of its origin so difficult to understand. It becomes more and more probable, however, that it is simply the normal weathering product of highly basic rocks under the conditions of a tropical climate. The low-level laterite is probably the detritus of the high-level laterite. The action of rain and streams having carried away the lighter sand and clay, the heavy iron-sand is left as laterite, and to this may be due the concentration of the ferruginous element. The age of the low-level laterite is certainly post-tertiary, while the high-level laterite is being constantly produced.</p>
+<p>9th.— Alluvial deposits and Blown sands* — Blown sand forms the soil of places close to the sea, and its deposit is quite recent. Alluvial deposits will be dealt with in the next Chapter.</p>
+<p>It should be noted that (1) clay, (2) sand, (3) gravel, (4) peat, (5) shell-marl and (6) marine ooze of recent formation are analogous respectively to (1) shale, (2) sandstone, (3) conglomerate, (4) coal, (5) limestone and (6) chalk of old geological formations. The plder the sedimentary rocks, the more compact they are. But their age is indicated chiefly by fossils.</p>
+<p>The strata of the crust of the earth has found in India, from the top to the bottom or from the most recent .to the oldest, may be graphically represented as below : — rest-lertiaty |Plei8tocene</p>
+<p>Post Tertiaru I Decent ( 1 st).</p>
+<p>A. NROZOIC r Pliocene (3rd). Cuddalore</p>
+<p>I Tertiary Miocene (4th). / rooks.</p>
+<p>I Eocene (5th).</p>
+<p>( Oolitic proper (7th).</p>
+<p>I Cretaceous (6th).</p>
+<p>JK. MBSOZOiu -v Oolitic 1 Jurassic (8th).</p>
+<p>tLiassic (9th).</p>
+<p>Gondwana</p>
+<p>Triassic(IOrh).</p>
+<p>TT*»»~ f Permian (llth).</p>
+<p>Upper I nftrKnnifl.n,,- n system.</p>
+<p>n* Carboniferous (12th).</p>
+<p>C. PALEOZOIC &gt;lurian (old red-sandstone (13th).</p>
+<p>Lower Silurian (14th).</p>
+<p>Sub-metamorphic</p>
+<p>(16th).</p>
+<p>Metamorphic</p>
+<p>/ Peninsular Gneiss (17th).</p>
+<p>Bundelkhand</p>
+<p>(15th).</p>
+<p>Gneiss (18th).</p>
+<p>(Vindhyan</p>
+<p>The following summary of the characters of the geological strata as they particularly refer to India may be found useful : —</p>
+<p>A. NEOZOIC. Itt. Recent. — Blown sands, alluvium, fluviatile and marine, including deltas and lagoons, laterite and gravels. Exampl*,— the united delta of the Ganges and the Brahmaputra, covering a space of 60.000 to 60,000 square miles and ft depth of about 600 feet, and the whole of the Indo-Gangetic batfn. General cf&amp;ract*r,— fine sands and clay with occasional pebbles or pebble-beds, beds of peat and remains of tree*, but no trace of marine organisms.</p>
+<p>Glacial period.— Erratic boulders and moraines in the Himalayas and Upper Punjab. Modern fauna. 3rd. Pliocene period.— Sott massive sandstone, also clays and conglomerates, many frefth*water, resting on the nammulic limestones. Example,— Sivvalik-beds, full of fossil remains of animals, chiefly mammals allied to modern fauna;</p>
+<p>also in Sind, the Punjab, the North- West Provinces of India, and along a ' narrow strip of bills from the Jhelnm to the Brahmaputra in the Sub-Himalayan region, 1,500 miles long and 12 to 15,000 feet in thickness. 4th. Miocene. —Marine sands, shales, clays with gypsum, sandstones and highly fossiliferous bands of limestones. Uppermost beds are clays with gypsum containing estuarine shells. This period is represented in Sind. •5th. Eocene.— Sandstones, probably fresh-water ; also marine limestones passing into sandstones and shales ; nummuUtic limestones ; clays With gypsum and lignite abounding in marine fauna. Examples in Sind, the Punjab, Orissa</p>
+<p>Coast, Assam ana Burma.</p>
+<p>B, MESOZOIC, «6M. Cretaceous or Chalk system 11,000 feet.— Here and there in the Himalayas, especially in Assam, but all over the Indian Peninsula, where it is covered over in the middle and west by the Deccan basalt, which is the volcanic lava of this period.</p>
+<p>Clth. Oolitic proper.— Himalayan shales and limestones.</p>
+<p>I 8M. Jurassw.— Hajmehal hills (characterised by fossil plants) and</p>
+<p>OOLITIC I Upper Panchet Series. 4,50;) FEET.l 9th. Li&lt;i9*ic. -Shales and limestones of the Himalayas. Lower beds of the Kajmehal hills and the lias of India belong to the Gondl. wana system. IQth. Triassic 2,300 feet..-— Lower Panchet Series of the Daraodar Valley showing remains of Labyrinthodon reptiles, also of the valleys of the Central Provinces and of North- WV»st Himalayas, where they attain to a thickness of 1,1)00 to</p>
+<p>2,000 feet chiefly in. North Kashmir and [the Salt Range of the Punjab. The fossils are like those of the alpine trias. These belong to the Gondwana</p>
+<p>C. PALAEOZOIC. llth. Permian group or New-red- sandstone 3,000 feet.— Thick beds of sandstones and shales of flnviatile origin, belonging to the Gondwana system. The Lower</p>
+<p>Series are the Talchir and Darauda rocks which correspond with the Permian rocks of Europe. 12th. Carboniferous system 15,000 feet.— Raniganj, Barrakar and Jheria fields.</p>
+<p>Belong to the Gondwana system. i3(/i. Old Red-Sandstone 90,000 feet.— Scarcely represented in India. llth&gt; Lower Silurian 30,000 feet.— Shales, limestones, sandstones and conglomerates. This is scarcely represented in India, but is found on the top of Himalayan gneiss.</p>
+<p>D. Azoic. IbthtolSth. Arr.h&amp;an rocks 26,000 feet.— Oldest known rocks of India are gneiss underlying the ancient Palaeozoic rocks. They belong to two periods. Tfee</p>
+<p>Older or Bundelkhand Gneiss (18th) is covered by certain transition or Submetamorphic rocks (called also Vindhyan system of rocks) which (15th) as they approach the younger gneiss become altered (16th) and intersected by granite intrusions. In West Himalayas both the gneisses occur. The Upper</p>
+<p>Himalayan gneiss (16th) is fprmed by the metamorphisra of older Pakeozoic rocks*</p>
+<p>CHAPTEE II.</p>
+<p>SURFACE-GEOLOGY OF THE BENGAL DISTRICTS, l/The Old and New Alluvial tracts ; Laterite region and laterite patches ; glacial boulders ; the two Cuddalore bands : Tertiary and Cretaceous regions (in</p>
+<p>Eastern Bengal, Assam and Orissa Hills) ; Gondwana deposits consisting of</p>
+<p>(1) Rajmehal trap (from Raniganj Northwards and Westwards through</p>
+<p>Birbhum, Damodar Valley to Hazaribagh, also in Cuttack, in the Son</p>
+<p>Valley, and in Palamau), (2) Jurassic beds of Rajmehal, (3) Panchet and</p>
+<p>Pubrajpur rocks, (4) Barrakar rocks including coal, (5) Talchirs and (6)</p>
+<p>Damudas (Raniganj to Chanda) ; Upper Vindhyans of Chunar ; Lower</p>
+<p>Vindhyans in the Son Valley : transition rocks in Manbhum and Singhbhum ; gneiss and granitic intrusions in Chutia Nagpur Division and</p>
+<p>Monghyr ; Domogneiss ; trap-dykes rare in Bengal gneiss ; Bengal trap —</p>
+<p>(1) Cretaceous (W. of Chutia Nagpur;, (2) Rajmehal and (3) Archamn</p>
+<p>(Singhbhum).]</p>
+<p>MOST districts of Bengal and Bihar are alluvial. This alluvial plain is a portion of the Indo-Gangetic basin which includes about 300,000 square miles, or one quarter of the whole of British India. It is the richest and most populous tract of land, consisting of clay, more or less sandy. Peat, gravels, conglomerate and pure sand occur at intervals. Pisolitic concretions of hydrated iron peroxide abound in certain regions. In Dinajpur the nodules of iron-peroxide are as big as pigeons' eggs ; but usually they are of the size of peas or even smaller. The alluvium is classified into Old and New. The older alluvium is at a higher level, — in the Burdwan Division, in some places, over one hundred feet above the sea-level. The newer alluvium occurs near channels of rivers. The delta of the Ganges and the Brahmaputra is also new alluvium. No marine fossils have been discovered in this alluvium, though in Calcutta a boring down to a depth of nearly five hundred feet was made. This boring clearly demonstrated that the surface of the land in the neighbourhood of Calcutta has sunk to at least this extent within the recent geological age. Fresh-water shells, pebbles and bits of wood that must have occurred at one time at the surface were brought out by this boring. The greater portion of the Ganges alluvium is old alluvium containing beds of kankar or carbonate of lime nodules, and of concretions of hydrated iron-peroxide. On the western edge of the delta of Bengal there is a large area of this older alluvium, where the surface is somewhat undulating, evidently in consequence of denudation. This tract, which is continuous with the newer alluvium of East Bengal, comprises the greater portion of the country to the westward of the Bhagirathi and the Hooghly, and owes its comparative elevation to the deposits from the Mourakshi, Ajay and Damodar, brought down from the Rajmehal series of hills, extending north and south from the Ganges to the neighbourhood of Suri in Bengal. The Bath country of Bengal and the whole of the Bihar soil is composed of old alluvium. The old alluvium .is under deniidatipn, though occasional elevation by silt formation, due to inundation, also occurs in places. The newer alluvium is ordinarily under formation and it has the tendency to rise, though occasionally denudation and disappearance of whole tracts of new alluvium often takes place in different localities. This general depression of the older alluvium and this general elevation of the newer alluvium are to be distinguished from the geological upheaval and depression that have taken place in the alluvial tracts of Bengal since the tertiary period. The elevation of the Tippera hills and the coast of Orissa, and the depression of the Gangetic delta by nearly five hundred feet cannot be explained by alluvial action and denudation. There is some evidence to show that the drainage of the Indo-Gangetic plain took place at one time by one delta only, viz., the delta of the Indus, and that the Gangetic delta havS been formed since the depression of the lower part of Bengal, facilitating drainage by a second outlet. The extensive Madhupur jungles of Dacca are probably the remains of the old alluvium which existed prior to this depression which has resulted in the accumulation of new alluvium in the greater portion of East Bengal.</p>
+<p>Though the prevailing rocks of Bengal and Bihar are alluvium, whether old and new, there are some important exceptions. First of all we will describe the laterite region of Bengal, which is also post-tertiary. This laterite region can be traced up from Cape Comorin along the east coast, through Orissa, Midnapur, Bankura, Burdwan, Birbhum, to the flanks of the Rajmehal hills as far as. Patna. This fringe of laterite underlies the old alluvium and is. older than alluvium. It is often seen capping older rocks. Thi&amp; is the high-level laterite already described. The low-level laterite is truly alluvial, and it occurs in patches throughout the old alluvium of the Ganges valley.</p>
+<p>The Pleistocene or glacial boulders and moraines are not represented in Bengal, except in the lower hills of Sikkim, Bhutan and Nepal, down to a height of about 3,000 feet above the level of the sea.</p>
+<p>Next we come across in Bengal a band of the Cuddalore group of rocks, — sandstones, grits and clays, underlying laterite, from east of Raniganj, extending northwards as far as Suri. These Cuddalore sandstones, etc., are tertiary. At a lower elevation in the Sub-Himalayan range, on the north of Bengal, there is a band of soft massive sandstones, also clays and conglomerates, resting on the older tertiary bed of nummulitic limestone. This belongs to the same age as the Cuddalore band from Raniganj to Suri.</p>
+<p>Next come the Eocene sandstones, nummulitic limestones, the cretaceous rocks, and the pre-tertiary slates and sandstones that are found in the Chittftgong, Tippera, Garo and Manipur hills. Tertiary rocks prevail in these hills which were probably elevated at the post-tertiary age about the same time as the Gangetic delta from Rajmehal to the Garo hills was depressed.</p>
+<p>The Jurassic system is next represented in Bengal in the Rajmehal hills and the Upper Panchet series of rocks. The typical Rajmehal rock is a basalt or trap consisting of dark-coloured dolerite interstratified with a hard, white and grey and carbonaceous shale, white and grey sandstones and hard quartzose grit. Trap-dykes and intrusions of the Rajmehal age are also abundant in the •coal-fields of the Damodar valley and dykes and cores of basalt .are common in Birbhum, South- West of Rajmehal. Trap-dykes diminish in the Damodar valley from east to west until in the south-west of Hazaribagh volcanic intrusions disappear almost •entirely. Further west, of course, occurs the newer Deccan trap. The focus of eruption of the Rajmehal trap is at a point north of Raniganj. The Rajmehal beds extend to the east coast close up to Cuttack and southwards. Eastward, trap-dykes are less numerous, but they occur throughout the Upper Son valley and they gradually die out in Palamau only two hundred miles west of the ground in which the older lava flows of the Rajmehal age are seen and within less than one hundred miles of the Gondwana basins in the Upper Damodar valley which are traversed by basalt dykes probably of the same age as the Rajmehal traps.</p>
+<p>The Gondwana rocks appear in Bengal, in the Damodar valley and in Chutia Nagpur. In the former, the upper and the lower Gondwana rocks, are both observable at the basal portion of the Panchet hill and the zemindari of Panchet, south of the Raniganj coal-field. The lower Panchet beds consist of coarse felspathic and micaceous sandstones, usually white or greenish-white in colour, with bands of red clay interstratified among the sandstones. The Panchet and Damuda rocks, though often occurring in close proximity, are of different age. The Panchet rocks are distinguishable from the typical Damudas by the presence of red clay and the absence of carbonaceous shales, and by the sandstone being usually more micaceous. Fragments of coal and shale are found in the conglomerates of the Panchet group, but they are evidently derived from the Damudas. The Dubrajpur rocks consisting of ferruginous sandstones and conglomerates belong to the Upper Gondwana age. The ridge of gneiss from the basaltic plateau of the Deccan to the Highlands of Chutia Nagpur is overlaid and •crossed by Gondwana deposits stretching across from the Son to the Mahanadi. The watershed between the Son and the Mahanadi is pretty high and is occupied by the Talchir rocks of no great thickness, so that gneiss forms the rock barrier from east to west. The Tributary Mahals of Orissa also belong to the Gondwana series. The coarseness of the rocks, the prevalence of sandstones, the frequent occurrence of bands of conglomerate and the absence of marine fossil, characterise them as Gondwanas.</p>
+<p>Then come the typical Damuda or Barrakar rocks belonging to the carboniferous system. The Barrakar river and its tributaries traverse the whole of this region. It passes round the western portion of the Raniganj coal-field and f all| into the Damodar within the limits of the field. In the higher portion of its course the Barrakar receives streams which drain the Karharbari coal-fields which are supposed to be Talchirs or the lowest Gondwaria and not carboniferous. Conglomerates, sandstones, shales usually micaceous, and coal, characterise this region. The sandstones are felspathic, consisting of grains of quartz and decomposed felspar. Knobs of calcareous concretions project through the sandstones. Felspar is at different places seen converted into pure kaolin. White felspathic sandstone may be traced all the way from Raniganj to Chanda in the Central Provinces. Another typical Barrakar rock is conglomerate of rounded-white quartz pebbles scattered over the surface of the soil.</p>
+<p>Last of all we have the Archaean rocks of Bengal, metamorphic and submetamorphic, transition or Vindhyan. Small hills in Bihar appearing through the alluvium are most of them Lower Vindhyan, and at the lowest level where the Ganges washes the base of the plateau at Chunar, only Upper Vindhyans are exposed. The concealment of the Lower Vindhyans here is probably due to the depression in the main axis of the basin. The Lower Vindhyan rocks of the Son valley consist of limestones, shale, sandstone, shaley sandstone, trappoid beds, porcellanic shales and conglomeratic and calcareous sandstone. True metamorphic rocks, that is to say, gneiss and granitoids, encroach upon the zone of the transition rocks in Bihar where for some miles north of the Grand Trunk Road, west of Gaya, gneiss reaches quite across the strike of the slates. Several hills isolated on the alluvial plain in thi» neighbourhood are of pure granite. Immediately east of Gya transition rocks appear again on the prolongation of those on the Son valley and having the same strike. They form several groups of hills in East Bihar, known as the Maher, Rajagriha, Shaikhpura and Gidhour hills, which stand clear of the main gneissic area and more or less isolated in the alluvial plains, and those of Mohabar and Bhiaura on the northern margin of the gneissic upland. All these isolated Bihar rocks belong to one system, massive quartzites appearing on the sides of the hills and the associated schists or slates appearing obscurely in the valleys. On the north side of the Bhiaura ridge the bottom quartzites lie steeply against the ' ' domegneiss ' ' as the peculiar rounded and poised masses of gneiss are called. Elsewhere schistose gneiss occur* at the boundary. True granitic intrusion may be observed in the soft earthy schists. In the neighbourhood of Gya many forms of special metamorphism and of contact action are well exhibited. At Lukhisari the quartzite rests against an amorphous mass of pseudo-crystalline granitoid rock of much less sharply defined texture than at Shaikhpura in which strings of pebbles can be detected. This amorphous mass rests on beds of coarse conglomerate. Another outcrop of conglomeratic schist appears in the east end of the Gidhour range.</p>
+<p>The gneissic uplands of Hazaribagh in Chutia Nagpur, about one hundred and twenty miles wide, separated the transition rocks of Bihar from those which occupy parts of Manbhum and Singh-* bhum in South- West Bengal and stretch far to the west, the whole* transition area here being one hundred and fifty miles long from east to west and eighty miles wide. *The prevailing character of the rocks here may be best explained by an enumeration of the principal kinds that occur on the surface. These are quartzite, quartzitic sandstone, slate, shales, hornblendic, micaceous, talcose and chloritic schists passing into bedded trap, and shales with ripple marks so little metamorphosed that they might be mistaken for Talchirs, or the lowest Gondwana shales, but for veins of quartz penetrating through them. The Chutia Nagpur gneiss is interbedded with micaceous hornblendic and siliceous schists, and occasionally with bands of porphyritic granite and highly metamorphic schists. In Singhbhum the oldest or Bundelkhund gneiss is seen in junction with transition rocks, interpenetrated by trap-dykes. Sandstones and tnudstones, resting immediately on the rough and weathered surface of the granitic gneiss traversed by trap-dykes is the prevailing character of the Singhbhum soil. ' ' Domegneiss ' ' prevails in the northern fringe of the Hazaribagh plateau and the Mandar hill of Bhagalpur. Trap-dykes though common in the Bundelkhund gneiss are rare in the Bengal gneiss. We do not see the same extensive basaltic intrusions in Southern Monghyr,. Hazaribagh and Chutia Nagpur as we do in Birbhum where they belong not to the Archaean but to the Kajmehal age.</p>
+<p>We have thus seen that, although the prevailing character of the soil of Bengal and Bihar is alluvial, either old or new, we have important exceptions all over the outlying districts, where rocka of older epochs prevail.</p>
+<p>The age of rocks can be only vaguely guessed by their texture. The study of fossils alone gives us exact clue as to which period a particular sandstone, or a particular limestone, or a particular shale, belongs. As an agriculturist one should be able to judge from the external appearance of soils and sub-soils and with such rough and ready test as is afforded by a little hydrochloric acid, their general character and composition, and a knowledge of the principal minerals and of the method of distinguishing and testing them will help one to judge still better whether a soil is rich or poor and whether it is capable of much improvement by the utilization of local resources. The value of trap-rocks in the formation o£ rich soils has been mentioned. The presence of a large variety of rocks is also of great value in forming rich soils. A valley or a plain situated near a hill where shales, sandstones, limestones and ielspathic granite or gneiss occur in abundance must be rich in plant-food. The junction of two geological formations is always rich. The alluvial deposits differ in character according to the difference in the character of rocks composing the hills from which t&amp;ey are derived. Usually, however, alluvial soils abound m plant* foods, especially the farther they are situated away from mountains. The delta of. the Ganges represents washings of the finer particles of all the Bengal hills, and what is of great importance, it is full of organic matter, being the receptacles of the drainage of a large and populous tract of country and of hills abounding in forests. The combination of minerals and organic matter is far greater i^ the lower part of the basin of the Ganges than in the upper parts. But where in the upper parts of the basin the soil is clearly derived from felspathic granite or trap-rocks and limestones, it is richer than alluvium.</p>
+<p>CHAPTER III.</p>
+<p>FORMATION OF SOILS. (Sedentary and transported soils ; Kankar ; Knowledge of composition of soi* and stones how far useful ; External characters ; Evidence of composition and fertility ; Fossil remains indicative of fertility ; Value of archsean and metamorphic soils ; Trap-rocka and volcanic tuffs making superior soils;</p>
+<p>Presence of felspathic stones desirable ; Disintegration by aqueous, atmospheric, physical and organic agencies ; Nature's cultivators (earth- wormSf etc.) ; Chemical and bacteriological disintegration : Physical and chemical properties of humus ; Mixed soils.]</p>
+<p>SOILS are formed by the weathering and disintegration of rocks. Soils are either sedentary, that is, formed out of the underlying rocks, or transported) that is, formed out of the disintegrated parts of rocks, brought down, mainly by the action of rivers from a distance. Sedimentary rocks containing fossil remains of plants were soils at some ancient geological period. The superposition of layer after layer of silt on them resulted in their becoming compacted under pressure. By volcanic or other action these solidified masses have often been brought again to the surface in the form of mountains and thus have become once more subject to the action of rain and heat and cold and the atmosphere, and once more they have been weathered and converted into soils. In geological language, the loose top-soil is also a rock, and in some future age, what is now soil with herbs and trees growing on it may become a fossil-bearing hard rock with other rocks superposed on it. Underneath the loose matting of earth both on land and under the sea there is the uneven pavement of stone, jutting out into high mountains, or sinking deep in valleys and ravines, or extending far and wide in plains and table-lands. There are mountains and valleys and plains both under the sea and on land. The agriculturist is mainly concerned with the loose matting of soil and sub-soil on dry land and scarcely at all with the stone pavement underneath, unless it occurs within easy depth, in which case he can get building-stones, coals, or other minerals, or even valuable mammal substances for improving hig soil by digging down a short depth or carrying from a short distance. An admixture of ten to fifteen per cent, of small stones of the right lands with agricultural soils is not undesirable, as these contain valuable reserve materials of food which gradually get dissolved and made available as plant-food. But an admixture of large-sized stones in the soil is generally not desirable, as they interfere with proper aeration of soil, germination of seed and penetration of roots. The agriculturist should not only have an idea of the composition of his soil and of the stones which are found in the soil, but also of the subsoil or the soil immediately below the surface soil interpenetrated with the roots of deep-rooted plants. The sub-soil is more compact in appearance and is usually of a lighter colour. It is very important that the sub-soil should be lighter but richer than the soil, and if the soil is sedentary, that the underlying rock should be composed of substances which are valuable for plant-life. In transported soils also, valuable minerals, such" as lime or kankar and gypsum, may be found buried within easy reach of the surface. Chemical analysis does not always give a correct idea of the actual present value of a soil, subsoil, or rock, but it tells us of their possible ultimate value. In a hard rock scarcely any plant-food exists in an available form, and nothing will grow on such a rock. In the case of soils also a great deal depends on cultivation and not on their potential richness as found out by chemical analysis. Analysis, for instance, shows, that the soil of the Sibpur Experimental Farm is richer than those of the Burdwan and the Dumraon Experimental Farms. But we actually get at Sibpur poorer crops. The soil of the Sibpur Farm is a hard clay which is difficult and more expensive to cultivate and under the same treatment this soil does not yield such heavy crops as soils actually poorer but which are easier to cultivate. Nevertheless a knowledge of the composition of soils and rocks is of great practical value to the scientific farmer. He knows what plant-food there is, and it rests with him how much of it he can or he ought to make available for a certain crop. A soil may be very fertile, but the fertility may be very quickly exhausted. Deep ploughing will give better results and so will liming for a time, but these processes are exhausting, and it is for the farmer to judge whether his soil is capable of such exhaustive operations. For exhausting and valuable crops, deep ploughing, burning, liming and other exhausting processes are advisable if the soil is rich, but by bringing too large a quantity of food into a soluble state and by letting chiefly rain to wash it out of the land, though one or two heavier crops may be obtained, the soil in the long run may be impoverished. Chemical analysis is therefore a guide for ascertaining the value of rocks and soils, as the farmer has it in his power to utilise that value slowly or quickly according to his needs by the judicious application of tillage and by manuring.</p>
+<p>Though chemical analysis alone gives one the right clue as to the composition and nature of rocks and soils, their external characters often give a rough idea as to what they are and what to expect of them. Indeed, the scientific farmer depends more on rough and ready tests than on careful chemical analysis for judging soils, rocks and minerals. He looks at a dark-coloured soil and may conclude it is rich in nitrogen and potash and suitable for growing corn. He looks at a yellow soil and may conclude it isrich in phosphorus and lime and other mineral matters, and suitable for growing root-crops and fruits as well as corn. He looks at a light-coloured soil and may conclude it is chiefly sand and will grow only mustard and rape and Jcalai to perfection. He looks at a field overgrown with rich and wild vegetation of various kinds, rank grasses, leguminous plants, and creepers, he digs it with his spud and finds he can easily manage that, and while digging he notices dead shells and channels made by earthworms and insects and he concludes it is rich friable loam, and he prefers it to all the others. The dark-coloured soil, first mentioned, though rich, and though it may show on chemical analysis to contain a larger proportion of phosphorus, lime, and other mineral plant-foods as well as organic plant-food, is perhaps a stiff clay which he finds it difficult to dig with his spade and on the surface of which he notices deep and wide cracks. Though he knows it to be richer, he will not prefer it for ordinary agricultural crops, though he may for permanent pasture, and for such perennial crops, as Rhea, Abroma augusta, Sabai grass, Tapioca and such agricultural crops as take long growing, such as arahar and sugarcane. If he can afford to keep it in proper tilth and if there are special facilities for irrigation, he may prefer such clay soil to loam, unless the clay is too stiff. Different soils are particularly adapted for particular crops, and when one cannot choose his soil one can at least choose his crops. By cultivation and manuring it is possible to a limited extent to alter the natural adaptability of certain soils to certain crops and these should not be lost sight of in any case.</p>
+<p>It has been said that certain stratified rocks were loose workable soil in former geological periods. Hence we find imbedded in hard rocks, fossils of plants and animals that once grew on the soil or disported themselves over it. As the remains of animalsand plants are very valuable as plant-food, rocks showing an abundance of fossils, such as certain sandstones, and all limestones, are productive of very fertile soils. The recognition of fossils is thus of some practical importance to farmers. The fertilising property of the rocks of the crystalline group, viz., archaic and metamorphic rocks, consists chiefly in the presence of an abundance of felspar.. Mica is of less importance, and quartz is of the least. All sedimentary rocks and soils being ultimately derived from these crystalline rocks, a knowledge of the composition of these is of value. Mica-schist consists of quartz and mica, and a soil formed out of mica-schist is therefore poor. Gneiss is the same as granite in ^composition, only it is metamorphic or, in other words, it has become compact and crystalline by tlje joint action of heat and pressure. Granites, though consisting of felspar, mica and quartz,, vary very much in composition according to the proportion in which these minerals occur. The larger the proportion of felspar in granite, the richer it is for the purpose of formation of soils, and red-coloured granite and gneiss form richer soil than grey-coloured ones. Trap-rocks and volcanic tuffs form the richest soils, and a study of the minerals which compose these is of great importance.</p>
+<p>The agencies operating in the disintegration of soils are : (1} Aqueous, (2) Atmospheric, (3) Physical and (4) Organic.</p>
+<p>(1) Aqueous agency in the disintegration of rocks and soils is the most potent of all. What enormous quantities of solid matter in large and small sizes are dislocated by rain and brought down by streams and cataracts and rivers, may, be judged from Everest's calculation of silt carried down by the Ganges alone. Everest calculated that 355,361,464 tons of solid matter are carried down annually to the sea by the Ganges. If 1,000 ships laden with about 1,000 tons of mud daily were employed in emptying their contents into the sea, they would perform the same work which is done by the Ganges. The Brahmaputra carries to the sea a still larger quantity of silt. The hardest and heaviest rocks become converted into rounded boulders and pebbles by the action of the moving water containing sand in motion. Water acts not only mechanically in denuding rocks, but it is also a solvent. The potash, soda, silica and lime get dissolved in water, and rocks may be denuded simply by the solvent action of water. The solvent action of water or minerals is increased by its containing salts in solution and gases in suspension. Besides disintegration due to rainfall and the denudation due to rivers and waterfalls, we have a third form of aqueous agency in operation : sea waves beating against cliffs help in the formation of soils. The action of glaciers in tearing down rocks and in the formation of moraines and erratic boulders may be also included under this head. The hydration of rocks in the presence of water may also be mentioned.</p>
+<p>(2) Atmospheric agency acts on rocks chiefly in four ways. First, the carbon dioxide gas contained in the atmosphere renders the calcium carbonate soluble. Limestones, chalk and kankar thus get dissolved and available as plant-food, and the rain-water from calcareous rocks charged with calcium carbonate, flows into the sea where shell-fish and corals and foraminifera utilise the lime in building up their own bodies, which in time settle in the form of dead shells and form new rocks. Secondly, the dew and watervapour of the atmosphere getting into the interstices of rocks in cold regions become congealed, and the expansion resulting from this has the effect of disintegrating particles of rocks. Thirdly, the oxygen of the atmosphere is a very potent agent for oxidizing and disintegrating surfaces of hard rocks. Fourthly, strong currents of wind carry sand and finer particles of matter (such as common salt) from the sea-shore and the dry beds of rivers intothe interior.</p>
+<p>(3) Physical agencies operate in disintegrating soils chiefly in the form of heat. Earthquakes, hot-springs and volcanoes. have the tendency to alter even the superficial layers of the earth's surface more than we think they do ; but these agencies were more potent in past ages than now. Electric agency is also at work. The water- vapour and the free nitrogen of the atmosphere combine in the presence of lightning and thunder in the form of nitric acid which being brought down by rain acts on the rocks and helps to dissolve their particles more quickly.</p>
+<p>(4) Organic agencies are at work in various forms. Minute bacteria are continually at work in soils and on the surface of rocks. Higher forms of vegetation, — lichens, mosses, grasses, shrubs, creepers and trees are also most potent in disintegrating rocks. Animal life also is at work chiefly in the sea in the formation of soils. Coral reefs, chalk cliffs, nummulitic and other limestones and marls, consist of dead shells, chiefly of marine animals, large and small. The lime carried in solution by rivers to the sea goes to form the shells of these animals. The silica carried in solution to the sea is used by a minute animal called radiolaria in the formation of its body, or rather the shell round its body. Tripoliearth and Barbadoes-earth used for grinding purposes are old radiolarian deposits, as chalk is old foraminiferous deposit.</p>
+<p>Light diatomaceous earth is of vegetable origin ; but the earth is nearly pure silica. Landshells, caterpillars, moles, voles, musk, shrews and pigs may be also mentioned as nature's cultivators, though they are also to be regarded in the light of pests. Locusts which are the worst of all pests may be also regarded in the light of nature's fertilizers. If locusts are frightened and prevented from alighting, they may not do any damage, but simply leave a thick deposit of droppings, rich in manurial substances culled from forests all along their track.</p>
+<p>Earth-worms have also considerable influence in the formation of soils and in altering their character. They derive nourishment from soil which passes through their intestinal canal, some of the organic matter being digested, while the whole of the earth is mixed up and triturated inside the canal. Worm-casts are particularly useful to the farmer, as they help to loosen and perforate the soil for the penetration of roots, water and air. Worms also drag down leaves, pieces of straw, etc., into their holes, thus incorporating organic matter into the soil, and making heavy soils lighter and light soils heavier. The presence of earth-worms on grass-land consisting of a shallow layer of soil resting on hard rocks is particularly beneficial in gradually adding to the depth of the soil in an imperceptible manner. Darwin computed that an acre of garden soil in England contains on an average about fifty-thousand earthworms, and in ordinary arable soils about half this number. In India, it is probable that the number is smaller. In good soils ten tons of dry earth is passed through*the intestines of earth-worms annually and the surface deposit of casts is about one-fifth of an inch per annum. Even in poor soils a surface deposit of '08 inch per annum has been estimated. As earth-worms go down several feet deep and come up again, the mixing of the soil effected by them is often more efficacious than that effected by cultivation.</p>
+<p>It has been observed that a stream of lava takes sometimes several years to cool. Even when cool it is incapable of supporting higher vegetable life. Disintegration takes place by hydration, oxidation and physical action. Nitrification then proceeds with the help of bacteria. Then lichens and other minute forms of vegetation are observed to appear. Gradually the quantity of soil on the hard surface of the rock increases, and the growth of vegetation becomes more vigorous, — mosses, ferns and grasses gradually taking the place of lichens. When visible soil accumulates, and fissures and cracks appear on the rock, herbs and shrubs multiply and by their root-action further help to disintegrate the rock to some depth. The formation of soils now goes on apace. Lichens and bacteria are able to draw nourishment from the most insoluble rocks, — not only basalts, granites and schists, but also quartz. Even quartz gets covered with lichens when exposed long enough to air. The action of higher vegetation on rocks is partly mechanical and partly chemical. Roots get into the clefts of rocks and tear them asunder. Chemical action is concerned in the solution of some of the ingredients of the rock. The solvent action of roots is partly due to the formation of acids in them which act on particles of soil. All plants, large or small, die each year wholly or partly and deposit their dead organic matter on the rock. The falling leaves, seeds, etc., when they accumulate in forests, marshes or bogs, produce a black or brown mass* which is called humus. By decay of roots of plants also a similar substance is formed. When organic matter decays in very high temperature, the carbon and hydrogen may get entirely oxidized into carbon dioxide and water, but with limited access of air the oxidation is slow and the formation of bodies which resist decay for a long time is the result. These are found in the lower layers of turfs and in meadows and forests. The humus so formed is of a complex composition. The acids and other organic substances formed are not clearly understood. The commonest are humic acid (C 0 H,2 06), ulmic acid (C20 H14 06), geic acid (C10 H, , 07), crenic acid and apocrenic acid. The composition of crenic and apocrenic acids, discovered by Berzelius, is uncertain. All these compounds retain ammonia with great tenacity. Humus is also a highly hygroscopic substance tending to keep rock moist, and thus helping their further disintegration by hydration. . The generation of carbon dioxide in humus is profuse and constant. The air of all soils contains a much higher proportion of carbon dioxide than ordinary atmospheric air, which contains only four or five parts of carbon dioxide in ten thousand parts, while the air in soils contains from ten to two hundred and fifty parts of carbon dioxide in ten thousand parts. The organic acids and carbon dioxide of humus assist in the decomposition of minerals. The nitrogenous matters of humus jute gradually converted into ammonium salts and nitrates, especially in the presence of lime and nitrifying bacteria. These salts in their turn assist in disintegration. Plants thus have the effect of disintegrating rocks in various ways, both in their living and dead state. Not only limestones, but even quartz and other hard silicates, are found eaten into by roots of plants. Clubmosses which contain a good deal of alumina (which is not an essential constituent of every plant), are of great help in disintegrating rocks containing alumina. Of agricultural plants, marigold-wurzel and Chukd-Pdlam, containing a good deal of oxalic acid, have a con- .siderable power of assimilating phosphates from the soil, and they have also considerable power of disintegrating rocks.</p>
+<p>The decay of organic matter, helped by the various processes described, results in a supply of phosphoric acid and nitrogen in an available form for the nourishment of plants. Generally speaking, the more organic matter there is in a soil the more nitrogen does it contain, and the proportion of organic matter may be roughly considered as a direct measure of the fertility of a soil. Where kankar or other limestones occur in addition to humus matter, the evidence of fertility is certain. Generally speaking also the more mixed a soil is (i.e., the larger the number of rocks -and minerals out of which it is formed), the more fertile it is. Hence alluvial soils, and soils formed at the junction of two geological formations, are more fertile than soils resting on single formations. Compare, for instance, the comparatively poor crops obtained in the archaean soils of Singhbhum with the rich crops in the mixed geological formation a few miles outside the borders of this district beyond Katbari, in the Mourbhanj State.</p>
+<p>CHAPTER IV.</p>
+<p>PHYSICAL CLASSIFICATION OF SOILS. [Diluvial, Alluvial and Colluvial soils; Light, Heavy: Warm, Cold; Moist,</p>
+<p>Dry ; Garden-soils ; Pasture-land ; Wheat-soil ; Ek-jthftull and Do-jrtwxli land ; Stony, gravelly, gritty, sandy, clayey and calcareous soils ; Peat;</p>
+<p>Marsh ; Mechanical analysis ; different kinds of loam ; Classifications of</p>
+<p>Settlement Officers of different Provinces ; Tilth, sub-soil and pans.]</p>
+<p>I^HE classification of soils into sedentary and transported has been already mentioned. Transported soils are again subdivided into diluvial and alluvial. Diluvial or drift soil consists of soil proper mixed up with stones and boulders, brought down by rain from hills. These are usually formed from various kinds of rocks. Alluvial soil consists of fragments or particles of minerals arranged according to their size and also partly according to their specific gravity. Alluvial soils are, as a rule, more fertile, containing fragments of rocks of different geological periods. Alluvial soils mixed with more 0* less angular fragments of the rocks on which they lie are called eoUuvial.</p>
+<p>Soils are also classed as light and heavy, warm and cold, moist dry. They are also classified according to the crops which do best on them, or which ought to be grown on them for econo* mical reasons. The richest soils form garden-soils ; middling clay-loam soils, wheat-soils ; hard clay which is expensive to work, pasture-land ; poor harsh land, wood-soil. Soils are also classified according to their prevailing physical constituents. These are, stone, gravel, grit, sand, clay, calcium carbonate, vegetable matter and moisture. Soils are thus divided into stony, gravelly, gritty, sandy, clayey, calcareous, peaty and marshy. There is, however, no hard-and-fast distinction between one group and the next. It is difficult to say where sand begins and grit ends or where stone •ends and gravel begins. Sand may be again siliceous, or. micaceous, or calcareous, or felspathic, that is, either containing a good deal of plant-food or none at all. Stones and pebbles are not immediately useful for plant-life, but they serve a useful purpose in retaining moisture and acting as a reserve of plant-food. Stony soils therefore though usually poor are not so necessarily, and some stony soils, viz., those which contain chiefly fossils, limestones, basaltic stones and felspars, are rich.</p>
+<p>The mechanical analysis of soils is done by sifting and washing. Sifting separates the coarser particles and washing the finer particles. The sample of soil to be analysed is to be spread on the floor of a dry and warm room ; lumps are to be broken up and crushed as drying proceeds. The large stones are then to be picked out, cleaned, dried and weighed. The dry soil is then to be passed through a sieve, the meshes of which are three millimeters in diameter. That which passes through is weighed as fine earth, and what remains on the sieve as gravel. The gravel is further washed and dried and weighed again as true gravel The fine earth is then boiled for an hour to break up lumps, and it is then put into a washing apparatus (e.g., Schulz's apparatus) in which by introducing a flow of water at different rates, first the finest suspended matter is washed away and then successively the finest sand and coarser sand.</p>
+<p>Another process of mechanical analysis of soils consists in arranging a series of vessels side by side and allowing the water from the one to flow into the next. This also divides the soil into portions of different consistency. For either process it is necessary finally to let the water evaporate completely from each vessel and to weigh the dry residue. This analysis enables us to separate the soil into (1) stones ; (2) mechanical gravel ; (3) coarse sand ; (4) fine sand ; (5) finest sand, and (6) clay and impalpable matter. Clay-soil proper is that which contains only clay and very fine sand.</p>
+<p>A more rough and ready method of mechanical analysis consists in taking an ounce of soil, mixing it up with a pint of water, leaving it in the water for twenty-four hours, then shaking it up and allowing the heavier particles to settle for five minutes. The supernatant liquid can then be poured into another vgnel which may be allowed to stand for another twenty-four hours. The sandy part will be seen settled in one vessel and the clayey part in the other. These may be dried and weighed separately.</p>
+<p>If one hundred grains of dry soil, not peaty or unusually rich in vegetable matter, leave no more than ten grains of clay treated in this manner, it is called sandy soil ; if from ten to forty sandy loam ; if from forty to seventy a loamy soil ; if from seventy to eighty-five a clay loam ; from eighty-five to ninety-five a strong day soil ; and when no sand is separated at all by this process, it is a pure agricultural clay. Soil containing more than five per cent, of carbonate of lime is called marl, and more than twenty per cent. calcareous soil. Peaty soils contain more than five per cent, of humus or vegetable mould. Ferruginous soils contain over five per cent, of iron. Sandy soil is known in Bengal by the names Balu Balmat, Balsundar ; sandy loam by the names Balu-doas, Dhus and Dhusar ; loamy soil by the names Dods, Do-ras, Do-dns, Khirni, Pauru and Gurmat, and clay-soil by the names Kddd, Kewal and Matti-gar ; hard clay is known as Anthial matti and Ndgrd ; gritty soil is known as Kankuria or Rugri ; while red ferruginous loam is called Lal-mati.</p>
+<p>For practical purposes, however, the systems of classification of soils in vogue in Bengal and in the other Presidencies are numerous. They are based on various fundamental distinctions. Land is classified, for instance, as irrigated, irrigable and non-irrigable ; also as ek-phasli and do-phasli or single-cropped and double-cropped ; also as cultivated, culturable and non-culturable. The cultivated land may be also divided according to crops, thus as suna or bhadoi land and shall or low land suitable for aman paddy (called also aghani land) and rabi land. Vegetables, arahar, and sugarcane are classed with rabi crops ; indigo with bhadoi crops and sweet potatoes with aghani crops. Pan garden land is curiously enough classified with the uncropped area in settlement operations in Bengal and thatching grass also. The culturable area is sub-divided into (1) New (or less than three years') fallow; (2) Old fallow ; (3) Groves ; (4) Grass ; (5) Bush ; (6) other kinds (including pan gardens, forest, bamboo clumps, threshing floors, waste adjoining village sites, temporary sheds, pathways and excavations). The non-culturable area is sub-divided into (1) Village sites ; (2) Sites of temples and burial ground ; (3) Unculturable waste as, for instance, * ' usar ; ' ' (4) Tanks ; (5) Rivers ; (6) Unculturable Jhils and Churs ; (7) Government roads ; (8) other roads; (9) other kinds of unculturable lands (e.g., camping grounds, embankments, mounds, railroads, barracks, bungalows, brick and lime kilns, permanent cattle-sheds, serais, etc.). Land is also classified as dwdl, doem, seem and chdhdram, or 1st, 2nd, 3rd and 4th class; also as (1) bastu, (2) udbastu, (3) garden, (4) bamboo and orchard, (5) mathan, (6) bilan, and (7) dearh. Each of these is sub-divided into dwdl, doem, seem and chdhdram. Lands are also classified according to proprietary rights : e.g. (1) Permanently Settled lands ; (2) Waste-lands for which revenue has never been settled; (3) Temporarily settled estates or tenures the property of Govern ment or of private individuals ; (4) Estates or tenures purchased on account of Government or escheated or forfeited to Government ; (5) Resumed revenue free lands ; (6) Islands thrown up in navigable rivers ; (7) Alluvial accretions ; (8) Lands acquired but no longer required for public purposes ; (9) Lands annexed by conquest ; (10) Occupancy holding ; (11) Non-occupancy Khudkasta and Paikasta holdings. A revenue officer describing a piece of land has thus several principles of classification to bear in^mind. They all have some relation to the intrinsic value of the soil ; and the farmer also must look into all these principles before deciding the value of a property he wishes to buy for agricultural purposes. The fixity of tenure and of rent is of the utmost value to the tenant in encouraging him to go in for agricultural improvements.</p>
+<p>In addition to fertility and fixity of tenure, the following considerations also affect the value of lands : —</p>
+<p>(1) Cliiftate, healthy or unhealthy.</p>
+<p>(2) Whether local labour is abundant, industrious and skilful.</p>
+<p>(3) Amount of rainfall whether morethansixty inches perannum.</p>
+<p>(4) Whether the tract has been subject to famine or local failure of crops due to drought or inundations.</p>
+<p>(5) Whether the land is level and well exposed to sunshine, or whether it is steep ravine land.</p>
+<p>(6) Distance from the purchaser's residence.</p>
+<p>(7) Vicinity to good markets.</p>
+<p>(8) Means of communication with the markets.</p>
+<p>(9) Facilities for irrigation, for instance, the depth of water in wells.</p>
+<p>(10) Depredations by cattle, wild boars, rabbits, etc.</p>
+<p>(11) Local supply of manures.</p>
+<p>In the United Provinces the following classification of soils is generally in vogue : —</p>
+<p>1st. — Gohani land or land near villages and towns. In village gohani land the crops usually grown are, wheat, sugarcane for ywr-making or ukh, vegetables, maize, radish, carrots and chillies. In town gohani land, market-gardening is practised, that is to say, the growing of potatoes, cabbages and cauliflower, chewing canes or poundash and tobacco.</p>
+<p>2nd. — Loam. Wheat, barley, gram, jowar, cotton, with arahar and maize are usually grown on such lands. Jowar, bajri and cotton are grown, as a rule, with arahar both on gohani and loamy soils. When the land is very rich, arahar which occupies it for a whole year, is not grown in mixture.</p>
+<p>3rd!. — Sandy loam. Bajri, kalai, barley with gram* jowar&gt; mustard with wheat and other rabi crops, are grown on such soils.</p>
+<p>4^. — Clay loam. Barley mixed with gram (or gram -alone) or with pea (or pea alone), sugarcane, mung and paddy* are grown on such soils.</p>
+<p>Mt HA -JPB</p>
+<p>5th. — Clay-soil near tanks. The same crops are chosen for such soils as for clay-loam. Only these are harder to work and, being more subject to floods, are more uncertain.</p>
+<p>Qth. — Bhur or sandy soils. — (a) near rivers (dearh land), suitable for growing melons and other similar crops : (b) in fields suitable for growing bajri along with til or kalai or mung, also barley with wheat or mustard.</p>
+<p>1th. — Kankreli soil. Full of calcareous nodules, suitable for growing gram and leguminous crops generally. Bajri, jowar, urd gram, barley, pea and mustard are the usual crops grown on kankreli soils.</p>
+<p>In the Madras Presidency the following classification of soils is generally in vogue : — 1st. — Karisol, or Black soil, No. 1 and No. 2. 2nd. — Seval, or Red loam, No. 1 and No. 2. SRD. — Gurumany or Clay-loam, No. 1 and No. 2. £th. — Veppal, or dry and hungry sandy soil, which is so common in Madras, No. 1 and No. 2. 5th. — Pottal, or barren soil, either too saline or too ferruginous (laterite) to grow crops of any value.</p>
+<p>In the Central Provinces the recognised divisions are Kali, Nos. 1 and 2 (i.e., Black soil) ; Morun, Nos. 1 and 2 (Loam) ; Kherdi, Nos. 1 and 2 (Sandy soil) ; and Berdi, Nos. 1 and 2 (Stony soil).</p>
+<p>In the Bombay Presidency, Revenue officers follow a very systematic method of classifying soils. This method, however, is unsuitable for deep alluvial soils where depth is of no practical value for classifying soils which are all very deep. Soils in Bombay are divided into nine classes according to their depth and three orders according to their colour and texture. The following table gives an idea of the system followed : —</p>
+<p>Order II.</p>
+<p>Order III.</p>
+<p>Order I.</p>
+<p>Uniform</p>
+<p>Gravelly or coarse</p>
+<p>Uniform loose, friable texture,</p>
+<p>REMARKS.</p>
+<p>texture, fine texture, black to colour light lighter in dark brown brown to colour, usualin colour.</p>
+<p>ly red.</p>
+<p>grey.</p>
+<p>If cubit or</p>
+<p>A greater depth than If more cubit does not affect the fertility of land. Soils of</p>
+<p>1&#36; cubit</p>
+<p>1| cubit or more the 3rd order are never more than 1 cubit deep.</p>
+<p>1J cubit</p>
+<p>If the rent of the 1st class soil is Re. 1 that of the 9th class soil is estimated at 2 as.</p>
+<p>1 cubit.</p>
+<p>The following conventional sighs for peculiarities or defects of soils are in use in the Bombay Presidency : —</p>
+<p>\~ ° Denotes a mixture containing nodules of limestone.</p>
+<p>V An inordinate admixture of sand.</p>
+<p>/ A sloping surface.</p>
+<p>X Absence of cohesion among soil-particles.</p>
+<p>A More or less imperviousness to water.</p>
+<p>Liability to be swept away by running water.</p>
+<p>a Excess of surface-water.</p>
+<p>Besides the ordinary division into surface soil and subsoil layers, in between, known as pans, sometimes occur. These are of three kinds : (1) Moor-band pan which exist as an impervious deposit a few inches below the surface. Salts of iron combining with dead plants washed down by rain, oxidise and form a cement which require to be broken up by strong subsoil cultivation ; (2) Calcareous pan is the result of long continued shallow ploughing of soils rich in lime, the lime sinking gradually and forming a cement; (3) Hard pan. The cementing material in this case may be oxide of iron or alkaline silicates or calcium carbonate. Pans should be broken up by deep ploughing. The use of country ploughs, however, prevents the formation of pans. Where European ploughs are used, subsoilers may have to be employed occasionally in breaking down or disturbing pans.</p>
+<p>CHAPTER V.</p>
+<p>CHEMICAL CLASSIFICATION OF SOILS. [Chemical composition of plants ; Classification according to chemical requirement of plants (moist, nitrogenous, phosphatic, potassic, calcareous, ferruginous, siliceous, alkali soils and sulphurous soils) ; Excess of soluble salts, over two parts of solids dissolved in 1,000 parts of water, injurious. Why urine burns up plants ; Schubler's classification ; Proportions of nitrogen and phosphorus needed ; Vi lie's normal manure ; five-plot and ten- plot experiments.]</p>
+<p>PLANTS derive the bulk of their food from the air and from water. The largest proportion of a plant consists either of carbon or of water. Potatoes contain as much as seventy-five per cent, of water, carrots and beetroot eighty or ninety per cent., a tree felled when the leaves have shed in the cold weather contains from thirty to fifty per cent, of water, and when it is in leaf it contains forty to sixty per cent, of water. The carbon or the charcoal portion of a plant also varies very much, but it usually comes next in importance to water. The carbon is fixed in plants with the help of sunlight acting on chlorophyll granules, out of the carbon dioxide of the air. Air contains, on the average, about four parts of carbon dioxide in every ten thousand parts, and the carbon of plants is therefore derived without any trouble on the part of the cultivator. The nitrogen of plants is partly derived from the atmosphere by means of rainfall without any trouble, but it is also derived mainly from the soil and manures applied to it. The presence of nitrates and ammonia in the soil is therefore of great importance. In fact, the amount of nitrogen present in a soil mainly determine^ its value. Besides water, carbon and nitrogen, thera are also certain other constituents of plants which are essential, though usually occurring in minuter proportions. Plants depend entirely on soils for these minute but essential constituents. When a plant is burnt into ashes, its carbon, water and nitrogen pass away, and the ash left always contains the following : — phosphoric acid, sulphuric acid, potash, lime, magnesia and iron as protoxide (FeO) and sesquioxide Fe803, soda, silica and chlorine are also' nearly always present, though some plants can do without these food constituents. Alumina is only sometimes present.</p>
+<p>According to the chemical requirements of plants, soils can be divided into : (1) Aqueous or boggy soils ; (2) Nitrogenous soils; (3) Phosphatic soils ; (4) Potassic soils ; (5) Calcareous soils ; (6) Ferruginous soils ; (7) Siliceous soils ; (8) Alkali soils (containing an abundance of lime, magnesia, soda, and potash) ; and (9) Sulphureous soils. Water is of the highest value, then nitrogen, then phosphorus, then potash, then lime and magnesia, then sulphur, then iron, and lastly silica, chlorine and soda. The physical importance of silica or sand, as making the soil freer and lighter to work and for roots to penetrate, is very great, but not its chemical importance. The chemical importance of the soluble silicates in soils is, however, very great. The importance of chlorine and soda as present, for instance, in common salt for certain crops such as cocoanuts, mangoes, beet (not sugar-beet), onions, carrots, radishes, potatoes, cabbages, cotton, cashew-nuts, date, breadfruit tree, asparagus, is undoubted, but the presence of these is not essential in the soil for every crop. Potash can replace soda in some plants, and the presence of potash is therefore doubly important. The absence of any of the essential constituents of plants, just enumerated, makes a soil quite sterile. But it is rare to meet with a soil wanting altogether in moisture, or nitrogen, or phosphoric acid, or potash, or lime, or magnesia, or iron, or sulphuric acid. Plants generally grow in any soil which contains a sufficient proportion of these. The presence of an excess of certain salts or of some substances poisonous to plants may render the soil sterile in spite of the presence in sufficient quantities of all the essential constituents. Nearly every soil contains all the essential constituents for the growth of vegetation, and even the well-water or drainage-water percolating through soils contains all the essential constituents for the growth of vegetation, so much so, that water-culture with such well or drainage-water alone has been successful with reference to a good many plants, including oats. It is fr&lt;&gt;m solutions that plants can absorb food. The solubility is helped by the organic acids and the carbon-dioxide excreted by the rootlets. Soil digested in water ought to part with one part of solid for every thousand parts of water for plants to make proper use of the solid. If over two p&amp;rts of solid are dissolved in every thousand parts of water, the rootlets cannot make proper use of the food, nor if less than one<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup> manured with fresh urine which contains nearly two per cent, of urea, a substance which can be directly used by plants as food. But a two per cent, solution even of a valuable plant-food is at least ten times too rich. This accounts for Bengal cultivators regarding urine as injurious to crops, though it is really more valuable in the fresh state than cowdung. Diluted with ten times as much water urine proves a most excellent fertilizer of soils. As nearly all soils contain all constituents of plant-food, the chemical classification of soils is based not on absolute but only on relative grounds.</p>
+<p>Schubler's classification is based on a consideration of only four of the proximate constituents of soils, viz., Humus, Lime, Clay and Sand. It takes no direct cognizance of the proportion of nitrogen, phosphoric acid, and potash which are the important constituents of soils, the excess or deficiency of which chiefly determines the fertility or barrenness of soils. But humus implies nitrogen; and lime not only lime itself, but also usually phosphoric acid, clay, potash, sand, and the soluble silicates, indicate the nature of fertility. Schubler's classification has also the merit of being easily applicable in practice to ordinary farming, as it does not depend on elaborate chemical analysis but only on such rough and ready methods of analysis as an intelligent and educated farmer can easily command.</p>
+<p>To determine the class of any soil according to Schubler's Table, the following direction should be followed : —</p>
+<p>(1) Take one hundred grains of a well-pulverized soil after drying it for half an hour in an air or oil-bath at 250°F. Heat it in a platinum crucible over a clear flame for half an hour, stirring the mass occasionally. Cool it in a desiccator and weigh. The loss of weight is calculated as Humus.</p>
+<p>(2) Digest the residue in the platinum crucible in a phial with cold diluted hydrochloric acid in the proportion of half an ounce of acid to ten ounces of water to one hundred grains of dry soil. Let the digesting go on for half an hour with occasional stirring. Filter through a weighed filter-paper, wash with distilled water until the water passing through ceases to give acid reaction tested with litmus paper. Dry the whole at 250°F. ; weigh the substance in the filter paper ; deduct the weight of the filter-paper. The loss of weight represents very roughly the amount of lime.</p>
+<p>(3) The contents of the filter-paper are now carefully removed into a tall glass cylinder, and the impalpable matter separated from the sand and coarser particles by repeated washing with water. Stir well, let it subside for a minute and then pour off the supernatant liquid. The impalpable matter thus separated is collected on a filter, dried as before and weighed. The weight represents the weight of clay.</p>
+<p>(4) The remainder is sand. * Proceeding on the above method we can refer any soil to Schubler's Table which is given on the following pages. produce, their refe with relations ence general ipipp</p>
+<p>IpOp b»Hib o I!H To 255 352</p>
+<p>555</p>
+<p>0 0 »p</p>
+<p>322 pop o 10 «o pop ooo ppp ooo</p>
+<p>&gt;J +3 *fc» ooo IQLC «J5 000</p>
+<p>10 25 «o</p>
+<p>SS3</p>
+<p>525 ggg?</p>
+<p>&gt;5g §2^</p>
+<p>So o</p>
+<p>20 O</p>
+<p>^2 A^^C o ,j a</p>
+<p>-Itf</p>
+<p>.S5S</p>
+<p>JZ5 B-gSjIij-St k*SD U^tS*</p>
+<p>I**1* I ale-.VsS</p>
+<p>Sfe •, h-eBS^.S sals s* II* 35? •8S|ai«s: d -S-g.g siflsfli s S 8 C£,2,o</p>
+<p>»O 10 O o &gt;o o 10 «p o ip«p9 I</p>
+<p>999 ip»oo</p>
+<p>OrHibo A» to</p>
+<p>222</p>
+<p>222222 222</p>
+<p>O •-' lO</p>
+<p>333 099</p>
+<p>OOfHOOI OOfH O O A*</p>
+<p>888</p>
+<p>888</p>
+<p>91010</p>
+<p>8 8 ^ 1 8 8 8 iO»OiO 888</p>
+<p>OOO</p>
+<p>222222 333</p>
+<p>323</p>
+<p>222</p>
+<p>222 rt g «J</p>
+<p>900</p>
+<p>&gt;OiO»O</p>
+<p>000 sag</p>
+<p>SSS</p>
+<p>S8S? OOO</p>
+<p>OOO 222 222 222</p>
+<p>223</p>
+<p>222</p>
+<p>333333</p>
+<p>000 OOO OOO</p>
+<p>£88888 1S2S</p>
+<p>JSI tfl S3 i<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">2</a></sup></p>
+<p>i^llfil a**xllV* a o-0 §5</p>
+<p>^|f£i*fjj.s</p>
+<p>4^!fi.s4Ko<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">3</a></sup></p>
+<p>llfl rt^r</p>
+<p>1 I^'SJ el^a^.s*</p>
+<p>^t°srp*5</p>
+<p>3. &lt;u</p>
+<p>^ gc'S^ « o</p>
+<p>The fertility of soils from the chemical point of view depends mainly on the presence in sufficient quantities of four essential constituents of plant-food, viz., nitrogen, phosphoric acid, potash and lime. In fact, lime and potash being almost invariably present in sufficient quantities, the excess or deficiency of nitrogen and phosphoric acid is mainly looked to in judging of the chemical character of soils. If a soil contains *1 to *5% of nitrogen and *08 to -5 of phosphoric acid, it may be classed as a good soil. Soils containing 1% of potash or lime (the latter not as insoluble silicate but as carbonate) are to be considered quite rich in these substances. A sample of dry soil showing *1% of nitrogen, phosphoric acid and potash would yield out of a depth of nine inches, two to three thousand pounds of each of these constituents per acre ; but no crop ordinarily takes up more than fifty to sixty pounds per acre of these substances. So that, properly tilled, a soil even left without manure would raise hundreds of crops. A soil containing '2% of nitrogen (calculated as ammonia), '2% of phosphoric acid and "5%. of potash, and weighing when perfectly dry l,600,0001bs. per acre to a depth of five inches, is capable of affording 3,2001bs. of nitrogen (calculated as ammonia), 3,2001bs. of phosphoric acid and 8,0001bs. of potash. A good crop of twenty maunds of wheat and thirty maunds of wheat-straw per acre would not require more than 401bs. of nitrogen, 201bs. of phosphoric acid and 261bs. of potash. The object of manuring is to give a larger quantity of really available plant-food to growing crops and to help in dissolving the plant-food of the soil, and thus augmenting its quantity. A judiciously manured soil, also forest and pasture land, may go on getting more and more .fertile. So few pounds of the chemical constituents of manures are taken up ordinarily by crops, that it is easy to more than recoup these by the use of proper manures. To ascertain, however, whether a particular soil needs the addition of any one of these constituents, whether nitrogen, phosphoric acid, potash or lime in the form of manure, or if it is already sufficiently rich in this or that constituent, and it will be superfluous to use one or another of the manures, it is not absolutely necessary to have recourse to chemical analysis. A ten-plot experiment may be made after Ville's method to understand the chemical character of a particular Boil. There should be ten equal plots manured in the following way : —</p>
+<p>No. 1. Sodium nitrate (Na NO.), 2201bs. or Ammonium Chloride (NHt 01), 1401bs., i.e., the quantity containing 361bs, of nitrogen, should be applied per acre.</p>
+<p>No. 2. Unmanured plot.</p>
+<p>No. 3. Sodium phosphate (Na HPO,), 441bs., i.e., the quantity containing 221bs. of phosphoric acid should be applied per acre.</p>
+<p>No, 4. Unmanured plot. *</p>
+<p>No, 5. Quick-lime (CaO), 401bs. should be applied per acre after slaking.</p>
+<p>No. 6. Unmanured plot.</p>
+<p>No. 7. Potassium Chloride (KC1), 501bs., i.e., the quantity equivalent to 321bs. of potash should be applied per acre.</p>
+<p>No. 8. Unmanured plot.</p>
+<p>Nos. 9 and 10 unmanured plots.</p>
+<p>The plots need not be more than a few yards in length and width. They should be sown very thin with a mixed crop of gram and maize or some other cereal and pulse crop together. The effect of lime and potash will be manifest on the pulse crop and that of nitrogen and phosphoric acid and also potash on the cereal crop. The same quality and the same number of seeds should be sown in each plot at similar distances and the same treatment given to all. The crops must be protected from parasites and pests, from drought and from water-logging. The rainy season should be avoided for this experiment, and fast-growing crops that take only three or four months to mature, chosen. The weight of grain and straw of the cereal and also of the leguminous crop should be noted. Such experiments are more usually conducted now in pots than in the field to secure accuracy at all seasons. If the plot which has received nitrate of soda shows special increase in the case of the cereal but not so in the case of the pulse crop, the soil should be considered rather poor in nitrogen, especially if the yield of the cereal in the unmanured plots is found to be invariably less than that of the plot manured with nitrate of soda.</p>
+<p>If the sodium phosphate does not show any benefit, the soil should be considered only poor in nitrogen, especially if the yield of the cereal in the unmanured plots is found to be invariably less than that of the plot manured with nitrate of soda.</p>
+<p>If the sodium phosphate does not show any benefit, the soil should be considered rich in phosphates.</p>
+<p>If the plot manured with lime shows better yield, especially in the case of the pulse crop as compared to the yield from tinmanured plots, the land should be considered deficient in lime.</p>
+<p>If the potassium-chloride plot shows no benefit in either case, the land should be considered rich in potash.</p>
+<p>If the cereal is benefited chiefly in the weight of the straw by the nitrate of soda, the soil should be considered poor in nitrogen. If the sodium phosphate plot shows better yield of grain, the soil should be considered wanting in phosphoric acid.</p>
+<p>The object of having buffer plots without manure, is to keep the effects of the different manures quite distinct. The plots should be protected from heavy rain or the experiment conducted in the rabi season, lest there should be overflowing from one plot to the other. Watering should be done gently and care should be taken that there is no mixing up of soils, weeds, and crops of different plots. This ten-plot experiment is recommended for practical purposes in judging of the chemical value of soils. It will not give absolutely correct ideas as to the potentiality of a soil, but it will give a very fair idea of the available plant-foods. If the plots are quite detached, one unmanured plot will be found sufficient, and in that case it will be a five-plot experiment. As experiments should be always conducted in duplicate, two such series of five-plots will also make a ten-plot experiment. If none of the applications prove of any use, i.e., if the yield of the cereal and of the pulse crop are about the same in all the manured and unmanured plots, the soil must be considered extremely rich in all available plant-foods ; and if notwithstanding all these applications one does not get any yield or only a very poor yield of pulses and cereals, the soil should be considered barren or very nearly so, that is containing (1) an excess of some salt, or (2) deficiency of some essential constituent, or (3) some poisonous substance.</p>
+<p>Another method of carrying out this experiment is to apply a mixture of all the four manures to one plot, the same without lime to the next, the same without potash to a third, the same without phosphoric acid to a fourth, and the same without nitrogen to a fifth. This is called Ville's Five-Plot Experiment. There should, however, be unmanured plots for comparison, and the more the number of such plots, the more accurate is the check. Pot-culture experiments have given very useful results in Japan, as the conditions that are desired can be more readily controlled in pots than in fields.</p>
+<p>CHAPTER VI.</p>
+<p>CHEMICAL CLASSIFICATION OF INDIAN SOILS. [Chemical composition of (1) Indo-Gangetic alluvium, of (2) Black cotton-soil, or</p>
+<p>(3) Red soils, of (4) Laterite soils, of (5) Deccan alluvial tracts, of (6) Dharwar soil ; Peculiarities of Indian soils with reference to Iron, Manganese, Lime,</p>
+<p>Magnesia, Potash, Phosphoric acid, Sulphuric acid, Carbonic acid, and</p>
+<p>Nitrogen ; available Phosphoric acid in Indian soils, high ; Indian soils poor except in special localities.]</p>
+<p>c&lt; THE four main types of soil," says Dr. Leather, " which occupy by far the greater part of the Indian cultivated area, are (1) the Indo-Gangetic alluvium, (2) the black cotton-soil or regur, (3) the red soils lying on the metamorphic rocks of Madras, and (4) the laterite soils which are met with in many parts of India/' In addition* to these we might mention (5) Stretches of alluvium which are situated at the mouths of the Mahanadi, Godaveri, and other rivers, which bear no comparison to the Indo-Gangetic alluvium. (6) The soil covering the Dharwar rocks which is also quite different from the red soils of the metamorphic rocks of the Madras Presidency. Soils of other kinds also occur in smaller patches, but the .main types of Indian soils are four alluvium, regur, the Madras red soils, and those popularly called laterite. The composition of the last two classes of soil varies very much*</p>
+<p>Alluvium — The soils of the Indo-Gangetic alluvium are generally of fine texture, containing no pebbles, and the only particles larger than sand to be met with in the alluvium consist of kankar, deposited within a few feet of the surface. The character varies within certain limits. In most places the alluvium is yellow loam. In some places it is sandy, and in others clayey. The clay is generally bluish grey. Occasionally also sand dunes or hills have been formed by the wind.</p>
+<p>The following tables furnish the analyses by Dr. Leather of the principal Indo-Gangetic alluvium soils : — /. Sandy soil from Ison sand belt near Cawnpore : —</p>
+<p>Insoluble Silicates and Sand . . . . 91'72%</p>
+<p>Oxide of Iron . . . . . . . . 2'36 „</p>
+<p>Alumina . . . . . . ; . 2-92 „</p>
+<p>Magnesia . . . . . . . . '78</p>
+<p>Potash . . . . . . . . '33</p>
+<p>Soda .. .. .. '08</p>
+<p>Phosphoric acid (Pa05) . . . . . . -08</p>
+<p>Sulphuric acid (SO.) .. .. • • '04</p>
+<p>Carbonic acid (CO,) .. .. • • *27</p>
+<p>* Organic matter and combined water . . 1*07</p>
+<p>100-00</p>
+<p>* Containing -027% of Nitrogen. //. Sandy loams : —</p>
+<p>From Ison Ganges From Burdwan</p>
+<p>Doab. Experimental</p>
+<p>Farm.</p>
+<p>Insoluble Silicates and Sand . . 88*08% 84'31%</p>
+<p>Oxide of Iron . . . . 3'10 „ 5'58 „</p>
+<p>Alumina . . . . 4'38 „ 6*09 „</p>
+<p>Oxide of Manganese . . Nil „ '12 „</p>
+<p>Lime . . . . '47 „</p>
+<p>Magnesia . . . . *32 „</p>
+<p>Potash . . . . '64 „</p>
+<p>Soda . . . . '09 „</p>
+<p>Phosphoric acid (P20S) . . '08</p>
+<p>Sulphuric acid (S08) . . '05 „</p>
+<p>Carbonic acid (COJ . . -37 „</p>
+<p>Organic matter and combined water *2*42 „</p>
+<p>100-00 100-00<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">4</a></sup> ///. Loamy soils : —</p>
+<p>Patna. ] Dumraon</p>
+<p>Cawnpore.</p>
+<p>mental</p>
+<p>82-96% 86-82%</p>
+<p>Farm.</p>
+<p>Experi-</p>
+<p>4-59 „</p>
+<p>4-09 „</p>
+<p>4-52 „</p>
+<p>4'57 „</p>
+<p>5-11 „</p>
+<p>5-30 „</p>
+<p>Insoluble Silicates and Sand</p>
+<p>. . 84-84%</p>
+<p>Oxide of Iron</p>
+<p>1-78 „</p>
+<p>Nil,</p>
+<p>Alumina</p>
+<p>1-53 „</p>
+<p>Oxide of Manganese</p>
+<p>Lime</p>
+<p>Magnesia</p>
+<p>J -4S</p>
+<p>Potash</p>
+<p>Soda</p>
+<p>1-10 „</p>
+<p>Trace „</p>
+<p>2-79 „</p>
+<p>Phosphoric acid (Pa03)</p>
+<p>1-73 „</p>
+<p>Trace.</p>
+<p>Trace.</p>
+<p>Sulphuric acid (S0t)</p>
+<p>Carbonic acid (COJ</p>
+<p>•045%</p>
+<p>*0rganic matter and combined water</p>
+<p>•046% water 2-91</p>
+<p>049%</p>
+<p>100-00</p>
+<p>100-00</p>
+<p>100-00</p>
+<p>' Containing Nitrogen IV. Clay loams : —</p>
+<p>Bahr, Dumraon Sibpur</p>
+<p>73-58%</p>
+<p>Patna. Farm. Farm.</p>
+<p>•11 •03</p>
+<p>6-36</p>
+<p>7-93</p>
+<p>72-64% 80-90%</p>
+<p>Insoluble Silicates and Sand</p>
+<p>Oxide of Iron</p>
+<p>7-58 „ 6-12 „</p>
+<p>1-52</p>
+<p>Alumina</p>
+<p>9-89 „ 6-50 „</p>
+<p>1-61</p>
+<p>•14 „ '14 „</p>
+<p>Oxide of Manganese</p>
+<p>Lime</p>
+<p>1-01 „ 2-07 „</p>
+<p>1-64 „ 1-17 „</p>
+<p>Potash</p>
+<p>1-35</p>
+<p>Soda</p>
+<p>Phosphoric acid<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">5</a></sup></p>
+<p>Two other samples of Sibpur Farm Soil analysed by Dr. Leather gave the following result : —</p>
+<p>Insoluble Silicates and Sand . . . . 78*95 72*88</p>
+<p>Soluble Silicates . . . . -03 -28</p>
+<p>Oxide of Iron(FeflO,) .. . . 4-73 6*28</p>
+<p>Alumina (A1208) .. .. 4*47 7*96</p>
+<p>Oxide of Manganese (MnO) . . . . -11 *12</p>
+<p>Lime(CaO) .. .. 2*07 2*03</p>
+<p>Magnesia (MgO) . . . . 2*00 2f14</p>
+<p>Alkalis (soda and potash) . . . . -08 T79</p>
+<p>Sulphuric acid (S03) . . .. Trace Trace</p>
+<p>Phosphoric acid (P405) .. .. -11 12</p>
+<p>Carbonic acid (CO*) . . . . 3*82 3*95</p>
+<p>Organic matter and combined water . . 3*63 2*45</p>
+<p>100*00 100*00</p>
+<p>Nitrogen (Total) .. -063 -065</p>
+<p>The above three analyses give some idea of the variableness of composition of the soil of Sibpur Farm, chiefly in lime and the alkalis. V. Calcareous soil from Pratapgarh (Oudh) : —</p>
+<p>Insoluble Silicates and Sand . . . . . . 57*52%</p>
+<p>Oxide of Iron . . . . . . 3*23 „</p>
+<p>Alumina . . . . . . 3*39 „</p>
+<p>Oxide of Manganese . . . . . . Nil</p>
+<p>Lime .. .. .. 14*54 „</p>
+<p>Magnesia . . . . . . 1-86 „</p>
+<p>Potash . . . . . . -44 „</p>
+<p>Phosphoric acid . . . . . . *18 „</p>
+<p>Sulphuric acid . . . . . . '08 „</p>
+<p>Carbonic acid .. .. .. 11*42</p>
+<p>*0rganic matter and combined water . . . . 7-32</p>
+<p>100-00</p>
+<p>* Containing Nitrogen .. .. .. '18 per cent.</p>
+<p>Though calcareous soils are rare in India, beds of kankar commonly underlie the Indo-Gangetic alluvium, the black cotton-soil and other soils. The surface-soil of the alluvium is usually free from kankar, except where there is an outcrop of the bed of kankar. In the old alluvium and in the black cotton-soil, the kankar occurs in beds as well as mixed up with the soil. Some of the regur soils contain as much as ten per cent, of calcium carbonate. Kankar often occurs on the surface of the rocky soils in many parts of the Santhal Parganas in such profusion that cart-loads of lumps of kankar are collected for six annas each. The soil of the Sibpur Farm is rich in calcium carbonate (about two per cent.). The amount of phosphoric acid also in Indo-Gangetic alluvial soils i» usually more than in other Indian soils. The amount of potash in the samples examined is sufficient. The amount of nitrogen and organic matter in soils from the Indo-Gangetic alluvium is usually low. The amount of oxide of iron and alumina in the Indo-Gangetic alluvium is usually higher than in European loams and clays. The sandy soils contain about two and a half per cent, of these. The proportion is higher in loams, while in clays it is from six to eight per cent. Sulphates are practically absent from the regur, the red-soils of Madras and the laterite soils, but alluvial soils sometimes contain a small amount.</p>
+<p>Regur — -We next come to the black cotton-soils or regurs. Their composition is not very variable in soluble silicates and sand (65 to 75%). The amount of oxide of iron usually ranges from five to nine per cent., while the amount of alumina is usually a little greater. Madras regur soils contain more alumina than iron, that from the Central Provinces more iron than alumina. Manganese is always present in small amount. Lime occurs in all these soils as calcium carbonate and calcium silicate. Where there is more than a small quantity present, calcium carbonate usually predominates. Regurs usually contain from two to five per cent, of lime. The potash is present in usually high amount in regur soils. The phosphoric acid is usually present in only small quantity, not more than 1 per cent, is the rule. Regurs are poor in nitrogen like most other Indian soils. ' k Organic matter and combined water ' ' occur in very high proportion, but it is chiefly combined water and not organic matter. In heating, the regur changes colour from black to dark-brown and contracts very much in volume. This is due to the loss of the water of hydration from hydrated ferric oxide and alumina, in which substances the regur is specially rich. The regur is rather poor in organic matter and nitrogen, and its richness is chiefly due to its friability and its power of retaining moisture. Indeed the outturn of crops from unmanured land at the Nagpur Farm is lower than from similar loamy soil in the Gangetic alluvium. At any rate, it is Dr. Leather's opinion, that it is a common mistake to suppose that the black cotton-soil of Southern India is very rich, and it is only richet than the surrounding gravelly red and brown soils. If regur be boiled with concentrated sulphuric acid for several hours, the insoluble residue (i.e., the silicates) becomes very dark* brown in colour. Other soils similarly treated usually give a white residue. The black colouring matter of the silicates digested with strong sulphuric acid, if due to organic matter, would disappear under this treatment, and it must be concluded that the blackness of the silicates in regur is due to some dark-coloured mineral and not to organic matter. This has now been shown to be largely magnetic oxide of iron.</p>
+<p>SSO C* *" " " 2 * G q5 S tfl<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">6</a></sup></p>
+<p>Brown alluvial soils of Madras. — These soils which have been separately classed by Dr. Leather, the loamy ones contain high proportions of iron and alumina, the amount of lime is small and the amount of magnesia high. They are, as a rule, rich, in potash but not in phosphoric acid and nitrogen. These are believed to be very fertile soils, but the analyses do not show them to be any more fertile than the Indo-Gangetic alluvium,</p>
+<p>Rocky Soils. — With these and with alluvium soils we have chiefly to do in Bengal, and we give below the figures of Dr. Leather in connection with the analyses of some of the rocky soils of Hazaribagh, Lohardaga, Singhbhum and Manbhum. Most of these soils are gneissose and granitic soils, including basaltic soils. True laterite occurs in a band and in patches ; and where it is too stiff and ferruginous, it is barren for ordinary agricultural crops.</p>
+<p>The Red Soils of Madras. — The amount of lime in these is small or only moderate, that of magnesia also is not high, while that of phosphoric acid is uniformly low. The proportion of potash is indifferently high or low, that of ferric oxide and alumina rather high. The proportion of nitrogen and of organic matter is low. They resemble the rocky soils in composition, the main difference being in the proportion of phosphoric acid. Some of the rocky soils have a high proportion of this constituent, and others very low, whilst the Madras red soils of Coimbatore, Madura, Karnool, Trichinopoly and Kistna are all uniformly poor in this constituent, the extreme variation in the samples analysed by Dr. Leather being between '04 and "11 per cent.</p>
+<p>General remarks about Indian soils- — Iron usually occurs in larger proportion than in English soils — in the Indo-Gangetic alluvium two to seven per cent., in the regur four to eleven per cent., in the Madras red soils three and a half to ten per cent., and in Madras alluvium five to seventeen per cent. The proportion of alumina is also high in Indian soils. In the Indo-Gangetic alluvium three to ten per cent., regur s six to fourteen per cent., red soils one and a half to fifteen per cent., rocky soils seven and a half to fifteen per cent., Madras alluvium six to fifteen per cent, in loams, but less in sandy soils. Coffee soils of the Madras Presidency contain as much as seventeen to twenty per cent, of this constituent.</p>
+<p>Lime* occurs more usually as silicate than as carbonate. Calculated as oxide, the figures run as follows : — Gangetic alluvium, two to three per cent., regur one to eight per cent., Madras red soils, laterites and Madras alluvium less than one per cent.</p>
+<p>An English farmer usually aims at maintaining a fair propertion of lime in his soil, say about one per cent. This is for the purpose of having free basic matter to combine with the organic acids as soon as they are formed from the humus, — and they are continuously being formed. The proportion of humus, however, in English soils is higher, and so it is doubtful if those Indian soils which contain less than one per cent, of lime really need to be brought up to the standard aimed at by English farmers. Lime as a plant-food is required only in a very minute proportion. The laterite soils which are particularly poor in organic matter are also poor in lime. They would not be benefited by any addition of lime alone. On the whole, it may be said Indian soils are rich in lime.</p>
+<p>The potash is not usually deficient in Indian soils, though it can hardly be considered as specially abundant. Its application as manure would be often beneficial.</p>
+<p>Phosphoric acid occurs normally in smaller amount in Indian soils than is customary in those of Western Europe. Of no class of Indian soils examined except the soils from Meerut district and the coffee soils of Shevaroy Hills, Madras, can it be said that it comes up to the English standard. Dr. Leather is obliged to admit that Dr. Voelcker's opinion that phosphoric acid is "more abundantly distributed in Indian than in English soils" is erroneous. Some of the soils of the Meerut district only analysed by Dr. Leather contains as much as *5 per cent, of phosphoric acid.</p>
+<p>But although the proportion of total phosphoric acid in Indian soils is decidedly meagre, the proportion of available phosphoric acid is often not deficient, and it is the available phosphoric acid that immediately affects the question of fertility or of produce. The application of bone-meal has given the best results in Bankura and Burdwan, and not such a good result in Hooghly and Birbhum, applied to the paddy crop in conjunction with saltpetre. In some instances a remarkably good result was obtained from this combination, though not from saltpetre alone. This shows the value of phosphates for certain localities, but where these localities are, must be determined in each case by chemical analysis or field experiment. It is a great mistake to suppose that phosphates have only a doubtful value for Indian soils and that the export of bones can go on with impunity. Dr. Bernard Dyer, of London, has discovered an empirical method of finding out the available phosphoric acid and potash in soils. This consists in submitting soils to the action of a one per cent, solution of citric acid for seven days and determining the proportion of phosphoric acid and potash in the solution. Dr. Dyer aimed at demonstrating whether the results of such treatment would correspond with the known fertility of some of the standard soils of the Rothamsted experimental farm. The result of the research showed conclusively that a very close correspondence exists between the amount of phosphates and potash thus dissolved from the soils and their known fertility in the matter of phosphates and potash. Dr. Dyer concluded from his research that "when a soil is found to contain as little as about •01 per cent, of phosphoric acid soluble in a one per cent, solution of citric acid, it would be justifiable to assume that it stands in immediate need of phosphatic manure." Dr. Leather applying Dr. Dyer's method in a few cases showed that even in typical alluvial and regur soils the proportion of available phosphates is usually over '01 per cent. In two cases he found the proportion less than this. The soils of the Cawnpore, Dumraon and Nagpur experimental farms contain *05 to '09 per cent, of total phosphoric acid, but soil from only one plot in the case of the Nagpur and one plot in the case of Dumraon farm showed the proportion of available phosphates to be less than '01 per cent. About one-third or one-fourth of the total phosphates is usually in an available form in Indian soils, while in English unmanured soils the proportion of available phosphates is about one-sixteenth and in manured soils higher, — about one- fourth.</p>
+<p>Like phosphoric acid, when sulphuric acid is present in a soil, it always exists in combination with some one or other of the metallic oxides, with which it forms sulphates. The majority of Indian soils contain remarkably little sulphate, — in no case as much as one per cent. An exception occurs in the case of usar soils which are impregnated with sodium sulphate and sodium carbon* ate.</p>
+<p>Carbonic AcM — The determination of this is not of much consequence. It usually exists in proportions not sufficient to combine with the lime present, and it may therefore be assumed that the carbonic acid is present wholly or mainly in combination with lime.</p>
+<p>Organic matter and Nitrogen. — As a rule, Indian soils contain little organic matter. The loss by heating is often due chiefly to loss of combined water, and a knowledge of the loss by combustion of a soil does not serve as a means of even approximately determining the amount of that most valuable constituent, — humus. The loss by combustion occurs chiefly where the propertions of iron and alumina are great. The coffee soils of Shevaroys are rich in nitrogen and so are some soils of Pratapgarh. Speaking generally, Indian soils contain less than '1 per cent, of nitrogen. The Gangetic alluvium contains only about '05 per cent. In the Madras alluvium the proportion is the same or a little higher. The regurs and red soils usually contain less than '05 per cent. Laterite and other rocky soils contain only about *03 per cent. But' soils that have had the opportunity of accumulating nitrogen, whether in old fallows or in forests, contain a higher proportion.</p>
+<p>The reputed fertility of Indian soils is more a myth than a reality. Where the soil has been in cultivation for many years, the virgin richness has disappeared, except where it is irrigated by canals (e.g.l the Eden canal), bringing rich deposits of silt, or annually flooded by rivers leaving such deposits (e.g., in Eastern Bengal). As a rule, Indian soils yield poor crops.</p>
+<p>CHAPTER VII.</p>
+<p>PHYSICAL PROPERTIES OF SOILS.</p>
+<p>-n,»iipci«,uui.o, ojjcumv; uettL', xxuuiiuiuu, -EL usurp tiuu u/uu cvei/eiiuiuji UJL jneuif</p>
+<p>Evenness of temperature, Inclination, Electric influences, Elevation, Lati</p>
+<p>Weight. — The specific gravity of soil as it naturally occurs, i.e., the weight of natural soil as compared to that of distilled water varies from 1 to 2. Some peat-soils have less specific gravity than 1. The floating vegetable gardens of Kashmir consist of light peatsoil of this kind. The absolute weight of soils varies from 50 to 120ftls. per cubic foot, a cubic foot of distilled water weighing 62'5fbs. A cubic foot of rich garden-mould weighs about TOtbs,; of ordinary arable land 80 to 90fts. ; of dry sand llOfbs. The weight of an acre of soil to the depth of one foot varies from one to five million pounds ; of dry sand, about 4,800,000ffis. ; of loam consisting of half clay and half sand, 4,200,000fts. ; of ordinary arable soil 3,800,000 to 3,900,000fts. ; of stiff clay, 3,250,000ffis.; of garden-mould, 3,000,000fts. An acre of peat to the depth of one foot weighs from one to two million pounds. A soil when perfectly dry was found to weigh 3,137,000ttjs. The same soil when wet was found to weigh 4,000,OOlJbs. It should be remembered that one inch of rainfall increases the weight of an acre of soil to a depth of one foot by about one hundred tons (224,000ffis.). In agricultural language, a soil is said to be heavy which offers considerable resistance to the plough. Sandy soils which actually weigh heavier than other soils are called light soils because they offer least resistance to the plough. A stiff clay soil which is said to be very heavy becomes lighter, i.e., less resistant to the plough, after there is a shower of rain, though the rain actually adds to the weight of the soil. The specific gravity of soils, not as they actually occur but of the materials of which they are composed varies from 2*5 to 2'8. The specific gravity of soils very rich in organic matter is sometimes less than 2. The specific gravity of quartz is 2*65.</p>
+<p>Porosity. — The fineness of division of the particles of soil has great influence on vegetation. Food of plants must pass into solution before it can be assimilated. The rapidity with which this dissolving action can take place is in direct ratio to the surface. The finer the particles, the greater the surface and more the space the growing roots have for their development and- spread. But when the particles are too fine, the soil becomes too compact for roots to penetrate, and it cracks in drying, which also interferes with the spread of roots. Up to a certain limit, therefore, fineness<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">7</a></sup></p>
+<p>Retention of water. — This capacity of soils depends mainly on the fineness of division of their particles. Humus or vegetable organic matter in the soil has the greatest capacity for retaining moisture, and clay has a greater capacity in this respect than sand. Angular fragments have greater capacity than round fragments for retaining moisture. 100 parts of sand take up about 25 parts of water by weight and 49 parts by volume ; clay 40 parts by weight and 68 by volume ; fine calcareous soil, 85 by weight and 80 by volume ; humus, 190 by weight and 93 by volume. Ordinary agricultural soil takes up about 50 per cent, by weight of water. It will thus be seen that an inch of irrigation or rainfall at a time soaks it to a depth of about two inches, and provision in the matter of irrigation should be ordinarily made on this basis. Heat decreases this capacity for holding water. The porosity of soil though depending mainly on the fineness of its particles, also depends on looseness or fineness of filth. Loose agricultural soils can hold 59 per cent, of water, while the same soil shaken down will hold only 45 per cent, and pressed down, only 40 per cent.</p>
+<p>Capillarity. — The capillary power of soils for drawing water up from below depends on their porosity. Clay possesses the greatest capillarity and sand and chalk the least. A column of fine clay wetted from the bottom will become wet to a height of one to two yards. Quartz-sand similarly wetted becomes wet to a height of only half a yard, and chalky and calcareous soil (i.e., soil, made up of particles of pure calcium carbonate) to a still less height. The capillary action of soils in lump is less than that of the same soils when finely powdered or broken down. This is one of the many reasons why cultivation benefits crops. Capillary action takes three or four days before it reaches its final limit. Capillarity is disturbed by digging up the surface-soil, or spreading on irrigated soils, dry earth. The retention of moisture mder trees, or in sugarcane trenches, is thus helped by digging round the trees in November, and in earthing up sugar-cane trenches with dry earth after irrigation. Loss of water raised by capillarity, by evaporation, is thus avoided.</p>
+<p>Hygroscopic power — All porous bodies have the power of absorbing moisture from the atmosphere. The proportion of moisture absorbed depends (1) upon the surface exposed, and (2) on the, nature of £he substance. Organic substances, as a rule, are more hygroscopic than mineral substances. Wool, silk and hair are highly hygroscopic. Wool absorbs nineteen to twenty per cent, of moisture from air at the freezing temperature. In buying and selling, this must be borne in mind. Silk may contain nine or ten per cent, of latent moisture over and above the eleven per cent, of normal moisture, without one noticing it. In buying 100 maunds of silk it is quite possible to throw away Its. 7,000 or Bs. 8,000 in buying superfluous water. Dry seasons should be chosen for buying these substances. Manuring soils with refuse from wool or silk factories or with hair, increases their absorbent power for moisture. Absorbent power varies very considerably in soils. Coarse quartz-sand absorbs little or no water from air, calcareous sand very little ; ordinary* arable, clay and humus soils, more and more. Calcareous sand finely powdered absorbs twelve times as much aqueous vapour as in the coarse state. The rapidity of absorption depends upon the proportion of moisture present in the air; but the total amount of water absorbed mainly depends on temperature, more being absorbed at a low than at a high temperature. Hence the necessity of desiccating the soil at a uniformly high temperature for purposes of analysis. Sowing of seed for rdbi crops should be done in the evening after which the land should be harrowed and left in an open state for absorption of dew. In the morning rolling or laddering should be done so as to keep in the moisture absorbed at night.</p>
+<p>Evaporation. — Soils becoming superficially dry in the day time absorb moisture at night. All soils exposed to air lose their moisture more or less rapidily, — sandy soils most rapidly, clay less rapidly, and humus soils list rapidly. Exposed to a dry atmosphere at 19° C for four hours in an experiment —</p>
+<p>Siliceous soil lost . . 88 % of moisture.</p>
+<p>Calcareous sand . . 76</p>
+<p>Pure clay . . . . 52</p>
+<p>Clay soil . . . . 35</p>
+<p>Chalk .. ..28</p>
+<p>Garden soil . . . . 24</p>
+<p>Humus or peaty soil . . 20</p>
+<p>Coagulation — In fresh water, clay remains in suspension for a very long time, but in salt water it gets coagulated and deposited at the bottom. Hence formation of soils in the sea is facilitated. The addition of common salt or gypsum or of any soluble salt to a mixture of clay and fresh water, would demonstrate the action the sea has in the formation of clay-soils. The application of certain manures such as castor-cake or gypsum to clay-soils, is known to make it more friable. The use of gypsum in making plastic usar soils porous has been demonstrated.</p>
+<p>Shrinkage and expansion. — Pure clay contracts eighteen per cent. in volume when it becomes wet, and strong clay soils may contract eight to ten per cent. Light sandy soils with little humus undergo little or no change in volume when wet. Humus soils expand up to fifteen per cent, when wet, and more in frost. Clay soil also expands in frost. This expansion often causes rupture of roots of crops growing on these soils. Clay soils, in drying, crack. These cracks also damage the roots of*growing crops.</p>
+<p>Colour. — The colour of the soil somewhat affects its temperature. Dark-coloured bodies being more . quickly heated thaa light-coloured bodies, humus soils and dark basalt soils are warmer than limestone soils and sandy soils. If dark-coloured shales are sprinkled over vineyards in cold countries, ripening takes place quicker. Smooth and white substances sprinkled over dark-coloured soil would keep such soil comparatively cool. As we are more interested in keeping soils cool rather than warm, we might try the effect of scattering white chips of stone or chalk on dark-coloured soils. For practical purposes the question of colour is not of much importance in a country where coolness is best secured by moisture which most soils are in need of, at certain critical periods. The question of temperature of the soil, -however, is of great importance.</p>
+<p>Temperature — The mean temperature of the surface soil differs in different climates, but even in the same locality some soils are recognised as cold and others as warm. The heat of the soil is derived from three sources and it is distinguished accordingly as solar heat, terrestrial heat, and chemical heat. The chemical heat derived from decaying organic matter, especially in porous soils, is very considerable ; but as this heat is evolved very slowly, it has little perceptible effect on plant-life. Owing to the internal heat of the earth, there is very little change of temperature due to surface radiation, between day and night below a depth of four feet from the surface in warm countries. In cold countries, below a depth of seventy-five to eighty feet the temperature is constant, i.e., not affected by radiation at night, and solar heat by day. The mean annual temperature of the surface soil is slightly over that of the air ; but moist clay-soils are colder than the atmosphere above them, as the continual evaporation going on from them continually lowers the temperature. Water ascending by capillary action from the subsoil and taking the place of that evaporated from the surface soil, keeps the surface-soil always cold.</p>
+<p>Specific heat — The less the specific heat of the soil, the more rapidly is it heated. The specific heat of soils compared to that of water varies from *2 to *5 for equal volumes and from *16 to -3 for equal weights. Sand has a greater specific heat than clay. The actual capacity of soil for heat, however, is largely dependent on its capacity for water as water has four or five times the specific heat of soils. Quartz-sand becomes heated to the highest temperature a&#36;d white chalk-soil to the lowest temperature under the same solar influence. The coolness of lime-soils is therefore of great advantage in warm climates, and the advantage of kankar beds can be viewed from this point also. Moist clay soils which are considered very objectionable from the temperature point of view in cold countries should, from the same point of view, be looked upon as highly advantageous for ftiis clin^ate.</p>
+<p>Radiation. — Radiation also affects temperature. Smooth and polished surfaces which reflect heat most perfectly, absorb and radiate it least readily. The radiation from moist soils at night is less quick, but, on the whole, such soils are colder and are called 'cold soils.' Nocturnal radiation results in quicker formation of dew in the interstices of soils where water vapour accumulates in larger proportions than in the air.</p>
+<p>Retention of heat. — Quick or slow cooling depends partly on specific heat but chiefly on fineness or largeness of particles of the soil, finely divided particles cooling more readily. Soils covered with gravels, cool more slowly than sandy soils. Sandy soils also retain heat longer than clay-soils and these longer than humus soils. Water being a bad conductor of heat, wet soils differ little from one another, in the absorption and retention of heat. A wet plot may be as much as 7°C higher in temperature early in the morning or 7°C lower in temperature at 3 or 4 P.M. in the daytime than a neighbouring dry plot. The physical effect of irrigation on soils in equalising temperature and keeping soils from getting too hot cannot be overrated in a climate like that of India. In England coldness of soils is avoided by drainage. Drainage for this purpose alone is not required in this climate.</p>
+<p>Evenness of temperature and slow nocturnal radiation are very helpful to the growth of plants. Uniformity of temperature occurs in sea-side places, the climate of which should be considered favourable to vegetation for this reason only. It should be noted, however, that cold is helpful for developing the germinating power of seed in the case of many agricultural crops of the temperate climates, and the difference of summer and winter is therefore beneficial. In sea-side places high winds prove an obstacle to agricultural operations. From January to May the difference between the day and night temperatures is the greatest in the plains of Bengal, while in July and August it is the least. Vegetative processes are hampered therefore from January to May and highly facilitated in July and August. The maximum and minimum temperatures of Calcutta throughout the year will be found from the following table : —</p>
+<p>Maximum, Minimum.</p>
+<p>January .. .. 83°F. 52°F.</p>
+<p>February .. .. 91° 54°</p>
+<p>March .. .. 99° 64°</p>
+<p>April .. .. 103° 69°</p>
+<p>May .. .. 100° 69°</p>
+<p>June .. .. 98° 73°</p>
+<p>July .. .. 93° 76°</p>
+<p>August .. .. 92° 75°</p>
+<p>September ,. .. 93° 75°</p>
+<p>October .. .. 91° 68°</p>
+<p>November .. .. 86° 57°</p>
+<p>December .. .. 81° 52°</p>
+<p>The maximum and minimum temperatures chiefly determine the crops that can be successfully grown at a certain locality. A temperature of over 90°F. is not suitable for growing wheat, and a temperature of under 60°F. is not suitable for the growth of rice. A temperature of 32°F., i.e., frost, is unsuitable for the growth of vegetation, though it does not kill deep-rooted crops and trees, the roots of which are securely lodged in warmer layers of soil. Evenness of temperature of the layers of soil in which the roots of plants are lodged is helpful to vegetation only when other conditions are equal.</p>
+<p>The following table gives the temperature of the soil of Calcutta at the surface and at the depth of three feet : —</p>
+<p>Metin temperature Mean temperature at the surface. at a depth of 3 feet.</p>
+<p>January .. .. 64*4°F. 72'5°F.</p>
+<p>February .. .. 71-2° 74-1°</p>
+<p>March .. .. 82-7° 78*4°</p>
+<p>April .. .. 91-3° 84'5°</p>
+<p>May .. .. 90-4° 87'1°</p>
+<p>June .. .. 87-5° 87'2°</p>
+<p>July .. .. 86-2° 86-4°</p>
+<p>August .. .. 85'9° 86-1°</p>
+<p>September .. .. 86-0° 89-1°</p>
+<p>October .. .. 83*2° 85-2°</p>
+<p>November .. .. 73-3° 81-0°</p>
+<p>December .. .. 64-8° 75-1° Yearly mean temperature . . 80-6° 82'0°</p>
+<p>Inclination, or the angle at which the sun's rays strike the earth, influences the temperature of the soil. Where there is a sufficiency of moisture, more direct rays of the sun causing greater heat of the soil, only result in richer vegetation of the indigenous kinds. A southern slope in the northern hemisphere is therefore desirable for moist climates ; but a level soil helping retention of rainwater on it is by far the best for all ordinary purposes, in most parts of India. In cold climates even radiation from walls is taken advantage of in increasing the heat of the neighbouring soil and in growing fruits on the walls, to greater perfection.</p>
+<p>The electrical influences of various classes of soils on plant life in wet an&lt;J in dry conditions, have not been studied sufficiently minutely to enable us to give definite information on the subject. But this is the subject which is being largely studied at present, chiefly in France and Germany, and important results are anti-cipated from this study. Electricity has been applied to plants in three ways, — (1) through the soil by means of wires buried about two inches deep, (2) by a network of wires carried in the air above the growing crop, and (3) by powerful arc-lights which act like strong sun-light, the light being also softened by amber globes. Under the continuous action of the last of these crops have been matured in half the usual time, the light being kept burning the entire night. In the application of the first method, as soon as the seed is sown, the electric current is turned on by the underground wires. Germination takes place quicker and more freely and fully, and if the electric stimulation is kept up, growth goes on more vigorously. An increased yield of fifty per cent, over ordinary methods has been obtained by the application of electricity in this way. It has been shown by experiments conducted in Europe and in America that electricity can be applied to ordinary agricultural purposes on a large scale. The most recent method is the second, and it consists of a network of wires carrying electric current some six feet above the ground where the crop is being grown.</p>
+<p>Elevation, which mainly determines temperature and the amount of ammonia and nitric acid which the soil receives from rainfall, Latitude which also determines temperature and Longitude which partly determines directions of wind, are all potent meteorological agencies influencing growth of crops. As we ascend higher and higher up a hill, the temperature gets lower, and we notice the flora also changing and the character of cultivated crops, and the season of agricultural operations. At low elevations also a comparatively higher proportion of ammonia is obtained by means of rainfall but somewhat less of nitric acid, the formation of which in the higher regions of the atmosphere is due to electrical action in the clouds. Great elevation, i.e., an elevation of over one thousand feet, is an evidence that the soil is likely to be of coarse texture, and also wet, and where high elevations are well wooded and protected from denudation, they indicate richness of soil in organic matter also. Calcutta is about 21 feet above the sea-level, Dacca, 35 feet ; Sylhet, 53 feet ; Cuttack, 80 feet ; Chittagong, 86 feet; Burdwan, 99 feet ; Durbhanga, 166 feet ; Patna, 182 feet ; and Darjiling, 7,000 feet. From these figures one can infer that the soil near Calcutta is finer and better mixed than that of stations with higher elevations, while the soil of Darjeeling is the coarsest and rockiest, the fertility of each portion depending on the character of the underlying rock.</p>
+<p>CHAPTER VIII.</p>
+<p>SUNLIGHT, RAIN AND HAIL. [Effect of different coloured rays on vegetation ; Blue rays the best ; Solar radiation how measured ; Difference of endurance of plants for sunlight;</p>
+<p>Kainfall how governed ; Regions beyond high hills, rainless ; South- West and North- East monsoons ; Receding monsoon; Regions of heavy rainfall;</p>
+<p>Effect of rain on soil ; Loss of water by drainage and evaporation ; Sinking of rainwater in the soil ; Rainfall getting more precarious on account of destruction of trees ; Untimely rainfall should be utilised ; Catch crops and fertilising crops ; Brahmins' method of calculation of rainfall and meteorologists' methods both faulty ; Table of rainfall, temperature, altitude, latitude and longitude of typical places in Bengal ; What rainfall should be aimed at in securing site for a farm ; Reading of weather charts ; How hailstorms prevented in Austria and Italy.]</p>
+<p>Sunlight* — Solar rays of different colours are known to produce different effects on vegetation. An experiment was conducted in glass compartments in which glass of the following colours was used ; ruby, brown-red, orange, yellow, cobalt-blue and deepgreen. The young plants first broke the soil in the box covered with the orange glass, and last under those covered by yellow, green and blue glasses. It was subsequently found that the effect of the yellow rays was such as to prevent the germination of the seed, even although the rays only rested on the surface of the soil while the seed lay buried beneath ; while, again, the blue light seemed to remarkably favour the process. Under the orange light the plants grew very tall, but then they had white stalks, and they refused to put forth any flowers. Under the yellow light it was remarkable that a number of little fungi or moulds sprang up and flourished luxuriantly while the plant themselves withered and died. Under the red light the plants only grew an inch or two high, had something of a reddish colour, and soon rotted and perished, although supplied with abundance of food in the soil in which they were placed. Under the green light the plants grew slowly but tolerably strong, yet none would flower, notwithstanding the greatest care and attention paid to them. The results under the blue glass were very different. The seed germinated a little less quickly than in the open air, but the plants became compact and healthy in their character, putting forth their flower buds strongly and flowering in perfection. Under this light alone did the various processes go on with the vigour which is characteristic of vegetation in the open air. It is inferred that such would also probably be the case with plants grown under violet glass.</p>
+<p>Solar radiation is recorded in meteorological stations with the help of a radiation thermometer. This consists of a delicate thermometer having a dull blackened bulb and paclosed in a glass tube from which the air has been removed. This instrument is freely exposed to the heat of the sun and its maximum reading registered. The greatest amount of solar radiation which occurs during the day is indicated by the excess of this temperature over the maximum temperature of the air in the shade. In the presence of moisture, solar heat is most potent in accelerating vegetative processes, but plants differ in the power of endurance of solar heat. Cotton, pineapple, and Sida rhombifolia, for example, though tropical plants cannot bear the full blaze of the tropical sun, and they do better under the shade of trees.</p>
+<p>Rainfall — It cannot be said that the1 causes that govern rainfall in India are very well understood. Rainfall is regulated partly by the prevailing winds and partly by the contour of the country, chiefly with reference to the position of the seafe and the mountains. In the neighbourhood of high mountains on the face turned towards the sea, the rainfall is heavy, as condensation of vapour takes place most readily on these mountains. A tableland surrounded by mountains, e.g., the Tibetan tableland, receives very little rain, since the winds which reaqh it have already parted with their moisture in ascending the hill-sides. Differences of temperature in different regions of the globe, stimulate currents of air, and when into a very hot and dry region currents of air flow from the sea and from cold and moist hill-tracts, cyclonic disturbances accompanied by rain follow. In the greater part of Northern India the continuous heat of April, May and June tends to rarify the air and make the atmospheric pressure light in that region and continuous currents of air laden with moisture thereafter flow into these zones in definite directions. Thus in Bombay the monsoon current is from the south-west, i.e., the Arabian Sea, while we have it from the south in Calcutta. These winds when they reach their full force in June, and when they are accompanied by cyclonic storms, are termed the south-west monsoon. Under normal conditions they begin in Ceylon between the 14th and 20th of May, at the Andamans and Rangoon a few days later? and at the head of Bay of Bengal during the first or second week of June. To obtain telegraphic information regarding the monsoon current from various stations in Southern India, from Ceylon and from the Andamans, is therefore of very great importance from an agricultural point of view, specially at the time of transplanting paddy.</p>
+<p>The amount and distribution of rainfall which a particular locality receives, usually determine its productiveness, especially in the tropics. In the Malabar Coast of India and in parts of Assam the largest quantity of rainfall occurs, and these are among the most productive tracts in India. The regions of heavy rainfall, i.e., of 70 to 100 inches or more, are Assam, parts of Eastern Bengal, the Cis-Himalayan region of Northern Bengal «*nd the Eastern and Western Ghauts.</p>
+<p>The effect of rainfall slowly but surely in changing the physical character of the surface soil, where4 siich soil lies bare or is ovetgrown oaly by short grass, must not be ignored. The finer particles of clay getting washed out, the soil has a tendency to get lighter, which is an advantage only for soils which are too stiff. High winds, however, bring back some amount of fine dust and tend to keep up a balance. High winds which prevail on the seaside districts are therefore not to be regarded as absolutely inimical to agricultural pursuits. In course of time they help to make sandy tracts loamy and fit for cultivation. On the whole, however, boisterous winds are not helpful to the proper growth of crops unless they are very short crops. An occasional gale may lay low and spoil a crop nearly ready for the sickle and where high winds are the rule, very few crops can be grown and the landscape is generally found quite bare of trees in such localities, — and how helpful trees are to agriculture in various ways, we shall see later on.</p>
+<p>What proportion of rain evaporates, what proportion sinks into the soil and feeds wells and springs, and what proportion finds its way by means of drains, streams and rivers, into the sea, depend upon tlje climate of the place, the season of the year, the porosity of the soil, the nature of the strata below, and the contour of the whole district or locality.</p>
+<p>Untimely rainfall. — It is generally considered that the rainfall in India is becoming more precarious than used to be the case. How far this is really the case it is difficult to say, for the precariousness in recent years may be simply due to the fact that the character of the climate runs in cycles. But there are some elements in the present condition of things which are worthy of consideration from our present point of view. One form in which the uneven distribution of rainfall takes in India is the occurrence of heavy rains out of season. In 1906, for instance, after a fair amount of rainfall in January, in most parts of Bengal and Upper India, extraordinarily heavy rains occurred in February, in some places as much as ten inches. In March also, fairly heavy rains occurred and this was followed by the great drought of April. In Bengal, as a rule, no use is made of this untimely rainfall, which is a very great pity. Such heavy rainfall, at any time of the year, would be at once made use of in Southern and Western India, in those parts where little rain is obtained. January rains should be always utilised in getting lands under the plough after the rice harvest. Once brought under the plough, the land can be afterwards kept stirred from time to time until the next rice sowing or transplanting season. This results in the soil retaining moisture much more effectively, absorbing fertility from the air and in being free from insect and fungus pests. If rain occur again in February after land has been prepared, sowing of catch-crops, or crops which take only about three months getting ready, should proceed vigorously. Such crops as have a beneficial effect on the future rice crop should be chosen in preference ; so that if the crops come ultimately to nothing, the land at least may beu fertilized. Melons and other cucurbitaceous crops&gt; maize, juar, til, bajri, marua, buckwheat, cotton, cow-pea, ground-nut, dhaincha, sunn-hemp, gowar ft £ i £</p>
+<p>CO O5<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">8</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">9</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">10</a></sup> aim or arharia sim (Cyamopsis psoralioides) can be grown as catch-crops with untimely but heavy rain. The last five crops should be preferred as they have an excellent action in fertilizing the soil. When untimely but heavy rains occur in any month, usually there is heavy rain again the month after, at least that is our experience in Lower Bengal ; so that there should be no hesitation on the part of cultivators to utilise heavy rains whenever they may happen. It is also our experience in Bengal, that heavy rains early in the season are compensated by short rainfall late in the season, and short rainfall early in the season is compensated by heavy rainfall late in the season. Cultivators make a great mistake to consult almanacs and Brahmin soothsayers in cultivating land and sowing seed. They ought to follow their own experience and common sense in the matter, and rely on the beneficent dispensations of a wise Creator and Governor of the universe. In 1904, in the district of Sambalpur, the Hindu cultivators found they had made a serious mistake in neglecting the early rains of April and May and following their Brahmin's advice in the matter of cultivation, while their Mahommedan fellow-cultivators following their own judgment and cultivating their land and sowing the seed early in the season secured a bumper crop. It may be readily inferred that almanacs cannot be true, as they speak of rainfall, not of a particular village, but of the whole country, and we know from experience that rainfall differs from province to province, and district to district, and even from village to village. In 1904 the crops failed entirely in certain villages in the Chanda District, while in the neighbouring villages the crops were very good. A good shower of rain may save the situation in a village, while the absence of such rain may ruin the crop in the next village. Even for a particular village the Brahmin soothsayers' predictions often turn out wrong. He studies the state of the sky in the month of Pous, from day to day, and infers the character of the season for the whole of the next year. He divides the month into twelve equal parts, and notices if there are clouds or rain on any day or portion of a day. From this he concludes which months or which portion of a month in the year that is coming are to be rainy. We have studied their inferences and found them utterly in the wrong. Eain could not be predicted in such a simple way. Meteorologists are studying sun-spots, occurrence of snow in the hills, directions of winds in different parts of the world, and various other circumstances that are known or supposed to determine rainfall, but their forecasts also are generally out. We have no reliable means as yet for preparing forecasts of rainfall in India.</p>
+<p>The table in the preceding page gives the latitude, longitude, elevation, mean temperature (M. T.) and rainfall (R.) of the principal towns of Bengal, Bihar and Orissa.</p>
+<p>The rainfall of some parts of Assam is higher even than that of Darjiling. The average annual rainfall of Cherrapunji is as much as 475 inches. In some years it runs up to 600 inches. In Sylhet the averages for the several months can be seen from the following figures -.—January— 0'39" ; February— 1*59" ; March— 5'74"; April— 13-73"; May— 21-64"; June— 32'02"; July— 25*48"; August— 25-69"; September— 20-05" ; October— 8*31"; November— 1-18"; December— 0-30" ; Annual average— 156-12". In Chittagong the annual average rainfall is 104 inches. It should be noted that even rice of the ordinary varieties grows better in the plains with a monthly rainfall of five or six inches at the germinating and ripening periods and ten or eleven inches at the growing period. The rainfall of twenty or twenty-five inches per month is suitable only for hill tracts where the excess water can be easily^ drained away. Excess is often as injurious as deficiency for most varieties of rice. Some varieties of rice, however, can stand a rainfall of twenty to thirty inches per month. A monthly rainfall of two to six inches is the most favourable for ordinary vegetation, the lower figure being more suited tor the early and late periods of the growth of Kharif crops, and also for the cold weather crops, as evaporation does not go on so rapidly in the cold weather as it does in the hot.</p>
+<p>In selecting a site for a farm the average monthly rainfall registered in the nearest meteorological station should be consulted. If the -average rainfall in any locality in April, May and June, and September, October and November is less than one to two inches, or very precarious, and that in July and August over twelve inches, and in some years as much as twenty or thirty inches or more, such a locality should be avoided as naturally unfavourable for general farming, unless it is a cool hill tract. Of course, the presence of canals, or other special facilities for irrigation, alters the question entirely.</p>
+<p>The Weather-chart — The agriculturist should be familiar with the reading of the weather-chart. The curved dotted lines that one sees on weather-charts, called isobars, are imaginary lines, each connecting all those places which have at a given time the same barometric pressure. From a number of these isobars on a chart one can see at a glance the nature of the distribution of atmospheric pressure over a country at any given time. The meteorological department issues these charts every morning. The difference of pressure between one isobar and the next is called the gradient. A gradient of c 4 ' means, that over a distance of 1 degree or 60 miles, the barometer has risen by 1for or ^th of an inch. When the isobars are drawn close to one another they indicate high or steep gradient ; when they are wider apart they indicate a low gradient. High gradient is followed by high winds and low gradient by light winds. Air does not blow directly from regions of high pressure to those of low pressure ; the atmospheric movement caused by the rotations of the earth results in an alteration of the direction of the current. In the northern hemisphere if you stand with your back to the wind, the barometric pressure on the regions to your left hand is lower than on those to your right hand. In the southern hemisphere if you stand with your back to the wind, the regions of lower pressure will be on your right hand. The same principle is expressed in other words thus : if you stand with the high barometer to your right and the low barometer to your left, the wind will blow on your back. In the southern hemisphere the reverse will be the case. Thus the isobars indicate direction of the wind, and the distances between the lines its strength.</p>
+<p>Actual barometric readings have to be reduced to a common standard by the Meteorological Office, as the elevation ot the place of observation and the temperature at the time of observation, make a difference in the height of the column of mercury, apart from the difference of pressure causing movements of wind. All the* readings are therefore corrected or reduced «to sea-level and 32°F. for comparison. A reduction has also to be made on account of difference of gravity due to difference of length in the diameter of the earth at different latitudes. All reduction is made for the latitude of 45°.</p>
+<p>Hall — The cause of hailstorms is not definitely known. They occur in Lower Bengal at the change of season from winter to summer, when southern breeze brings winds laden with moisture from the sea, and occasionally a northern wind brings the clouds back towards the south from the Himalayas. These clouds are formed high up in the air (i.e., Cirrus clouds) and not low down as in the case of the clouds of the rainy season, and the colder regions of the atmosphere sometimes congeal the rain drops before they come down in the form of hail. Hailstones are larger or smaller in size as they come down from a greater or smaller height. The destruction caused by hailstones, though local, is often very considerable. In Italy the damage to vineyards annually caused by hail is estimated at over £4,000,000. In 1880 an Italian savant, Professor Bombicci of Bologna, observed that showers of rain were most frequent in those places where gun practice shook the air and filled it with smoke. Then followed the well-known American experiments (which have, however, led to no practical results) for artificially producing rain in a cloudless sky. In one direction Professor Bombicci's researches have led to a very practical result. In 1896 in Styria (Austria) a progressive vine-grower, Burgomister Stieger, started shooting with cannons against approaching storm clouds. He established shooting stations on the. hills surrounding his vineyards at an altitude of from nine hundred to two thousand four hundred feet. At every station he had from five to six mortars in a wooden hut, so that shooting could be proceeded with even during rain. His mortars are eighteen inches long and they weigh about 1601bs. each with a three centimetre chamber. He loads them with about 5ozs. of nliner's powder. The clouds either disperse or come down in the form of rain and he has altogether avoided hail by this means. His example has been largely followed in Austria and Italy. There are now about six hundred hail-preventing stations in Italy,</p>
+<p>CHAPTER IX.</p>
+<p>FERTILITY AND BARRENNESS, [No soils a bsolutely barren : How usar lands, sand -banks and saline soils can be rendered fertile ; Presence of all essential ash -const it utenta in sufficient and available form ; Plot experiments to ascertain fertility ; Rough and ready tests of fertility ; Earth-worms and grubs of insects, plants of various natural orders, specially of leguminous order ; Bones and shells;</p>
+<p>Absorbent co-efficient; Solubility with dilute acids; Dr. Dyer's research;</p>
+<p>Minimum of a necessary ingredient ; Barren lands, caused by ferrous salts, acids, ammonium cyanate, ammonium sulpho-cyanate, more than 2 per cent, of soluble salts, impermeability to water, and flow of water containing aluminium and magnesium salts, copper, lead and other heavy metals in excess.</p>
+<p>FERTILITY and sterility are relative terms. One soil is more fertile than another and one more sterile than another. In nature there is no soil so absolutely barren that no method of draining, irrigation, manuring, or other treatment, has resulted or can result in vegetation. Even usar or salt lands in the United Provinces have *been made to grow trees, grasses and superior crops, by a method of enclosing the land, of drainage and irrigation, and of manuring it with cowdung. Growing of babul trees on usar land is another means of reclaiming such land. Drainage and irrigation help the soil to get rid of its excess of soluble-salts. Hard rock with no soil on it will", of course, grow no superior plants on it. But even soils which look like pure sand contain enough of plant-food to yield crops of indigo, mustard, sorguja and barley, if there is sufficient moisture in them. Nature's method of gradually converting sandbanks into fertile soils may be expedited by art. The lack of organic matter and of cohesion of particles may sometimes be made up in a single year by growing a crop of atww-hemp or of dhaincka. A barren' tract of saline soil may be rendered sweet and fertile by embankments and drainage, as is done in the Sunderbuns.</p>
+<p>Fertility. We have already seen that a fertile soil should contain all the essential ash-constituents of plants in a sufficient quantity and in an available form. A ten-plot or five-plot experiment is a practical guide for ascertaining their presence. A still readier method of judging the fertility of soils is the ascertaining of the following facts : 1st, Do earth-worms and grubs of insects abound to a sufficient depth in the soil ? 2ne%, Do plants of various natural orders, including the leguminosso, grow abundantly and luxuriantly on the soil ? 3n%, Are the bones of animals, habitually living on the soil, large-sized? Ifhly, Do shells of snails, etc., abound in the soil ? A soil which is helpful to the growth of wild vegetation and which is able to support wild animal-life in abundance and build the solid parts of their body which are rich in phosphoric acid and lime, must be rich soil. Other things being equal the greater the absorbent co-efficient of a soil, the greater is its fertility ; and the larger the proportion of the decomposable silicates present in it the more fertile it is. We will speak of absorption and decomposition of silicates more at length hereafter in the chapter on exhaustion, recuperation and absorption. By absorbent co-efficient is meant the number of cubic centimetres of nitrogen absorbed in the form of ammonia from a solution of ammonium chloride by one hundred grammes of soil.</p>
+<p>Speaking generally, the greater the proportion of a soil which is dissolved by dilute acids, the more fertile it is. The amount of soil-substances soluble in water usually varies from *1 to '5 per cent. But solubility in pure water is not a guide to the solubility of plant-food actually undergoing in the soil. Some chemists have assumed that dilute acetic acid dissolved all the os substances available to plants ; but the acid secretions from rootlets are of a complex nature, and no absolute guide as to the dilution to be used is possible. Professor Stutzer of Bonn, was the first to use 1 per cent, solution of citric acid for ascertaining the amount of available phosphoric acid m manures, and Dr. Dyer of London, has carried out this method in dealing with soils, and arrived at very important practical results, in determining the proportions of available phosphoric acid and potash in soils. But the method gives no clue to the amount of available nitrogen in soils ; and after all the question of fertility is mainly concerned with the amount of available nitrogen present in the soil. Besides, acid secretions from all rootlets are not all equivalent to a 1 per ' cent, solution of citric acid, Some secretions are more acid than others and some plants therefore are better able to utilize the latent fertility of soils than others. The average acidity of root-secretions in terms of citric acid, shown by hundreds of plants examined by Dr. Dyer, is about 0*86 per cent. Coming to individual plants he found the variation was very great. Strawberry showed about 2 per cent, and a Geum (another plant of the order Rosacese) as much as 5'53 per cent. ; while the examination of Solanaceae and Liliacese gave very low results— about O36 per cent. Crucifera} and Leguminosa3 averaged about 1%, while Grammes Umbellifene, Composite and Chenopodiaceae showed only about J%. These results, however, are very important in showing how some orders of plants^ such as Rosaceae, Cruciferse, and Leguminosee thrive on poor soils! while others, such as Solanese, Liliaceae, Graminese, Umbellifene' Composite and Chenopodiacea3, need liberal manuring. Some plants of the same natural orders differed widely from others in this property of acidity of root-secretions and the figures should be judged with this reservation.</p>
+<p>Fertility is governed by the minimum of a necessary ingredient. A soil may be rich in all essential ash-constituents of plants but deficient or wanting only in one, and this deficiency or want may result m its barrenness. Soils derived from several rocks («.&lt;/., alluvial soils) are better than soils from one rock, as there is less likelihood of such soils being deficient in anv necessary constituent.</p>
+<p>Barrenness — The following types of land are often barren. Soils containing an excess of ferrous salts, as, for instance, those formed by the oxidation of iron pyrites are barren. Land newly reclaimed from the sea contains ferrous salts and is therefore temporarily barren. Tank-earth freshly put on soils also makes them temporarily barren, probably also from the presence of ferrous salts. Drainage, liming and cultivation and exposure to the action of sun and air (which convert ferrous salts into ferric salts and sulphites into sulphates) are the means of reclaiming lands containing these poisons.</p>
+<p>More than two per cent, of soluble salts in a soil makes it barren; but a very much less proportion of common salt would make a soil barren. Lands reclaimed from the Sunderbuns have to be drained of their excess salt before they become fit for cultivation. The amr or barren lands of the United Provinces usually contain an excess of sodium carbonate or sodium sulphate which is locally called Reh. Attempts are being made to reclaim by drainage, enclosure and light manuring. In 1895-1896 Dr. Voelcker determined, by a series of carefully conducted experiments, the proportions of different sodium salts which might be present in a soil without preventing plant-growth. To good garden-soil, which was seen to contain no appreciable amount of any of the sodium salts, were added definite amounts of the three salts, sodium carbonate, sodium sulphate and sodium chloride. The amounts of salt varied from '1 to 1%. Cereals and pulses were sown in separate pots. It was found that each of these salts retarded the germination. The cereals were affected by "7% of carbonate or sulphate and by *4% of chloride. The germination of the pulses was retarded by smaller amounts, i.e., by '2 to "4% of carbonate or chloride and '7% of sulphate. In the after-growth '2% of the carbonate did harm whilst *4% was quite fatal. Up to "2% of sodium chloride was found harmless in a few cases, whilst •]% proved harmful in others. Sodium sulphate was less harmful, perfect growth both in the kkarif and rabi seasons being maintained in the presence of *5% of the salt. As in germination so in the after-growth, the leguminos&lt;£ were affected more ,than the cereals by the excess of soda salts. From this experiment it may be inferred how the lands reclaimed in the Sunderbuns, though they become fit for growing rice very readily, are found unsuitable for pulse-crops for a long time. In the presence of lime, however, some leguminous crops such as lucerne and dhaincha can stand more common salt than they otherwise do, and in seaside places where there is no doubt of the presence of limestone lucerne and dhaincha can be readily grown.</p>
+<p>Another cause of the barrenness of usar lands is their impermeability to water. Gypsum has been used with success in correcting this.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="608" height="1021">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0059.jpg" alt="Page 59 of the scan: a picture, a plate or a page with little text." loading="lazy" width="608" height="1021">
+<figcaption><strong>Scan page 59.</strong> Page 59 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0060.jpg" alt="Page 60 of the scan: a picture, a plate or a page with little text." loading="lazy" width="608" height="1021">
+<figcaption><strong>Scan page 60.</strong> Page 60 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0061.jpg" alt="Page 61 of the scan: a picture, a plate or a page with little text." loading="lazy" width="608" height="1021">
+<figcaption><strong>Scan page 61.</strong> Page 61 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 31–89 of the <a href="https://archive.org/details/handbookofindian030505mbp">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>part in two thousand parts. A soil can be too rich in soluble plant-foods or too popjr.^ A soil becomes too rich if in the dry season it is&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>JS-C</p>
+<p>•U4J</p>
+<p>lsj</p>
+<p>[Skt.]</p>
+<p>^o10</p>
+<p>[Skt.]</p>
+<p>ll!i</p>
+<p>li'S's</p>
+<p>^fig</p>
+<p>ioS!»2</p>
+<p>-S2»o •gS a [Skt.] S gS^s la385*S.s9? ft«, fe Ini ipipp fi"i Iplpp Iplpp 9&gt;o&lt;p ipipo iOtfSlO i^THib b^-ib 333 oipip 553 OiHlO 555 535 OrH&lt;O 333 333 ffl o»pin pipip sss OOr SSS sss ooisss OOf^ 8SS pip»o sss sss SSS [Skt.] SS3 sss 333 55S 555&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>ccco</p>
+<p>ooo</p>
+<p>SSS</p>
+<p>15S</p>
+<p>fa U - fe £- -j</p>
+<p>o^ o 043 c?</p>
+<p>bfi 13</p>
+<p>O c»g O [Skt.]&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Containing Nitrogen = '081 per cent, t Containing Nitrogen = '042 per cent. Trace „ Trace „ Sulphuric acid 6'76 Carbonic acid .. .. •28 „ -05 „ 2-24 5-93 ^Organic matter and combined [Skt.] wat&#36;r [Skt.] 100-00 100-00 100-00&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Containing Nitrogen&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>^J&lt; CO 5 [Skt.] 00 [Skt.] O i*1 &lt;N t- ds 91 as w H S o rn t- - - £ ' o o O3 [Skt.] QC L« ^ I ^P * ffi CO O&lt; O5 O Cl 00 [Skt.] C-l O W »*^ I O rf»-^fHio6»WCOCO O X T^ *?P I ^ 2&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>of division of the particles of soil is desirable. The condition known as loamy is the best in respect of porosity.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>CM [Skt.]</p>
+<p>CO TH rH</p>
+<p>O t- CO</p>
+<p>•aunp</p>
+<p>CO CO [Skt.]</p>
+<p>[Skt.] S&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>00 O</p>
+<p>Cl CO CO</p>
+<p>rH O5 rH</p>
+<p>O O CO s</p>
+<p>GO *p O5</p>
+<p>r? 1-1 *2 o</p>
+<p>000&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>P1</p>
+<p>tta</p>
+<p>Bard&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="part-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. PART II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. PART II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,990 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-handbookofindian030505mbp-text/part-v.html">
+<link rel="prev" href="part-iv.html">
+<link rel="next" href="part-vi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. PART V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-part-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. PART V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Handbook Of Indian Agriculture (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="handbook-of-indian-agriculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+HANDBOOK OF INDIAN AGRICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS' NOTE TO THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS' NOTE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. PART V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. PART V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-part-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 PART V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PART VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PART VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-part-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 PART V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-part-v">Chapter 5: PART V<a class="headerlink" href="#chapter-5-part-v" title="Permanent link">&para;</a></h1>
+<h2 id="51-part-v">5.1 PART V<a class="headerlink" href="#51-part-v" title="Permanent link">&para;</a></h2>
+<p>PART V.</p>
+<p>METHODS OF ANALYSIS.</p>
+<p>CHAPTER XCL</p>
+<p>GENERAL REMARKS.</p>
+<p>THE sciences mainly helpful to agriculture are Geology, Mechanics, Botany, Chemistry, Veterinary Science, Zoology and Bacteriology. It is not expected that an agriculturist or scientific farmer should be an expert in all these sciences. In treating the subject of agriculture in a systematic manner it is impossible to ignore the geological, mechanical, botanical, zoological, physiological, bacteriological, or chemical aspects of various questions with which the agriculturist has to do, and in the preceding parts of this book facts culled from these sciences which are intimately related with agriculture, have been freely made use of in explaining the reasons and principles underlying those questions. We have already dealt with the chemical aspect of soils, crops, manures, etc., and in this part, therefore, we will deal only with the methods that an educated farmer may follow for himself, without going to a chemist, in analysing soils, manures and food-stuffs.</p>
+<p>The main purpose of a knowledge of agricultural chemistry on the part of the agriculturist, is to enable him to analyse soils, crops, manures, purchased food-stuffs, milk, and industrial products, such as indigo, tea, sugar, dyes and tans. In fact, the agricultural chemist is not expected to do even so much. There -are specialists employed for the analysis of indigo, tea, sugar, dyes, etc., and all that an agricultural chemist is ordinarily expected to do is to analyse, with accuracy, sqils, manures and food-stuffs. A chemist who cannot do this much, but who has a great deal of general acquaintance of the different branches of chemistry, is of no use as an agricultural chemist. Chemistry is a vast subject, and it is necessary to specialise one's work if one is to produce sound and reliable results. Accuracy of manipulation, purity or the chemicals used, and a systematized arrangement helpful for getting over a large quantity of work, are the essential conditions of success in analytical work. The student of agricultural chemistry should begin quantitative wor£ at once. This disciplines him to methods of accuracy. One year of preparatory work in quantitative analysis will enable the student to produce accurate result in the second year. He should aim from the very first to do the work in the manner required for a commercial analysis. In analysing soils, for instance, he should aim only at getting the proportions of soluble matter, sand and other insoluble matters, nitrogen, phosphoric acid, potash and lime. In analysing a sample of nitrate of potash, however, the proportions of sand, sodium sulphate, calcium sulphate and sodium chloride should be ascertained, as these are impurities commonly present, and which may have been actually used by way of adulteration. In fact, adulteration is so universally practised in countries where manures are largely purchased, that it is never considered safe to purchase manure without analysis, and the time of the agricultural chemist in those countries is largely occupied, therefore, in analysing manures. In analysing crops, the agricultural chemist should also bear in mind the object, which is in most cases the ascertaining of their nourishing value. Another object of analysing a crop is to ascertain the proper manurial substances needed for its growth. The analysis of the tobacco leaf, for instance, leaves no doubt that the manurial ingredients required by this crop are chiefly nitrogen, lime, sulphur, and potash and one naturally arrives at the conclusion that saltpetre and gypsum would materially benefit ihis crop.</p>
+<p>The agricultural chemist should be well acquainted with the aims, needs and difficulties of the farmer, that his analyses may not be aimless, but directed to the elucidation of only those points that would be of help to the farmer. In other words, an agricultural chemist must be an agriculturist who has specialised as an agricultural chemist.</p>
+<p>The farmer also should have a general acquaintance of the chemical or rather the manurial value of the substances he sells out of his farm and those he buys for the farm. His aim should be to sell off only such articles as have little manurial value, such as, rice, maize, oil (not oil-cake), fibres, India-rubber, sugar, and butter, and he should buy such food-stuffs only as are particularly rich in the manurial constituents which he needs. Linseed-cake would fatten his animals quicker, but it is sometimes better that he should purchase cotton-cake, as the latter brings in far more fertility to his soil.</p>
+<p>The apparatus and chemicals required by an agricultural chemist for all the analytical work he is likely to be called on to do can be procured for about £200. Messrs. Baird and Tatlock of 14, Cross Street, Hatton Garden, London, E. C., are among the best English firms to go to for these. For purity of chemicals, however, the firms of Kahlbaum of Berlin and E. Merck of Darmstadt are the most famous.</p>
+<p>CHAPTER XCII.</p>
+<p>THE STANDARD ACID AND ALKALI.</p>
+<p>THE strength of the dilute sulphuric acid to be used for the estimation of nitrogen should be determined once for all and noted on the jars or bottles. This is done in the following way</p>
+<p>Twenty cubic centimetres of the sulphuric acid should be taken by means of a pipette into a clean beaker ; then another 20 c.c. into another beaker ; and a third quantity of 20 c.c. in a third beaker. Ten times as much distilled water should be added to each, i.e., about 200 c.c. A few drops of dilute hydrochloric acid should then be added to each. The contents of the beakers are then successively boiled, and when boiling just commences, a solution of barium chloride in a boiling state should be gradually added, and the contents of the beaker stirred with a glass rodr until all precipitation ceases. The liquid is to be kept near the boiling point for some time, and then covered up and left in a sand-bath.</p>
+<p>The liquid should then be brought to the boiling point and filtered the next day through Swedish filter-paper ; the precipitate on the paper being washed several times with hot water, also* the residue of the precipitate in the beaker. When all the precipitate has been transferred into the filter, the funnel with the precipitate is to be covered up with a piece of paper and left on the water-oven to dry. One precaution should be always taken before transferring the contents of a beaker into a filter, etc. : the edge of the beaker should be greased and a glass rod should be used while pouring the contents of the beaker into the filter. The filter-paper should be moistened with water blown out from a wash-bottle before the liquid is poured on to it.</p>
+<p>Next day, the precipitate is to be carefully scraped out into a weighed crucible, the filter-paper burnt white, rolled up in a platinum wire coil, and the ash added to the precipitate. The crucible is to be placed on a piece of black glazed paper, while the precipitate and the paper ash are being put into it. The crucible is then to be placed on a Bunsen flame or spirit lamp and the substance thoroughly ignited. The crucible should then be left inside a desiccator for over ten minutes and then weighed. The precipitate in the three beakers is treated exactly in the same way, the estimation of the strength of the sulphuric acid being made in triplicate to ensure accuracy.</p>
+<p>The addition of barium chloride in the presence of hydrochloric acid results in the whole of the sulphuric acid in the beaker being converted into barium sulphate ; barium sulphate is nearly insoluble in water, but in dilute acid it is altogther insoluble. Hence the addition of a few drops of hydrochloric acid.</p>
+<p>The weight of the barium sulphate4 being ascertained, the weight of pure sulphuric acid can be easily deduced.</p>
+<p>, Suppose the weight of the crucible 4- precipitate + ash of the filter-paper =s 31 -921 grammes, and the weight of the crucible alone « 29*336 grammes, the weight of the barium sulphate, precipitate and ash of paper = 2*585. A deduction of -002 is usually made on account of the ash of the paper ; but this point may be separately determined by actual weighment of the ash from a piece of filter-paper of the size and quality used. The remainder, 2*583 grammes, is the weight of the precipitate. The weight of the precipitate of all the three beakers being thus ascertained, the average of the three weights is taken. If the weights come to 2-583, 2*584 and 2*6 grammes respectively, the average is a 2-583 + 2*584+2*6 0 ro_ ---- - =2*589 grammes.</p>
+<p>Now BaSO. : H S04 : : 2-589 : x i.e., 173 + 32-06+4x16 : 2 +32-06 -4- 4x16 : : 2'589 : x</p>
+<p>( = 233-06) ( - 98-06)</p>
+<p>98-06x2-589 253-87734.</p>
+<p>•' x: -- 233W" = 233-06 = 1-089 grammes m 20 c.c.</p>
+<p>The standard Sodium Hydrate. — The alkaline solution that has to be used for the determination of nitrogen in all analyses should be made of such a strength that 100 c.c. of it should b6 exactly neutralised by 20 c.c. of the standard sulphuric acid, the strength of which has been just determined. This is done in the following way : —</p>
+<p>A pipetteful of HaS04 i.e., 20 c.c., is taken in a white porcelain basin. It is diluted with about 200 c.c. of distilled water and coloured with methyl orange. A buretteful of the alkaline solution is then taken, and it is found, say, that the whole of the 50 c.c. of the alkaline solution in the burette is taken up without neutralising the acid. Another buretteful is then taken and now, say, only 2-44 c.c., i.e., 52-4 c.c. altogether, is required to neutralise the acid (when the colour just turns pink). The whole of the alkali in the bottle is then transferred to another bottle, and say, 1,100 c.c. measured back into the former bottle. Now, as 52-4 of the alkaline solution requires 47*6 of water to make it into 100 c.c., how much water must be added to the 1,100 c.c. to make it of the proper strength ?</p>
+<p>52-4 : 1100 : : 47*8 : x</p>
+<p>.. x ^=999-237.</p>
+<p>So 999*2 c.c. of water has to be added to the solution in the bottle ; and the burette filled with the new solution, and the process of neutralising the 20 c.c. of H§S04 coloured with methyl orange, repeated. After two or three trials the exact strength can be attained.</p>
+<p>Now, we have seen that one pipette of sulphuric acid contains 1-089 grammes of pure sulphuric acid. But one pipette of this acid is neutralised by 100 c.c. of the standardized alkali.</p>
+<p>.•. 1 c.c. of the alkali represents ^ = -01089 of HfS04. But one molecule of sulphuric acid neutralises two molecules of ammonia {N H8) i.e., 2+3206+4x61 = 98-06 parts by weight of sulphuric acid is equivalent to (14+3) x2 = 34 parts by weight of ammonia and 2 x 14 « 28 parts by weight of nitrogen.</p>
+<p>, '01089 grammes by weight of Ht S04 , or 1 c.c. of alkali represents '01089 x 34 grammes of NH8</p>
+<p>98'06 and -01089x28 grammes of N.</p>
+<p>98-06</p>
+<p>.*. Every 1 c.c. of alkali used represents -00377586 grammes of ammonia and -00310952 grammes of nitrogen.</p>
+<p>CHAPTER XCI1I.</p>
+<p>ANALYSIS OF SOIL.</p>
+<p>IN analysing a sample of soil, for all ordinary agricultural purposes, the following constituents alone are quantitatively determined : —</p>
+<p>(1) Moisture, (2) Organic matter, (3) Matters soluble in water, (4) Nitrogen, (5) Potassium, (6) Phosphorus Pentoxide, and (7) Lime.</p>
+<p>The sample should be taken from different parts of the field, mixed up well, and must be thoroughly representative. It should be finely divided, spread out to dry in shade, before it is bottled up or used for analysis. A steel box nine inches deep and six inches square is hammered down and then dug out for getting representative samples of the top soil. In Bengal for ordinary crops, a steel box 6* x 6" x 6* would answer.</p>
+<p>(1) Moisture. — Three grammes of the soil should be weighed out in a watch glass, and left in a water-oven over-night. It is weighed next day when cool in the desiccator, and weighed again, after having been again left in the water-oven for a few hours, and then cooled in the desiccator. The weight should then be found to remain constant. The loss of weight is due to moisture in the three grammes of the soil.</p>
+<p>(2) Organic matter. — Ten grammes of the soil should be weighed out in a platinum dish, and gradually heated to a low redness. The heat is maintained till all blackness disappears. It is then left to cool. in the desiccator, and afterwards weighed. The loss of weight is due to organic matter and combined water as also to the moisture in ten grammes of the soil.</p>
+<p>(3) Matters soluble in water. — Ten grammes more of the soil should be weighed out, placed in a flask, 200 c.c. of distilled water added&gt; and the whole boiled for a quarter of an hour with occasional shaking. The mixture is then kept aside; for about 10 minutes, and the supernatant liquid decanted off into a beaker. The process of boiling with another 200 c.c. of water is repeated, and the second portion of the supernatant liquid is decanted off in the same way as before. This is repeated a third and a fourth time. The combined portions of the decanted liquid are passed through a double Swedish paper filter. If the filtrate is still turbid, it should be boiled, and passed through the filter again. This may have to be done a third time before the filtrate conies out clear. The filtrate is then transferred and carefully washed out into a small weighed beaker, left on the steamer to dry, the beaker being gradually filled up while on the steamer, and when apparently dry, it is left inside the water-oven, to get completely dry. Next day, it is cooled in the desiccator, and weighed. The increase in weight is due to the soluble matter in ten grammes of the soil.</p>
+<p>(4) Nitrogen. — Kjeldahl's process should be followed in the estimation of nitrogen in soils and other substances. In fact, the process is very easy after the apparatus is once set up, and it gives very accurate results. It is adapted for liquid as well as for solid substances. The substance is first heated with strong sulphuric acid (20 c.c. of sulphuric acid being used for three grammes of soil), the object being to convert all the nitrogen in the soil into ammonium sulphate. To raise the temperature of the mixture and to make the dark liquid clear, ten grammes of dry powdered potassium sulphate are added. The heating is continued for two hours after this. By this time the conversion of the nitrogen in the organic substances of the soil into ammonium sulphate is complete. Next, an excess of sodium hydrate solution is added to the digestion-flask, and the flask connected with a steamer on the one hand, by means of a bent tube, and on the other by means of another bent tube with a vertical Liebig condenser. The lower end of the condenser dips into a flask containing 20 c.c. of the standard sulphuric acid. The boiling of the alkaline solution in the digestionflask is done by means of a current of steam passing from the steamer through the alkaline solution (with the soil digesting in it), which ultimately gets condensed and drops into the sulphuric acid flask carrying all the ammonia with it. After passing steam in this way for half an hour, the ammonia all conies out of the soil, and then by titrating the sulphuric acid excess, the proportion of nitrogen in the soil can be inferred as before.</p>
+<p>(5) Potash. — 10 grammes more of the soil is weighed out in a platinum dish, gently ignited for a few minutes just to carbonize the organic compounds. When cold, it is transferred to a beaker, 50 c.c. of strong hydrochloric acid and 100 c.c. of water added, the beaker covered up, taken to and left for an hour in the sand-bath. The cover is then taken off, and the beaker left in the sand-bath over-night. Next day a few drops of strong hydrochloric acid should be added and the mixture kept standing for a quarter of an hour. A little water is then added, and the whole warmed. The processes of drying and boiling are repeated. The siliceous matter will be probably slightly reddisi in tinge, This is filtered out, washed, dried, ignited and weighed. Lime, phosphates and potash, besides other things, e.g., alumina, oxide of iron, etc., are dissolved in the filtrate and washings. These are precipitated with a slight excess of ammonia, and left uncovered for an hour or two to get rid of the ammonia. Aluminium hydrate is soluble in ammonia solution. Therefore the excess of ammonia should be got rid of by leaving the beaker uncovered in the sand-bath for a little while. The abundant reddish brown jelly-like precipitate contains all the phosphorus pentoxide with oxide of iron alumina, etc. ; and the filtrate, the potash and the lime. The precipitate on the filter-paper is thoroughly washed with hot water.</p>
+<p>'(6) Lime. — The filtrate and washings are boiled, and treated with ammonium oxalate as long as a precipitate is produced. The whole is filtered and washed, till the washing shows no trace of potassium, tested with a platinum wire on the flame. The residue is left in the water-oven to dry, to be afterwards ignited gently and weighed as calcium carbonate. The proportion of lime may be inferred from that of calcium carbonate found out/ The filtrate and washings are left uncovered in the sand-bath to dry. The dry residue is transferred to a clean porcelain basin, and gently ignited in it. The fragments adhering to the sides of the beaker are washed out into the porcelain basin when it is cool after the ignition. This is left on the steamer to dry. When dry, it is ignited again, in the same way, gently to drive off all ammoniumsalts. Pure water is then added to the basin when cool, to dissolve the potassium and sodium chlorides and the solution filtered. The clear filtrate and washings are treated with hydrochloric acid in slight excess, transferred to the porcelain basin, one-third of a test-tubeful of platinum tetrachloride solution added, and the whole left on the steamer to dry. The moist residue is washed out into a porcelain crucible with 80% alcohol. It should, of course, be washed on a filter first until the filtrate comes out colourless. The crucible is left on the steamer to dry, and afterwards in the water-oven. When cool, it is weighed being potassium platinum chloride.</p>
+<p>(7) Phosphorus-Pentoxide. — The jelly-like precipitate obtained with ammonia and already mentioned is transferred into a beaker with the help of the wash-bottle. Some nitric acid is poured on to the filter to dissolve the adhering precipitate. The filtrate is collected in the same beaker containing the precipitate. The filter-paper is once more filled with nitric acid when it is empty. A test-tufye and a half of an acidified solution of ammonium molybdate is then added. The mixture is left uncovered in the sand-bath, to get concentrated. The bright yellow precipitate is collected on a filter-paper. The filtrate is treated with a little more of ammonium molybdate to see if any more yellow precipitate would form, The precipitate on the filter is washed with ammonium nitrate. It is then treated on the filter with just enough of dilute aiumonia solution to dissolve the precipitate. A few drops of citric acid should be added to the filtrate and some magnesia mixture. It should be then left covered up in a cold place foi twelve hours. The precipitate is collected on a filter-paper, and washed with ammonia water. The precipitate is dried, ignited, first gently, then before the blow-pipe, cooled, and weighed.</p>
+<p>The determination of available phosphoric acid and potash has been already described in Chapter LXXXVIIL</p>
+<p>The following weights, etc., were actually obtained in an analysis of a sample of soil : — Moisture —</p>
+<p>Watch-glasses and clip and raw soil . . —27*3707 grammes.</p>
+<p>Watch-glasses and clip . . , . • — 24*3707 „</p>
+<p>Watch-glasses and clip and dried soil . . — 27*2960 ,,</p>
+<p>\:. Moisture in 3 grammes . . . . '0747 „</p>
+<p>\:. In 1 gramme-— '0249 gramme . . . . — 2*49% Loss on ignition—?</p>
+<p>Crucible and soil .. .. .. —39-328</p>
+<p>Crucible alone . . . . . . —29*328</p>
+<p>After ignition . . . . . . —38*596</p>
+<p>\:. Loss on ignition . . . . . . — '732</p>
+<p>\:. Tn 1 gramme— '0732 gramme . . . . — 7*32% Silicates and other insoluble matter —</p>
+<p>Crucible and insoluble residue . . . . - — 37*724</p>
+<p>—83*94%</p>
+<p>Crucible alone .. .. .. —29*328</p>
+<p>\:. Insoluble residue in 10 grammes . . . . — 8*396 grammes.</p>
+<p>Deducting "002 for paper ash . . . . — 8*394 Soluble Salts—</p>
+<p>Beaker and soluble salts . . . . — 20*3080 grammes.</p>
+<p>Beaker alone . . . . . . — 20*2465 ,,</p>
+<p>Soluble salts in 10 grammes .. .. — -0615 Nitrogen —</p>
+<p>50- — 47*2 — 97*2 c.c. of the standard solution of NaHO were required to neutralize 20 c.c. of the standard H S04 solution at the trtration.</p>
+<p>;. 2*8 c.c. of the NaHO was replaced by NH3 from the soil.</p>
+<p>But 1 c.c. of the alkali represents "0051095 grammes of N.</p>
+<p>- -174%</p>
+<p>;. 2*8 c.c. represents '0087066 grammes of N. in 5 grammes. Lime —</p>
+<p>Crucible and Ca C03 ppt. and paper ash . . — 29*433</p>
+<p>Crucible alone . . . . . „ . — 29*327 fl -106</p>
+<p>— 1-04%</p>
+<p>Deducting *002 for filter- paper ash . . -002</p>
+<p>CaC03 in 10 grammes . . . . . . — *104 Phosphates —</p>
+<p>Crucible and Mg2P207 and paper ash .. .. .. —29-392</p>
+<p>Crucible and paper ash . . — 29*329</p>
+<p>Mg2P,07PP&lt;&gt;- .. .. — -063</p>
+<p>\:. In 1 gramme .. . . — -0063 — - *63% Potash —</p>
+<p>Crucible and ppt. (K, Pt. C16.) . . — 12*7645</p>
+<p>Crucible alone . . . . — 12-6370</p>
+<p>\:. the ppt. in 10 grammes . . — *1275</p>
+<p>.-. In 1 gramme . . . . — -01275 —1-28%</p>
+<p>K, Pt. C16 : K2O : : 1*28 : K«O in 100 parts of the sample.</p>
+<p>485*5 : 94 : : 1'28 : x:.x, or K-O in 100 parts of the sample — '25% (1) Moisture being .. .. — 2-49%</p>
+<p>The percentage of dry matter . . — 97*51</p>
+<p>But loss on ignition . . - . . — 7*32% of which moisture . . . , — 2*49% (2) :. Organic matter, &amp;c. — 4'83 in 97-51% of dry matter. .*. In 100 of dry matter the amount of org. matter, &amp;c.— •</p>
+<p>97-51 : 100 : : 4*83 : x</p>
+<p>483X100</p>
+<p>4-95%</p>
+<p>97-51 (3) Si O2. Silicates, &lt;kc. — 83'94 in 97*51 of dry soil. \:. In 100 of dry soil, the amount of Silicates, &amp;c.« —</p>
+<p>97-51 : 100 : : 83'94 : x</p>
+<p>83*94 x 100</p>
+<p>... x 86-08%</p>
+<p>97-51 (4) Ca CO3— 1-04% in wet soil, i.e., 97*51 of dry.</p>
+<p>97-51 : 100 : : 1'04 : x l*04x 100</p>
+<p>97-51</p>
+<p>•25 x 100 (5) K*O — *25% in the wet sample —</p>
+<p>97-51 : 100 : : *25 : x</p>
+<p>97*51 (6) P%O5. — Mg2PaO7 from 100 parts of the wet sample *63</p>
+<p>•63 x 142</p>
+<p>\:. 222 : 142 : : *63 : amount of P2O5 in the wet sample.</p>
+<p>\:. PaO, in the wet sample '403</p>
+<p>222</p>
+<p>\:. P2O5 in the dry soil —</p>
+<p>97-51 : 100 : : 403 : x</p>
+<p>-403 x 100</p>
+<p>97-51 (7) Nitrogen in the wet sample — "174%</p>
+<p>/. In the dry soil.</p>
+<p>97-51 : 100 : : -174 : x</p>
+<p>•174 x 100</p>
+<p>.178%</p>
+<p>97*51 or calculated as NHs</p>
+<p>N. : NH3 : : 178 : NHs in the sample<sup id="fnref:p474-1"><a class="footnote-ref" href="#fn:p474-1">1</a></sup></p>
+<p>The following, therefore, is the result of the analysis of the sample of soil : —</p>
+<p>Moisture</p>
+<p>Organic matter, &amp;c. .*.*</p>
+<p>Sand, &amp;c.</p>
+<p>Calcium carbonate f</p>
+<p>Potash</p>
+<p>Phosphoric anhydride</p>
+<p>Undetermined .,</p>
+<p>100*00</p>
+<p>Soluble salts ..</p>
+<p>* Containing Nitrogen f Calculated as Lime (CaO)</p>
+<p>CHAPTER XCIV.</p>
+<p>ANALYSIS OF BONE-MEAL,</p>
+<p>To analyse a sample of bone-meal, the following method is to be adopted for determining severally the following constituents, viz., moisture, organic matter, sand, phosphates, calcium, carbonate, and ammonia or nitrogen.</p>
+<p>(1) Moisture. — Three grammes of the powdered bone-meal should be weighed out in a watch-glass. This should be left in a water-oven. The loss of weight (when the weighing is found to remain constant next day), is due to moisture.</p>
+<p>(2) Organic matter. — One gramme of the bone-meal should be weighed out in a platinum crucible. This is ignited in low heat. When all the black particles disappear, and the residue in the crucible appears white, it is put aside in the desiccator, and when cool, weighed. The loss of weight is due to the joint loss of moisture and organic matter in one gramme of the meal, but the amount of moisture has been already determined. The remainder should be calculated as due to organic matter.</p>
+<p>(3) Sand. — The residue in the crucible should then be emptied into a beaker, the crucible being also washed out with hydrochloric acid. A little more hydrochloric acid is then added to the substance in the beaker ; and the beaker left in the sand-bath for that day. Next day, the contents of the beaker are filtered through ordinary filter-paper ; the sand on the filter-paper is washed a few times, dried in the water-oven, ignited in the crucible and weighed, when cool. The increase of weight of the crucible gives the weight of sand in a gramme of bone-meal.</p>
+<p>(4) Phosphates. — The filtrate and washings from the sand are then diluted to about 300 c.c. ; ammonium hydrate is gradually added ; the liquid being stirred with a glass rod. When the precipitate settles, it is filtered through ordinary filter-paper and washed on the filter several times with ammonia water. The precipitate is then rinsed out into a beaker, the filter-paper being afterwards thoroughly washed with a little dilute hydrochloric acid, the acid being allowed to collect in the same beaker containing the precipitate. This acid redissolves the precipitate. The redissolving is necessary to free the phosphates from lime still further. It is again diluted to about 300 c.c., ammonium hydrate is again added in the same way, and the precipitate again collected in the same way, on the filter-paper. It is dried in the water-oven collected in the crucible, the filter-paper being burnt white and added to the crucible. It is ignited, put inside the desiccator and when cool, weighed. This gives the weight of a portion of the phosphates in 1 gramme of bone-meal. But as calcium phosphate is not quite insoluble in water, all the filtrates and washings are collected together in one beaker, and concentrated by boiling to about 150 c.c. A little acid is added to dissolve the calcium carbonate deposited. It is again boiled to drive away the carbon dioride and when cool, ammonium hydrate is added gradually, and when the phosphates are deposited, they are collected on a filter-paper, washed thoroughly, dried in the water-oven, ignited in a crucible, the filter-paper being burnt white and added. When cool, it is weighed, and the weight obtained gives the additional quantity of phosphates in the one gramme of bone-meal.</p>
+<p>(5) Calcium Carbonate. — The filtrate from the phosphates is boiled with ammonium oxalate. The precipitate is collected on Swedish filter-paper, dried in the water-oven, gently ignited to convert the calcium oxalate into calcium carbonate. The paper ash is also added. Weighed in a porcelain crucible of known weight, the increase of weight should be calculated as being due to the weight of calcium carbonate in one gramme of bone-meal.</p>
+<p>(6) Nitrogen. — This is determined by the Kjeldahl method previously described.</p>
+<p>The following figures obtained in the course of an analysis of a sample of bone-meal will illustrate how the analysis is actually worked out : —</p>
+<p>Moisture and organic matter —</p>
+<p>Weight of crucible -f- raw bone-meal . . — 30*336 grammes.</p>
+<p>Weight of crucible alone .. .. — 29*336 „</p>
+<p>. Weight of raw bone-meal taken . . — 1 gramme.</p>
+<p>Weight of crucible + raw bone-meal . . — 30*336 grammes.</p>
+<p>Weight of crucible + ignited residue . . — 29*958 „</p>
+<p>. Weight of organic matter + moisture . . — -377 grammes.</p>
+<p>Weight of glass + clip + raw bone . . — 28'428</p>
+<p>Weight of glass + clip alone . . — 25*428</p>
+<p>Weight of raw bone taken . . t . „ • — 3 grammes.</p>
+<p>Weight of glass -I- clip + raw bone . . — 28*428</p>
+<p>Weight of glass -4- clip 4- dry bone . . — 28*110 Moisture and organic matter — contd. \:. Weight of moisture lost</p>
+<p>•318 in 3 grammes.</p>
+<p>•106 grammes (I). \:. in 1 gramme the loss is</p>
+<p>•377— -106 .*. the weight of organic matter alone</p>
+<p>•271 grammes (II).</p>
+<p>•060 Sand —</p>
+<p>•002</p>
+<p>29-396 Weight, of crucible 4- sand ..</p>
+<p>29-335 Weight of crucible alone</p>
+<p>Difference — Deducting weight of paper ash Weight of sand</p>
+<p>•058 grammes (III).</p>
+<p>•359 Phosphates —</p>
+<p>•002</p>
+<p>29-694</p>
+<p>99-335 Weight of phosphates + crucible Weight of crucible alone</p>
+<p>Difference • —</p>
+<p>Deducting weight of paper ash</p>
+<p>'357 grammes, Weight of phosphates</p>
+<p>Weight of crucible +</p>
+<p>2nd precipitate</p>
+<p>— 29-396 of phosphates</p>
+<p>— 29-335</p>
+<p>Weight of crucible alone</p>
+<p>Difference</p>
+<p>— '061 grammes.</p>
+<p>— -002 Deducting weight of paper ash</p>
+<p>Weight of the 2nd precipitate . . — -058</p>
+<p>Total weight of the two phosphate precipitates . . . . . . — -357</p>
+<p>+ -058</p>
+<p>-*4J6 grammes (IV). Calcium Carbonate —</p>
+<p>•135</p>
+<p>•002</p>
+<p>Weight of crucible 4- CaCO., precipitate — 29*47 *" grammes.</p>
+<p>Weight of crucible alone . . . . — 29'335 „</p>
+<p>Difference - —</p>
+<p>Deducting paper ash</p>
+<p>Weight of Calcium Carbonate in</p>
+<p>— '133 grammes (V).</p>
+<p>1 gramme Nitrogen.— The H, SO4 bulb took exactly 91 c.c. of NaHO solution. /. the NHS in 1 gramme is equivalent to</p>
+<p>9 c.c. of alkali, which is equivalent to 9 x -0031095</p>
+<p>= •0279855 grammes of N« '-03398 grammes of</p>
+<p>NH3=3*4 per cent.</p>
+<p>The percentage composition of the sample of bone-meal is therefore : —</p>
+<p>5'85</p>
+<p>Moisture . . . . 10*62</p>
+<p>Organic matter* . 27*15"</p>
+<p>(III) Sand</p>
+<p>41-60</p>
+<p>(IV) Phosphates</p>
+<p>(V) Calcium carbonate</p>
+<p>13-27</p>
+<p>(VI) Saline matter (undetermined)</p>
+<p>100-0</p>
+<p>* Containing 3'4% of NH3</p>
+<p>CHAPTER XCV.</p>
+<p>ANALYSIS OF SUPERPHOSPHATE.</p>
+<p>IN analysing a sample of Superphosphate of lime, the following points should be determined : —</p>
+<p>(1) Moisture ; (2) Loss on ignition ; (3) Sand ; (4) Lime; (5) Soluble Phosphate or Monocalcic Phosphate (Ca4P808) ; (6) Insoluble Phosphate or Tricalcic Phosphate (CaH3Pa08).</p>
+<p>The sample taken should be well ground and bluish grey in colour.</p>
+<p>(1) Moisture. — Three grammes of the sample are weighed out on a watch-glass ; and left in the water-oven over-night. Next morning it is covered up and secured with the cover-glass and the clip, put inside the desiccator, and when cool, weighed. It is left in the oven for another hour and treated in the same way; until the weight is found to be exactly the same as before. The loss of weight is due to the escape of moisture from the three grammes of the superphosphate.</p>
+<p>(2) Loss on Ignition. — One gramme of the sample is weighed out in a crucible of known weight, very slowly ignited at a low red heat, for about a quarter of an hour, until the colour of the whole mass becomes much lighter. It is then laid aside in the desiccator, and afterwards, when quite cool, weighed. The loss of weight is due to the escape of moisture, organic and other readily volatile matter.</p>
+<p>(3) Sand. — The residue in the crucible of the one gramme just ignited is emptied into a clean beaker, every particle in the crucible being carefully washed out with hydrochloric acid. A little more hydrochloric acid is added, altogether about 50 c.c., and the beaker left uncovered in the sand-bath. When the contents of the beaker become dry, it is taken out, and strong hydrochloric acid, enough to moisten the contents of the beaker, added. Alter a quarter of an hour, about 200 c.c. of water are added and the beaker left covered in the sand-bath wer-night. The siliceous residue in the beaker is filtered out, thoroughly washed, and left over-night in the water-oven to dry. Next morning the siliceous matter is transferred to a platinum crucible, the paper burnt white, the crucible ignited, left for about half an hour to cool in the desiccator, and finally weighed. The increase of weight of the crucible is due to the siliceous matter present in the one gramme of superphosphate.</p>
+<p>(4) Lime. — The filtrate and washings from the siliceous matter in one gramme of superphosphate are treated with a few drops of dilute ammonia, with constant stirring, until a permanent opalescence is just produced. A few drops of acetic acid are then added which in a moment clear the solution. Ammonium oxalate is then added, with constant stirring, until it ceases to produce any more precipitation and the solution boiled. The beaker is then left covered up in the sand-bath for some time for the calcium oxalate to collect at the bottom. The calcium oxalate precipitate is collected on a filter-paper, and the filtrate containing, all the phosphates collected under the filter on a clean beaker. The precipitate is thoroughly washed with hot water, dried in the water-oven, and next day collected in a weighed platinum crucible, the white ash of the filter-paper being also put into it. The crucible is ignited at a low temperature, for about a quarter of an hour, to convert the calcium oxalate into calcium carbonate, but not into calcium oxide. It is cooled in the desiccator, and weighed. The increase of weight of the crucible is due to th# calcium carbonate equivalent to the lime present in one gramme of the superphosphate, the usual allowance for the paper ash being made.</p>
+<p>(5) Total Phosphates. — The filtrate and washings, from the lime precipitate, are concentrated to about 60 c.c. by boiling them in a beaker. When cool, about one gramme of citric acid is added, and then to avoid diluting the contents of the beaker, about fifty cubic centimetres of very strong ammonium hydrate are added, until the liquid becomes strongly ammoniacal. Usually no precipitate follows. If a precipitate immediately folloAvs, it would indicate the presence either of lime, iron, or alumina. The next step, viz., the addition of magnesium chloride solution, should be made when the liquid is quite cool, in the beaker. Half a test tubeful of the " Magnesia Mixture " is added, and the beaker left covered in a cool place. Next day (i.e., at least twelve hours afterwards), the crystalline precipitate in the beaker is collected on a filter-paper, washed with rather strong ammonia water, dried in the water-oven, and collected in the usual way in a weighed crucible. The filter-paper is ignited white, and added to the precipitate. The crucible is then ignited, first on the Bunsen flame and afterwards before the blow-pipe flame for five minutes. It is left in the desiccator to cool, and afterwards weighed. The increase of weight of the crucible is due to the magnesium pyrophosphate formed in combination with the total phosphoric acid in one gramme of superphosphate.</p>
+<p>(6) Insoluble Phosphate.— Five grammes of the well-mixed sample of superphosphate are weighed out on a watch-glass. Half a litre or 500 c.c. of distilled water is measured out into the wash-bottle, previously completely emptied. This water is used for the process of mixing up the superphosphate with water. *The mixing is done in the following way : — The five grammes of superphosphate are transferred, with the help of a feather finally, into a clean and dry mortar. The outside of the lip of the mortar is rubbed with a little grease to ensure the running out of all the water from the mortar to the green bottle. The superphosphate is then rubbed smooth with the pestle, a little water being added to it from the wash-bottle. Great care should be taken that none of the water in the wash-bottle might be wasted or spilt outside the mortar. The mixture is then left undisturbed for a few minutes, and the supernatant liquid is drained off carefully from the mortar along a clean and dry glass rod into a clean and dry stoppered bottle. As a further security against loss of water, a funnel is placed on the bottle, and the water drained down on the funnel. The operation of rubbing the superphosphate and a further quantity of water is continued, several times, and each time the supernatant liquid is drained off into the bottle, until the residue in the mortar appears quite siliceous. The mortar is then cleaned out perfectly with the remaining quantity of water in the wash-bottle, and the contents of the mortar wholly transferred to the bottle. The bottle is then stoppered, and shaken every now and again for three hours together. It is then left to settle for over twelve hours. 100 c.c. are then filtered through into a clean measured cylinder. This 100 c.c. containing the soluble phosphate in 1 gram of superphosphate are transferred into a beaker ; and the calcium carbonate and the magnesium phosphate are separated out in exactly the same way as in the case of the total lime and phosphate in one gram as already described. Only in this case the calcium oxalate precipitate, after being thoroughly washed, is thrown away, and the filtrate treated with magnesia mixture as previously described.</p>
+<p>The following calculations refer to an actual analysis of a sample of super : —</p>
+<p>(1) Moisture —</p>
+<p>Watch-glass and clip and raw " super "</p>
+<p>(3 grams) .. .. .. —28-4287</p>
+<p>Watch-glass x clip x dry super- . . — 27'9350</p>
+<p>Moisture in 3 grams . . . . — "4937</p>
+<p>\:. Moisture in 1 gram . . . . — "1645</p>
+<p>(2) Loss on ignition —<sup id="fnref:p480-1"><a class="footnote-ref" href="#fn:p480-1">2</a></sup> (3) Sand—</p>
+<p>Crucible + lid + sand . . . , 29'3955</p>
+<p>•0665</p>
+<p>Crucible . . lid . . alone . . . . 29*3290</p>
+<p>•0645</p>
+<p>— 6-45%</p>
+<p>Less paper ash</p>
+<p>. . "0020 (4) Total Lime (Calcium Carbonate) —</p>
+<p>•4382</p>
+<p>Crucible + precipitate and paper ash. . — 29'7662</p>
+<p>Crucible alone . . — 29*3280</p>
+<p>•4362 paper ash</p>
+<p>. . *0020</p>
+<p>--43*63% (5) Total phosphates —</p>
+<p>Crucible + Magnesium pyrophosphate — 29%"&gt;45</p>
+<p>Crucible alone .. .. —29*328</p>
+<p>Magnesium pyrophosphate — ash ., *217</p>
+<p>Deduct paper ash . . . . '002</p>
+<p>•215 —21-5%</p>
+<p>•192 (6) Precipitated phosphates in the soluble portion —</p>
+<p>Crucible + Magnesium pyrophosphate — 29*520</p>
+<p>Crucible alone .. .. —29*328</p>
+<p>Deduct ash</p>
+<p>'002 (7) To calculate the Monocalcium phosphate —</p>
+<p>CaH4P,08 + 4NH4HO + (NH4)SC,04 ^ CaCftOA + 2(NH4).</p>
+<p>PO4.</p>
+<p>2 (N.H4)8 P04+2MgSO.-2MgNH4P04+2(NH4),S04</p>
+<p>MgNHJ&gt;O,(on ignition) = Mg,P9O7 + 2NH8 + H,0</p>
+<p>Mg9P.O7 : CaH4P9O8 : : 19% : percentage of CaH4P2Oa in the soluble portion.</p>
+<p>i.e., 222 : 234 : : 19 : percentage of monocalcium phosphate present.</p>
+<p>/. The percentage of monocalcium phosphate in 1 gram</p>
+<p>19 x 234 of superphosphate =- — ^^ — » 20*03% (8) To calculate the Tricalcium phosphate —</p>
+<p>The total Mg2P,O7 came partly from the mono and partly from the Tricalcium phosphate.</p>
+<p>.•. Taking 19 from 21'5, 2'5% is left as the amount from the Tricalcium phosphate.</p>
+<p>Now, CaaP 08 + 3 (NHJ8 CaO,«3CaC2 0^+2 (NH4)»</p>
+<p>2 (NH4)8PO,+2MgS04=2NH4MgPOt+2(NH4) S04.</p>
+<p>2 NH MgP04 (On ignition) - MgaP§07 +2NH3+H20.</p>
+<p>Mg2Pa07 : Ca8P908 : : 2'5 : percentage of CasPa08</p>
+<p>(=222) ( = 310) in 1 gram of super.</p>
+<p>/. Ca8P20» present ^</p>
+<p>(9) " Organic matter" —</p>
+<p>The total loss on ignition (i.e. 29*05%) is made up partly of water going off at 100°C, partly of the water that monocalcium phosphate loses on ignition and the rest is the water of crystallization of sulphate of lime which cannot be calculated, together with the real organic matter.</p>
+<p>Now, CaH4P 08 (on ignition) =CaP206 + 2HaO ( = 36)</p>
+<p>( = 234)</p>
+<p>CaH,P908 : 2Ha 0 : : CaH,P,08 present : % of H80 lost by the monocalcic phosphate present on ignition.</p>
+<p>•. HaO lost by the monocalcium phosphate on ignition</p>
+<p>But the loss of H,0 at 100°C » 16*46%</p>
+<p>.*. Taking away 16*46+3*08, or 19*54% from the total loss on ignition, i.e., 29*05%, we get 9*51% as the proportion of " organic matter, &amp;c.," present in the superphosphate.</p>
+<p>The percentage composition of the sample of superphosphate of lime analysed was : —</p>
+<p>Moisture — 16'46%</p>
+<p>" Organic matter, &amp;c." — 9'51%</p>
+<p>Sand — 6-45</p>
+<p>CaH4P208 — 20*03 (=26-6% of 4t soluble phosphate " )</p>
+<p>CaSO4</p>
+<p>Alkalies, &amp;c.</p>
+<p>100-00</p>
+<p>CHAPTER XCVI.</p>
+<p>ANALYSIS OF NITRATE OF SODA AND SALTPETRE.</p>
+<p>IN analysing a sample of nitrate of soda, or of nitrate of potash, the method employed is to find out the impurities and to estimate the amount of pure nitrate of soda, or potash by difference. These impurities are generally — (1) Moisture, (2) "Sand and other insoluble matter, (3) Sodium chloride, (4) Sodium and Calcium sulphate.</p>
+<p>Thirty-five grammes of a sample of sodium nitrate or potassium nitrate should be weighed out, and put in a clean beaker, and dissolved in about 300 c.c. of distilled water. A filter-paper is at the same time put inside a tube and left in the water-oven to dry. Next day, the tube is stoppered and put aside to cool, weighed after an hour, and weighed again after two or three hours, and when the weight is constant, the filter-paper is brought out of the tube, fitted into a funnel, wetted, and the solution of the nitrate to be analysed passed through into a clean beaker. The residue on the filter-paper is thoroughly washed, covered up with a clean piece of paper, and the funnel left in the water-oven to dry. Next day the filter-paper is taken out with the insoluble residue on it, put inside the tube again, left in the water-oven, after an hour taken out, stoppered, and weighed. It is weighed again after a few more hours until the weight is found to remain constant. The difference of weight gives the amount of insoluble matter in thiry-five grams of the nitrate analysed. This is therefore — the total insoluble matter, including sand. The filter-paper is ignited white, and put in a weighed platinum crucible. The increase of weight is due to sand and other siliceous matter alone, the usual allowance being made for the filter-paper ash.</p>
+<p>(2) The moisture is determined in the usual way. Three grammes are weighed out in a watch-glass, left in the water-oven, weighed next day, and weighed again, both times when cool, until the weight is constant. The loss of weight is due to the amount of moisture in the three grammes of the sample of the nitrate.</p>
+<p>(3) Sodium Chloride. — The filtrate containing the remainder of the 35 grammes, after the insoluble matter has been separated, is made exactly into half a litre or 500 c.c. Of this, 100 c.c. should be sucked out containing seven grammes of the nitrate analysed, by means of a large pipette, and placed on a clean porcelain basin. This is treated with two drops of potassium chromate which is used as an indicator. The standard solution of silver nitrate is taken in a burette. When the surface of the solution inside the burette stands exactly at zero, it is gradually poured into the nitrate solution. The mixture on the basin is kept continually stirred Potassium chromate gives a reddish brown precipitate with silver citrate with the formation of silver chromate. But this is not permanent, as the chlorine present as sodium chloride as an impurity in the nitrate-solution, is immediately attacked by silver chromate to form silver chloride. When sufficient of the silver nitrate solution has been used, all the chlorine gets just used up. This is indicated by the formation of a slightly permanent reddish brown colour due to silver chromate.</p>
+<p>(4) Lime is determined in the usual way : 100 c.c. of the remainder of the nitrate solution is sucked up with a pipette, placed in a clean beaker, heated nearly to boiling, ammonium oxalate and ammonia are added in excess until all precipitation ceases, and the liquid smell strongly ammoniacal. It is left covered up over-night in the sand-bath, then filtered, washed, dried, gently ignited, and weighed in the usual way. The weight of calcium carbonate determined is due to the amount of calcium sulphate present in seven grammes of the sample of the nitrate (i.e., 100 c.c. of the solution).</p>
+<p>(5) Sulphates. — 100 c.c. of the original 500 c.c. of the nitrate solution should be taken and made. into 300 c.c. with distilled water, boiled, and precipitated with barium chloride, after addition of a few drops of hydrochloric acid. The precipitate is allowed to settle in the sand-bath. It is next day filtered, dried, ignited and weighed in the usual way, and the amount of barium sulphate determined, taken in connection with the amount of lime previously determined, gives the amount of calcium sulphate present as impurity.</p>
+<p>The Standard Silver Nitrate Solution. — For estimation of chlorine in substances analysed, it is necessary to have a standard solution of silver nitrate always ready. The decinormal solution is in general use. It is made by dissolving 16-97 grammes of pure silver nitrate in 1000 c.c. of distilled water. The solution must be neutral. Now the molecular weight of silver nitrate is 169*7, and as the solution made contains 16'97 grammes of the salt, it contains TVth of the molecular weight of silver nitrate in grammes per litre. 1 c.c. of this solution therefore represents 10000 of the molecular weight of chlorine, or of sodium chloride, i.e., -00355 grammes of chlorine, or '00585 grammes of sodium chloride.</p>
+<p>The solution in which the chlorine or sodium chloride has to be determined must either be neutral, or slightly alkaline with a fixed alkali, or slightly acidulated with acetic acid. The potassium chromate used for titration must be also neutral and free from chlorides.</p>
+<p>The following calculations refer to an actual analysis of a sample of sodium nitrate : —</p>
+<p>Porcelain crucible 4* sodium nitrate . . . . — 60*65 grammes.</p>
+<p>Porcelain crucible alone . . . . . . . — 25*65<sup id="fnref:p484-1"><a class="footnote-ref" href="#fn:p484-1">3</a></sup></p>
+<p>•0305</p>
+<p>After ignition.—</p>
+<p>Cruoible 4- ash . . . . . . — 29*3620</p>
+<p>Crucible alone . . ^ . . — 29*3315</p>
+<p>\:, Insoluble siliceous matter</p>
+<p>. . — '09 per cent.</p>
+<p>t3) Sulphates.—</p>
+<p>-0335</p>
+<p>Crucible -I- Barium Sulphate -f paper ash . . — 29*3650</p>
+<p>Crucible alone .. .. .. —29*3315</p>
+<p>Less paper ash</p>
+<p>. . — '0020</p>
+<p>Barium sulphate in 7 grammes . . . . — '0315</p>
+<p>\:. Barium Sulphate . . w — '45 per cent.</p>
+<p>•0120</p>
+<p>(4) Lime.- —</p>
+<p>Crucible 4- Calcium Carbonate + paper » . . . — 29'3425</p>
+<p>Crucible alone .. .. .. —29*3305</p>
+<p>Less paper ash</p>
+<p>\:. Calcium carbonate . . '14 per cent.</p>
+<p>Equal to Calcium sulphate . . '19 per cent.</p>
+<p>(5) Chhride.--</p>
+<p>76*3 c.c. of Silver nitrate solution were required for 7 grammes</p>
+<p>\:. 10 '9 c.c. for 1 gramme</p>
+<p>But 1 c.c. AgNO. (standard) — '00589 grammes of sodium chloride</p>
+<p>\:. The amount of sodium chloride present</p>
+<p>—•00585 T 10*9</p>
+<p>— '06376— 6'38 per cent.</p>
+<p>The percentage composition of the sample of nitrate of soda analysed is, therefore : —</p>
+<p>— 4*93 per cent.</p>
+<p>( 1 ) Moisture</p>
+<p>*(2) Insoluble matter</p>
+<p>(3) Calcium sulphate</p>
+<p>(4) Sodium sulphate</p>
+<p>— 6'38</p>
+<p>(5) Sodium chloride</p>
+<p>—88'29 „</p>
+<p>(6i Sodium nitrate</p>
+<p>* Containing Sand— '09%_ lOO'O</p>
+<p>CHAPTER XCVII.</p>
+<p>ANALYSIS OF OIL-CAKE.</p>
+<p>FOR FODDER. — In analysing a sample of oil-cake for fodder, the proximate constituents to be determined are six in number : — (1) Moisture ; (2) Ash ; (3) Fibre ; (4) Oil ; (5) Albuminoid matter; and (6) Soluble organic matter.</p>
+<p>(1) Moisture. — To determine the amount of moisture present in the sample, three grammes of the powdered cake should be measured out on a watch-glass and left in the water-oven to dry. After a few hours it is weighed again. After another hour it is weighed a third time, and when it is found to remain constant in weight since the last weighing, the difference from the original weight is calculated as being due to loss of moisture in three grammes. At the two last weighings the usual precautions of cooling the substance inside the desiccator, covering it up with another watch-glass and fastening them together by means of the clip should be taken.</p>
+<p>(2) Ash or mineral matter. — Two grammes of the cake should be weighed out in the platinum crucible, already cleaned, ignited and cooled in the desiccator. The cake is ignited on the Bunsen flame. When rendered quite white, i.e., after about half an hour, it is set aside in the desiccator to cool. When cool, it is weighed, and the difference between this weight and the weight of the crucible alone is due to the ash ingredients in the two grammes.</p>
+<p>(3) Fibre, or indigestible and insoluble organic matter. — Three grammes of the sample should be weighed out in a beaker. Two scratches should be made on the side of the beaker, one at 150 c.c. and the other at 200 c.c., 150 c.c. of distilled water should be Added to the cake, and the beaker placed on the wire gauze over the flame. The whole is brought to boiling with continual stirring to prevent burning. At this stage 50 c.c. of sulphuric acid solution containing five per cent, of pure sulphuric acid are added to the mixture ; and the boiling continued exactly for half an hour after that. The normal value of 200 c.c. is maintained throughout by the addition of hot water at intervals during the half hour. The residue from this acid-digestion is collected over a filter on a piece of linen cloth. It is washed several times with hot water while on the cloth and then when it ceases to turn litmus paper red, it is transferred to a beaker. 150 c.c. of water are added again, and the mixture brought again to boiling, and at this stage 50 c.c. of a five per cent, solution of caustic potash are added. The mixture should be boiled exactly for half an hour again. It is again filtered through linen, washed, and transferred to a weighed crucible. The crucible is left on the steam-bath over-night and in the morning transferred to the water-oven. When perfectly dry it is weighed, the increase of weight being due to the insoluble fibrous matter contained in three grammes. From this is sub-tracted the weight of the ash which is determined by igniting the fibrous matter iA the crucible, cooling it in the desiccator and weighing it again.</p>
+<p>(4) Oil.— Two grammes of the finely powdered cake are folded up in a piece of filter-paper, and inserted in a tube between plugs •of card ed cotton-wool ; above the upper cotton phig is placed a loosely coiled brass spiral. It is then placed in a Soxhlet fat extractor, the lower end of the extractor attached to a wide mouthed flask containing ether by a cork, and ^the upper end to a long inserted^ condenser. The ether is then kept boiling for three hours when it will have extracted all the oil from the cake, and in evaporation the whole of this oil will remain behind in the flask, and can be weighed. Estimation of Nitrogen. — This is done exactly in the sanje way as in the case of the sample of soil and of bone-meal, the analysis of which has been already described in detail. An actual analysis worked out in the following way : — (1) Moisture. —</p>
+<p>Watch-glasses+clip+oil-cake .. — -18'4287 grammes.</p>
+<p>Watch- glasses + clip + dry oil-cake . . — 1 8*1215</p>
+<p>;. Moisture in 3 grammes . . • — *3072</p>
+<p>\:. Moisture in 1 grin. . . . . • — "1024 (2) Ash.—</p>
+<p>Crucible 4- cake</p>
+<p>— 31*3252 grammes.</p>
+<p>Crucible + ash residue</p>
+<p>\:. Loss of moisture and organi</p>
+<p>— 1-8617</p>
+<p>— -9308 matter in 2 grammes ..</p>
+<p>- -1024</p>
+<p>\:. in 1 grm.</p>
+<p>Deducting loss of moisture</p>
+<p>- -8284</p>
+<p>Loss of organic matter</p>
+<p>.*. Weight of moisture and ash in</p>
+<p>— -1— '8284</p>
+<p>- *1715</p>
+<p>I grm.</p>
+<p>— '1024</p>
+<p>Deducting loss of moisture</p>
+<p>-— -0691</p>
+<p>Ash alone in 1 grm. (3) Fibre. —</p>
+<p>Crucible -i- dry fibre</p>
+<p>— 29-538 grammes.</p>
+<p>— 29-328</p>
+<p>Crucible alone</p>
+<p>— '210</p>
+<p>.. Fibre + ash in 3 grms. ..</p>
+<p>— 29-344</p>
+<p>Crucible 4* ignited residue</p>
+<p>\~- 29*328</p>
+<p>6-47%</p>
+<p>Crucible alone</p>
+<p>;. weight of ash in 3 grms.</p>
+<p>-237</p>
+<p>"194 in 3 grms. of cake.</p>
+<p>•, weight of true fibre</p>
+<p>'06466 grammes.</p>
+<p>\:. weight of true fibre in 1 grna-</p>
+<p>'1185 (4) Oil—</p>
+<p>24-838</p>
+<p>Weight of glass flask and oil</p>
+<p>24-601</p>
+<p>„ glass flask alone ..</p>
+<p>„ of &lt;Al in 2 grms. ..</p>
+<p>\:, weight of oil in 1 grm. .. (5) Albuminoids (Nitrogen). —</p>
+<p>79*3 c.c. of the standard alkali were required to neutralise 20 c.c.</p>
+<p>of the standard HsSaO, solution at the titration operation.</p>
+<p>;. An amount of N H3 corresponding to 100-— 79'3. =20*7 c.c.</p>
+<p>of the standard NaHO solution was contained in 1 grm. of oil -cake.</p>
+<p>But 1 c.o. of alkali represents "0031095 grms. of Nitrqgen and '-1)0377 58 of Ammonia.</p>
+<p>\:. 20'7 c.c. of the alkali — 20'7 X '0031095 grms. of N.</p>
+<p>= -063665 grms. (N).</p>
+<p>and 20-7 x '0037758 grms. of NH3</p>
+<p>= -07816 grms. (NEU)<sup id="fnref:p487-1"><a class="footnote-ref" href="#fn:p487-1">4</a></sup></p>
+<p>The percentage composition of the sample of oil-cake analysed</p>
+<p>6*91 was therefore —</p>
+<p>6-46</p>
+<p>10-24</p>
+<p>(1) Moisture</p>
+<p>(2) Ash</p>
+<p>(3) Fibre</p>
+<p>11-85</p>
+<p>(4) Oil</p>
+<p>(5) Albuminoids</p>
+<p>40*74</p>
+<p>(6) SoJuble organic matters</p>
+<p>23-78</p>
+<p>100-00</p>
+<p>Starch and sugar. — While analysing a sample of linseed cake for fodder, it should be noted if there is any starch or sugar in the cake, which are indicative of adulteration. Two grammes of cake may be taken in a small beaker, 100 c.c. of water added, the mixture boiled for five minutes, and then allowed to cool. One portion is to be decanted off (not filtered), when quite cold, into a porcelain basin and tincture of iodine ad,ded drop by drop. If any blue colour is noticed while stirring, the presence of starch is to be inferred.</p>
+<p>Analysis of oil-cake for manure. — If an oil-cake is used both as a fodder and manure, besides moisture, ash, fibre, oil, and albuminoids, which are found out in analysing oil-cake which is used as fodder alone, the amounts of sand, lime, phosphoric acid and potash, present in the ash, should be determined. If, as in the case of castor-cake and ma/ma-cake, the substance is not required for fodder but for manure alone, it is unnecessary to find out the proportions of oil, fibre and albuminoids in the sample, but it is very necessary to find out the proportions of lime, phosphoric acid and potash besides nitrogen, and foreign substances such as sand.</p>
+<p>After determining the percentage of ash in the usual way, the ash is dissolved in half a litre of distilled water ; each 100 c.c. representing three grammes of cake in the example given below, fifteen grammes of cake being ignited for obtaining the ash for analysis.</p>
+<p>200 c.c. of the solution (representing six 'grammes of the cake) should then be taken. Ferric Chloride is then added and ammonia to take down the jelly-like precipitate. The precipitate is washed with ammonia water. The precipitate is collected ii^ a beaker, and dissolved in nitric acid ; ammonium molybdate is added, the phosphoric acid precipitated and estimated as in the case of analysis of soil.</p>
+<p>The filtrate and washings are concentrated by boiling, and ammonium oaalate added to precipitate the lime as calcium oxalate.</p>
+<p>The filtrate and washings from the last are taken to dryness in a sand-bath, ignited on a porcelain basin, and treated as in the case of soil in estimating potash. The following example shows how an analysis of a sample of oil-cake for manure is worked out : — (1) For moisture.—</p>
+<p>Watch-glasses -f clip -J- raw cake .. .. — 25 '743</p>
+<p>Watch-glasses -f clip .. .. .. —24*743</p>
+<p>Watch-glasses + clip -f dry cake .. .. — 25*659</p>
+<p>\:. Moisture in 1 gramme . . . . '0835 — 8*35 % (2) Organic matter, &lt;kc. —</p>
+<p>Crucible + ignited cake (1 gramme) . . . . — 30*3280</p>
+<p>—84*95%</p>
+<p>Crucible alone . . . . . . — 29*4785</p>
+<p>\:. Loss on ignition . . . . . . — '8495</p>
+<p>Deducting 8*35 per cent, for moisture (3) Sand, cfcc.—</p>
+<p>Crucible* sand, &amp;c. . . .. .. —30*390</p>
+<p>Crucible alone . . ... . . — 29'327</p>
+<p>\:. Sand, &amp;c., in 15 grammes .. .. — 1*063</p>
+<p>Deducting *002 for paper ash . . . . — 1*061</p>
+<p>\:. In 1 gramme . . '0707— 7*07% (4) Nitrogen calculated as Ammonias — •</p>
+<p>Watch-glass — -cake . . . . . . — 6*7855</p>
+<p>Watch-glass alone .. .. .. —6*1866</p>
+<p>\:. The quantity taken . . . . . . — '5989 grm.</p>
+<p>50 4- 39 J c.c.=89^ c.c. of the standard caustic soda solution was required to neutralize the sulphuric acid taken \:. 100 — 89i = 10Jc.c. of standard caustic soda was replaced by ammonia coming from the *5989 grammes of the cake. But 1 c.c. of the alkali represents '0037716 grammes of ammonia. \:. 10 c.c. represents '0396018 grammes of ammonia in '5989 grammes of the cake. \:. In 1 gram of the cake, the ammonia would be '066 grammes — 6'61% — =4*43% of albuminoids. (5) Calcium carbonate.- -</p>
+<p>Crucible +CaC03 from 200 c.c.— paper ash .. —29*402</p>
+<p>Crucible alone .. .. .. —29*326</p>
+<p>\:. CaCO3— paper ash . . . . . . — *076</p>
+<p>Deducting *002 for paper ash</p>
+<p>CaC03 in 6 grammes . . . . • — "074</p>
+<p>\:. In 1 gramme . . . . *0123= 1 *23% (6) Phosphoric acid. —</p>
+<p>Crucible — Mg2 Pa 07 — paper ash . . . . — 29*4675</p>
+<p>Crucible alone .. .. .. — 29*3255</p>
+<p>\:. Mg2 Pa 07 from 6 grammes . . . . — 142</p>
+<p>Deducting *002 for ash .. . . . . — 14</p>
+<p>;. Mgj R, 02 in 1 gramme . . — *0233=2'33%</p>
+<p>Mg2 R&gt; 07 : P205 : : 2'33 : P 0&#36; in the cake.</p>
+<p>\:. P205 in the sample . . . . = 1 '49% (7) Potash.—</p>
+<p>Crucible -fppt. .. .. .. — 26'015</p>
+<p>Crucible alone ,. .. .. —25*6575</p>
+<p>;. 2K Cl. Pt C14 in 6 grammes . . —'3575</p>
+<p>\:. In 1 gramme . . — -0596=5-96%</p>
+<p>PtCl4 2KC1 : K20 : : 5-96 : amount of K20 present.</p>
+<p>;. amount of KaO present .. *• =1*15%</p>
+<p>The following therefore are the results of the analysis of the sample of the oil-cake for manure : —</p>
+<p>Moisture ... .- ... .- —8*35 per cent.</p>
+<p>* Organic matter, &amp;c. ... ... ... — 76*60 „</p>
+<p>100*00</p>
+<p>* Containing 34*43% of nitrogenous matter calculated as albuminoids, f Containing—</p>
+<p>Silicates, dec. ... ... ... — 70*7 per cent.</p>
+<p>Phosphoric acid ... ... ... — 1'49 ,,</p>
+<p>Potash ... .. ... —1-15 „</p>
+<p>CHAPTER XOVIII.</p>
+<p>ANALYSIS OF SILAGE, GKASS, &amp;c.</p>
+<p>IN analysing leaves, hay, silage and roots, some difference has to be made in the estimation of albuminoids from the method recommended for oil-cake for fodder, though the moisture, oil, fibre and ash are determined as in the case of oil-cakes. Leaves, etc., contain nitrates, amides and amines, which have little or no feeding value. True albuminoids should be separated from other nitrogen-compounds and the nitrogen in these alone estimated by one of the two processes described in connection with the analysis of soils. The separation of true albuminoids is done in the following way : —</p>
+<p>Orthophosphoric acid is put on the lid of a platinum crucible and gently heated on a triangle over a Bunsen flame. Spurting is avoided by moving about the Bunsen flame. When it becomes quite glassy, orthophosphoric acid changes into metaphosphoric acid. In this state it is put inside a beaker along with the lid of the crucible and a little distilled water to dissolve the metaphosphoric acid. Two grammes of silage, hay, or any other food-stuff of this class that is analysed, are put in a beaker, moistened with a warm phenol solution (4%), and a few drops of the metaphosphoric acid .solution are added. After a quarter of an hour 100 c.c. of the same phenol solution in a boiling state, are added, the mixture stirred, and then left to cool. The whole is then transferred to a filter, the washing being done with the help of a wash-bottle containing the same phenol solution in a cold state. The albuminoids getting coagulated by the phenol solution remain on the filter, while the non-albuminoid nitrogenous compounds pass off with the filtrate. Tite contents of the filter are then dried and the nitrogen therein estimated either by Kjeldahl's method as already described. The following figures refer to an actual analysis of a sample of silage: — Moisture. — Crucible -f powdered silage</p>
+<p>... — 30-860 Crucible alone</p>
+<p>... —29-327</p>
+<p>—•105</p>
+<p>-6-84%</p>
+<p>•533 grammes taken.<sup id="fnref:p491-1"><a class="footnote-ref" href="#fn:p491-1">5</a></sup><sup id="fnref:p491-2"><a class="footnote-ref" href="#fn:p491-2">6</a></sup><sup id="fnref:p491-3"><a class="footnote-ref" href="#fn:p491-3">7</a></sup><sup id="fnref:p491-4"><a class="footnote-ref" href="#fn:p491-4">8</a></sup><sup id="fnref:p491-5"><a class="footnote-ref" href="#fn:p491-5">9</a></sup></p>
+<p>CHAPTER XCIX.</p>
+<p>WATER ANALYSIS.</p>
+<p>THE farmer should be careful about the quality of the water he uses for irrigation or drinking purposes. The presence of nitrates is helpful for vegetation, but that of nitrates and of chlorine indicates sewage contamination, and nitrites are also injurious to crops.</p>
+<p>Distillation is the only means of getting chemically pure water. Even rain-water, which is the purest of all natural waters, contains traces of chlorides, ammonium nitrate and other solid bodies. For obtaining eight gallons of distilled water ten gallons of ordinary water should be used. This should be distilled from a copper still connected with a block tin worm. The first half gallon of distilled water is to be rejected and the next eight gallons kept.</p>
+<p>In testing the purity or adaptability of water, the following points should be noted : — (1) Total Hardness ; (2) Permanent Hardness ; (3) Chlorine ; (4) Nitrates and Nitrites; (5) Free Ammonia ; (6) Albuminoid Ammonia ; and (7) Total Residue after distillation. The points which a farmer should specially note are the chlorine, nitrates and nitrites.</p>
+<p>(1) Total hardness represents the whole amount of lime and other salts which render water hard. Clarke's soap-test is applied for determining total hardness ; 50 c.c. of water are taken in a stoppered bottle of about 200 c.c. capacity. A burette is filled with the standard soap solution, and 1 c.c. added each time and the bottle shaken. When a lather remains permanently or five minutes further addition of the solution should be stopped and the number of c.c. of the solution used read off. Then from the " Table of Hardness " the proportion of Carbonate of Lime n 100,000 parts of water, determined.</p>
+<p>(2) Permanent hardness indicates the amount of calcium and magnesium salts in a state other than carbonate. The calcium and magnesium carbonates are held in solution in water by the carbon dioxide dissolved in the water. On boiling, this gas passes off and the carbonates are precipitated, while all other salts remain unaffected. A high -degree of permanent hardness may indicate sewage contamination, showing the presence of sulphates and chlorides, both of which might be derived from sewage matter. Moreover, it is impossible to render such water potable by boiling. In estimating permanent hardness, the soap-test is applied after boiling the water, and the result noted as " permanent hardness."</p>
+<p>(3) Chlorine, as chlorides, may also indicate sewage con* tamination, though nearness to the seacalso accounts for some of the chlorine in water. 70 c.c. of the water to be tested are placed in a beaker over a sheet of white paper and brought .under a burette charged with the standard solution of silver nitrate. Two drops of the solution of potassium chromate are then added, and the silver solution carefully run in with constant stirring, until the solution in the beaker just changes from yellow to red. This indicates that all the chlorides have been precipitated as silver chloride. The red coloured silver chromate will not form until all the chlorides have been removed, but whenever this is attained, the least excess of silver golution causes the red chromate to be produced. Each cubic centimetre of silver solution will indicate "00355 grammes of chlorine per litre. The silver nitrate and potassium chromate solutions must be both perfectly neutral.</p>
+<p>(4) Nitrates and Nitrites. — The sample of water is treated with sodium hydrate and a piece of sheet-aluminium dropped in. The nitrates and nitrites are reduced to ammonia in contact with the nascent hydrogen produced and then Nessler's test applied. As nitrates are beneficial to plant life and nitrites injurious and indicative of sewage contamination, it is important to ascertain qualitatively if there are any nitrates and nitrites in the water used for irrigation and for drinking purposes. Water containing nitrates, coming in contact with sewage, the nitrates become reduced to nitrites. For nitrites the metaphenylene diamine hydrochloride test is the best. This reagent is dissolved in sulphuric acid, and a drop of it added to water supposed to be contaminated by sewage. If a yellow colour is gradually formed, the presence of nitrites is to be inferred.</p>
+<p>For ascertaining the presence of nitrates, an equal volume of strong sulphuric acid should be added to a volume of the water tested, and then a few drops of indigo sulphate solution. The solution should be heated, and if nitrates are present, it will be seen that the indigo solution is decolorized.</p>
+<p>(5) The free ammonia in water is determined by Nessler's test.</p>
+<p>(6) Albuminoid ammonia is due to nitrogenous organic bodies in the water. After the free ammonia has been estimated, by distillation with sodium carbonate, the residue remaining in the retort is heated with a strongly alkaline solution of potassium permanganate, sufficient being added to make the solution up to about 500 c.c. The nitrogenous matters undergo a limited oxidation and nitrogen is obtained as ammonia. Then Nessler's test is applied to the distilled liquor which is collected in portions of 50 c.c. The alkaline solution of potassium permanganate is prepared by dissolving 4 grammes of potassium permanganate and 100 grammes of potassium hydrate in 550 c.c. of distilled water.</p>
+<p>(7) Total residue is what remains behind after a sample of water has been evaporated.</p>
+<p><em>Scan pages 466–493 of the <a href="https://archive.org/details/handbookofindian030505mbp">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p474-1">
+<p>\: 17 : : '178 : x :. x — [Skt.] (8). Soluble salts — In the wet sample [Skt.]</p>
+<p>;. In the dry soil —</p>
+<p>97*51 : 100 : : *615 : x</p>
+<p>•615x100 *•</p>
+<p>97-51&#160;<a class="footnote-backref" href="#fnref:p474-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p480-1">
+<p>•2905 Crucible -I- lid + raw " super " (1 grm.) -30-3280 Crucible . . lid . . ignited super . . —30-0375&#160;<a class="footnote-backref" href="#fnref:p480-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-1">
+<p>grammes. (1) Moisture — Watch-glass -f clip -f- nitrate of soda . . . — 27*3725 Watch-glass + clip 4- dry salt . . . . — 27*2245 ;. Moisture in 3 grammes . . . . . . '148 Moisture in 1 gramme . . . . *04933--4'93 per cent. (2) Insoluble matter — Glass tube + stopper + paper -f insoluble matter — 13*180 Tube + stopper -I- paper . . . . — 13*832 Insoluble matter in 35 grammes . . . . — *048 \:. Insoluble matter in 1 gramme .'. — '00137 — *14 per cent.&#160;<a class="footnote-backref" href="#fnref:p484-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p487-1">
+<p>='40744 grms. of albuminoids.&#160;<a class="footnote-backref" href="#fnref:p487-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p491-1">
+<p>Crucible— dry silage</p>
+<p>... —30-755 /. Loss in 1*533 grammes Dry silage taken</p>
+<p>— 1«533 — -105— 1-428 grammes.</p>
+<p>—37-446 Fibre.—</p>
+<p>—34-446</p>
+<p>Glass + stopper + silage</p>
+<p>Glass + stopper</p>
+<p>— 12-0995&#160;<a class="footnote-backref" href="#fnref:p491-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p491-2">
+<p>grammes taken.</p>
+<p>—10-9665 Wt. of porcelain crucible 4-dry fibre Wt» of porcelain crucible alone</p>
+<p>—1-1330</p>
+<p>[Skt.] Axh.—</p>
+<p>—30-7550 Crucible— dry silage</p>
+<p>—29-4445</p>
+<p>[Skt.] Crucible— ignited residue</p>
+<p>—29-3270</p>
+<p>1-3105 org. matter, Crucible alone .-. 1175— ash in 1'428 grammes of dry silage Oil.—</p>
+<p>—37*446 Glass + stopper + silage</p>
+<p>—34-446 Glass+stopper</p>
+<p>—31-708</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p491-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p491-3">
+<p>grammes taken Flask + oil</p>
+<p>-31-922 Flask alone Albuminoids.—</p>
+<p>—36*446</p>
+<p>—34-446 Wt. of glass + stop per -f silage G lass -f stopper&#160;<a class="footnote-backref" href="#fnref:p491-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p491-4">
+<p>grammes taken. 50—43-5=93-5 c.c. of standard NaHO solution taken up for neutralising 20 c.c. of standard sulphuric acid. 6-5 c.c. of alkali represents 6*5 x 1908 grammes of albuminoids— »1279 gr. in 2 gr,</p>
+<p>.*. In 1 gramme [Skt.]&#160;<a class="footnote-backref" href="#fnref:p491-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p491-5">
+<p>'29,, The percentage composition of the sample of silage wa» therefore ; —</p>
+<p>37-76 „</p>
+<p>Moisture</p>
+<p>Fibre ...</p>
+<p>Ash (including sand)</p>
+<p>Oil</p>
+<p>Albuminoids ... . .. . 6-40 '/,</p>
+<p>Soluble carbohydrates, Ac. . . .. ... 37 92 v</p>
+<p>100-00&#160;<a class="footnote-backref" href="#fnref:p491-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. PART IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. PART IV
+</div>
+</div>
+</a>
+<a href="part-vi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. PART VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. PART VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

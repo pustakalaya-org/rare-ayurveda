@@ -1,0 +1,706 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-235881-text/part-ii.html">
+<link rel="prev" href="part-i.html">
+<link rel="next" href="parts-iii-to-ix-and-appendix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. PART II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-part-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. PART II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Report of the Army in India Committee (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-army-in-india-committee-1919-1920.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT OF THE ARMY IN INDIA COMMITTEE, 1919-1920
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. PART II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. PART II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-part-ii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 PART II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="parts-iii-to-ix-and-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Parts III to IX and Appendix
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-decentralisation-and-liaison.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART III. Decentralisation and Liaison
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv-closer-relations-between-the-british-and-indian.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART IV. Closer Relations between the British and Indian Armies. SECTION II.—Departments.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-v-conditions-of-service-in-the-army-in-india-section-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PART V. Conditions of Service in the Army in India. SECTION I.-British Officers (including Indian Officers with King's Commissions)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vi-the-territorial-force.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART VI. The Territorial Force
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vii-the-royal-indian-marine.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PART VII. The Royal Indian Marine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-viii-miscellaneous-section-i-future-conditions-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PART VIII. Miscellaneous. SECTION I.-Future Conditions of Service in the Indian Army Reserve
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ix-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PART IX. Conclusion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-part-ii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 PART II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-part-ii">Chapter 2: PART II<a class="headerlink" href="#chapter-2-part-ii" title="Permanent link">&para;</a></h1>
+<h2 id="21-part-ii">2.1 PART II<a class="headerlink" href="#21-part-ii" title="Permanent link">&para;</a></h2>
+<p>Production and Provision.</p>
+<p>The responsibility for provision and production is a question to which we have given the most earnest consideration, and regarding which we have takena great deal of evidence, both in Eugland and in India. We do not intend to enter into the arguments adduced in support of the various systems proposed for the home army, since in the first place such matters are outside the scope of our enquiry, and in the second place the problem of the most efficient method of supplying the army in India, as it presents itself to us, is different from that at home.</p>
+<p>2. The main factors which distinguish the two problems are these. In the first place there is an essential difference between the systems under which the two armies are administered. In the United Kingdom there is a civilian Secretary of State for War, responsible to Parliament, who presides over the Army Council, a body possessing collective responsibility for the administration of the army. In India, under the proposals put forward by us in Part I of this1 Report, the sole responsibility to the Governor-General in Council for command and administration will remain with the Commander-in-Chief, assisted by a small military council possessing, as such, merely advisory powers. In view ofthe very heavy burden of work which this arrangement will still leave upon the Commander-in-Chief, who will also remain an extraordinary Member of the Viceroy's Executive Council, we consider it desirable to relieve him of duties which can be performed by others.</p>
+<p>Secondly, there can be no comparison between the industrial conditions of the United Kingdom and of India. At home, provision and production are comparatively easy, since there are numbers of highly organised and efficient firms with whom orders can be placed to meet the army's requirements. In India, industrial development is in its infancy, and reliance has to be placed on a number of specialised Government factories, the administration of which presents considerable difficulties and calls for the exercise of business capacity.</p>
+<p>Thirdly, the demands of the army in India for munitions of all sorts closely affect industrial development, which it is now the policy of Government to stimulate. This factor does not exist in the United Kingdom, where army requirements in normal times represent only a fraction of the country's productive power.</p>
+<p>While, therefore, we are in favour of assimilating, so far as practicable, the system of administration at Army Headquarters in India to that in force at the War Office, we are satisfied that the conditions in India differ so widely from those in the United Kingdom that the organisation for production and provision demands an independent examination, free from those considerations which have determined the issue at home.</p>
+<p>3. Turning now to the Indian problem, we think it desirable to sketch briefly the past history of the arrangements for supply. Prior to 1906 there were two Members of the Executive Council, the Commander in-Chief, who was responsible for command and executive work, and who had under him three principal staff officers-the Adjutant-General, the Quartermaster-General, and the Principal Medical Officer-and the Military Member, also a soldier, who was responsible for the administrative work of the army, and who had under him the Director General of Ordnance, the Director-General of Supply and Transport, and the Director-General of Military Works. This Member, therefore, combined the functions of administration and supply, besides being the authority to whom the Commander-in-Chief had to refer for sanction all such proposals as required the orders of Government. Under this arrangement the Government of India had two military advisers. This system was abandoned in 1906 in favour of an arrangement under which a department of Military Supply was created and placed in charge of another soldier, with the rank of major-general, who also had a seat on the Executive Council.</p>
+<p>C29AD</p>
+<p>We do not think it necessary to enter into the merits of the controversy which resulted in this decision. In 1909 this department was abolished and the present system was introduced, under which all the work connected with the administration of the army, the formulation and execution of the military policy of the Government of India, the responsibility for maintaining every branch of the army, combatant and non-combatant, in a state of efficiency, and the supreme direction of any military operations based upon India, are centred. in one authority, the Commander-in-Chief and Army Member.</p>
+<p>4. We have already recommended, in Part I of this Report, that the Commander-in-Chief should have the sole right to offer military advice to the Governor-General in Council, and that he should have no military colleague upon the Executive Council. We consider, however, that recent experience and the changing conditions of India render it one of the first essentials of a sound organisation to relieve the Commander-in-Chief, as far as is consistent with his office, of the heavy burden which at present devolves upon him. already stated, he now has the sole responsibility for the efficiency of the army in all its branches. He exercises command over a very large force in India, and he has, in addition, considerable administrative responsibilities for the large portion of the Indian Army now employed oversens. He is the sole adviser of the Governor-General in Council on all questions of military policy, and is in supreme direction of all operations based on India. As a Member of the Executive Council, he shares with his colleagues the responsibility for all the decisions of Government, whether on civil or military matters. We believe that certain proposals put forward in this part of our Report and in Part I will, if accepted, go some way towards affording the Commander-in-Chief relief, and we now proceed to consider how it is possible further to reduce his work and so set him free to devote his time to his various duties as Commander-in-Chief, as a Member of the Government, and as sole military adviser to the Govenor-General in Council.</p>
+<p>5. It is at this point that we regret to find a divergence of opinion among the members of the Committee. The majority, consisting of Sir MichaelO'Dwyer, Lieutenant-General Sir Herbert Cox, Lieutenant-General Sir Claud Jacob, Sir Godfrey Fell, Major-General Sir Webb Gillman, and Sir Krishna Gupta, for the reasons given in paragraphs 6-16, strongly incline to the view that production and provision and the administration of the Royal Indian Marine should be entrusted to a civilian Member of the Executive Council. The minority, composed of Lord Esher, Lieutenant-General Sir John Du Cane, Lieutenant-General Sir Havelock Hudson, and Major Sir Umar Hayat Khan, favour a solution, for the reasons given in paragraphs 17-23, which places production and provision under a civilian member of the Commander in-Chief's Military Council, and the Royal Indian Marine directly under the Commander-in-Chief. O pinion of</p>
+<p>6. The majority hold that the necessary relief could not be afforded to the the majorityof the Commander-in-Chief by entrusting production and provision to a special Committee. civilian officer working directly under him as a member of the Military Council. It is claimed for this arrangement that, while relieving the Quartermaster- General of work which, having regard to his already heavy duties, he cannot conveniently perform, it would leave unimpaired the sole responsibility of the Commander in-Chief for the efficiency of the army. They do not, however, recommend the adoption of this organisation, for the following reasons :-</p>
+<p>In the first place, they do not consider that such an arrangement would afford the Commander-in-Chief sufficient relief to cuable him to discharge the many functions entrusted to him. So long as the ultimate responsibility for production and provision remains with him he cannot divest himself of all the work connected therewith, although he may delegate the administrative details to the special supply officer on his staff. There is a limit, too, to the extent to which, under any system of government, large administrative questions can be left to the disposal of a subordinate officer. Consequently all questions which, owing to their financial importance, their contentious nature, their intrinsic difficulty, or their bearing on other departments of Government, would be beyond the capacity of the supply officer to decide, would have to be referred for the orders of the Commander-in Chief, thereby adding considerably to his labours. Moreover, many questions relating to factory administration andsupply are of such importance as to require discussion in the Executive Council; and it is, they consider, very desirable to relieve the Commander in- Chief of the obligation to study and present to the Council cases which, by reason of their technical nature and their unfamiliarity, he can only master with considerable effort and at an expenditure of time which he can ill afford. The indication, are that these questions will be more numerous and more difficult in the near future. Libour questions in India, as elsewhere, are daily becoming more complex and more insistent, as evidenced by the increased frequency of industrial strikes, and will closely affect the working of the Government factories, and, indeed, all sources of production. The growth of trade unionism in India will also present difficult problems for solution. They desire to relieve the Commander in Chief of the task of handling these and many other related subjects.</p>
+<p>Secondly, under the organisation which they propose, the Commander in- Chief will still have the sole responsibility for the specifications and issue of all stores. I thal and non-lethal, required by the army, for satisfying himself that the army's requirements are fully and promptly met, for fixing scales of reserves. and for holding all stores and reserves. They do not consider that the transfer to another authority of the functions of production and provision contravenes the doctrine that the responsibility for the maintenance, training, and administration of the army should be concentrated under a single head. For example, under the existing system, the Commander-in Chief, though responsible for the efficiency of the army, can have no responsibility for the production or provision of the large quantities of stores which have now to be procured from the United Kingdom. They can see, therefore, no objection in principle to his being dependent upon an outside agency for supply in India, just as he is now dependent upon an outside agency for supply from the United Kingdom. His position in relation to the supply agency in India' will, in fact, be analogous to that of the War Office in relation to the great armament firms.</p>
+<p>Their view is that while the Commander-in-Chief should remain solely responsible for demanding what is required for the efficiency of the army, and for seeing that his demands are met, to the extent that they may have received the sanction of Government, it is essential that he should be relieved of the administrative work involved in the production and provision of supplies. They so further, and consider it undesirable that he should be in a position to concern himself with the details of this work, at the expense of his purely military duties and of his duties as a Member of the Governor General's Council, which, even with the limitations that have been proposed, are fully sufficient to occupy his whole energies. The arrangement which they advocate will, in their opinion, ensure this result; and they hold strongly that the alternative arrangement, under which production and provision would be entrusted to a member of the Military Council, would fail to afford the necesary relief to the Commander-in-Chief.</p>
+<p>It has been suggested that if provision and production were placed under a civilian Member of the Military Council, subordinate to the Commander-in-Chief, this organisation could, on the outbreak of a war of any magnitude, be formed into a separate and independent department of Government under a Member of the Executive Council. They do not consider that this would be a sound arrangement in India, which is peculiarly liable to be plunged without warning into hostilities, and where, in consequence, the bulk of the army has to be constantly maintained in a state of readiness for war. Frontier operations now involve the employment of larger forces and of greater quantities of material than used to be the case. They therefore hold that it would be wise to maintain in peace time an organisation for production and provision, capable of rapid expansion without the dislocation entailed by the creation, on the outbreak of war, of a separate department of Government and the transfer to it of these functions. 7. Other considerations which, they hold, tell in favour of entrustingsupply to an agency outside Army Headquarters and under a civilian head, are that, as was recognised by His Majesty's Government in 1906, the duties connected with supply are essentially civil in character, and are, therefore, in their opinion, more likely to be efficiently and economically performed by a department under a civilian. This consideration applies also to the administration of army factories, the personnel of which it is generally agreed should - be almost entirely civilian. Again, the creation of an agency outside Army Headquarters would relieve a number of soldiers of work which is not military in character; and would enable expansion to be carried out, on the outbreak of war, without the imposition of extra work and responsibility upon the Commander-in-Chief and his staff at a time of great stress.</p>
+<p>8. Holding, then, that it is a matter of primary importance to relieve the Commander-in-Chief of production and provision and entrust them to an agency outside Army Headquarters, they turn to the question of the nature of this outside agency.</p>
+<p>9. Under the Indian system of government, every department of Government must be placed under a Member of the Executive Council. The head of the supply agency must, therefore, be either the Member in charge of one of the existing departments of Government or a Member specially appointed for this purpose. The evidence which has been taken on this subject in India shows that it would be impracticable to hand over the responsibility for production and provision for the army to any of the existing departments of Government, or to any of the departments as they may be reconstituted as a result of the Reforms Scheme. It follows that the supply department must be administered by a separate Member of the Executive Council appointed for this purpose.</p>
+<p>10. It may be argued that the experience of 1906-09 showed that there would not be enough work to occupy a full time Member of Council. Whatever may have been the case in 1906-09 it can hardly be contended, in the light of the experience gained during the war, and of the increasing volume and complexity of the work of production and provision, that the task of supplying and equipping a large army, and of dealing with the administration of the many departments connected therewith, would not give sufficient occupation to a Member of Council. New standards have been created. Recent experience has shown the paramount necessity of rendering India more nearly self-supporting in the matter of munitions of all kinds, lethal and non-lethal, thus minimising the risks attendant upon dependence for essential stores upon the mother country, with which its sea communications may at any time be interrupted or severed. Men's eyes have been opened to the vastness of the requirements of modern warfare, to the necessity of organising the Empire's resources in peace time in such a way as to be capable, on the outbreak of war, of expansion with a rapidity and to an extent never contemplated before 1914. The need for stimulating local manufactures, and for placing the control of large purchasing operations, e.g., for textiles, foodstuffs, etc., under expert management, has been emphasized. It was the recog-nition, at the instance of the present Commander-in-Chief in India, of the supreme importance of these matters that led to the creation of the Indian Munitions Board, that is, in effect, to the partial adoption, as a temporary war measure, of the separation of functions which they now recommend as a permanent measure. It would, they think, be a retrograde measure to replace permanently under the direct control of the Commander-in-Chief the multifarious activities which have, during the war, occupied the energies of the Indian Munitions Board and its large staff. These activities impinge at many points on the civil administration of the country, and can therefore be more appropriately discharged by a civil department of Government.</p>
+<p>The situation has been altered greatly by the recent grant of free rations to the Indian Army, and the consequent necessity for making large wholesale purchases of foodstuffs and for arranging for distribution to the depôts under the control of the Quartermaster-General, and by the supply to the Indian Army of clothing in kind, in lieu of the previous system under which regi-ments made their own arrangements for clothing their men. In short, the problems of supply have become far larger and more important, from both the administrative and the financial standpoints, than they were in pre-war days.</p>
+<p>11. The majority next turn to a wholly different consideration. One of the matters which were referred for the advice of the Committee is the administration and organisation of the Royal Indian Marine. It is proposed to deal with this question in greater detail in a later Part of this Report. For the present the issue concerns the position of this service in the scheme of Indian Government and the arrangements for its administrative control.</p>
+<p>The Royal Indian Marine is at present administered by the Commander-in-Chief through the Secretary to the Government of India, in the Army Department, an official who, under the proposals put forward in this part of this Report, will disappear. There has been ample evidence to show that this arrangement, as can readily be understood, is distasteful to the service, and also, it is understood, to the Admiralty, who are interested in its efficiency. For this reason, as well as on grounds of principle, they think it desirable to relieve the Commander in Chief and Army Headquarters of all responsibility for the administration of the marine service. They anticipate that the administrative work connected therewith is not likely to decrease in</p>
+<p>There are many directions in which progress and development volume. are needed in the interests of efficiency, and indeed are demanded by Indian public opinion. There is no existing department of Government to which the administration of the marine service could suitably be transferred; but they consider that it might appropriately be handed over to the proposed new department. Much of the work relates to the administration of the dockyards, which are large workshops for construction and repairs, and execute refitting work needed by the Royal Navy in Indian waters, in addition to their work for the Indian Government. The administration of the dockyards presents problems similar in character to those involved in the administration of the ordnance and other factories. They recommend, therefore, that the administration of the Royal Indian Marine should also form part of the duties of the proposed Member of Council.</p>
+<p>12. Again, in view of the predominating importance of the army in India, to which reference has been made in paragraph 37 of this Part, they considerit desirable that it should have more than one representative in the Viceroy's Executive Council. The administration of the army will be one of the chief responsibilities, if not the most important, which will remain to the Government of India under the Reforms Scheme, and its cost at present absorbs nearly half the revenues reserved for imperial, as opposed to provincial, purposes.</p>
+<p>In other words, the responsibility for the expenditure of nearly half of the total revenues of the Government of India now rests upon the shoulders of one man, namely, the Commander-in-Chief. The amount required for the upkeep of the army has already aroused considerable criticism in the Legislative Council. It is not possible to indicate the exact share of the funds provided in the army budget which will under these proposals, be administered by the new department; but the amount will certainly be considerably inexcess of that administered by any of the other great spending departments ofthe Government of India, and covers precisely those heads of army expend ture which afford the widest scope for economy. They consider that the crea- -tion of a separate department of Government responsible for production and provision would undoubtedly result in increased efficiency and consequent economy, thus tending to minimise criticism, and that the Indian tax-payer would welcome this scheme, as affording the best guarantee that his interests are safeguarded.</p>
+<p>With these considerations in view, they think it desirable that the Commander-in-Chief, as head of the largest spending department in India, should have the assistance of a civil colleague, who would share withhim, in a clearly defined sphere, the interest in and responsibility for the welfare and efficiency of the army and the expenditure connected therewith,</p>
+<p>C29AD and assist him in demonstrating the necessity of such expenditure to the Council and the outside public.</p>
+<p>13. In arriving at their conclusions, they have not overlooked various disadvantages which may be urged against the scheme which they advocat.It has been suggested that the proposed organisation would deprive the Commander-in-Chief of the power, on his own initiative, to speed up production to suit the requirements of the moment. They consider, however, that production is more likely to be speeded up, at a time of strain, if it is under the administration of a department whose special function it will be to meet the requirements of the army, than under the present system, which throws upon the Commander-in-Chief the whole responsibility for organising the means of increasing production, at a time when his purely military duties should claim all his time and energies. It has also been suggested that, having regard to the necessary limitation of funds available for the army, there might be a risk of the civil Momber pressing upon the collective Council the needs ofhis own department for more funds; and that his demands, if accepted, would reduce the sum available for other military measures, which the Commander-in Chief might perhaps regard as more urgent or important. To this they would reply that they consider it necessary that the control of the military budget should remain in the hands of the Commander-in-Chief, who would allot to the new department such portion of the funds at his disposal as will enable it, on the basis of the ascertained cost of manufacture or purchase, to meet the needs of the army as estimated by him. They do not contemplate the possibility of the Government of India allocating to this department money which the Commander-in-Chief might need for other purposes in connection with the army.</p>
+<p>14. Lastly, apprehension may be felt that the Commander-in-Chief might find himself hampered at times in the execution of his office by differences of opinion between himself and his civil colleague. They do not think, however, that there is any real danger of this occurring. Under the Indian constitution, no one Member of Council can overrule another in matters which are within the latter's purview. Where differences of opinion occur between two Members of Council in matters which concern both their departments, the procedure for adjusting these differences is clearly laid down, and secure to the Commander-in-Chief the opportunity of laying his case fully and personally before the Council as a whole. It works, it is believed, quito smoothly in practice in the case of other departments of Government, the Members in charge of which must naturally at times view problems from different and possibly irreconcil. forage, for stores of all kinds in bulk, and for the administration of the ordnance and clothing factories, as well as of the Royal Indian Marine. The Quartermaster General would remain responsible, under the Commander in- Chief, for the holding and issuing of all military stores; for specifications and issue of all armaments, ammunition, provisions, forage, fuel, clothing, equipment, general stores and material; for fixing scales of reserves of the above to be held in depôts, garrisons, mobilisation stores and war reserve; and for local purchases of such supplies as are not provided in bulk by the new department. A table is attached outlining the organisation, which they consider would be suitable for the proposed new department, though this may require amendment in the light of experience.</p>
+<p>17. The minority of the Committee, composed of Lord Esher, Lieut-Opinion of the Minority Generals Sir H. Hudson and Sir J. Du Cane, and Major Sir Umar Hayat Khau of the Comdesire to record their disagreement with the arguments, and their dissent from mittee. the conclusions, contained in the foregoing paragraphs.</p>
+<p>They feel obliged to challenge these conclusions and arguments on the ground that the proposal based on them, namely, the setting up of a separate department for production and provision under a Member of the Executive Council, is irreconcilable with the fundamental principle of concentrating the command and administration of the army in India under the Governor-General in Council in the hands of a single responsible authority.</p>
+<p>They hold that the proposed creation of a separate Member of the Executive Council for the production and provision of military supply leads direct-</p>
+<p>They are ly to that system of dual control which was abandoned in 1909. convinced that sooner or later friction between the Commander-in-Chief and the Member of Council for production would be certain to arise, that economical use of the financial resources of the army would not be secured, and that the principle of sole responsibility for the welfare and efficiency of the army would be violated.</p>
+<p>They are enable to assent to a proposal which disregards the first principles of sound financial administration and places a Member of Council in charge of a department of State in the anomalous position of being held responsible for the expenditure of funds forming a portion of the military budget, the estimates for which were not prepared and administered under his sole authority and control.</p>
+<p>सन्यमंब जयन</p>
+<p>18. They hold that, while there are strong reasons why certain aspects of production and provision of military supply, namely, factory administration and contracts, should be under civilian control, especially under the conditions prevailing in India at the present time, this result can best be achieved by placing them under a civilian member of the Military Council of the Commander-in-Chief. They recommend that a civilian, who would be called the Surveyor-General of Supply, should be added to the Military Council as the head of a branch which will be provided with the technical officers required by military necessities. The Surveyor-General of Supply, as a member of the Military Council, would be in constant touch with his military colleagues, andwould have ample opportunity of acquainting himself both with the requirements and the administration of the army. He would have no interests divergent from those of his colleagues, and, without circumlocution or undue delay, he would be in a position to associate himself with them in the economical use of army funds.</p>
+<p>19. While they are anxious to relieve the Commander-in-Chief as far as possible from the burden that has evidently been imposed upon him of recent years, primarily owing to the special conditions that arose during the war, they are not convinced that the plan proposed by the majority is necessary to attain that result. They consider that the other means which have been recommended elsewhere in this Report should suffice to achieve this object. These other means are : the abolition of the "duality of functions resulting from the same officer being the Commander-in-Chief and Member in charge of the Army Department,"* the delegation of responsibility to the heads of branches who are members of the Military Council, the co-ordinating functions of the Secretary, and the considerable measure of relief it is proposed to afford to the Commander-in-Chief from attending the Executive and Legislative Councils.</p>
+<p>As regards the last-named they considered that further relief could be afforded if the Secretary, Army Headquarters, or one of the members of the Military Council, were authorised to attend the meetings of the Executive Council, and were empowered, when the Commander-in-Chief is absent, or whenever summoned by the Governor-General, to explain questions of military administration which are under discussion. They also recommend that the Secretary, Army Headquarters, should be a Member of the Legislative Council where, following the analogy of a Parliamentary Under Secretary in this country, he could represent the Commander-in-Chief, give explanations and take part in discussion.</p>
+<p>20. They do not agree that the system proposed by the majority is necessary in order to ensure rapid expansion of the organisation for production on the outbreak of war.</p>
+<p>They hold that any peace system which is not extravagant in establishment must necessarily be profoundly modified for a great emergency such as the recent war. The primary duty of a War Department inpeace is to organise and prepare for war, and in war to conduct war. Inpeace the War Department should be responsible for its own supply and for the accumulation of reserves. The mobilisation of industry and the concentration of national effort in a great emergency are outside its scope. The peace system should be adequate for the ordinary purposes for which the army in India is maintained and the normal contingencies that it may be expected to meet.</p>
+<p>They further hold that, under the system that they advocate, the function of production in a great emergency should be separated from Army Headquarters, and that this could be done without dislocation. The branch under the suggested Surveyor-General of Supply, plus the necessary technical services, should be detached and expanded. A plan for this should form an important part of the mobilisation arrangements, and should be the special study of the Surveyor-General of Supply.</p>
+<p>21. They also desire to draw attention to the fact that it has recently been decided not to establish a Ministry of Supply at home, mainly on the ground that the unnecessary duplication of Government departments inevitably leads to uneconomical administration, and is therefore unjustifiable.</p>
+<p>Without wishing to labour the point, and while fully recognising that conditions in India and at home are in many respects dissimilar, they wish to emphasise the desirability, where possible, of assimilating the organisation in India and at home, for the following reasons :-</p>
+<p>(a) The centre of gravity of probable military operations has shifted from West to East. In the future we must contemplate the possibility of our armies operating in the Middle East, basedpartially on India and partially on home. It is essential thatthe general headquarters of a field army should be able to work smoothly and without confusion with both the Indian and home military authorities.</p>
+<p>(b) Differences in system make it difficult for officers to pick up their work quickly when interchanged, and the importance of such interchange of officers between home and India has been frequentlv emphasised.</p>
+<p>The differences between the constitutional positions of the Secretary of State for War and the Commander-in-Chief in India do not affect this question.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">1</a></sup> What is desirable is that in each case the subordinate branches should deal with similar subjects, so that staff officers will know with whom they have to deal.</p>
+<p>22. They do not propose to reply at further length to the arguments used by their colleagues in support of the suggestion to place production and provision for the army under a separate Member of the Executive Council, because they consider the whole field of objection to be covered by the comments upon the principle involved in that suggestion which they have made in the preceding paragraphs. They are convinced that in the present circumstances of India, and having in mind the complicated changes of government upon which India is now entering, their proposal to place supply under the Com-mander-in-Chief will conduce to the highest efficiency of the army as an instrument in the hands of the civil power, by simplifying military administration, and by securing unity of control. They are of opinion that the Department for Military Production and Provision, which the majority of their colleagues propose to place under a separate Member of the Executive Council, can without essential alteration form a branch under the Commander-in-Chief, in charge of a civilian member of his Military Council. This is the course (stated in paragraph 18) which they strongly recommend should be followed. The organisation proposed is shown on the attached table.</p>
+<p>23. As regards the administration of the Royal Indian Marine, they see no reason why the arrangements proposed in Section II, paragraph 41, for the Royal Air Force should not apply equally in the case of this service, nor should they in any way conflict with the recommendations for the organisation of the Royal Indian Marine, which are made later in Part VII of this Report.</p>
+<p>Composition and Functions of the Military Council.</p>
+<p>24. In paragraph 14 of Part I of our Report we recommended the establishment of a Military Council composed of high staff officers and others, to assist the Commander-in-Chief in the performance of his administrative func-</p>
+<p>In making this recommendation we were influenced by the desire to tions. lessen the burden of work which at present devolves upon him. We now proceed to discuss the constitution of the Military Council and to define its functions.</p>
+<p>25. The Commander-in-Chief will be President, and the Chief of the General Staff, Adjutant General, Quartermaster General and Financial Adviser will in any case be members. In the absence of the Commander-in-Chief the Chief of the General Staff will preside. The remaining heads of branches, whose claims for membership of the Military Council are now for consideration. are the Director-General of Ordnance, Director-General of Military Works and Director of Medical Services.</p>
+<p>26 Our attention has been called to the fact that in the recent war general officers commanding armies in the field had attached to their staffs senior officers of high military and technical qualifications, such as the General Officer Commanding, Royal Artillery, the Engineer-in-Chief, &amp;c., who advised them on all questions in connection with the efficiency of their arm for war.</p>
+<p>27. We consider that Army Headquarters, India, would benefit by an analogous organization, and we recommend that senior officers of certain services should be affiliated to the General Staff, and that their functions should be to advise on all questions relating to their arm in war and on the training of their arm in peace and war.</p>
+<p>Four of these officers, who should hold the rank either of major-general or of colonel on the staff, should be allotted to the following branches respectively :-- cavalry, artillery, engineers and pioneers, and infantry. Suitable officers of lesser rank should, in addition to their other duties, advise the General Staff on questions concerning signals, machine-guns, tanks, gas and other armaments or equipments.</p>
+<p>C29AD</p>
+<p>28. These officers should be the means by which the training of their arm is co-ordinated throughout the army in India, and should be the responsible advisers to subordinate commanders for this purpose. They should be the eyes and ears of the General Staff, and should be assisted by officers, possessing the necessary technical experience, to enable them to give advice, from the point of view of the military user, on the armament and equipment suitable for their branch of the service.</p>
+<p>Though we propose that for the sake of convenience these otticers should be designated Inspectors we recommend that powers of independent inspection should not be given to them, and that any inspection of troops which they desire to carry out should only be done by arrangement with subordinate commanders.</p>
+<p>29. Prior to the war, the functions of the Director-General of Ordnance included the provision and maintenance of approved scales of reserves of all arms, of all kinds of ammunition, of vehicles (other than transport) and of technical equipment of artillery and engineer units: provision of gues, machine guns, small arms ammunition, technical and ordnance stores and vehicles : and inspection of the same.</p>
+<p>He was assisted in the performance of these functions by the Directors of Artillery, of Ordnance Stores and of Ordnance Inspection, and by the Director of Ordnance Factories, who was located at Calcutta.</p>
+<p>During the war these functions were curtailed by the appointment, under the Quartermaster-General, of a Director of Equipment and Ordnance Stores, a Major-General, who is responsible for the maintenance and issue of stores; and by the transfer to the Indian Munitions Board of the administrative control of the Ordnance factories.</p>
+<p>Though in 1920 the Ordnance factories were handed back temporarily to the Director-General of Ordnance, we have recommended in Section I of Part II that they should, in common with all army factories, be placed under a civilian head, who would be either a member of the Viceroy's Executive Council or a member of the Commander-in-Chief's Military Council, and who would be responsible for the production and provision of army munitions and for administering army contracts.</p>
+<p>We also consider that the maintenance of approved scales of reserves of armaments, ammunition and equipment, and their issue should devolve on the Quartermaster-General, who should also be responsible for seeing that the articles are of suitable quality.</p>
+<p>30. If our proposals are accepted, the pre-war functions of the Director- General of Ordnance will be so curtailed that we consider the appointment in India of an officer of this status is no longer required.</p>
+<p>The remaining functions are mainly technical, and we recommend that they should be performed by a Director of Armaments in the branch of the Quartermaster-General. This director would be responsible for inspection from the point of view of the purchaser, and would place his subordinate inspectors in the factories and contractors' works to watch the processes of manufacture on behalf of the purchasing department. He would also approve the finished article.</p>
+<p>This inspection would, of course, be independent of any tests which the manufacturer may consider necessary from his point of view.</p>
+<p>The inclusion of the Director-General of Ordnance in the Military Council consequently becomes no longer necessary.</p>
+<p>31. The Director-General of Military Works is responsible for-</p>
+<p>(1) The construction and upkeep of barracks and other military works in cantonments.</p>
+<p>(2) Communications, including telephones, and defences.</p>
+<p>(4) Provision of accommodation other than as in (1).</p>
+<p>His duties with reference to military engineering in connection with war have been negligible in the past.</p>
+<p>For this officer we propose to substitute-</p>
+<p>(a) An Inspector of Engineers and Pioneers, who should advise on all engineer operations in connection with war, the training of engineer and pioneer services both in peace and war, and their technical equipment.</p>
+<p>(b) A Director of Military Works.</p>
+<p>In considering this latter officer's duties we are of opinion that, though he should be responsible for plans, specifications, inspection, and the financial questions involved in the construction and upkeep of barracks and other military works in cantonments, including roads, ranges, &amp;c., the actual work of con-. struction and upkeep could in many cases be carried out by a civilian agency, as is suggested in our remarks on Engineer Services in Section IV of Part IV.</p>
+<p>As, moreover, the work in connection with telephones should devolve on the Inspector of Signals, whose appointment is suggested elsewhere in this Report we consider that those duties of the Director of Military Works which -cannot be performed by a civilian agency should be limited to :-</p>
+<p>(1) Specification of plans and scrutiny of estimates for accommodation;</p>
+<p>and inspection of buildings, etc.</p>
+<p>(2) Construction and repair of works of an important military character, such as defences, and of those roads near the frontier the upkeep of which is necessitated mainly by military considerations.</p>
+<p>(3) The holding and distribution of engineering stores, including electrical and mechanical plant.</p>
+<p>We consider that the Quartermaster-General should be able to undertake the control of this directorate without being unduly overburdened, since we recommend that he should be relieved of all responsibility for production and provision.</p>
+<p>Under the organisation now suggested, the Director-General of Military Works disappears, and no question therefore arises as to his inclusion in the Military Council.</p>
+<p>32. With regard to the Director of Medical Services, there are two alternatives : -(a) to make him a full member of the Military Council; (b) to place him under one of the principal staff officers, who, following the practice in force hitherto at home, would be the Adjutant General.</p>
+<p>We recommend that the Director of Medical Services should not be a member of the Military Council, and that he should be placed under the Adjutant General. Our principal reasons for this conclusion are that it is difficult to ensure the proper co-ordination of work at Army Headquarters unless every branch of it is placed under one or other of the principal staff officers. The number of such officers through whom the Commander-in-Chief has to work should be as few as possible.</p>
+<p>It is very desirable to put an end to the present system which permits of the Director of Medical Services, in that capacity, issuing orders in the name of the Commander in Chief without the knowledge or concurrence of the staff at Army Headquarters.</p>
+<p>We wish to add that the Adjutant General should make a point of having the Director of Medical Services with him at his periodical conferences with the Commander-in-Chief, whenever the question for discussion is of a technical, medical or sanitary character; and the Commander-in-Chief will no doubt forhis part send for and consult the Director of Medical Services whenever he wishes to ascertain his views on such matters first hand.</p>
+<p>33. We have now to consider the arrangements for the performance of the secretarial duties of the Military Council and of Army Headquarters, and the status of the officer responsible for them.</p>
+<p>Under the existing organization, there has been a high military officer holding the post of Secretary to the Government of India in the Army Department. He is responsible to the Viceroy for the proper working of the Army Department. All proposals requiring the orders of the Government of India have to be referred to him for that purpose, and he is required to examine them from the administrative standpoint and with special reference to their bearing on the general civil administration. It is his duty to see that the Rules of Business of the Government of India are observed. He has the statutory right of access to the Viceroy, whom he sees as a rule every week, and to whom he takes army cases requiring His Excellency's orders. He has the statutory right also to submit cases at any stage to the Governor General. His position is exactly analogous to that of the civil Secretaries to Government in other departments; but he has certain additional functions. For example, he is Secretary to the Government of India in the Marine Department and in this capacity administers, on behalf of the Government of India and under the direction of the Army Member, the Royal Indian Marine, the executive head of which is located at Bombay. He deals with questions relating to chaplains of all denominations in the field, and with questions affecting the pay and allowances of Roman Catholic and Wesleyan chaplains and other chaplains not on the establishment. He also controls a small section dealing with medals. He corresponds weekly with the Secretary, Military Department at the India Office. He is also a Member of the Legislative Council. Finally, he is a member of the Commander-in-Chief's Advisory Council.</p>
+<p>34. In paragraph 15 of Part I of our Report we have stated that we hold the position of the Secretary to Government in the Army Department, as it is generally understood, to be inconvenient and undesirable, as rendering possible an interference with the sole right of the Commander-in-Chief to offer military advice to the Governor-General in Council. We now recommend that this appointment should be abolished, not only on the above ground, but also because its existence conflicts with our recommendation (paragraph 14 of Part I of our Report) that the members of the Military Council should be individually responsible for the branches which they are called upon to administer. We consider that this object would be secured by providing that the Comman-der-in-Chief should delegate to them such executive powers as he may decide; and that each member of the Military Council should, in respect of the subjects pertaining to his particular branch, exercise the power of disposing of cases on behalf of the Government of India analogous to that possessed by the civil Secretaries to the Government of India, to the extent to which the Commander-in-Chief, by special or general order, may delegate such powers, and subject to the observance of financial rules. They should have the power of making unofficial references to other departments of the Government of India.</p>
+<p>They should not, however, be Secretaries or Joint Secretaries to the Government of India; orders in the name of the Government of India should not issue over their signature; nor should they have the statutory right of access to the Viceroy which is conferred on Secretaries by rules 5 and 6 of the Rules of Business of the Government of India. But we consider that, if the Viceroy desires detailed information regarding any particular case, the Commander-in-Chief should depute the head of the branch concerned to take the papers and explain them to His Excellency.</p>
+<p>35. At the same time, it is clearly necessary to provide for the maintenance of close liaison between Army Headquarters on the one hand and with the civil departments of the Government of India and with Local Governments on the other hand, and to ensure that the Rules of Business of the Government of India are observed. We also think it desirable to afford Army Headquarters assistance in connection with cases involving legislation, and in the preparation of despatches to the Secretary of State.</p>
+<p>36. For the performance of all these duties we propose that there should be a Secretary, Army Headquarters, whose functions should be :--</p>
+<p>(1) To sign and issue letters, conveying the orders of the Government of</p>
+<p>India, which have been prepared by heads of branches. The case dealing with the subject matter must be sent to the Secretary, Army Headquarters, at the same time as the draft letter or orders.</p>
+<p>(2) To issue Army Orders, Army Instructions (India), and Gazette</p>
+<p>Notifications.</p>
+<p>(5) To maintain liaison with the civil administration ; to satisfy himself that the Rules of Business of the Government of India are observed, especially with reference to the necessity for consulting such other departments of Government as may be concerned with the measures under discussion; and to call the attention of the head of the branch to any departure from these rules. Note.-In connection with the issue of letters, or orders, the branch concerned should be responsible for the policy and wording, but it should be open to the Secretary, Army Headquarters to suggest, to the head of thebranch responsible for the subject matter, any points in which the wording might be more fully or clearly expressed.</p>
+<p>(4) To arrange for and control the secretarial work of the Military</p>
+<p>Council.</p>
+<p>(5) To control the entire clerical and subordinate establishments of Army</p>
+<p>Headquarters.</p>
+<p>(6) To render assistance in the preparation of despatches to the Secretary of State.</p>
+<p>All communications intended for Army Headquarters will be addressed to the Secretary, Army Headquarters, who will distribute them to the appropriate branch or branches. 37. In view of the predominating importance of the part which the armyin India plays in the administration of the country, of the large share which it absorbs of the public revenue, and of the numerous ways in which its welfare, contentment and efficiency react upon the whole body politic, we consider that the Secretary, Army Headquarters should be an official of high status and wide administrative experience. We also recommend that he should be a civilian. It would not, in our opinion, meet the administrative requirements of the case to make him merely the Secretary to the Military Council, and as such subordinate, in a sense, to the high staff officers who constitute that Council. We therefore propose that he should be a member of the Military Council, and that his full designation should be "Civil Member and Secretary, Army Headquarters." He should be appointed by the Viceroy in consultation with the Commander-in- Chief. He should not have the statutory right of access to the Viceroy, but we anticipate that the Viceroy will desire to see him at regular intervals in order that he may keep His Excellency in touch with those aspects of army Administration which affect the general civil administration, and the relationsbetween the army and the various Local Governments. We consider that this procedure has many advantages, and that it is open to none of the objections of principle which can be urged against the present system, under which the Secretary in the Army Department, himself a soldier of high rank, has the statutory right to take army cases to the Viceroy, and to tender advice on them which may not be in consonance with the views of the Army Member.</p>
+<p>38. Our recommendations regarding the future administration of the Royal Indian Marine will be found in Part VII of this Report. The other non-secretarial duties hitherto performed by the Secretary in the Army Department should, we consider, be reallotted by the Commander-in-Chief among the Army Headquarters Staff. C29AD</p>
+<p>39. We have thus arrived at the following as the composition of the Military Council :-</p>
+<p>The Commander-in-Chief.</p>
+<p>President</p>
+<p>The Chief of the General Staff.</p>
+<p>The Adjutant-General.</p>
+<p>The Quartermaster-General.</p>
+<p>Members</p>
+<p>The Financial Adviser.</p>
+<p>UThe Civil Member and Secretary, Army</p>
+<p>Headquarters.</p>
+<p>If the proposal made in paragraphs 17 to 23 of this Part is accepted, it. will of course involve the inclusion of a Surveyor-General of Supply in the Military Council.</p>
+<p>40. Functions of the Military Council.-The Council can have no collective responsibility. We consider that, with reference to the duty of assisting the Commander-in-Chief in the performance of his administrative functions, the following classes of cases should be referred for discussion by the Military Council :-</p>
+<p>(i) All important cases which require the sanction or orders of the</p>
+<p>Secretary of State, except cases which only require such sanction or orders under financial rules.</p>
+<p>(ii) All cases which, by reason of their intrinsic importance or their bearing on the general administration of the country, or likely to necessitate consideration eventually by the Governor-General in Council.</p>
+<p>(iii) All cases which the Commander-in-Chief may decide should be brought before the Military Council.</p>
+<p>In addition, it should be one of the principal duties of the Military Council to watch the progress of military expenditure, with a view to securing the economical use of army funds: to prepare, and maintain up to date, a comprehensive programme of schemes for the welfare and improvement of the army; and to advise regarding the order in which these schemes should be financed, with reference to the funds available.</p>
+<p>The functions of the present Advisory Council will be merged in those of the Military Council as now outlined.</p>
+<p>41. We have not bither to dealt with the position at Army Headquarters of the Military Secretary and of the Air Officer Commanding the RoyalAir Force in India. We consider that the Military Secretary should not infuture be a personal staff officer of the Commander-in-Chief, who should,howe A. D. O.'s. We recommend that the Military Secretary should be the head of a separate branch, should work directly under the Commander in Chief and should not be a Member of the Military Council. We note that he is now ex-officio secretary to the recently instituted Selection Board, and we consider that this should always be one of his functions. He should also maintain the list and records of officers qualified for staff appointments.</p>
+<p>We recommend that the Air Officer Commanding the Royal Air Force should have direct relations with the Commander-in-Chief, to whom he should be responsible, as he is now, for the efficiency of the Air Force in India. He should administer the budget of the Air Force, subject to the general controlof the Commander-in-Chief. He should be permitted to correspond direct with the Royal Air Force authorities in England on technical subjects, including the supply of technical stores for which provision has been made in his budget or for which special sanction has been obtained.</p>
+<p>If hereafter the strength of the Royal Air Force in India increases to a degree which is likely to render this arrangement unsuitable, the position of the Air Force and its commander will require reconsideration.</p>
+<p>As regards the Royal Indian Marine, it will be seen that the minority recommend that it should be administered directly under the Commander iv- Chief. If, on the other hand the view of the majority prevails, the Royal Indian Marine will be placed under the proposed new Member of Council.</p>
+<p>Military Finance.</p>
+<p>42. Financial Advice and Control at Army Headquarters.-We have examined the system now obtaining in India, under which financial advice is given and control is exercised by an officer of the Finance Department, situated at Army Headquarters, and acting in the dual capacity of representative of theFinance Member and of Financial Adviser to the Commander-in-Chief. We have also compared it with the system in force at the War Office, under which responsibility for the compilation of accounts, for audit (other than Treasury audit), and for financial control, is centred in the Assistant Financial Secretary, who is an officer of the War Office and not of the Treasury.</p>
+<p>The evidence which we have received indicates that the system in force in India, which was adopted on the recommendation of Lord Kitchener, is well suited to the conditions of Indian army administration. We agree, and recommend its continuance.</p>
+<p>We do so the more readily because we understand, firstly, that the Financial Adviser considers himself, and is regarded by the military heads of branches, as a colleague and not as a hostile critic; secondly, that he abstains from offering advice on the purely military aspects of matters with which he has to deal ; and, thirdly, that in cases where the Financial Adviser finds himself unable, on financial grounds, to advise the acceptance of a proposal putforward by the military authorities, the Commander-in-Chief has the final opportunity of considering the grounds of the Financial Adviser's objection, and of stating his own views, before the case is submitted to the Finance Member. Subject to this second condition, we consider that the more closely he is kept in touch with the daily work of Army Headquarters and the policy of the Commander-in-Chief the greater will be his usefulness.</p>
+<p>If our proposals for the creation of a Military Council are accepted, we recommend that the Financial Adviser should be a member of that Council.</p>
+<p>43. Financial assistance to branches at Army Headquarters.-During the war financial officers were posted to certain branches at Army Headquarters with the object of assisting the military authorities in the financial side of their work. This arrangement was not altogether satisfactory, since it was not obligatory on the military authorities to consult their attached financial officers. The financial officers, too, had no definite powers or responsibility and were merely required to offer advice in cases which were referred to them for that purpose.</p>
+<p>44. We recommend that there should be, in each of the principal spending branches at Army Headquarters, a financial officer who should have definite functions and responsibilities assigned to him. These officers should be subordinate to the Financial Adviser and work in close co-operation with him and the Military Accountant-General. They should have the title of Deputy Financial Adviser. There should be one such officer, with a suitable staff, in the Adjutant-General's branch, and two in the Quartermaster-General's branch, of whom one should deal solely with Military Works. This latter appointmentwill entail the abolition of the special appointment of Examiner, Military Works Accounts, and a complete reorganization, which we think very desirable, of the expenditure and accounts procedure of the Military Works Services.</p>
+<p>It will be the duty of these Deputy Financial Advisers to help the executive in the administration of the grants placed under their control (regarding which we make certain recommendations later), and for this purpose they will have to maintain the necessary statistics. For example, the Deputy Financial Adviser in the Adjutant-General's branch will require prompt information regarding the progress of expenditure on the pay and allowances of regimental units and other formations and regarding variations in the strength of troops in India. Every month he should place before the Adjutant-General a statement showing whether, apart from any new measures for which provision was not made in the budget, the progress of expenditure and the strength of troops actually on duty in India indicate the probability of an excess over the budget grant or a saving in it. If there is an excess, it will be his duty to bring it promptly to notice, with a view to an additional grant being obtained from Government, if it cannot be met by reappropriation. In the event of a saving, the money will be available for reallotment on fresh expenditure according as the Commander-in-Chief, with the advice of the Military Council, may decide. For example, it may be utilised to meet excesses under other grant heads, or to finance new schemes which have been approved and for which no provision exists in the budget.</p>
+<p>The Deputy Financial Adviser in the Quartermaster-General's branch will require efficient assistants, termed Assistant Financial Advisers, to watch the expenditure of the various Directors under the Quartermaster-General. These assistants should also be in charge of the expenditure on grass farms and dairy farms, and on mechanical transport workshops, and will be responsible for seeing that cost accounts are properly maintained. In the same way there should be a Deputy Financial Adviser attached to the Royal Air Force who should also be responsible for seeing that cost accounts are maintained in its manufacturing establishments. Each of these Deputy Financial Advisers will also be responsible for assisting the head of the branch in framing his budget estimate.</p>
+<p>45. Financial arrangements in connection with Production and Provision .- It will be seen from Section I of this Part that alternative arrangements have been suggested for the administrative control of the army factories, of contracts for purchases of supplies of all kinds in bulk, and of the Royal Indian</p>
+<p>Whichever of the two systems he adopted, we recommend that there Marine. should be a separate Controller at the headquarters of Government, who will maintain the accounts of ordnance factory expenditure, and will also function as a Deputy Financial Adviser, and will render assistance to the executive in the financial administration of the factories. He should pay special attention tothe proper maintenance of cost accounts. A second Controller, with similarduties, may be required in connection with the clothing factories be found possible for one Controller to exercise his functions in respect of both groups of factories.</p>
+<p>A system was introduced, with effect from the 1st April, 1919, under which separate finance and accounting offices were established in each of the ordnance factories, with a central office attached to the headquarters of the Director of Ordnance Factories. The function of these offices was to maintain cost accounts, to furnish statistics connected with these accounts to the factory superintendents and to the Director of Ordnance Factories in such a manner as would be of the greatest assistance to the administration, and to help the administration in the preparation of estimates and with all financial work generally. We consider that these arrangements are satisfactory and should be extended to the clothing factories as soon as possible.</p>
+<p>With regard to the contracts for the purchase of stores and supplies of all kinds, we recommend that the accounts and audit should be concentrated under a Controller at headquarters, whose financial advice should be at the disposal of the authority responsible for making the contracts.</p>
+<p>As regards the Royal Indian Marine, under whatever Member of Council the supreme control may be placed, the greater part of the administrative work will be in the hands of the Director, whose headquarters will be at Bombay. He will require financial assistance, and we recommend that he should have attached to his office a Controller, who should not only maintain the marine accounts, including those relating to the dockyards, but should also discharge the duties of a Deputy Financial Adviser.</p>
+<p>46. Financial advice in Commands and Divisions.-At present financial advice in Commands and Divisions is given by the Deputy Military Auditors- General, who are located at the headquarters of the Commands, and by the Divisional Controllers of Military Accounts respectively. If it he found possible hereafter to delegate to the commanders of these formations wider administrative powers, it may be found necessary to appoint whole-time financial advisers to assist them in the exercise of these powers. For the present, however, we do not consider this necessary, since there would not be sufficient work to occupy fully officers who had no other duties to perform. We recognise that it is possibly open to objection to combine the functions of accounts and audit with those of financial advice, and that officers of the Military Accounts Department have hitherto had no opportunities for obtaining higher financial training, and for this reason cannot be altogether satisfactory in their capacity as Financial Advisers. We consider, however, that the arrangements which we have mentioned for attaching Deputy Financial Advisers and Assistant Financial Advisers to the several branches of Army Headquarters will afford the necessary training to a considerable number of officers of the Military Accounts Department, who will thus be well equipped in the future to render financial assistance to commands and divisions.</p>
+<p>47. The Military Accountant-General.—We do not propose any change in the present arrangements under which the Military Accountant-General works under the Financial Adviser at Army Headquarters and in the closest co-operation with him. The Military Accountant General's main function, apart from administering the department of which he is the head, should be to see that the estimates are prepared, and the accounts maintained, in such a form as will be of the greatest help to the military authorities and to the Finance Department of the Government of India.</p>
+<p>We have carefully considered whether the Military Accountant-General and his department should not come directly under the control of the Comptroller and Auditor-General, who would thus have the same administrative relations with this department as he now has with the Indian Finance Department. We think, however, that the balance of advantage lies in retaining the present system, which ensures that the Financial Adviser is kept closely in touch with, and exercises, under the Finance Member, a certain measure of control over, the department which deals with the pay and audit arrangements of the army in India. This system enables the Commander-in-Chief to obtain information without delay regarding defects in these arrangements which react unfavourably on the contentment and efficiency of the army, and to ensure that action is taken to remedy such defects. This would prove more difficult if the responsibility for the work of the Military Accounts Department were removed from the Financial Adviser, and placed under the Comptroller and Auditor General, who is not so casily accessible, and in fact does not accompany the Government of India and Army Headquarters to Simla during the summer months.</p>
+<p>Moreover, to divorce the Financial Adviser from all responsibility for the work of the Military Accounts Department would result in a weakening of his control over military expenditure. The evils of such an arrangement have been apparent during the last few years in respect to Military Works expenditure, which has been brought to account by an officer directly subordinate to the Comptroller and Auditor-General, and not subordinate to the Financial Adviser.</p>
+<p>We are, however, impressed by the desirability of securing that the Comptroller and Auditor-General shall exercise more definite authority over the audit staff of the Military Accounts Department. At present he has no direct relations with the personnel of the Military Accounts Department, even those employed on purely audit duties. We understand that the question of the method by which the Comptroller and Auditor-General should exercise his responsibility for the audit of all public expenditure in India is at present under consideration by the Government, and we have no desire to anticipate or prejudge the conclusions at which they may arrive. But, even though no fundamental changes may result from this examination of the matter, we consider that the Comptroller and Auditor-General should at least have a voice C29A D in the selection and posting of the Military Deputy Auditors-General, and should have under his direct administrative control a sufficient number of senior audit officers whether military or civil, to enable him to satisfy himself by test audits regarding the correctness and completeness of the audit of military expenditure.</p>
+<p>48. Preparation of the military budget.-The rules which govern the preparation of the budget estimates are contained in paragraphs 28 to 36 of Army Regulations, India, Volume III. We consider that the present procedure is not satisfactory. The chief defect in the system is that the bulk of the work of preparing the estimates devolves either upon the Controllers of Military Accounts in divisions, e.g., in respect to pay charges, ecclesiastical charges, miscellaneous services, conveyance by road, river, sea and rail, rewards for military services, pensions and receipt grants; or upon the departmental officers at divisional headquarters, e.g., upon the Assistant Directors of Supply and Transport of Divisions in respect to supplies of food and forage, transport and compensation for dearness of food, and upon the Deputy Directors ofMedical Services of Divisions in respect of medical services. The heads of branches at Army Headquarters are only responsible for preparing so much of the budget estimates as refer to the personnel of their own branches, and, in the case of the Quartermaster-General, the cantonment budget.</p>
+<p>Certain Directors prepare their own estimates; but though several of them work directly under the Quartermaster-General, he is not responsible for scrutinizing the consolidated budget of the departments and services which he administers</p>
+<p>49. Another defect is that, although in the budget the grants are shown as at the disposal of various military authorities, in practice the latter do not really administer the grants thus allotted to them. For example, the grant for the pay charges of troops is shown in the budget as under the control of general officers commanding divisions and independent brigades. In practice these officers have no power to administer this grant nor to utilize savings in pay charges to meet other expenditure. The budget is to this extent misleading and fails to represent the facts correctly.</p>
+<p>A third defect is that estimates are not prepared with sufficient accuracy, and frequently fail to take into account consequential expenditure in other directions. For instance, it sometimes happens that a scheme for administrative reorganization, placed before Government by the branch concerned, ignores the expenditure which will result from the provision of the necessary buildings.</p>
+<p>50. The present form, too, of the military accounts renders it impossible to ascertain readily what is the cost of a particular arm of the service or of a particular formation. For instance, it is not possible to say what is the total cost to Government of the mechanical transport service, since all charges on account of stores and equipment and food, etc., are lumped together under the prescribed grant heads of the supplying departments (Supply and Transport, Clothing, Ordnance, etc.), and these grant heads do not indicate how much of the provision refers to the supply of stores and equipment to the mechanical transport.</p>
+<p>51. We recommend that the heads of the principal departments of the army should prepare their own budgets for all the services and departments which they administer, receiving for this purpose assistance from the Deputy Financial Advisers who we have proposed should be attached to their branches.</p>
+<p>52. Not only do we wish to impose upon the heads of branches the responsibility for the preparation of their budget estimates, but we also desire to make them directly responsible, under the Commander-in-Chief, for the administration of the grants allotted to them. The budget grants should be definitely allotted to the authorities responsible for the various services. Portions of the grants should be reallotted, under the general control of the head of the branch, to the various Directors. For example, the grant for mechanical transport should be administered, under the Quartermaster-General, by the Director of Mechanical Transport, the grant for the purchase of animals by the Director of Remounts, etc. The budget should be so framed as to show clearly the amount of grant at the disposal of each officer.</p>
+<p>53. The military budget ordinarily offers little scope for reappropriation of funds. During the war, a large sum of money was provided annually as a reserve to meet unforeseen expenditure, other than that entailed by active operations. We do not recommend the continuance of this system, which weakens the control of the Commander-in-Chief over military expenditure and affords less incentive to the spending authorities to keep their expenditure within their</p>
+<p>We consider that greater elasticity will result if our proposal is adoptgrants. ed to make the heads of branches responsible for administering their own grants. It will be their duty to watch the progress of expenditure of thesegrants, with a view to effecting savings, which can then be utilised, under theorders of the Commander-in-Chief, to meet excesses under other gra or to finance new schemes. In order that full advantage may result from this system, it is essential that the accounts shall be maintained in such a form as will afford prompt and regular information regarding the progress of expenditure.</p>
+<p>At present the military accounts system is defective in this respect, but we understand that steps are being taken to improve it.</p>
+<p>54. We also consider it very desirable that information should be promptly and readily afforded to the Government of India regarding the progress of expenditure at home in connection with indents for stores, etc. Great inconvenience is caused by the fact that such information is not furnished until towards the close of the financial year, and then only in such a condensed form as to afford little assistance.</p>
+<p>55. We also recommend that there should be a " block vote " for each arm of the service, fighting and ancillary. For example, in the case of regimentalunits, there should be a “block vote” for their pay, food and forage, clothing and equipment. Similarly, in the case of the Royal Air Force or of the mechanical transport, there should be a "block vote" for pay, food, clothing, equipment and stores. After these "block votes" have been settled, the sums should be distributed among the prescribed budget heads, e.g., the various sums allotted for food and forage should be brought together under the appropriate grant head, viz., " Grant 4-Supply and Transport," and all the sums allotted for clothing should be brought together under "Grant 6-Clothing." There should, however, be an appendix to the budget, showing under one head the total sum of money allotted for each arm of the service under the various heads.</p>
+<p>56. With regard to purely manufacturing concerns, such as the ordnance and army clothing factories, the procedure to be adopted in allotting budgetgrants should, we consider, be as follows. Each administrative authority at Army Headquarters who requires stores from the factories, e.g., the Quartermaster-General in respect of clothing and equipment, and the Air Officer Commanding in respect of the service under his control, will allot an appropriate portion of his " block vote " to the authority which supplies the articles</p>
+<p>The aggregate of these allotments will, in the budget, be placed at required. the disposal of that authority, who will arrange his programme of manufacture accordingly and will reallot the necessary sums to the various factories. Any additional indent on a factory, or the cancellation of any indent already passed on to it, will be accounted for by a simultaneous addition to, or reduction in, the funds placed at the disposal of the factory.</p>
+<p>57. We suggest that it might afford a direct incentive to the economic administration of the factories if savings (within certain defined limits) effected in the "on-costs" during the course of the financial year (but not savings due to unforeseen reductions in the cost of raw materials, etc.) should be available. for expenditure, during that year or within a reasonable period after its close, or the improvement of their working and efficiency. We attach great importance to this recommendation, and we consider that, if it is adopted and if cost accounting is efficient, it will result in considerable economies in manufacturing costs. It will also benefit the army, as the lower "on-costs" of manufacture of an article effected in any year will reduce the price charged to the army for that article in the following year. If at any time a factory is unable to use the savings resulting from economical management, the money will be available for reallotment. The rate of " on-costs " to be provided in the budget in respect of all articles manufactured in ordnance or army clothing factories should contain a reasonable allowance, on a percentage basis, for depreciation of machinery and plant; and this sum should be at the disposal of the factory authorities to expend at their discretion on repairs and replacements.</p>
+<p>We think that a similar system, under which savings in "on-costs" should be available for expenditure on improvements, should also be applied to grass and dairy farms.</p>
+<p>We understand that many of the proposals outlined in the preceding paragraphs have already received the approval of the Government of India, and we think that they should be introduced at an early date.</p>
+<p>58. If it be decided to adopt the proposal to entrust production and provision, and the administration of the Royal Indian Marine, to a separate Memberof Council, we recommend that the spheres of financial responsibility of this Member and of the Commander-in-Chief respectively should be defined as follows.</p>
+<p>When the military estimates for the following year are being prepared, the Commander-in-Chief will furnish his colleague with an estimate of the quantity of munitions, stores, clothing, foodstuffs and forage which the army will require, indicating where possible the approximate dates at which delivery should be made. The Member in charge of the Department of Munitions and Marine will then inform the Commander-in-Chief of the estimated cost of these various supplies. He will base his estimates on the ascertained cost of manufacture during the current year, modified if necessary with reference to such factors as probable alterations in the cost of raw materials, etc., and in the case of purchased articles by the anticipated trend of market prices. These estimates will be incorporated under the appropriate grant heads in the military budget estimates. When the budget estimates are finally accepted and passed, the Commander-in-Chief will transfer to the Member for Munitions and Marine the whole sum included in the budget for production and provision, and this amount will be administered by that Member, subject to the usual control of the Finance Department.</p>
+<p>If in the course of the financial year it is found that savings (other than those referred to in paragraph 57) can be effected-for example, through an unforeseen fall in prices of foodstuffs or a reduction in the quantities of food or other articles required by the army-these savings will be replaced at the disposal of the Commander in Chief for expenditure on other objects. If, on the other hand, an unforeseen rise in the price of purchased articles or of raw materials, such as textiles, appears likely to cause an excess over the sum allotted to the Member for Munitions and Marine for the purpose of supplying the army's requirements, the latter will report the circumstance to the Commander-in-Chief, who, unless he is prepared to meet the deficiency from savings under other grants, will, with the assistance of his colleague, approach the Government of India for an additional grant. If the Commander in-Chief in the course of the year finds that he requires larger quantities of supplies than he originally estimated, it will be necessary for him to obtain, either by reappropriation or by an additional grant from Government, the requisite funds and to place them at his colleague's disposal.</p>
+<p>59. If the administration of the Royal Indian Marine is transferred to the proposed Department of Munitions and Marine, we recommend that the Marine budget should be entirely separated from the Military budget, and be solely administered by the Member in charge of that department.</p>
+<p>60. We recommend that the Financial Adviser at Army Headquarters should also be the Financial Adviser to the proposed Department of Munitions and Marine, in which he will be represented by a competent Deputy Financial Adviser. This arrangement, which we have ascertained will be practicable, will secure the closest liaison in matters of finance between Army Headquarters and the new Department, and will enable the Financial Adviser to exercise general control over the whole military and marine expenditure, and to ensure that the necessary adjustments, to which reference has been made, are carried out without friction or delay.</p>
+<p>61. Pay arrangements.--We have received evidence showing that great dissatisfaction at present exists with regard to the arrangements for disbursement of pay to officers and men of the army in India. We recognise that many of the complaints are due to a partial breakdown of the system under the abnormal strain of war conditions, the shortage of accounts establishments and the employment of a large body of untrained officers and clerks. But the inevitable delays incidental to the war do not wholly account for the universal feeling of dissatisfaction which prevails at present. We consider that the main defect of the present system is that the accounts of officers and men are prepared, as a rule, at a great distance from the station at which they are serving. This inevitably causes delay and gives rise to misunderstandingswhich could be promptly and easily removed if there were closer relationsbetween the individuals concerned and the disbursing authorities. We have learnt with satisfaction that the Government of India propose to make a radical change in the system under which accounts are prepared. In future there will, we understand, be traine! military accounts clerks attached to each unit and formation. These clerks will prepare the pay accounts of the officers and men. which will thereafter be sent to a disbursing centre for the issue of a cheque. This cheque will be issued without waiting for audit of the claims, the audit being taken up after payment, and any overpayments or short payments adjusted in the next bill. The clerks of the Military Accounts Department will also assist the regimental authorities in the maintenance of proper accounts of regimental stores and equipment. The proposed arrangements appear to us to be a great improvement on the existing system, and will have the further advantage of relieving regimental officers of much office work and correspondence, which now take up time which should be spent in training the men. We consider that staff officers should prepare their own salary bills, which, after payment by the disbursing office, should be subjected to audit in the ordinary course.</p>
+<p>We understand that the arrangements sketched above for the disbursement of pay will not affect the system under which pay is drawn in the field in the form of advances, and the accounts are maintained at the base; and we hope that, in so far as may be practicable, efforts will be made to ensure that any divergence between the peace and the war systems will not involve the risk of dislocation and breakdown on the outbreak of war.</p>
+<p>62. Audit of pay and allowances.-We have also received numerous complaints regarding the minuteness and rigidity of audit, and we consider that there is considerable justification for these complaints. It must, however, be remembered that the primary duty of an auditor is to apply the strict letter of the regulations to all claims with which he has to deal; and although it must be admitted that the audit by the Military Accounts Department has, especially prior to the war, been unduly narrow, and has perhaps sometimes exceeded its proper functions, we consider that the principal reason why so many disputes occur between the audit authorities and the individuals whose claims come under their review is that the Army Regulations, India, dealing with pay, allowances, leave, pensions, etc., are hopelessly complex, bristle with anomalies, and are often obscure, if not positively contradictory. We hope that certain recommendations, contained in other parts of this Report, will render possible a considerable simplification of these regulations; and we recommend that, if our proposals are accepted, the task of revising them be taken up without delay.</p>
+<p>63. Revision of Regulations.-We go further, and recommend that the revised regulations should be framed on different lines and in a different spirit. In our opinion, one of the main defects of the existing regulations on these subjects is that they attempt to provide by rule for every contingency which</p>
+<p>We consider that the method to be followed in revising them may occur. should be that the regulations should, in addition to showing clearly the rates of pay, etc., and the conditions of service, lay down broad principles and leave their application to exceptional cases to be decided, on the merits, by competent financial authority. We recognise that it is impossible to make the Army Regulations, India, as brief and simple as the corresponding regulations at home. C29AD The causes which lead to the volume and complexity of the regulations in India are that there are both British and Indian troops serving under different conditions as regards pay, promotion, etc.; that there are various services which are manned partly by officers belonging to Home establishments and partly by officers belonging to Indian departments; and that Indian service, unlike service at home, renders long periods of furlough necessary, and these in turn necessitate elaborate rules governing furlough allowances and the acting arrangements in place of officers absent on leave.</p>
+<p>With regard to the spirit in which the regulations should be conceived, we consider that the fault of the present system is that, generally speaking, the regulations appear to be framed on the assumption that every individual will endeavour to take advantage, whenever possible, of the Government which he serves, and that the regulations must therefore be so rigidly worded and must contain so many safeguards as to defeat this object. This spirit of distrust on the part of the Government has, perhaps inevitably, led to a regrettable tendency on the part of officers to put forward claims and demands in excess of their dues, in the hope that they will be passed. Thus the relations between the Government and a large body of its servants are, in thi most unsatisfactory. We consider that serious disciplinary notice should be taken of any attempt to evade the rules or to take unfair advantage of them. But we believe that far better results will be obtained if the regulations are framed in a spirit of trust, and on the assumption that the individuals whose pay and allowances and privileges are governed by them are honourable mer. who will not attempt to obtain more than is their just due.</p>
+<p>64. Summary of recommendations.-It will be convenient to summarise the recommendations put forward on the subject of military finance. They are :-</p>
+<p>(a) That the system under which financial control is exercised at Army Headquarters should be continued.</p>
+<p>(b) That the Financial Adviser should be a Member of the Military Council. (c) That there should be a Deputy Financial Adviser in each of the principal spending branches of Army Headquarters and in the Royal Air Force, with functions as described.</p>
+<p>(d) That, whatever arrangement is made for production and provision, there should be at headquarters a Controller of Ordnance Factory Accounts, who would also act as Deputy Financial Adviser to the authority responsible for administration. This Controller's functions might extend to the clothing factories; but, if this is not found practicable, there should be a separate Controller for the latter.</p>
+<p>(e) That the system under which separate finance and accounting offices are attached to the ordnance factories should be extended to the clothing factories.</p>
+<p>(f) That the accounts and audit relating to contracts should be concentrated under a Controller at headquarters, who should also act as Deputy Financial Adviser to the administrative authority.</p>
+<p>(g) That a Controller should be attached to the office of the Director, Royal Indian Marine, at Bombay, to maintain the marine accounts and to act as Deputy Financial Adviser to the Director.</p>
+<p>(h) That for the present no change should be made in the arrangements under which financial assistance and advice are given in commands and divisions.</p>
+<p>(i) That no change should be made in the status and duties of the Military Accountant-General.</p>
+<p>(j) That the Comptroller and Auditor-General should exercise more definite authority over the audit staff of the Military Accounts Department.</p>
+<p>(k) That the responsibility for proparing their estimates and administering their grants should be definitely placed on the heads of branches at Army Headquarters and on the officer commanding the Royal Air Force.</p>
+<p>(1) That the military accounts should be maintained in such a form as will enable the heads of branches to watch the progress of expenditure, with a view to savings being made available for other objects.</p>
+<p>(m) That prompt information should be afforded to the Government of India regarding the progress of expenditure at home on stores, etc.</p>
+<p>(n) That there should be a block vote for each arm of the service and for the Royal Air Force.</p>
+<p>(o) That savings effected in the "on-costs" of factories should be available for expenditure on the improvement of the factories.</p>
+<p>(p) That the spheres of financial reponsibility of the Commander-in-Chief and the Member for Munitions and Marine (if this department is formed) should be defined on the lines indicated.</p>
+<p>(q) That the Financial Adviser at Army Headquarters should also be the Financial Adviser to the proposed Department of Munitions and Marine.</p>
+<p>(r) That a radical change, on the lines proposed by the Government of India, should be made in the system under which pay is disbursed.</p>
+<p>(a) That the regulations dealing with pay, allowances, leave, pensions, etc., should be revised.</p>
+<p>ESHER.</p>
+<p>M. F. O'DWYER.</p>
+<p>H. V. COX, Lieut-Gen.</p>
+<p>CLAUD W. JACOB, Lieut.-Gen.</p>
+<p>H. HUDSON, Lieut.-Gen.</p>
+<p>G. FELL.</p>
+<p>WEBB GILLMAN, Major-Gen.</p>
+<p>प्रमेव जय</p>
+<p>UMAR HAYAT.</p>
+<p>K. G. GUPTA.</p>
+<p>I agree with my colleagues except that I consider that the Financial Adviser should be an official of Army Headquarters, and not of the Finance Department, and that, if a separate Department is set up for Supply, the same official should not act as Financial Adviser to the Commander-in-Chief and the Supply Member.</p>
+<p>J. P. DU CANE, Lieut.-Gen.]</p>
+<p>C. M. WAGSTAFF, Colonel, Secretary.</p>
+<p>19th May 1920.</p>
+<p>Assistance in preparation of training manuals.</p>
+<p>Policy in respect of scales of armament and equipment.</p>
+<p>Administration of theGeneral Staff branch, andof grants for above</p>
+<p>Advice on training,organization, scale anddesign of equipment. Administration of the Royal Air Forceand of the grants for it. AIR OFFICER COMMANDING ROYAL</p>
+<p>DISTRIBUTION OF DUTIES AT ARMY HEADQUARTERS. AIR FORCE.</p>
+<p>Administration of theAdjutant-General's branch,and of grants for aboveservices.</p>
+<p>JUDGE ADVOCATE-GENERAL.</p>
+<p>Alfiliated to theAdjutant-General's Depart-</p>
+<p>Organizing, recruiting.maintaining andmobilizing the militaryforces and their reserves.</p>
+<p>Discipline ; military and</p>
+<p>Ceremonial, salutes and</p>
+<p>Medical services andsanitation.</p>
+<p>ADJUTANT-GENERAL.*</p>
+<p>Furlough and leave.</p>
+<p>Regimental records.</p>
+<p>Pay and pensions.</p>
+<p>Auxiliary forces.</p>
+<p>War medals.</p>
+<p>precedence.</p>
+<p>ment.</p>
+<p>Commander-in-Chief.</p>
+<p>Armaments, Military IWorks, Equipment andOrdnance Stores, Remount,Veterinary, CantonmentMagistrates, and for :---Transportation andMovements, Supply andTransport including Farms, ammunition, equipment,general stores and material,and reserves for the above.</p>
+<p>Purchase of minor suppliesnot provided in bulk by theCivilian Member responsible</p>
+<p>QUARTERMASTER-GENERAL.*</p>
+<p>Quartermaster-General'sbranch, and of grants forthe above services.</p>
+<p>Specification, inspection,maintenance and issue of provisions, forage, fuel, clothing, armaments,</p>
+<p>Administration of the</p>
+<p>Services responsible for production and</p>
+<p>Accommodation.</p>
+<p>provision. Honours, rewards, decorations, and custody of records of staff officers. Compilation of the staff list, and Appointments, promotions and retirements of officers. secretary to selection Board, Confidential Reports. MILITARY SECRETARY. patronage.</p>
+<p>Liaison with other Depart-ments of the Government ofIndia and with LocalGovernments.</p>
+<p>Government of India, ArmyOrders, Army Instructions(India), and GazetteNotifications.</p>
+<p>Editing of Indian ArmyList and of all Army Regu-lations, India.</p>
+<p>subordinate staff at ArmyHeadquarters.</p>
+<p>Administration of grantsfor above services.</p>
+<p>Correspondence of ArmyHeadquarters.</p>
+<p>SECRETARY, ARMY HEAD-</p>
+<p>Control of clerical and</p>
+<p>Secretarial work of theMilitary Council.</p>
+<p>Control of procedure atArmy Headquarters.</p>
+<p>Issue of orders of the</p>
+<p>Central registry.</p>
+<p>QUARTERS. *</p>
+<p>*Member of the Military Council.</p>
+<p>FINANCIALADVISER.* financial</p>
+<p>Advice on matters.</p>
+<p>Administration of Army Factories, Contracts and the Royal Indian Marine.Responsibility for meeting army Cemands in bulk for provisions, forage, fuel, clothing, armaments,ammunition, general effects and material.Administ</p>
+<p>COMMANDING</p>
+<p>ROYAL AIR.FORCE.</p>
+<p>AIR OFFICER</p>
+<p>DISTRIBUTION OF DUTIES IN THE CASE OF THE APPOINTMENT OF A SURVEYOR-GENERAL OF SUPPLY UNDER THE COMMANDER-IN-CHIEF.</p>
+<p>CONTROLLER,</p>
+<p>FACTORIES.</p>
+<p>ORDNANCE</p>
+<p>The duties of the Surveyor-General of Supply would be the same as those of the Memberfor Munitions and Marine, with the exception of the administration of the Royal Indian Marine.</p>
+<p>SECRETARY TO GOVERNMENT (PRODUCTION AND PROVISION).</p>
+<p>MILITARYSECRETARY</p>
+<p>DISTRIBUTION OF DUTIES OF MEMBER FOR MUNITIONS ANDMARINE.</p>
+<p>CONTROLLER,CLOTHING</p>
+<p>FACTORIES.</p>
+<p>CHIEF OF THE ADJUTANT- QUARTER- SURVEYON- SECRETARY, FINANOIALGENERAL GENERAL* MASTER GENERAL OF ARMY ADVISER.*STAFF.* GENERAL.* SUPPLY* HEAD</p>
+<p>MILITARYTECHNICALADVISER.(Liaison withA.H.Q.)</p>
+<p>CONTROLLEROF CONTRACTS.</p>
+<p>Commander-in-Chief.</p>
+<p>Member of Council.</p>
+<p>QUARTERS.*</p>
+<p>Searctary to Government.)</p>
+<p>DIRECTOR, ROYAL INDIANMARINE. (Status of</p>
+<p>DEP. SECRETARY TOGOVERNMENT (R.I.M.)</p>
+<p>Director,Royal IndianMarine. ARMY IN INDIA COMMITTEE.</p>
+<p>1919 - 1920.</p>
+<p>Parts III to IX and Appendix.</p>
+<p><em>Scan pages 14–37 of the <a href="https://www.indianculture.gov.in/rare-books/title=Report_of_the_Army_in_India_Committee,_1919_-_1.../nid=235881">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p21-1">
+<p>Vide Part I, Section III, paragraph 12.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. PART I">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. PART I
+</div>
+</div>
+</a>
+<a href="parts-iii-to-ix-and-appendix.html" class="md-footer__link md-footer__link--next" aria-label="Next: Parts III to IX and Appendix">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Parts III to IX and Appendix
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

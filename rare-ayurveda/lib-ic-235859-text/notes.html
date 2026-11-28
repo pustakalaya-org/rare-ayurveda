@@ -1,0 +1,665 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-235859-text/notes.html">
+<link rel="prev" href="i-salaries.html">
+<link rel="next" href="../lib-ic-242862-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Report of the Indian Jail Committee (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-indian-jail-committee.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT OF THE INDIAN JAIL COMMITTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-jail-committee.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN JAIL COMMITTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-insufficient-medical-inspection.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. X.-INSUFFICIENT MEDICAL INSPECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-offences-against-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II.—Offences against Property.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-salaries.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. I.–-Salaries
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">NOTES.<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">NOTES.<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<p>NOTES.</p>
+<p>सन्यमेव जयते</p>
+<p>Note A, page 10. STATEMENT of the Annual Mortality in the Jails of the Lower Provinces of</p>
+<p>Bengal, during 10 years from 1853 to 1862.</p>
+<p>Rates of deathsto averagestrength.</p>
+<p>Daily averagestrength ofPrisoners.</p>
+<p>who</p>
+<p>Numberdied.</p>
+<p>YEARS.</p>
+<p>REMARKS.</p>
+<p>9.57 1853</p>
+<p>19,494</p>
+<p>1,866</p>
+<p>19,238</p>
+<p>1,209</p>
+<p>6.28 1854</p>
+<p>18,742</p>
+<p>1,640</p>
+<p>8.75 1855</p>
+<p>19,453</p>
+<p>1,833</p>
+<p>9.42 1856</p>
+<p>17,521</p>
+<p>2,120</p>
+<p>12.09 1857</p>
+<p>20,714</p>
+<p>2,800 1858</p>
+<p>13.51</p>
+<p>19,546</p>
+<p>2,116 1859</p>
+<p>10.82 1860</p>
+<p>18,348</p>
+<p>2,440</p>
+<p>13.29<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">1</a></sup> STATEMENT of the Annual Mortality in the Jails of the North-West Provinces, during 10 years from 1852 to 1856 and from 1858 to 1862.</p>
+<p>Rates of deathsto averagestrength.</p>
+<p>Daily averagestrength ofPrisoners.</p>
+<p>who</p>
+<p>REMARKS.</p>
+<p>Numberdied.</p>
+<p>YEARS.</p>
+<p>Taken from 1852 as</p>
+<p>4.56</p>
+<p>966</p>
+<p>21,185 1852 there are no re-cords for 1857.</p>
+<p>6.05</p>
+<p>1,293</p>
+<p>21,355 1853</p>
+<p>4.52</p>
+<p>1,000</p>
+<p>22,097 1854</p>
+<p>7.14</p>
+<p>1,598</p>
+<p>22,311 1855</p>
+<p>10.02</p>
+<p>2,761</p>
+<p>21,466 1856 STATEMENT of the Annual Mortality in the Jails of Panjab Provinces, during</p>
+<p>10 years from 1853 to 1862.</p>
+<p>Daily averagestrength ofPrisoners.</p>
+<p>Rates of deathsto averagestrength.</p>
+<p>who</p>
+<p>REMARKS.</p>
+<p>Numberdied.</p>
+<p>YEARS.</p>
+<p>10,242</p>
+<p>507</p>
+<p>4.95 1853</p>
+<p>12,054</p>
+<p>6.21 1854</p>
+<p>748</p>
+<p>12,785</p>
+<p>5.07 1855</p>
+<p>648</p>
+<p>12,469</p>
+<p>137</p>
+<p>10.10 1856 STATEMENT of the Annual. Mortality in the Jails of Madras Presidency, during 10 years from 1853 to 1862-63.</p>
+<p>Rates of deathsto averagestrength.</p>
+<p>Daily averagestrength ofPrisoners.</p>
+<p>who</p>
+<p>Remarks.</p>
+<p>Numberdied.</p>
+<p>YEARS.</p>
+<p>5.96</p>
+<p>339</p>
+<p>5,679 1853</p>
+<p>393</p>
+<p>6·16</p>
+<p>6,372 1854</p>
+<p>358</p>
+<p>5.62</p>
+<p>6,363 1855</p>
+<p>4·90</p>
+<p>331</p>
+<p>6,755 1856</p>
+<p>7.47</p>
+<p>462</p>
+<p>6,178 1857</p>
+<p>7.39</p>
+<p>496</p>
+<p>6,708 1858</p>
+<p>506</p>
+<p>8.29</p>
+<p>6,098 1859</p>
+<p>386</p>
+<p>6.62</p>
+<p>5,827 1860-61</p>
+<p>8.99</p>
+<p>627</p>
+<p>6,974 1861-62</p>
+<p>( vii ) STATEMENT of the Annual Mortality in the Jails of the Bombay Presidency, during 10 years from 1852 to 1861.</p>
+<p>Daily averagestrength ofPrisoners.</p>
+<p>Rates of deathsto averagestrength.</p>
+<p>who YEARS.</p>
+<p>Remarks. 1852</p>
+<p>4,168</p>
+<p>148</p>
+<p>3:55</p>
+<p>The details of 1862 are not available,</p>
+<p>3,621 1853</p>
+<p>103</p>
+<p>2.84 therefore mathbf{the} 1854</p>
+<p>4,164</p>
+<p>190</p>
+<p>4.56</p>
+<p>Bombay mortalily is taken from</p>
+<p>4,294 1855</p>
+<p>140</p>
+<p>3.26</p>
+<p>1852.</p>
+<p>4,165 1856</p>
+<p>143</p>
+<p>3.43</p>
+<p>4,290 1857</p>
+<p>154</p>
+<p>3.59</p>
+<p>4,081 1858</p>
+<p>146</p>
+<p>3.56 1859</p>
+<p>3,758</p>
+<p>178</p>
+<p>4.73 1860</p>
+<p>3,435</p>
+<p>176</p>
+<p>5.12 1861</p>
+<p>3,634</p>
+<p>204</p>
+<p>5.61</p>
+<p>1,582 Total</p>
+<p>39,610</p>
+<p>3.99 viii</p>
+<p>Note B, page 13. THE ARRANGEMENT OF PRISONERS IN SLEEPING WARDS.</p>
+<p>In designing new wards for prisoners in Jails, the same principles which have been laid down for the construction of barrack-wards for Soldiers will be generally applicable.</p>
+<p>No ward should contain more than thirty-two beds.*</p>
+<p>Not more than two rows of beds should be placed between opposite windows, the heads of the beds being towards the walls, with a passage down the centre of the ward.</p>
+<p>The ward should not be less than 18 feet broad.</p>
+<p>In regard to wall space, the following rules should be observed. No bed should be placed immediately in front of a window. Not more than two beds should be placed between two windows. The bed should not be placed within six inches of a window. A space of 2 feet should be left between every two beds. Taking 2frac{1}{2} feet as the width of a bed, and 4 feet as the width of a window, the total remaining feet of length will be for two beds 12 feet, or 6 feet per man.</p>
+<p>The minimum floor space to each man would therefore be 9 times 6 = 54 square feet.</p>
+<p>The height to the top of the wall should not be less than 12 feet.</p>
+<p>The minimum cubic space to each man would therefore be 648 cubic feet ; but as the roof will seldom in practice be made flat, the actual allowance of cubic space will generally be larger.</p>
+<p>J. STRACHEY.</p>
+<p>Note C, page 14.</p>
+<p>Extract from Dr. Hathaway's Punjab Sanatory Report.</p>
+<p>The three essentials to life are air, food, and water, and, as a universal rule, according to their purity or impurity, so will either health or disease exist.</p>
+<p>In no quarter of the globe, probably, is the essential value of pure air so patent as in this country, whether we consider the morbific influences resulting from malaria, the deadly exhalations from stagnant water and decomposing animal or vegetable refuse matter, or the poisoned state of an atmosphere that has been contaminated by the products of expiration from the human body.</p>
+<p>If air were more constantly considered as a fluid, capable of being fouled and dirtied in the same way as water is, we should be more inclined to pay attention to the natural sense of smell, which, like all our senses, has been wisely given us, not merely for our<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">2</a></sup> gratification and enjoyment, but as a valuable guide by which we are capable of detecting danger and avoiding it.</p>
+<p>Has any one ever entered a barrack (in the middle of, the night) in which fifty or a hundred soldiers were sleeping, without being sickened by the close and unwholesome effluvium that pervades the whole building ? And yet there is no reason that it should<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">3</a></sup> which, though they effectually remove the noxious matters from our dwellings, must greatly limit the area and mode of their agricultural utilization, and which, at the same time, have tended to the pollution of our streams. To say nothing of the enormous cost that would be involved in entirely subverting the present methods of removing the excrements of the inhabitants of our large cities from their dwellings, it must be admitted that no feasible scheme has yet been proposed by which this could be accomplished without the use of water. Such is certainly a great disideratum, but, perhaps, a consummation for each use of an earth closet. It at once stops emission of offensive smell; it prevents fermentation; and these results are so complete and lasting, that either the same day, or after a week, or even a longer period, the mass of soils and earth can be removed from the room and the premises without any offence. If when thus removed a coarse sieve be used, the earth which passes through the sieve will in a day or two be dry enough to be used again, while all that which will not pass through, being thoroughly mixed together by a spade, or in any other way, forms a highly concentrated and inoffensive manure. Or, xii at the same time cuts the paper to pieces, and forces the whole out in a perfectly inoffensive form. But the description of this I leave to the manufacturer. As to the use of earth in urinals, no machinery is necessary, and its efficacy is complete. A truck or pit, eighteen inches or two feet deep, and filled with dry earth, occupies the space both under the standing place and three or four feet in front of this. The standing is formed of an iron grating, the continuation of the iron railing which forms the barrier. All offensiveness is thus prevented and a valuable manure produced. Public urinals on this plan in the metropolis, and in large towns, and at our railway stations, instead of the muisances such urinals now are, might be completely inoffensive and innoxious, and might be made to pay. One ton of earth or of London clay would be sufficient for 1,000 uses, and dried at a temperature under boiling heat, might be used for the same purpose and with increase of value again and again.</p>
+<p>III. In speaking of the supply of earth for closets, &amp;c., I will take first the case of a detached house with a garden. All that I, in such a case, have to do is to take a few barrow loads of earth from my garden and allow it to lie for a time to dry. When used sufficiently in the closets, instead of being a loss to the garden, it is returned, as money borrowed, with interest. It has become a manure, highly concentrated, and so easy of application that a handful or two may be equal to a barrow-load of ordinary manure. This I have proved by many experiments. If from this we rise to a large establishment, say a barrack with two troops of cavalry, the same farmer who supplies straw for the horses, as soon as he sees the value of the human excrement, and can have the opportunity of removing it, will supply earth, for closets. He will not grudge the earth from his fields, which is to be returned to him after a time equal in value, as it may be made to superphosphat, or crushed bones, or guano. But if his soil be light and thin, and he have clay in the neighbourhood, then he can easily and cheaply procure that substance, and if he mix it with such ashes as he can get, or with street sweepings, he obtains by the admixture a most valuable manure, exactly suited to his land. Or if in the last place we take the case of a town which either is in such a position that it cannot be drained, or, the inhabitants of which, being unwilling to enter on the expensive, and now doubtful, system of water drainage, should be disposed to adopt the earth system, a Company could provide, according to the circumstances of the neighbourhood, clay, peat, earth, silicate of alumina, or any other earth or sub-soil, except chalk or limestone, and adding to it, if they please, soot or any other fertilising materials, they might send it with as much ease as they send artificial manure, to those parts of the country which manure prepared from any of those earths and substances would best suit. For instance, the manure of London, instead of being either wasted in the sea, or, not much better, wasted on a few thousand acres in the marshes of Essex, if mixed with the clay which is everywhere at hand, and with the soot and some ashes and street sweepings, might convert the sandy heaths to the west and south-west into fruitful pasture and corn fields. There would, in the one case, moreover, be no transfer, as there is in the other, of the locality of malaria and offensive smell from the town to the country. And, whilst the whole neighbourhood of the Essex marshes will abominate the daily influx into those marshes of a lake of filthy slush, the most offensive part of that slush, freed from the water, and converted by the earth into an inodorous and valuable fertiliser, would, by the owners and occupiers of the heaths of Surrey, Hants, and Dorset, be not only welcomed but readily purchased. The Punjab Plan of Conservancy. (From Dr. Hathaway's Punjab Sanatory Report.)</p>
+<p>But we cannot have pure air in our barracks and hospitals if a foul atmosphere prevails without, caused (as it constantly is) by badly constructed or ill kept latrines and xiii urinaries, cess-pools, or open reservoirs of fetid water from the wash-houses and kitchens, and neglected drains. With proper management, no effluvium should be preceptible from any of these places, and if it does exist, the converse inference is equally certain, viz., that there is want of proper supervision, or, in other words, neglect.</p>
+<p>The latrines used in the Punjab Jails are perfectly free from any effluvium whatever, and the essential points in which they differ from the majority of those constructed for Military use are as follows:</p>
+<p>The absence of all masonry or pucca work containing lime cement.</p>
+<p>B. The prohibition of all cess-pools or reservoirs, and all drains or pipes, whether closed or open, leading in or out of the latrine or urinary.</p>
+<p>C. The prohibition of water being used to flush the ground or flooring, which is to be kept perfectly dry.</p>
+<p>D. The flooring being of earth (instead of pucca masonry or stone), on which dry sand to the depth of 4 inches over a layer of well rammed clay is strewed, and the portable vessels for the reception of both fluid and solid refuse matter being deposited on the sand.</p>
+<p>E. The immediate removal of all refuse matter from the latrine itself, and the careful burial every evening in trenches dug for the purpose.</p>
+<p>F. The abolition of the practice of sprinkling powdered lime in the urinaries and latrines, or in any other spot.</p>
+<p>That these several differences are very essential ones, and that much advantage, both in a sanatory and financial point of view, would be gained by the practice which obtains in the Punjab Jails being extended to the barracks in which European troops are located, I will attempt to show seriatim.</p>
+<p>It is a well known fact that the acid contained in urine (known by the name of uric acid) has a strong tendency to combine with lime in any shape, and the new compound formed thereby is highly offensive from its strong ammoniacal odour. It is this which produces the overpowering fetor in all urinaries where lime-stone or pucca cement containing lime is used, and there is no remedy but to break up and remove the entire brickwork with its coating of concrete, a troublesome and expensive process, especially as it has to be done constantly. The destructive effect produced by urine on lime cement, cannot fail to be apparent to any one who takes the trouble to examine one of the urinaries attached to a European barrack, and the effluvium is perceptible to a painful degree even before entering the building. Stone slabs are only one degree less objectionable than pucca masonry, as they are mainly composed of lime-stone joined together with lime cement.</p>
+<p>For the same reason, all drains or conduits, however small, should be prohibited.</p>
+<p>They soon become saturated and tainted with the ammoniacal odour, which no washing or flushing with water can remove : they are, also, constantly made use of improxiv perly, and every modification and plan of copper and zinc tubing, stone drains, and leaden piping, has been tried, but all have been condemned from the urine infiltrating and finding its way beneath, where it remains, giving rise to a constant and irremediable stench, which is communicated to the clothes of those who enter the building.</p>
+<p>The superiority of the dry over the wet system, or, in other words, the total abolition of the use of water for flushing the urinaries, requires but ocular demonstration to convince the most sceptical or prejudiced. In theory, the idea of a stream of water constantly flowing through the urinaries appears perfect; in practice, it is known to be a total failure, because the urine is passed above and below, and on the sides, while the water itself merely trickles along a small portion of the conduit; added to this, the water after flowing through the urinary becomes itself polluted, and has to be got rid of. It cannot be used to lay the dust or water the road, and hence expensive cess-pools are dug to receive it, where it remains stagnating and offensive, or it occasionally bursts through the surface of the ground, in close proximity to the sleeping barracks, and even the wells which supply the troops with drinking water.</p>
+<p>The sprinkling of powdered quick-lime is proved to aggravate the evil, by causing the evolution of fetid ammoniacal gas on its meeting and combining with urine. Quick-lime, it is true, destroys animal matter, when buried with it beneath the surface of the ground, but no such decomposition is effected when it is exposed to the open air; and as a deodorizer, especially when applied to urine, it only increases the efflurium it is intended to destroy.</p>
+<p>But further, it is positively injurious, as it serves to conceal filth that ought to be removed. I have frequently detected the sweepers in the act of covering over with lime the filth they had neglected to take away,</p>
+<p>The only remedy for these evils, and they exist to a greater or less degree at every station in India, is to break up and remove all the old flooring, plaster, and masonry work which has become in any way offensive, to destroy and fill up all cess-pools and drains, and to increase largely the ventilation by turning small arched openings at the base of the rear wall for the removal of the pans, and making apertures of ample size below the roof, on all four sides of the building, so as to establish a thorough lateral current. On the occasion of His Excellency the Commander-in-Chief visiting Lahore in December last, he inspected the Central Jail, which contains 2,200 prisoners, and after minutely examining the details of the system, he was pleased not only to express his thorough approval of the plan, and to admit its merits, but he gave orders for it to be adopted at some of the principal Military stations without delay.</p>
+<p>There must be a perfectly organized plan, with rules for the guidance of each individual, and not only must every one have his own separate duty assigned him, but, in case of neglect, the responsibility must be fixed upon some one against whom the neglect or want of supervision rests.</p>
+<p>It is one thing to give an order, and another to see it properly carried out. As long as there is anything to offend the senses, the supervising Officer may rest satisfied that the system is only imperfectly followed, and no excuse should be accepted in justification.</p>
+<p>Note E. page 16.</p>
+<p>Extract from a Paper read before the Committee by Dr. J. P. Walker.</p>
+<p>The mental distress occassioned by a protracted confinement pending trial and sentence is generally great, and has a very depressing effect upon the body which, unless well housed, well nourished, and sufficiently clothed at night, becomes greatly debilitated.<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">4</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">5</a></sup><sup id="fnref:p53-3"><a class="footnote-ref" href="#fn:p53-3">6</a></sup><sup id="fnref:p53-4"><a class="footnote-ref" href="#fn:p53-4">7</a></sup><sup id="fnref:p53-5"><a class="footnote-ref" href="#fn:p53-5">8</a></sup></p>
+<p>xvi of the punjab it is now a standing regulation, that, during four months in the year, viz. from june to September, all water used for drinking purposes is to be not only filtered but boiled and I believe it to be a measure of great prophylactic value.</p>
+<p>When it is considered that the wells in this country are all open, that the water is close to the surface, that leaves of trees, dust and dirt of every description, and frequently insects and reptiles may be seen floating on the surface ; that the water is carried in bags made of the skins of animals very imperfectly tanned, and used promiscuously either for drawing stagnant water out of a ditch or tank, or that required for drinking purposes ; that there is no method of cleaning this bag or even of opening it to examine how dirty it may be inside; that in nearly every water-jar (where special care is not taken to prevent it) will be found organic vegetable and animal matter, frequently in the shape of worms and animalculæ visible to the naked eye, is it wonderful that health gives way to disease, and that fever, diarrhœa, and dysentery so abound ?</p>
+<p>The recent discoveries made by analysis of the different wells in London, abundantly prove that water may have all the external signs of being wholesome, that it may be bright and sparkling in appearance, cool and agreeable to the taste, and yet that these very qualities of transparency and coolness are produced from the decay of organic matter, with which it had been previously contaminated.</p>
+<p>But by boiling, the germs of vegetable and animal life are destroyed, the earthy and saline particles which are held in solution are precipitated, and all noxious matter being thus eliminated, nothing more is required than to allow the water to cool slowly in the vessel in which it has been boiled, and then to pass it though a filter of sand and charcoal, which completely restores its briskness and taste.</p>
+<p>Note H, page 21.</p>
+<p>The Female Prison at Lahare.</p>
+<p>About a year ago most of the women from the Punjab Jails were brought to Lahore to undergo their term of imprisonment in a separate Female Penitentiary that was established there for the purpose.</p>
+<p>When they first came they seemed quite unaccustomed to any systematic employment, and a good deal of trouble was found necessary to bring them under discipline. The Prison Warders had to be selected and taught their duties, and several minor difficulties had to be surmounted; but in time the chaos became order, and weaving, knitting, spinning, &amp;c., were rapidly introduced.</p>
+<p>The selection of a Eurasian Matron was most fortunate, as she has great energy and considerable physical strength, which gives her confidence in dealing with those under her care.</p>
+<p>The progress of the women in all the branches of labor was soon marked. They seemed more easily trained to all varieties of labor than men, and were very handy in arrangements for the cleaning of their wards and ordering of their several duties and employments.</p>
+<p>Once only did one of the women try to rebel against the authority of the Matron, who quickly hand-cuffed her, and then fully asserted her authority.</p>
+<p>xvii</p>
+<p>No men are attached to the Jail, except a Persian Writer, an old Seikh Chupprassee, a Native Doctor and a Compounder.</p>
+<p>The Guard at the door is from the Police, and consists of five or six men, with one Sentry. None of the men, except the Native Doctor, are allowed inside the Jail, unless the Matron is present, and if any repairs are required to be executed they are done under her supervision.</p>
+<p>The occupation, cleanness and order in this Penitentiary contrasted very favorably with what is usually seen in the female portion of ordinary Jails. The clothing of the prisoners was more fully attended to, and the constant employment is of itself punitive to most or all of the women.</p>
+<p>An improvement in the diet seemed all that was necessary to the health of the prisoners, who were comfortably lodged. The doors of the court yards were guarded by female turnkeys, hired servants, who were instructed to report on any irregularities they might observe among the prisoners. But the general management of the women was principally conducted by the more intelligent female prisoners, who acted as Warders.</p>
+<p>Some of the knitting, &amp;c., of the women was shown at the Lahore Exhibition, for, in such a short time, the teachableness of the women had produced manufacture of a high order.</p>
+<p>From what I personally observed, I am sure, when such a Matron can be secured, a separate female prison must be an invaluable addition to prison discipline and to the proper treatment of the women confined in our Jails.</p>
+<p>T. FARQUHAR.</p>
+<p>Note I. page 37.</p>
+<p>Extract from Dr. Mouat's Report on Bengal Jails for 1861.</p>
+<p>In all Statistical Returns it is not only necessary to state results, but it is essential to furnish the details of figures on which those results are founded. In no other way can their accuracy be established, or any confidence be placed in the conclusions derived from them. Upon this subject the eminently gifted Prince Consort remarked in his Inaugural Address* :---</p>
+<p>"Gentlemen, old as your science is, and undeniable as are the benefits which it has rendered to mankind, it is yet little understood by the multitude ; it is new in its acknowledged position among the other sciences, and still subject to many vulgar prejudices.<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">9</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">10</a></sup></p>
+<p>xviii</p>
+<p>It is, in fact, the "political arithmetic" by which "statesmen, financiers, paysicians, and naturalists" seek to support their statements and doctrines, showing that they all acknowledge it as the foundation of truth.</p>
+<p>The omission of details necessary for completeness of record on the score of expense has been termed by Lord Brougham, the most eminent living authority on the subject of judicial statistics, "expensive parsimony." The same gifted observer stated on the same<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">11</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="853" height="1375">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 40–56 of the <a href="https://www.indianculture.gov.in/rare-books/title=Report_of_the_Indian_Jail_Committee_Assembled_i.../nid=235859">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p41-1">
+<p>16,388</p>
+<p>1861</p>
+<p>1,456</p>
+<p>8.88</p>
+<p>17,406</p>
+<p>1,306</p>
+<p>1862</p>
+<p>7.50</p>
+<p>Total ...</p>
+<p>1,86,850</p>
+<p>18,786</p>
+<p>10.05</p>
+<p>Mean average</p>
+<p>18,685</p>
+<p>1,878</p>
+<p>10.05 8.86 1,134 12,798 1858 10.06 1,375 13,661 1859 2,056 14.21 14,468 1860 13.61 2,368 17,393 1861 7.45 1,174 15,742 1862 8.61 1,82,476 15,725 Total ਸਦਸ਼ਬ 127 1,572 8.61 18,247 Mean average 6.67 1857 11,959 798 13,652 `4∙83 660 1858 2.34 1859 11,417 mathbf{268} 10,065 235 2.33 1860 8.64 1861 11,185 967 10,706 1862 674 6.29 1,16,534 5,642 4·84 Total 11,653 4:84 Mean average 564 8.94 676 7,557 1862-63 7.09 4,574 Total 64,511 457 7.09 Mean average 6,451 3,961 Mean average 158 3.99 TOTAL MORTALITY of the Jails of the Provinces named below for 10 years. )aily averagestrength ofPrisoners. Rates of deathsto averagestrength. who [Skt.] Numberdied. Daily 64,511 4,574 Madras Presidency 7.09 116,534 5,642 4·84 · Punjab Provinces 186,850 Lower, Provinces of Bengal 18,786 10.05 North Western Provinces... 182,476 8.61 15,725 39,610 3.99 Bombay Presidency ... 1,582 Total ... 589,981 46,309 7.85 58,998 Mean average 4,630 7.85&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>I use the word "bed" to signify the space occupied at night by each prisoner. It is necessary to explain this, because prisoners have usually no beds properly so called. be so ; there is no reason why the atmosphere during the night should be permitted to become more loaded and offensive than in the day. But certain it is that free ventilation is most unmistakably called for ; not mere cubic or superficial space but a greater ingress of fresh air, and a more rapid egress of that which has become impure and unwholesome. And this is, I think, one main reason why the European Officer enjoys a greater degree of health than the Private, and rallies sooner when attacked with sickness ; for if pure air be necessary to health when well, it becomes doubly so in a state of disease. when the secretions from the skin, and exhalations from the lungs, become not only injurious but highly poisonous.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>beg to give the following brief extract from Dr. Wm. Walker's last published Report : it is the result of three years' practical experience gained by studying the health of a large body of men, exceeding 2,000 in number, who are located in the Agra Jail</p>
+<p>Theoretically, the standard amount of space appears sufficient ; practically, I believe, it is not so. If we could always supply a strong wind blowing through the barracks, well and good, but this is not the state of things in practice. Let us go into one of these barracks, in a still night in the hot weather or rains, and stoop down so as to be on a level with the stratum of air that lies dormant over the mass of bodies ; we then become aware of the condition of the atmosphere breathed by the prisoners. Their perspiring bodies throw out exhalations, which are either absorbed into the bedding to be thence evaporated, or hang in a cloud over them to be received over and again into their lungs. There is no means of getting rid of this cloud of noxious 'vapours completely; increased height in the barracks will not affect it, for the exhalations, I complain of, gravitate downwards on the sleeping men, and ventilation, without a circulating current of air, will not accomplish what is wanted.</p>
+<p>Note D. page 14. The following paper was read before the Society of Arts on the 13th of May last, and</p>
+<p>was published with other papers on the same subject in the Society's Journal of</p>
+<p>May 15th, 1863.]</p>
+<p>A SYSTEM OF EARTH SEWAGE.</p>
+<p>BY THE [Skt.] H. [Skt.]</p>
+<p>In a paper on the "Utilization of Town Sewage," which is contained in Vol. xxiv., Part I, of the Journal of the Royal Agricultural Society, Mr. Lawes has written thus :- "No one will doubt that if the sanitary requirements of the nation could be attained by any system which would preserve the excrements of the population free from admixture with water, and present them for use at once undiminished in value by decomposition, and in a portable and innoxious condition, the land of the country devoted to the growth of human food might, by their application to it, be greatly increased in its productiveness. The question of the sanitary arrangements of our towns was taken up by our engineers before agricultural chemistry was much studied; and they have committed us to plans more to be wished than expected." By thus placing this extract from Mr. Lawes's paper at the head of that which I am about to read, I would not lead to the expectation of any attempt on my part to prove that, for the removal of the excrements of the inhabitants of our large towns from their dwellings, the scheme I propose is perfectly feasible. Such a proof, indeed, I am quite prepared to give ; but so great is the array of prejudice, of self-interest, and, shall I say, of ignorance, against it, that, though I should establish my scheme beyond all contradiction, my proof would not, for any practical purpose with reference to our great cities, have, at the present time, the weight of a feather. It will probably require another half-century of experience to convince the public that the present drainage system, while relieving particular premises and special localities, is at the best but a shifting of an evil, increasing in its noxious character as it goes along from one spot to another, and that even the boasted and extravagant drainage of this metropolis is only a palliation and a temporary relief. The day will come, when, from the increases of the population higher up the river, an equal amount of pollution to that which is now to be withdrawn from it will be poured into the Thames ; and when, from the increase of filth, sand and rubbish poured into them, the main sewers, calculated for the present evil, will then be ineffectual for their purpose. There is only one observation which I would make on my scheme with reference to its application to large cities in which the water drainage now exists. Mr. Lawes says that the subversion of the present system in favour of any other would be attended with enormous expense. Now, in the establishment of the earth sewage system, no public works are required, whilst the three-and-a-half millions being spent by the Metropolitan Board for the greater efficiency of the public works now existing, would have defrayed double the cost of all private works of the earth sewage system for London; and the manure saved instead of wasted would, on the very lowest estimate, have produced a clear income of £50,000 a year. But enough of this; I will proceed to state- The principles of what I have ventured to call the system of earth sewage. The mode of their application in closets, or commodes and urinals. III. The provisions of earth for single dwelling houses, or for large establishment, and for our smaller towns. I. The peculiar adaptation of various kinds of earth for the complete and economical removal of excrementitious matter consists not in the mere fact that earths are good deodorisers. This has long been observed and known. But it was not known, until a very recent period, that, under certain circumstances, the quantity of earth required for this purpose is very small. When the contents of a vault or cess-pool have been allowed to ferment and generate offensive gases for months and years, it has been found that the proportion of earth required to destroy its offensiveness is immense. If, however, the evil be taken in detail, and the remedy applied at once, the reduction in the quantity required is incredible until tried. Three half-pints of earth dried in the atmosphere and passed through a sieve with a mesh as one-eight or one quarter of an inch, is amply sufficient if on removal the whole mass be thus mixed together and left to dry, it may with equal absorbing and deodorising efficacy be employed in the closet again. And so remarkable is this capability of earth for the absorption of such substances and gases, that I have myself subjected it to this repeated action ten times. Here, then, in the case of a single closet is exactly that which Mr. Lawes requires. Indeed in comfort and sanitary considerations be taken into the account, there is more than he requires; for, together with the entire suppression of fermentation and of the escapes of noxious and offensive gases, there is here "the preservation of the excreta free from admixture with water ; and they are presented at once undiminished in value by decomposition, and in a portable and innoxious condition." II. As to the mode of application of earth in closets and commodes, it is obvious that it can in many cases be done without the use of machinery; and thus, in fact, it has been applied in not a few cottages and amongst other public institutions, in the workhouse school of 55 children, at Bradford-on-Avon. A box of dry earth, with a scoop is placed in the privy, and the children are required to throw in a scoopful on each occasion of its use. This has been attended with such complete success, that the Vice-Chairman of the Board of Guardians of the Bradford Union states that, where all before was "noxious pungency," there is now no offensive smell. And as to the quantity of earth used, he states that, from the repeated use of the same earth, the whole mass at the end of five months amounted to no more than 11 ton, but that a mass of valuable manure. It soon became clear, however, that in such cases self-action would be advisable, and in some cases almost a matter of necessity, whilst an application of the earth by machinery would be far more convenient, and might be more immediate than by hand. Accordingly, a very simple contrivance was tried for a time, which, however, soon in its use betrayed two or three defects. In consequence of these defects, Mr. James White, of Dorchester, applied his mind with much ingenuity and patience to a subject attended with far more and greater difficulties than any one who has not gone into it can conceive, and has produced in the patent earth closet of his manufacture that which, while almost equally simple with the former plan, obviates all its defects, and is, in my estimation, perfect. In its simplest form it may be thus described. At the back of the commode or closet is a box or reservoir filled with dry earth, at the lower part of which is a revolving hopper with four compartments, each of which is capable of containing the required quantity of earth. By a very simple piece of machinery the weight of the body in sitting down turns this hopper and fills the compartment with earth. On the person rising from the seat, the hopper revolves one quarter of its circumference, and throws the earth by "means of a shoot directly on to the soil and under the pan. The same operation can, of course, be performed by the use of a lifting handle, and in this case the application can be instantaneous, an advantage which, in sick rooms and in hospital wards, appears to me to be incalculable. The excreta and earth together can of course be received, in the case of a commode, in a bucket, or from a fixed closet passed through a pipe or shaft into a receptacle below, from whence its removal would be most practicable. There is another form of closet, consisting of a set of knives in the form of a screw, which mixes the mass and&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>I have reason to believe that a great deal of prison sickness and mortality arise from the debility indengered in Havilats.</p>
+<p>Lord William Bentinck's Prison Discipline Committee defined that "the object which&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>we have in view in respect to this class of prisoners is, to treat them in every respect as "innocent men whom there is an indispensable necessity to confine, because no other&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-3">
+<p>means exist of securing their attendance on trial. We would therefore do every thing&#160;<a class="footnote-backref" href="#fnref:p53-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-4">
+<p>that can be done to make this necessity fall as lightly as possible upon them by making&#160;<a class="footnote-backref" href="#fnref:p53-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-5">
+<p>the public bear as much of the loss as it can bear."</p>
+<p>An amelioration in the treatment of the untried and unconvicted is urgently called for, and, independently of the benefit it will confer upon the innocent, will be of immense importance in diminishing sickness and mortality amongst the convicted, arising from bad lodging, insufficient nourishment, and often inadequate clothing.</p>
+<p>Note F. page 17.</p>
+<p>Extract from Dr. Hathaway's Punjab Sanatory Report.</p>
+<p>Personal Cleanliness.</p>
+<p>If we consider that every adult exhales by the skin and lungs, in the course of twenty-four hours, three pints of moisture "loaded with organic matter ready to enter into putrefaction," that in disease it is both greater in quantity and still more noxious in quality, and that it is necessarily absorbed by the clothes and bedding, can we wonder on being told, by those who have paid the subject most attention, that this noxious matter, if not removed, is again absorbed into the body by the action of the cuticle, and that poisoning by the skin is as certain and deadly in its effects as poisoning by the mouth ?</p>
+<p>The main point in all sanatory suggestions, in my opinion, is constantly to insist upon. the fact, until we fully realize the idea and have it vividly impressed upon our memory, that the secretions of the human body are in themselves noxious, and that our duty is to assist nature in her efforts to remove the elements of danger, instead of concentrating and intensifying the poison. This is the real object in bathing, in wearing clean clothes, in exposing bedding to the atmosphere, in cleansing the floors and ventilating the rooms of our dwellings, and establishing a proper'system for carrying away and burying all excrementitious matter.</p>
+<p>Note G. page 17.</p>
+<p>Extract from Dr. Hathaway's Punjab Sanatory Report.</p>
+<p>In very few stations is the water filtered, even for the sick in hospital, and I failed to ascertain that it was done regularly any where, except at Peshawur. In the Jails&#160;<a class="footnote-backref" href="#fnref:p53-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>It is little understood, for it is dry and unpalatable to the general public in its simple arithmetical expressions, representing living facts (which, as such are capable of arousing the liveliest sympathy) in dry figures and tables for comparison, much labor is required to wade through endless columns of figures, much patience to master them, and some skill to draw any definite and safe conclusions from the mass of material which they present to the student; while the value of the information offered depends exactly upon its bulk, increasing in proportion with its quantity and comprehensiveness."&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>Inaugural Address of His Royal Highness the Prince Consort to the Fourth Session of the International Statistical Congress held in London, July, 1860. occasion that "full and minute statistical details are to the lawgiver, as the chart, the lead, and the compass to the navigator. In a word, the knowledge required by the lawgiver for the performance of the most difficult and most important of human duties, legislative knowledge, the most important of all sciences, without the department of judicial statistics, cannot be regarded as any branch at all of inductive science, within the scope of Lord Bacon's rules." In the memorandum of subjects for discussion at the Congress above referred to, the following remarks were addressed to the Judicial Section :--- "The statistics of crime and of criminals are never intended to gratify an idle curiosity, but to furnish most-valuable lessons and warnings; and no effect should be spared in the collection of such statistics to evolve from them the most valuable suggestions for moral and legislative reform.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Much is said with respect to the difficulty of collecting such statistics, especially in countries like England, where the State seeks to obtain the necessary information by voluntary co-operation, rather than by compulsory means. But we should not allow the indolence, caprice, or ignorance of Public Officers to stand in the way of substantive reform. The collection of the facts here hinted at, and which may be recommended by the International Statistical Congress, may be difficult, some expenditure may aloo be required in the various departments to furnish the proper record of such facts, but n sum could be more advantageously expended than in laying the foundation for sound, social, and moral reforms. For every £1,000 expended in statistical enquiries of such a nature, hundreds of thousands may eventually be saved ; and we cannot sufficiently estimate the value of any instrument which may lead to the dimiuntion of crime, the abatement of vice, the improvement of morals, and the better administration of justice."</p>
+<p>There is no reason that I know of why uniformity of practice should not prevail in all parts of India in the collection of Prison Statistics, and why the recommendation of the Statistical Congress should not be adopted in its integrity.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="i-salaries.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. I.–-Salaries">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. I.–-Salaries
+</div>
+</div>
+</a>
+<a href="../lib-ic-242862-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
