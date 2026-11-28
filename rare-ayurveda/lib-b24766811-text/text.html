@@ -1,0 +1,1859 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b24766811-text/text.html">
+<link rel="prev" href="appendix-e.html">
+<link rel="next" href="../lib-b2491549x-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-f" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual report of the Medical College of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the-medical-college-of-bengal-thirteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+Annual report of the Medical College of Bengal : thirteenth year, session 1847-48
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-medical-college-of-bengal-thirteenth-year.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORT MEDICAL COLLEGE OF BENGAL. THIRTEENTH YEAR. SESSION 1847-48.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNUAL REPORT OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendixes.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIXES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-no-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A. NO. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-no-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A. NO. II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-no-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A. NO. III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-no-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A. NO. IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-no-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A. NO. V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-no-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A. NO. VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-no-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A. NO. VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b-no-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B. NO. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b-no-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B. NO. II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b-no-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B. NO. III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c-no-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C. NO. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c-no-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C. NO. II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d-no-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D. NO. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d-no-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D. NO. II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d-no-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D. NO. III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-f" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX F.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-f" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX F.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-f">APPENDIX F.<a class="headerlink" href="#appendix-f" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 144–144 of the <a href="https://wellcomecollection.org/works/sz9xc7nh">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>Vide letter No. 1309.</p>
+<p>Case Tameez Khan.</p>
+<p>Case Tameez Khan. Case sent or not.</p>
+<p>Case Tameez Khan.</p>
+<p>No. 1322 to 1334.</p>
+<p>Case No. 1313.</p>
+<p>Case No. 1310. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>No case.</p>
+<p>No case.</p>
+<p>Case.</p>
+<p>Large intestines affected with acute dysentery ......</p>
+<p>supra orbital region of a female .....</p>
+<p>Carotid aneurism in a Native .....</p>
+<p>Hypertrophy of heart with disease of valves ......</p>
+<p>Ruptured bladder of a Christian female .....</p>
+<p>Ulceration of the cornea</p>
+<p>Leg amputated, Female Hospital .....</p>
+<p>Ovarian cyst</p>
+<p>Scirrhus of the testicle from a Chinese .....</p>
+<p>obstruction of both auriculo ventricular openings</p>
+<p>A Heart of a native woman, chronic endo-pericarditis</p>
+<p>The brain of a deer, olfactory bulbs preserved.</p>
+<p>A collection of shells, about 100 in number</p>
+<p>A collection of snakes and other reptiles.</p>
+<p>A drawing of the preparation, No. 1043.</p>
+<p>Tuberculur deposition in the mesentery. Nature of Preparations.</p>
+<p>Ulcerations of the small intestines.</p>
+<p>Anchylosis of the hip joint. Years 1846-47, and 1847-48.</p>
+<p>Fracture of the scapula.</p>
+<p>Eight urinary calculi. Appendix H.</p>
+<p>A hippocampus.</p>
+<p>Dr. W. Turnbull .....</p>
+<p>sistant Surgeon, Poorie</p>
+<p>Tameez Khan, student ...</p>
+<p>Profr. O'Shaughnessy ...</p>
+<p>T. Oxley, of Singapore</p>
+<p>T. Oxley, of Singapore</p>
+<p>T. Oxley, of Singapore</p>
+<p>T. Oxley, of Singapore</p>
+<p>Nilmoney Dutt Sub-As-</p>
+<p>Dr. Mouat</p>
+<p>Dr. Mouat</p>
+<p>Dr. Mouat .....</p>
+<p>T. Oxley, of Singapore<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">1</a></sup> Case sent or not.</p>
+<p>Case No. 1336. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>No case.</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>A scull to show the external walls of the nasal fossa.A Skeleton of a Negro.Ulcerated uterus (on the posterior wall.)</p>
+<p>Diseased spinal cord .....</p>
+<p>Fractured spiculæ of bones from femur .....</p>
+<p>Fracture of the femur external to the capsule ......</p>
+<p>Caries, of the lower jaw of a European girl .....</p>
+<p>Necrosis extracted, from ulna .....</p>
+<p>The lower end of the femur showing bony texture.</p>
+<p>Left kidney enlarged with granular degeneration.</p>
+<p>Muscles of the larynx from the ourang-outang.</p>
+<p>Diseased bones of the leg and foot.Perforation of duodenum by lumbricus teres.</p>
+<p>Excise cancerous breast of a Native female Nature of Preparations. Years 1846-1847 and 1847-48.—(Continued.)</p>
+<p>Female organs of an ourang-outang.</p>
+<p>Sphacelus of the bronchial-tubes.</p>
+<p>A species of insect, from China.</p>
+<p>An acephalus monster (puppy.)</p>
+<p>Portion of ilium ulcerated.</p>
+<p>Preputial Calculus.</p>
+<p>Dr. T. Oxley, of Singapore</p>
+<p>Dr. Mouat, Madras .....</p>
+<p>Mr. F. J. Pettingal, student</p>
+<p>Dr. Mouat, Madras .....</p>
+<p>Tameez Khan, student ...</p>
+<p>Dr. T. Oxley, of Singapore</p>
+<p>Dr. Green, of Howrah ...</p>
+<p>Professor Webb .....</p>
+<p>Prof. R. O'Shaughnessy ...</p>
+<p>Professor Webb .....</p>
+<p>Mr. P. A. Minas student,...</p>
+<p>Mr. P. A. Minas student,...</p>
+<p>Professor Webb .....</p>
+<p>Prof. R. O'Shaughnessy ...</p>
+<p>Prof. R. O'Shaughnessy ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Professor Webb .....</p>
+<p>Mr. S. Forbes, Student ...</p>
+<p>Prof. R. O'Shaughnessy ...</p>
+<p>Mr. J. Sheetz ..... Name of Donors.</p>
+<p>26th June 1846 ...</p>
+<p>2d June 1846 .....</p>
+<p>5th June 1846 .....</p>
+<p>5th June 1846 .....</p>
+<p>16th May 1846 ...</p>
+<p>16th May 1846 ...</p>
+<p>2d June 1846 .....</p>
+<p>5th June 1849 .....</p>
+<p>2d June 1846 .....</p>
+<p>1846</p>
+<p>15th June 1846</p>
+<p>7th June 1846</p>
+<p>26th June 1846</p>
+<p>26th June 1846</p>
+<p>26th June 1846</p>
+<p>26th June 1846</p>
+<p>26th June 1846</p>
+<p>14th July 1846</p>
+<p>14th July 1846</p>
+<p>20th July 1846 Date.</p>
+<p>3th July 1</p>
+<p>1356</p>
+<p>1355</p>
+<p>1353</p>
+<p>1354</p>
+<p>1345</p>
+<p>348</p>
+<p>1349</p>
+<p>1350</p>
+<p>1342</p>
+<p>1343</p>
+<p>1346</p>
+<p>1336</p>
+<p>1338</p>
+<p>1339</p>
+<p>1347</p>
+<p>351</p>
+<p>1335</p>
+<p>1337</p>
+<p>1332</p>
+<p>1334</p>
+<p>331 Number. mnəsny</p>
+<p>Note by Tameez Khan.</p>
+<p>Zwo cases accompa- By Mr. C. P. Markus.</p>
+<p>A male Hindoo.</p>
+<p>No case.</p>
+<p>No case.</p>
+<p>nied.</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>Case. Case.</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>Urinary calculi successfully extracted from a boyof 4 years old, weight 3 ss. comp. lithate of ammon ) Heart with diseased aorta, .....</p>
+<p>An adipose tumour of the left shoulder,.....</p>
+<p>Abscess of the liver and kidney taken form the Ourang,Ulceration of the diaphragm and sphacelus of the</p>
+<p>A leg, amputated during a mesmeric trance ...... Calculi vesicæ, .....</p>
+<p>Heart shewing incipient aneurism .....</p>
+<p>An ovary to show the corpus luteum .....</p>
+<p>A scrotal tumor removed during a mesmeric trance ...</p>
+<p>General tubercolosis of the bones of the entire skeleton with phosphate .....</p>
+<p>Omental hernia</p>
+<p>Aneurism of the arch of the aorta, (Native,)......</p>
+<p>S Anterior part of the scull showing the complete</p>
+<p>Thoracic and abdominal viscera of a bear with the from a native of India, subject very much emaciated.</p>
+<p>Frontal portion of the scull to show the nasal fossa.</p>
+<p>absorption of all the alveolar processes.</p>
+<p>Sphenoid and ethmoid bones attached.</p>
+<p>Aneurism of the arch of the aorta. Seven human sculls, (Bengalees.)</p>
+<p>Diseased bones of the right foot.</p>
+<p>Fractured femur of a fowl.</p>
+<p>spine attached.</p>
+<p>cesophagus. 2 22d July 1846 ... Dr. Green of Howrah ...</p>
+<p>Mr. F. J. Pettingal, student Prof. R. O'Shaughnessy ...</p>
+<p>Mr. P. A. Minas, student</p>
+<p>Mr. F. J. Pettingal, student Mr. P. A. Minas, student</p>
+<p>Mr. P. A. Minas, student</p>
+<p>Professor Webb .....</p>
+<p>Jadubchunder Ghose, stud.</p>
+<p>Ramnarain Doss, Sub-</p>
+<p>Professor Webb .....</p>
+<p>Professor Webb .....</p>
+<p>Dr. Green, Howrah .....</p>
+<p>Professor Webb .....</p>
+<p>Tameez Khan, student ...</p>
+<p>Dr. Esdaile .....</p>
+<p>Tameez Khan, student ...</p>
+<p>Assistant Surgeon ...</p>
+<p>John Murray, Esq., M.D.</p>
+<p>Jadubchunder Ghose, stud.</p>
+<p>Dr. Jas. Esdaile .....</p>
+<p>Dr. James Taylor, Dacca 24th July 1846 ...</p>
+<p>25th July 1846 ... ] 25th July 1846 ..</p>
+<p>1389 12th October 1846</p>
+<p>3d August 1846 ...</p>
+<p>3d August 1846 ...</p>
+<p>3d August 1846 ...</p>
+<p>5th August 1846 ...</p>
+<p>1846</p>
+<p>3d August 1846 ...</p>
+<p>5th August 1846 ...</p>
+<p>5th August 1846 ...</p>
+<p>13th August 1846</p>
+<p>13th August 1846</p>
+<p>5th August 1846 ...</p>
+<p>14th August 1846</p>
+<p>14th August 1846</p>
+<p>10th Sept. 1846 ...</p>
+<p>3d October 1846 ...</p>
+<p>12th Sept. 1846 ....</p>
+<p>Augnst</p>
+<p>13th.</p>
+<p>1373</p>
+<p>1372</p>
+<p>1374</p>
+<p>1375 1363 1365</p>
+<p>1376</p>
+<p>1378</p>
+<p>1379</p>
+<p>380</p>
+<p>382</p>
+<p>383 1364</p>
+<p>1377</p>
+<p>384</p>
+<p>385</p>
+<p>386</p>
+<p>1388 357 1371</p>
+<p>1381</p>
+<p>387</p>
+<p>Case drawn up and sent.</p>
+<p>Accompanied with case.</p>
+<p>Cases forwarded by Case sent or not.</p>
+<p>the Donor. Return of Morbid and other preparations added to the Medical College Museum, during the a Hindoo 35 years old, all weighing Zij. and gr. 76 comp.</p>
+<p>A calculus successfully extracted from a boy 12 years old, weighing 3j. composed of lithate of</p>
+<p>Rupture of the bladder at the fundus, and thickening lithate of ammonia ammonia and phosphate .....</p>
+<p>The liver affected with cirrosis from peritonitis, .....</p>
+<p>Temporal bone, the cavity of the tympanun, semi-</p>
+<p>(Uterus and its appendages, in the cavity of the</p>
+<p>Universal inflammation of the viscera of the chest,</p>
+<p>The worst effects of universal and uncontrolled as-</p>
+<p>Anchylosis of the dens sapientiæ with the upperboth lungs firmly and generally united to costal</p>
+<p>Omentum adherent to the stomach from peritonitis.</p>
+<p>Temporal bone, the cavity of the tympanun, &amp;c.</p>
+<p>Temporal bone, the cavity of the tympanun, &amp;c.</p>
+<p>The liver reduced to about half its natural size. Three calculi extracted successfully from pleura, pericardiac cavity obliterated.</p>
+<p>former a large carcinomatous tumor. Nature of Preparations. Vears 1846-1847 and 1847-48.-(Continued.)</p>
+<p>circular canals, cochlea, &amp;c.</p>
+<p>Ancurism of the arch of aorta.</p>
+<p>jaw of the right side.</p>
+<p>thenic pneumonia.</p>
+<p>1405 12th Nov. 1846 ... Mr. P. A. Minas, student Sub-</p>
+<p>Assistant Surgeon ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Mr. P. A. Minas, student</p>
+<p>SRamnarain Doss, Sub-</p>
+<p>Tameez Khan, student ...</p>
+<p>Ameenooddin, student ... Assistant Surgeon ...</p>
+<p>Professor Webb .....</p>
+<p>Mahomed Jaun, student student</p>
+<p>Mr. P. A. Minas, student</p>
+<p>Mr. P. A. Minas, student</p>
+<p>Dr. Green of Howrah</p>
+<p>Dr. Green of Howrah Name of Donors. SRamnarain Doss,</p>
+<p>Mr. Covington, 12th October 1846</p>
+<p>12th October 1846</p>
+<p>17th October 1846</p>
+<p>30th October 1846</p>
+<p>17th October 1846</p>
+<p>19th October 1846</p>
+<p>19th October 1846</p>
+<p>28th October 1846</p>
+<p>30th October 1846</p>
+<p>30th October 1846</p>
+<p>30th October 1846,</p>
+<p>11th Nov. 1846 ...</p>
+<p>11th Nov. 1846 Date. 1390</p>
+<p>1404</p>
+<p>1400</p>
+<p>1391</p>
+<p>1393</p>
+<p>1399</p>
+<p>1402</p>
+<p>1392</p>
+<p>1394</p>
+<p>1395</p>
+<p>1398</p>
+<p>1397</p>
+<p>1403 Number. unəsnW Case accompanied it. Case forwarded.</p>
+<p>Human urinary bladder, inflated, showing muscular</p>
+<p>, Gsophagus-the circular and longitudinal muscular ( Femoral vessels and their accompanying nerves la- Universal adhesion of pericardium to the heart ..... (Left lung, universally adherent to the costal pleura and</p>
+<p>Shows tubeculosis of the bronchial tubes of the bronchial glands, of the lungs, obliteration of the excavated in all directions by tuberculous ulcerations.</p>
+<p>left pulmonary artery from tuberculous matter.</p>
+<p>A stone found in the gall bladder of a native.</p>
+<p>Inflated stomach, showing muscular fibres.</p>
+<p>A fine specimen of asthenic pneumonia.</p>
+<p>Congestion of the vessels of stomach.</p>
+<p>Minutely injected portions of liver.</p>
+<p>A good specimen of tape worm.</p>
+<p>Spleen of an anasarcous female.</p>
+<p>Extensive tubercolosis of lungs.</p>
+<p>Liver of an anasarcous female.</p>
+<p>Hepatization of lung (Hindoo.)</p>
+<p>Incipient abscess of the liver.</p>
+<p>Dried and well injected liver.</p>
+<p>Chronic abscess of the brain.</p>
+<p>Diseased heart of a native.</p>
+<p>Dried larynx and pharynx.</p>
+<p>Apoplexy of lung (Hindoo.)</p>
+<p>Artery showing arteritis. Vessels of testis injected.</p>
+<p>Two injected kidneys.</p>
+<p>An enlarged stomach.</p>
+<p>Two urinary calculi.</p>
+<p>fibres dissected. cerated fibres.</p>
+<p>Professor Webb .....</p>
+<p>Mr. D. Picachy, student</p>
+<p>Mr. J. Kearney, student</p>
+<p>Baboo Modoosoodun Guptu</p>
+<p>Tameez Khan, student ...</p>
+<p>Baboo Modoosoodun Guptu</p>
+<p>Baboo Modoosoodun Guptu</p>
+<p>Tameez Khan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Mr. Covington, student ...</p>
+<p>Mr. D. Picachy, student</p>
+<p>Professor Webb .....</p>
+<p>Baboo Modoosoodun Guptu</p>
+<p>Professor Webb .....</p>
+<p>Mr. G. Daly .....</p>
+<p>Moheschunder Dutt, .....</p>
+<p>Mr. T. Garvin, student ...</p>
+<p>Mr. Sheetz .....</p>
+<p>Mr. Sheetz ..... Mr. Covington, student ... Dr. Green, Howrah .....</p>
+<p>Mr. J. Sheetz .....</p>
+<p>Mr. T. Garvin student ...</p>
+<p>Mr. J. Sheetz .....</p>
+<p>Professor Webb ..... Mr. P. A. Minas, student</p>
+<p>15th Dec. 1856 ... 12th Nov. 1846 12th Nov. 1846</p>
+<p>30th Nov. 1846</p>
+<p>846</p>
+<p>1846 20th Nov. 1846</p>
+<p>21st Nov. 1846</p>
+<p>Nov. 1846</p>
+<p>24th Nov. 1846</p>
+<p>4th Dec. 1846</p>
+<p>1846</p>
+<p>21st Nov. 1846</p>
+<p>Nov. 1846</p>
+<p>Nov. 1846</p>
+<p>1846</p>
+<p>846</p>
+<p>1846</p>
+<p>846</p>
+<p>846</p>
+<p>946</p>
+<p>1846</p>
+<p>1846</p>
+<p>1846</p>
+<p>1846</p>
+<p>4th Dec. 1846</p>
+<p>14th Dec. 1846</p>
+<p>11th Dec.</p>
+<p>4th Dec.</p>
+<p>7th Dec.</p>
+<p>11th Dec.</p>
+<p>4th Dec.</p>
+<p>4th Dec.</p>
+<p>5th Dec.</p>
+<p>5th Dec.</p>
+<p>5th Dec.</p>
+<p>7th Dec.</p>
+<p>7th Dec.</p>
+<p>11th Dec.</p>
+<p>11th Dec.</p>
+<p>24th</p>
+<p>22d</p>
+<p>22d 406 1407</p>
+<p>1410</p>
+<p>1413</p>
+<p>416</p>
+<p>423</p>
+<p>425</p>
+<p>426 1408</p>
+<p>1409</p>
+<p>412</p>
+<p>1414</p>
+<p>1418</p>
+<p>420</p>
+<p>422</p>
+<p>424</p>
+<p>429</p>
+<p>430</p>
+<p>411</p>
+<p>1417</p>
+<p>419</p>
+<p>427</p>
+<p>432</p>
+<p>436</p>
+<p>433</p>
+<p>434</p>
+<p>435</p>
+<p>431 Case sent or not. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>Lungs and heart, from a pthisical native patient of</p>
+<p>Specimen of a tuberculous lung, from a native of</p>
+<p>Two testes, showing the natural injection of the</p>
+<p>Dried preparation showing course of brachial artery.</p>
+<p>A liver with part of transverse colon and right kid-</p>
+<p>Small intestines, showing the valvulæ conniventes, private McDougal of H.</p>
+<p>Part of penis, showing the septum pectiniforme.</p>
+<p>Pelvis of a young child, to show the hymen.</p>
+<p>Two testes, to show their internal structure.</p>
+<p>Two testes, showing the vessels of the cord. Nature of Preparations,</p>
+<p>Inflated stomach, showing the arteries.</p>
+<p>Inflated stomach, showing the arteries.</p>
+<p>A bony deposit embedded in the liver. Years 1846-1847 and 1847-48.-(Continued.)</p>
+<p>Aneurismal sac of abdominal aorta.</p>
+<p>Specimen of diseased liver.</p>
+<p>the Howrah Hospital.</p>
+<p>A Fractured skull of tunica vasculosa.</p>
+<p>15th Hussars.</p>
+<p>ney attached.</p>
+<p>Inflated cocum.</p>
+<p>Bengal.</p>
+<p>Mr. J. Sheetz .....</p>
+<p>Dr. McPherson ....</p>
+<p>Mr. J. Sheetz</p>
+<p>Mr. J. Sheetz</p>
+<p>Mr. J. Pitt, student .....</p>
+<p>Professor Webb .....</p>
+<p>Tameez Khan, student</p>
+<p>Tameez Khan, student</p>
+<p>Tameez Khan, student</p>
+<p>Tameez Khan, student</p>
+<p>Tameez Khan, student</p>
+<p>Preanath Roy, student</p>
+<p>Dr. Mouat, of Madras</p>
+<p>Dr. Mouat, of Madras</p>
+<p>Tameez Khan, student</p>
+<p>Dr. Mouat, of Madras</p>
+<p>Dr. Green, of Howah Name of Donors.</p>
+<p>22nd Dec. 1846 ...</p>
+<p>22nd Dec. 1846 ...</p>
+<p>22nd Dec. 1846 ...</p>
+<p>2nd January, 1847</p>
+<p>22nd Dee. 1846 ..</p>
+<p>22nd Dec. 1846</p>
+<p>16th Dec. 1846</p>
+<p>20th Dec. 1846</p>
+<p>20th Dec. 1846</p>
+<p>17th Dec. 1846</p>
+<p>19th Dec. 1846</p>
+<p>19th Dec. 1845</p>
+<p>19th Dcc, 1846</p>
+<p>19th Dec. 1846</p>
+<p>20th Dec. 1846</p>
+<p>20th Dec. 1846</p>
+<p>17th Dec. 1846 Date.</p>
+<p>1453</p>
+<p>1438</p>
+<p>1440</p>
+<p>1442</p>
+<p>1450</p>
+<p>1443</p>
+<p>1445</p>
+<p>1446</p>
+<p>1448</p>
+<p>1452</p>
+<p>1437</p>
+<p>1439</p>
+<p>1444</p>
+<p>1447</p>
+<p>1449</p>
+<p>1451</p>
+<p>1441 Number. mnəsnW - Refer to No. 1437. of a woman brought into the dissecting room ... Fore-arm and hand to show the peculiar phalanges ( Fore-arm and hand to show the peculiar phalanges</p>
+<p>Dried preparation the anatomy of the perinæum, blad-</p>
+<p>Dried preparation to show the anatomy of the larynx.</p>
+<p>(Dried preparation to show the muscular structure</p>
+<p>Dried preparation showing the muscles of part of of a woman brought into the dissecting room ...</p>
+<p>) Dried preparation to show the elevators and depres-</p>
+<p>Preparation to show the vascular structure of liver.</p>
+<p>Dried preparation to show the anatomy of bladder.</p>
+<p>Hymen taken from an infant of only two months.</p>
+<p>Fractured skull of a native of Bengal, a female.</p>
+<p>Dried preparation of hand showing the muscles.</p>
+<p>Dried preparation of the arteries of the spleen.</p>
+<p>The superior extremity to show the arteries.</p>
+<p>To show vessels of skull, dried preparation.</p>
+<p>The muscles and arteries of hip and thigh.</p>
+<p>A small heart to show the coronary veins.</p>
+<p>Inferior extremity of humerus mortified.</p>
+<p>Gizzard of the cyrus containing pebbles.</p>
+<p>Dislocation of femur on the dorsum ilii.</p>
+<p>Dried preparation of small intestines.</p>
+<p>Fore-arm and hand mortified.</p>
+<p>superior extremity.</p>
+<p>der and rectum.</p>
+<p>sors of larynx.</p>
+<p>Heart of Giraffe.</p>
+<p>Heart of a turtle.</p>
+<p>of pharynx.</p>
+<p>Stuffed cyrus. Mahomed Jan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Mr. Covington, student ...</p>
+<p>Dr. F. J. Mouat, .....</p>
+<p>Mr. Covington, student ... Ameen-ood deen, student</p>
+<p>Professor Webb .....</p>
+<p>Mr. Covington, student ...</p>
+<p>Professor Webb .....</p>
+<p>Tameez Khan, student ...</p>
+<p>Tameez Khan, student,...<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">2</a></sup> Case sent or not. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>which by irritation produced peritonitis &amp; death ......</p>
+<p>A case of abortion produced by introducing a stick</p>
+<p>I Lungs and heart of foetus, to show the course of the</p>
+<p>Aneurism of the arch of the aorta of an European ...</p>
+<p>) Head and neck of a young child, to show the muscles</p>
+<p>Forty-six urinary calculi, contained in a glass case.</p>
+<p>Uterus of a Mahomedan woman, supposed to be</p>
+<p>Dried preparation showing the vessels of duramater.</p>
+<p>The muscles and arteries of the superior extremity.</p>
+<p>Dried preparation to show the arteries of the neck.</p>
+<p>The uterus during the sixth month of pregnancy.</p>
+<p>Dried preparation to show the iliac artiries. Nature of Preparations. Years 1846-1847 and 1847-48.—(Continued.)</p>
+<p>Species not yet determined.</p>
+<p>The muscles of inferior extremity.</p>
+<p>Dried preparation to show pelvis.</p>
+<p>case of criminal abortion.</p>
+<p>A hammer-headed shark.</p>
+<p>of the neck.</p>
+<p>circulation.</p>
+<p>A bird. 7</p>
+<p>A bird.</p>
+<p>A fish.</p>
+<p>Kedernauth Day student</p>
+<p>Tameez Khan student .....</p>
+<p>Dr. F. J. Mouat .....</p>
+<p>Baboo Dwarkanauth Bose,</p>
+<p>Sub-Assist. Surg. MohesChunder Nun, of Muttra,</p>
+<p>College Hospital, ......</p>
+<p>Dr. F. J. Mouat ......</p>
+<p>Mr. J. Hinder .....</p>
+<p>Tameez Khan student.....</p>
+<p>Tameez Khan student.....</p>
+<p>Mr. Covington student ...</p>
+<p>Jadub Chunder Ghose, ?</p>
+<p>Mr. Covington .....</p>
+<p>Mr. Covington student ...</p>
+<p>Jadub Chunder Ghose student .....</p>
+<p>student ..... Name of Donors.</p>
+<p>4th Feb. 1847 .....</p>
+<p>9th Feb. 1847 .....</p>
+<p>6th Feb. 1847 .....</p>
+<p>8th Feb. 1847 .....</p>
+<p>5th Feb. 1847 .....</p>
+<p>5th Feb. 1847 .....</p>
+<p>9th Feb. 1847 . ....</p>
+<p>15th March 1847</p>
+<p>March 1847</p>
+<p>March 1847</p>
+<p>March 1847</p>
+<p>15th Feb. 1847</p>
+<p>20th Feb. 1847</p>
+<p>20th Feb. 1847</p>
+<p>20th Feb. 1847</p>
+<p>20th Feb. 1847</p>
+<p>15th Feb. 1847</p>
+<p>5th Feb. 1847 Date.</p>
+<p>23rd</p>
+<p>20th</p>
+<p>23rd</p>
+<p>496</p>
+<p>498</p>
+<p>499</p>
+<p>100</p>
+<p>1483</p>
+<p>1484</p>
+<p>1486</p>
+<p>1488</p>
+<p>1489</p>
+<p>1490</p>
+<p>1492</p>
+<p>1493</p>
+<p>494</p>
+<p>495</p>
+<p>497</p>
+<p>500</p>
+<p>1487</p>
+<p>1491 Number. unəsnW</p>
+<p>A fibro cartilaginous tumour extirpated from the</p>
+<p>(Inflammation of the spleen propagated through the</p>
+<p>Bifurcation of trachæa into bronchi, of a Giraffe ) Dried preparation, showing fracture of the neck of</p>
+<p>Emphysema of a child's lung with inflammation of</p>
+<p>Lungs and heart, taken from a Hindoo girl-the Dried preparation to show the internal carotid and Dried preparation, to show the superficial vertebral lungs exhibit a fine specimen of plearo-pneumonia.</p>
+<p>A large ulcer growing upon the thumb of a Native.</p>
+<p>Index finger of a man who was bitten by a horse.</p>
+<p>which died through food passing into the lungs.</p>
+<p>Two tumours growing upon the pinna of the ear.</p>
+<p>Heart affected with small pox.Liver, right lobe, studded with small abscesses.</p>
+<p>Lung, showing a fine specimen of pneumonia.</p>
+<p>diaphragm to the base of the left lung.</p>
+<p>Several specimens of emphysematous lung. Dried preparation, showing a club foot.</p>
+<p>Diseased eye, affected with mellanosis.</p>
+<p>Course of internal mammary arteries.</p>
+<p>Shows aneurism of the arch of aorta.</p>
+<p>Fine specimen of pleuro-pneumonia.</p>
+<p>CEsophagus of a Giraffe.</p>
+<p>Hypertrophied kidney.</p>
+<p>Hypertrophied spleen.</p>
+<p>Trachæa of a Giraffe.</p>
+<p>heart and lungs. its branches.</p>
+<p>Urinary calculi.</p>
+<p>the femur. venns.</p>
+<p>eye.</p>
+<p>Prof. O'Shaughnessy .....</p>
+<p>E. Blyth, Esq.....E. Blyth, Esq.....</p>
+<p>Prof. O'Shaughnessy .....</p>
+<p>Mr. Loftus .....</p>
+<p>Dr. J. Mouat, Madras ... Tameez Khan, student ... Tameez Khan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Dr. Webb, .....</p>
+<p>Professor Webb .....</p>
+<p>Professor Webb .....</p>
+<p>Dr. McPherson .....</p>
+<p>Dr. McPherson</p>
+<p>Professor Webb .....</p>
+<p>Dr. Esdaile .....</p>
+<p>Dr. Esdaile</p>
+<p>Professor Webb ..... Tameez Khan, student ...</p>
+<p>E. Blyth, Esq.....<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">3</a></sup> Case sent or not.</p>
+<p>See file No. 1545. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>Sections of a liver of a Hindoo brought to the dis-</p>
+<p>Several species of small fishes from the Sand</p>
+<p>Abscess of the right lobe of liver bursting into the</p>
+<p>Preparation, to show the coats of an artery, the aorta</p>
+<p>Dried preparation, showing the trachca of the alli-</p>
+<p>Liver, shewing the presence of two abscesses.Shows atrophy of the left lobe of the liver.</p>
+<p>secting room affected with cellular disease.</p>
+<p>Liver, adhering to the spleen (from Aden.)</p>
+<p>A thigh, amputated from a Hindoo boy.</p>
+<p>Liver, showing the effects of abscesses. Nature of Preparations. Years 1846-1847 and 1847-48.—(Continued.)</p>
+<p>Atrophy of heart, lungs, and liver.</p>
+<p>A case of stone in the bladder.</p>
+<p>transverse arch of colon.</p>
+<p>Shows scirrhosis of liver.</p>
+<p>Diffused abscess in liver.</p>
+<p>Apoplexy of the lung.</p>
+<p>Shows enlarged acini.</p>
+<p>A fish with its ova.</p>
+<p>of the giraffe.</p>
+<p>gator.</p>
+<p>Professor O'Shaughnessy.</p>
+<p>Professor Webb .....</p>
+<p>Professor O'Shaughnessy.</p>
+<p>Mr. J. Hinder, student,...</p>
+<p>Professor Webb .....</p>
+<p>Professor Webb .....</p>
+<p>Is a fine specimen of extensive disease both in the</p>
+<p>Is a fine specimen of medullary, sarcoma of the</p>
+<p>Fatty tumour in the uterus of a native female, brought</p>
+<p>A female pelvis, showing the relative anatomy of the</p>
+<p>Professor O'Shaughnessy. Dried skull of a Hindoo, a native of Bengal, exhi-</p>
+<p>Mr. P. A. Minas, student Aorta with ulceration and atheromatous and fibrinous</p>
+<p>Mr. P. A. Minas, student Lung of the same subject, one lung completely hepa- Genital organs, with part of intestines, from a Hindoo.</p>
+<p>Peritonitis, hepatitis and enteritis, in a young child. Heart and lungs of a native female, (diseased.)</p>
+<p>Intestines of the same native female, (diseased.)</p>
+<p>Cancer in the stomach of an Australian horse.</p>
+<p>Spleen of a child, diseased.Showing damson colored patches in the colon.Skin of an European sailor.Shows tuberculosis of lungs. Liver of the same native female, (diseased.)</p>
+<p>Superior extremity removed from a Native.</p>
+<p>Inflammation of glottis and trachea. Baboo Dwarkanauth Bose Heart and lungs of a dog, (diseased.)</p>
+<p>formative organs of generation.</p>
+<p>A double fectus, from Chittagong.</p>
+<p>16th July 1847 ... Ameed ood-deen, student Palate bone attached.16th July 1847 ... Ameed ood-deen, student Another palate bone unattached.</p>
+<p>A foctus of about eleven weeks.</p>
+<p>into the dissecting rooms.</p>
+<p>biting extensive fractures affected with peritonitis.</p>
+<p>Shows gangrene of lung.</p>
+<p>kidneys and bladder.</p>
+<p>Ameed ood-deen, student Palate bone attached.</p>
+<p>deposits a Native.</p>
+<p>OVATIES.</p>
+<p>tized.</p>
+<p>Mr. J. Sheetz</p>
+<p>Professor Webb .....</p>
+<p>Tameez Khan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Professor O'Shaughnessy..</p>
+<p>Tameez Khan, student ... Professor Webb .....</p>
+<p>Tameez Khan, student ...</p>
+<p>Dr. Bedford</p>
+<p>Professor O'Shaughnessy..</p>
+<p>Dr. Stewart .....</p>
+<p>Professor Webb .....</p>
+<p>Dr. J. Mouat, of Madras</p>
+<p>Professor Webb .....</p>
+<p>Professor Webb .....</p>
+<p>Professor Webb .....</p>
+<p>Mr. G. Daly ..... Tameez Khan, student</p>
+<p>Professor Webb 5th June 1847 ...5th June 1847 ...</p>
+<p>16th July 1847 ...</p>
+<p>25th June 1847 1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>8th June 1847</p>
+<p>8th June 1847</p>
+<p>July 1847</p>
+<p>3d July 1847</p>
+<p>16th July 1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>8th June 1847</p>
+<p>5th June 5th June</p>
+<p>8th June</p>
+<p>5th June</p>
+<p>5th June</p>
+<p>7th June</p>
+<p>Sth June</p>
+<p>8th June</p>
+<p>8th June</p>
+<p>8th June</p>
+<p>5th June</p>
+<p>June</p>
+<p>8th June cancelled</p>
+<p>8th.</p>
+<p>lst</p>
+<p>1573</p>
+<p>1574 549</p>
+<p>1572 1550</p>
+<p>555</p>
+<p>556</p>
+<p>557</p>
+<p>558</p>
+<p>559</p>
+<p>560</p>
+<p>1566</p>
+<p>1567</p>
+<p>1568</p>
+<p>1570</p>
+<p>1571</p>
+<p>552</p>
+<p>553</p>
+<p>554</p>
+<p>561</p>
+<p>562</p>
+<p>1569</p>
+<p>563</p>
+<p>564 551</p>
+<p>7 Received Case 5th Au- Case sent or not.</p>
+<p>{ No case received.</p>
+<p>gust 1847. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>Case.</p>
+<p>A piece of intestine (large) of an European seamanwho died of dysentery, the pustular form of ulce-</p>
+<p>Three specimens of Guinea worm, extracted from the foot of a native of Bengal, by the donor. ......</p>
+<p>The heart of a native of Bengal, presents three dis-</p>
+<p>A heart, two instead of three valves at the root of the</p>
+<p>A heart, showing the muscular fibres.Shows a lung minutely injected with size and vermilion.</p>
+<p>A heart, showing granular deposition in the tricus-</p>
+<p>A portion of the mucous membrane of the large intestine sloughed away and passed by a stool.</p>
+<p>A fine specimen of anchylosis of the elbow.</p>
+<p>HEART AND BLOOD VESSELS.</p>
+<p>pid, mitral, pulmonic and aortic valves.</p>
+<p>tinct wounds caused by a buggy-wheel. Nature of Preparations. Years 1846-1847 and 1847-48.—(Continued.)</p>
+<p>pulmonary artery, (Native.)</p>
+<p>A cancerous tumour.A liver (human.)</p>
+<p>Testicle (human.)Testicle (human.)</p>
+<p>Mr. P. A. Minas, student</p>
+<p>Tameez Khan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Mr. A. Thomas, student</p>
+<p>Mr. G. Naylor .....</p>
+<p>Mr. G. Daly ......Buxy Ram, student .....</p>
+<p>Mr. G. Daly .....</p>
+<p>Mr. Roosmalecocq, student</p>
+<p>Professor Stewart .....</p>
+<p>Professor Webb .....</p>
+<p>Ameenooddeen, student ... Name of Donors.</p>
+<p>7th August 1847 ..</p>
+<p>12th August 1847 ..</p>
+<p>13th August 1847 ..</p>
+<p>18th Sept. 1847 ...</p>
+<p>7th Oct. 1847 .....</p>
+<p>2d August 1847...</p>
+<p>16th August 1847 ..18th August 1847 ..</p>
+<p>25th July 1847 ...25th July 1847 ...</p>
+<p>2d August 1847 ..<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">4</a></sup></p>
+<p>No. 1692, for the lung.No. 1694, liver of the</p>
+<p>¿ Case by Dr. Clarke,</p>
+<p>Vide No. 1663 &amp; 1664.</p>
+<p>Case No. 1660.</p>
+<p>Case No. 1667.</p>
+<p>No 1677.</p>
+<p>same.</p>
+<p>The heart of a Native prisoner, spontaneous ruptureof the right ventricle longitudiually from cardiac</p>
+<p>A fatty heart.A heart and its pericardium (inflammation) ......</p>
+<p>Heart, showing signs of inflammation and albumi-</p>
+<p>13th January 1848 Dr. Clark, of Dum Dum Diseased heart and pericardium deposition of lymph nearly 4 of an inch in thickness .....</p>
+<p>aneurism .....</p>
+<p>A fine specimen of aneurism of the thoracic aorta ...</p>
+<p>Shows abdominal aorta and its branches, superior mes- Shows larynx and trachæa (two) one having the tongue attached showing the papillæ of the tongue and the muscles of the larynx, the other without the tongue branches from the arch, and coronary arteries, and shows the cartilages of the larynx and trachea, and The heart, of a native, a beautiful instance of endo-</p>
+<p>Part of the aorta, showing the effects of ulcerative in-</p>
+<p>A fortus showing the lobulated state of the kidneys, acini of the liver, the thymus gland. The viscera</p>
+<p>Diseased heart and aorta from a native, coronary their ligaments, together with thyro-hyoid and thyroboth of the thorax, and abdomen are in their places.</p>
+<p>The placenta is seen to be attached to the umbilicus,</p>
+<p>A preparation showing the heart very greatly alter-ed from its natural figure.</p>
+<p>senteric artery, and portal veins in the intestines.</p>
+<p>also few branches from the abdominal aorta.</p>
+<p>the brain and spinal cord is laid open. cricoid membranes.</p>
+<p>flammation.</p>
+<p>pericarditis.</p>
+<p>Dr. W. H. B. Ross .....</p>
+<p>Baboo D. D. Bose .....</p>
+<p>13th January 1848 Nobo Gopal Ghosaul, stud.</p>
+<p>19th Nov. 1847 ... Dr. Bond, of Burdwan ...</p>
+<p>From Singapore .....</p>
+<p>Mr. F. J. Petingall, §</p>
+<p>Baboo D. D. Bose .....</p>
+<p>Baboo Dwarkanauth Bose</p>
+<p>Baboo D. D. Bose .....</p>
+<p>5th November 1847 Baboo Dwarkanauth Bose student .....</p>
+<p>Dr. W. H. B. Ross</p>
+<p>A preparation to show the effects of empyema, gan-grene of the left pleura and transposition of the Case, Mr. A. Thomas. Case sent or not.</p>
+<p>Vide File No. 1719.</p>
+<p>No. 1691 and 1692. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>Case 1688.</p>
+<p>No. 1697.</p>
+<p>Case sent.</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>4th February 1848 Dr. Shaw of Agra ...... A spleniform substance found attached to the lung...</p>
+<p>Show endo-pericarditis consequent upon a wound, ...</p>
+<p>pericarditis, aortitis, atrophy of the left lung ......</p>
+<p>Left lung, the lower half filled with tubercles, the</p>
+<p>Lungs, from a native laboring under chronic bronchitis.</p>
+<p>A portion of lung studded with tubercles .....</p>
+<p>Dr. Scanlan, Backergunge Show endo-pericarditis consequent upon a wound, ...Pundit Modusudun Gupto Hyperthrophy of the left ventricle with ossification,</p>
+<p>Dr. Bond, of Burdwan { Empyema of the chest, displacement of heart, endo-</p>
+<p>(Cancelled.). A preparation to show the relations of the carotid heart, from a native patient ......</p>
+<p>upper entirely devoid of any.....</p>
+<p>A preparation showing gangrene of the trachca. Heart and Vessels.</p>
+<p>vessels to the air passages. Years 1846-47, and 1847-48.</p>
+<p>a native.</p>
+<p>India.</p>
+<p>Dr. Clark of Dum-DumDr. Shaw of Agra ......</p>
+<p>Govind Chunder Dutt ...</p>
+<p>Mr. Kearney, Assistant §</p>
+<p>Curator ......</p>
+<p>Mr. E. Loftus, student...Dr. W. H. B. Ross, Civil )</p>
+<p>Mr. A. Thomas, student..</p>
+<p>Professor Webb .....</p>
+<p>Assistant Surgeon, Jes- &gt;</p>
+<p>Mr. A. Thomas ..... Name of Donors.</p>
+<p>19th January 184821st January 1848</p>
+<p>24th Nov. 1847 ...11th January 1848</p>
+<p>12th Nov. 1847 ...</p>
+<p>13th January 1848</p>
+<p>20th October 1847</p>
+<p>4th February 1848</p>
+<p>August 1847</p>
+<p>28th Sept. 1847 ...11th October 1847</p>
+<p>20th October 1847 Date.</p>
+<p>27th</p>
+<p>1718</p>
+<p>1692</p>
+<p>1697</p>
+<p>1606</p>
+<p>1611</p>
+<p>1622</p>
+<p>1647</p>
+<p>1655</p>
+<p>1688</p>
+<p>1717</p>
+<p>1588</p>
+<p>1621 Number. unesni</p>
+<p>Case received, No. 1607.</p>
+<p>Vide case No. 1721.</p>
+<p>Vide case, No. 1623.</p>
+<p>Vide case No. 1637.</p>
+<p>Vide case No. 1720.</p>
+<p>Case No. 1723.</p>
+<p>Case No. 1724,</p>
+<p>Case No. 1722.</p>
+<p>Case received. Case received.</p>
+<p>No. 1616.</p>
+<p>No. 1589.</p>
+<p>Case.</p>
+<p>Case. Case.</p>
+<p>Cœcum, colon, sigmoid flexure of an European, ......Small intestines from a boy who died of typhus fever</p>
+<p>Abscess of the liver opening through the diaphragm.</p>
+<p>taken from an European sailor, died of</p>
+<p>Colon, cocum, and ilium (dysentery) ......</p>
+<p>Ulcerated portion of the arch of the colon ......</p>
+<p>Ulcerated cœcum, the coats perforated by an ulcer ...Shows gangrene of the arch of the colon...... Liver with an adherent stomach.....</p>
+<p>Large intestines, taken from a case of scorbutic dy-</p>
+<p>A portion of colon, mucous coat inverted, showing beautifully the ulcerative process</p>
+<p>A portion of colon and eccum much thickened five of Delhi, (thickness of man's wrist) ..... Liver, two large abscesses were found</p>
+<p>ALIMENTARY CANAL.</p>
+<p>A liver, abscess opened into the lungs. Liver, a large abscess lower part.</p>
+<p>Nutmeg liver from native female. LIVER.</p>
+<p>Three biliary calculi.</p>
+<p>A gangrenous liver.</p>
+<p>A gangrenous liver. (Cancelled.)</p>
+<p>ulcerated</p>
+<p>Intestines cholera sentery Mr. Roosmalecocq, student</p>
+<p>J. Bowhill, Esq., Assist.Surgeon, Bheel Corps Donor not known .....</p>
+<p>Professor A. Webb, .....</p>
+<p>Dr. W. H. B. Ross..... Mr. E. Loftus, student ... Mr. E. Loftus, student ...</p>
+<p>Mr. A. Thomas .....</p>
+<p>Professor A. Webb, .....</p>
+<p>Mr. Roosmalecocq .....</p>
+<p>Professor Webb .....</p>
+<p>Mr. E. Loftus, student ...</p>
+<p>Dr. Shaw, of Agra.....</p>
+<p>Dr. Shaw, of Agra.....</p>
+<p>Baboo Madoosuden Goop-</p>
+<p>Mr. F. J. Pettingall, stu-</p>
+<p>Dr. Shaw, of Agra.....</p>
+<p>Mr. Roosmalecocq Clini- ?</p>
+<p>Dr. Shaw, of Agra .....</p>
+<p>Dr. Shaw, of Agra.....</p>
+<p>Professor O'Shaughnessy</p>
+<p>A Reed, Esq.</p>
+<p>cal Clerk ......</p>
+<p>August 1847 15th Sept. 1847 ...</p>
+<p>3rd Nov. 1847 .....</p>
+<p>27th Sept. 1847 ...</p>
+<p>28th Sept. 1847 ...</p>
+<p>4th February 1848</p>
+<p>4th February 1848 1st October 1847 ... 5th October 1847..25th October 1847</p>
+<p>5th Nov. 1847 .....</p>
+<p>4th February 1848 8th August 1847</p>
+<p>4th Nov. 1847 .....</p>
+<p>4th February 1848</p>
+<p>4th February 1848</p>
+<p>13th October 1847</p>
+<p>1st October 1847</p>
+<p>October 1847</p>
+<p>3d Nov. 1847 ...</p>
+<p>29th Nov. 1847</p>
+<p>16th Dec. 1847</p>
+<p>15th</p>
+<p>18th</p>
+<p>1675</p>
+<p>623</p>
+<p>640</p>
+<p>1648</p>
+<p>1589 607 608</p>
+<p>636</p>
+<p>1639</p>
+<p>1607</p>
+<p>1619</p>
+<p>1584</p>
+<p>1605</p>
+<p>1720 1591</p>
+<p>1722</p>
+<p>1721</p>
+<p>1723</p>
+<p>1724</p>
+<p>1617</p>
+<p>1637 Case sent or not.</p>
+<p>Case No. 1668.</p>
+<p>Case No. 1670. Return of Morbid and other preparations added to the Medical College Museum, during the</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>Shows perforating ulcers of the small intestines</p>
+<p>Trasnfixing wound of the left kidney ......</p>
+<p>supposed to be caused by worms .....</p>
+<p>Dried skull from a native patient (concussion) ......</p>
+<p>Shows wound of the mesentery from the same subject.</p>
+<p>Dried bone of the skull of an European, who died from concussion,.....</p>
+<p>Connexion of the carotid with an abscess in the</p>
+<p>A specimen of cancrum oris from an old native man.</p>
+<p>Preparation of disease of the bladder and urethra.</p>
+<p>Ossified union of the 2d and 3d cervical vertebra.</p>
+<p>Portions of the ilium, showing a sloughing state.</p>
+<p>A fine specimen of exostosis of the upper jaw. Years 1846-1847 and 1847-48.—(Continued.)</p>
+<p>Stomach and intestines of an ostrich. Alimentary Canal.</p>
+<p>Five urinary calculi with the case.</p>
+<p>Abscesses on the lumbar region.</p>
+<p>Two kidneys united into one.</p>
+<p>Caries of the lower jaw.</p>
+<p>tonsil.</p>
+<p>Dr. Oxley, of SingaporeMr. F. J. Pettingal, stu- ?</p>
+<p>7th Sept. 1847 ... Baboo Dwarkanath Bose</p>
+<p>Baboo Modoosuden Goopto</p>
+<p>Dr. Oxley, of Singapore</p>
+<p>T. Blyth, Esq., Asiatic ?</p>
+<p>Dr. Oxley, of Singapore</p>
+<p>Mr. A. Thomas .....</p>
+<p>Dacca .....</p>
+<p>Dr. Palmer .....</p>
+<p>Baboo Mohes Chunder )</p>
+<p>Professor O'Shaughnessy</p>
+<p>Professor Webb .....</p>
+<p>Mr. Picachy, .....</p>
+<p>Mr. A. Thomas .....</p>
+<p>Dr. Wise, Civil Surgeon,</p>
+<p>Society .....</p>
+<p>Mons. Montaro ..... Name of Donors.</p>
+<p>28th October 1847</p>
+<p>28th October 1847</p>
+<p>28th October 1847</p>
+<p>27th Nov. 1847 ...</p>
+<p>10th Dec. 1847 ...</p>
+<p>25th January 1848</p>
+<p>13th Dec. 1347 ...</p>
+<p>9th Dec. 184725th Nov. 1847</p>
+<p>9th Dec. 1847</p>
+<p>10th Nov. 1847</p>
+<p>7th Dec. 1847</p>
+<p>9th Dec. 1847</p>
+<p>14th Dec. 1847</p>
+<p>6th Dec. 1847 Date.</p>
+<p>1590</p>
+<p>1670</p>
+<p>1656</p>
+<p>1673</p>
+<p>1645</p>
+<p>1664</p>
+<p>1669</p>
+<p>1665</p>
+<p>1625</p>
+<p>1626</p>
+<p>1629</p>
+<p>1672</p>
+<p>1291</p>
+<p>1709</p>
+<p>1657 Number. unəsny</p>
+<p>Vide case No. 1627.</p>
+<p>Case.</p>
+<p>Case.</p>
+<p>Hypertrophied prepuce and scrotum of native.A specimen of calculus vesicæ......</p>
+<p>Cancer of penis .....</p>
+<p>Urethral and vesical calculi .....</p>
+<p>fermur external to the capsule, and the formation of</p>
+<p>A preparation to show fracture of the neck of the</p>
+<p>S Dracunculus taken from the right fore-arm of a Ma-</p>
+<p>Tumours, 5 in number, from various parts of the body.</p>
+<p>Bones of the hand and some of phalanges of the toes</p>
+<p>Warty excresences, from the perinæum of a native.</p>
+<p>A piece of bladder found adherent to the above. A diseased Sternum.Fracture of the whole of the ribs of one side.</p>
+<p>A specimen of exostosis of the elbow joint.Sequestra taken from the humerus.</p>
+<p>anchylosed, taken from a Hindoo fukeer. GENETAL AND URINARY.</p>
+<p>UPPER EXTREMITY.</p>
+<p>Five urinary calculi with cases.</p>
+<p>An urinary calculus.</p>
+<p>Two vesical calculi. A vesical calculus.A vesical calculus.</p>
+<p>A vesical calculus.</p>
+<p>A vesical calculus.</p>
+<p>a false joint.</p>
+<p>homedan. 11th October 1847 Dr. MacPherson......</p>
+<p>Assistant Surgeon .....</p>
+<p>Mohes Chunder Naun...</p>
+<p>Mr. G. Daly, House Surg.S. C. Bysack, student.....</p>
+<p>Fuker Chunder Bose, stuof Dacca....</p>
+<p>Prof. O'Shaughnessy .....</p>
+<p>Assistant Surgeon .....</p>
+<p>Mr. J. Ellis</p>
+<p>Mr. G. Daly .....</p>
+<p>Dr. Wise, Civil Surgeon Professor O'ShaughnessyProfessor O'Shaughnessy</p>
+<p>By Ramnarain Doss, Sub-</p>
+<p>Govind Chunder Dutt ... Professor O'Shaughnessy</p>
+<p>By Ramnarain Doss, Sub-</p>
+<p>Professor O'Shaughnessy</p>
+<p>Professor O'Shaughnessy</p>
+<p>Prof. O'Shaughnessy ....</p>
+<p>Ameenooddeen, Student.</p>
+<p>Dr. Wise, Civil Surgeon of Dacca .....</p>
+<p>Sub-Assistant Surgeon, dent</p>
+<p>24th Nov. 1847 ...5th Feb. 1848 ...</p>
+<p>7th Sept. 1847 ...</p>
+<p>24th Sept. 1847 ... 24th August 1847 August 1847</p>
+<p>Sept. 1847 ... August 1847</p>
+<p>22d Dec. 1847 .....</p>
+<p>9th Sept. 1847 ...18th Sept. 1847 ...</p>
+<p>28th October 1847</p>
+<p>17th January 1848</p>
+<p>28th October 1847</p>
+<p>7th Sept. 1847 ....</p>
+<p>Sept. 1847</p>
+<p>Sept. 1847</p>
+<p>18th Sept. 1847</p>
+<p>14th Dec. 1847</p>
+<p>24th</p>
+<p>28th</p>
+<p>28th</p>
+<p>7th</p>
+<p>24th 24th 1613 1682 1586</p>
+<p>673</p>
+<p>1676</p>
+<p>1696 1587</p>
+<p>1597</p>
+<p>1598</p>
+<p>599</p>
+<p>1593</p>
+<p>1596</p>
+<p>1592</p>
+<p>1601</p>
+<p>1601 585</p>
+<p>1627</p>
+<p>1628</p>
+<p>1654</p>
+<p>1725</p>
+<p>1602</p>
+<p>Case sent or not.</p>
+<p>Vide File No. 1718. Return of Morbid and other preparations added to the Medical College Museum, during the<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">5</a></sup> Return of Morbid and other preparations added to the Medical College Museum, during the year 1846 and 1847-1847-48. MuseumNumber. Anatomical preparations dissected and described by Baboo Dwarikanath Das Basu, Assistant Demonstrator.</p>
+<p>EAR. Shows the tympanum with tensor tympani muscle, stapedius muscle, 1727 mastoidal cells. Shows laxator tympani muscle attached to the malleus, and chorda 1728 tympani nerve crossing the bone, also laxator tymp. minor muscle, stapedius muscle exposed, attached to stapes, which fills oval foramen, round foramen is seen. Shows the tympanum, and position of the malleus and incus. 1729 1730 Shows the muscles of the pinna of the ear, tympanum with an oval opening in the centre, and the arrangement of the malleus and incus. Shows the tympanum, disposition, of the ossicula auditus, tensor tymp. 1731 laxat tymp minor, tendon stapedius muscle, Eustachian tube, mastoid cells, Jacobson's nerves. 1732 Shows tymp. to which malleus is attached, chorda tymp. nerve crossing the malleus, and laxator tymp. muscle attached to the malleus. Shows the tymp. very much protruding inwards. where malleus is 1733 attached, tensor tymp. muscle, incus and Eustachian tube. Show the Estachian tube, and the canal of the meatus auditorius 1734 externus, the memb, tymp. modiolus and spiral lamina, and the openings of the semi-circular canals. Shows tymp ossicula auditus, part of the portio dura nerve. 1735 1736 Shows an injected kidney both veins and arteries. 1737 Shows the tymp, ossicula auditus, tensor tymp muscle and laxator tymp, muscle, carotid artery in its course, portio dura its genu, Eustachian tube.</p>
+<p>BLOOD VESSELS. Shows part of the arch of the aorta and its branches, and the verte- 1706 bral arteries of both sides, their curvatures and their entrance within the cavity of the scull. Shows the injected heart and lungs, the venæ innominatæ, superior 1710 cava, pulmonary artery, aorta and its branches ; larynx trachea and bronchia, and the relative position of these parts at the root of the lungs; and also opening of the vena azygos in the sup. vena cava. Shows the common carotid artery, its division into external and 1713 internal carotids, the branches of the external; branches of the internal maxillary, also the course of the internal carotid artery. Shows the right common carotid, with the external and internal caro- 1714 tid, branches of the internal maxillary and opthalmic arteries. Shows the common carotid artery and its bifurcation, branches of 1715 the external carotid, sigmoid flexure of the internal carotid in the cavernous groove, also a few branches of the internal maxillary. An injected preparation of the sinuses of head. 1738 1739 An injected preparation of the sinuses of the head. 1740 A preparation showing the heart and the vessels proceeding thence ; to the carotids, subclavians, even to the bifurcation of the abdominal aorta. An abnormal branch is seen, the middle thyroid artery, and these five thyroid arteries are seen inosculating on the thyroid body. An injected body which shows both the veins and arteries of the up- 1741 per extremity, as well as those of the neck, superficial and deep veins are injected, showing also the termination of the vena azygos major, into the vena cava superior. MuseumNumber. Anatomical preparations dissected and described by Baboo Dwarikanauth Das Basu, Assistant Demonstrator, 1847. 1742 Shows the veins of the lower extremity lumbar, renal, &amp;c.</p>
+<p>TISSUES. 1743 Shows fibro cartilage. 1744 Yellow fibrous tissue. 1745 Contractile tissue from the dartos. 1746 Areolar or cellular tissue. 1747 Adipose or fatty tissue, 1748 Cartilage from the ribs. 1749 White fibrous tissue. 1750 Muscular tissue of the voluntary kind. 1751 Shows the ligaments of the elbow, external and internal lateral, posterior, oblique, orbicular, and also the interosseous ligaments. Shows kidneys minutely injected with size and vermilion. 1752 1753 Shows liver minutely injected with size. 1754 Shows the brain covered superiorly by its membranes inferiorly the vessels are exposed which are minutely injected. 1755 A bit of skin minutely injected with size. 1756 A lung minutely injected with size.- 1757 One large human stomach, the coats of which are very thin. 1758 Shows a stomach which has an hour-glass contraction and the parietes and are much thickened. 1759 Shows the branches of the axillary, and brachial arteries, high division of the brachial, and the superficial character of the ulnar artery, superficial palmar arch is only partially injected. The deep arch is well seen.</p>
+<p>JOINTS. 1760 Knee joint showing the two external and an internal lateral ligaments, ligamentum patellæ, posterior ligament, and ligament of Winslow, anterior and posterior tibio-fibular ligaments and interosseous ligament or membrane. 1761 Knee joint, showing ligamentum patellæ, internal and external lateral ligaments, anterior crucial ligament, semilunar cartilages, portions of coronary lig, posterior or Winslow's lig. Shoulder joint showing the capsular ligament and coraco-humeral 1762 lig, long tendon of biceps coming out of the capsular lig, superior and inferior acromio-clavicular lig. coraco-clavicular-lig (conoid and trapezoid) coraco-acromial and transverse ligaments. Acromio-clavicular joint, sup. and inf. acromio-clavicular lig, coraco, 1763 -clavicular lig. consisting of conoid and trapezoid lig, glenoid ligaround glenoid cavity. Vertebral articulation, their bodies, anterior and posterior common 1764 lig, and intervertebral substance, consisting of pulpy matter in the centre externally concentric laminæ. Vertebra showing concentric laminæ beautifully. 1765 Shows anterior and posterior sterno-clavicular lig., inter. calvicular 1766 lig., costo-clavicular or rhomboid, inter. articular fibro.-cartilage. Also anterior and posterior sup. and inf. sterno-costal, anterior and posterior sternal lig. and costo-xyphoid lig., inter-costal lig or membrane. MuseumNumber. Anatomical preparations dissected and described by Baboo Dwarikanath Das Basu, Assistant Demonstrator, 1847.</p>
+<p>JOINTS. Shows the ant. and post. sterno-clavicular lig., inter. clavicular lig. 1767 rhomboid lig., ant. and post. sup. and inf. sterno-costal lig., costo-zyphoid. Two synovial cavities at the sterno. clavicular articulation inter. articular fibro-cartilage, inter. costal ligament or membrane. 1768 Shows ant. and post. common lig., costo-vertebral or stellate lig. capsular, inter-articular and two synovial membranes. 1769 Shows lig. subflava, capsular lig., supra. and inter-spinous lig. and also inter-transverse lig., ant. mid. and post. costo-transverse lig. 1770 Show the pulpy substance and concentric laminæ of the intervertebral substance. 1771 Shows ant. and post. common lig., inter-vertebral substance, lig. subflava, capsular lig., lumbo-sacral and lumbo-iliac-sacro-iliac ant. and post. oblique, Pouparts, sacro-iliac. lig, sacro-ischiatic ant, and post, interosseous fibro cartilage, part of obturator mem. part of the cotyloid lig. and transverse lig, 1772 Shows ant. common lig. ant., post. and oblique sacro-iliac lig. ant. and post, sacro-ischiatic lig. lumbo-sacral and lumbo-iliac lig., Pouparts lig.-capsular, ilio femoral, transverse, ant. and post. sacro coccygeal inter-articular fibro cartilage. 1773 Shows how the capsular lig. is attached to the neck of the femur. 1801 Shows lumbo-sacral and iliac lig. ant. post. and oblique sacro-iliac lig. ant. and post. common lig., lig. subflava, ant. and post. sacro ischi. lig. Poupart's lig .- capsular and ilio-femoral lig. 1774 Shows ant. post. sup. and sub-pubic lig. Shows lig. patellæ external, internal, lateral and posterior lig., ant.crucial, lig. mucosum, semilunar cartilage, coronary lig., ant. and 1775 post. tibio fibular lig. also lig. alaria. 1776 Shows the ant. and post. crucial lig., semilunar cartilages transverse and coronary lig. ant. and post. tibio-fibular lig. 1777 Shows ant. and post. crucial lig., lig. of Winslow, part of the semilunar cartilage and coronary lig, 1778 Shows lig. patellæ and mucosum. alar lig. semilunar cartilages, coronary lig., ant. and post. crucial lig., ant. and post. tibio fibular lig. -part of the interosseous lig ... 1779 Shows lig. patellæ ant. and post. crucial lig., internal and external lateral lig., ant. and post. tibio-fibular lig. 1780 Shows lig., patellæ, lig. mucosa, alar. lig., ant. and part. of post. crucial lig. transverse lig., 2 external and an internal lateral lig., lig. of Winslow, synovial mem. partly torn. Shows sup. and inf. interosseous mem., ant. and post. and transverselig. of tibio fibular joint, internal lateral and two insertions ofthe external lateral lig. Calcaneo-scaphoid and long and shortcalcaneo cuboid lig. D 1781 1782 Shows the inf. interosseous lig. ant. and post. tibiofibular lig .- transverse lig. three insertions of the external lateral, and internal lateral ligs., ant. lig. dorsal and plantar lig. on the tarsus and meta-tarsus also tendon of peroneus longus muscle. MuseumNumber. Preparations dissected and described by D. D. Basu, Assistant</p>
+<p>Demonstrator, 1847.</p>
+<p>JOINTS. 1783 Shows the inferior interosseous lig. ant, and post, tibio fibular lig; -three insertions of the external lateral and internal lateral or deltoid lig., dorsal and plantar lig. of the tarsus ;-tendo Achillis. Interosseous lig. calcaneo-astragaloid, and the other four interosseous lig. are seen between scaphoid cuneiform and cuboid bones. Shows calcaneo astragaloid lig. Scapho-cuboid, two cubo-cuneiform 1784 lig., lig. between internal and middle cuneiform bones, and one between scaphoid and internal cuneiform bones and the interosseous lig. between tarsus and meta-tarsus. All these lig. are interosseous. 1785 Shows external and post. cal astragaloid lig. sup. astragalo-scaphoid lig., sup. calcaneo-cuboid lig. and all the tarsal interosseous ligs. plantar ligs. 1786 Shows the sup. and inf. acromio-clavicular lig. coraco-clavicular lig., consisting of conoid and trapezoid lig. coraco-acromial lig. _ transverse lig.-capsular, glenoid, coraco-humeral ligs., long tendon of the biceps muscle. Shows sup. and inf. acromio-clavicular, coraco-clavicular, coraco- 1787 acromial and transverse lig. capsular, coraco humeral, and glenoid lig., tendon of biceps. Shows the transverse, coraco-acromial lig.-inf. acromio-clavicular 1788 lig. and inter.-articular fibro cartilage, coraco-clavicular; capsular, coraco-humeral and glenoid ligs. tendon of biceps muscle, and synovial sac. Shows the transverse, coraco-acromial, coraco-clavicular, coraco- 1789 humeral, inf. acromio-clavicular lig. inter-articular fibro cartilage; capsular and glenoid lig. tendon of biceps (shoulder joint.) Shows ant. post. internal, and external lateral, orbicular oblique and 1790 interosseous lig. (elbow.) Shows ant. part of post. internal and external lateral-orbicular and interosseous ligs. (elbow.) 1791 Shows interosseous lig. ant. and post. radio-ulnar lig., interosseous 1792 fibro-cartilage ;-ant. internal and external lateral lig. of the wrist, and palmar lig .- interosseous lig. of the carpus. Shows the interosseous lig .- ant, internal and external lateral of the 1793 wrist, digital lig. ant. and two lateral transverse and-capsular lig. for the thumb : palmar and dorsal lig. Shows ant. post. internal and external lateral lig. of the wrist; ant. 1794 annular lig.-palmar and dorsal lig. of the carpus and metacarpus: capsular lig. of the thumb. Shows the palmar and dorsal lig. of the carpus andmetacarpus. The 1795 interosseous fibro cartilages of the carpus, dorsal palmar and interosseous lig. of the carpo-meta-carpal articulation, also capsular lig. connecting trapezium with the metacarpal bone of the thumb and ant. annular lig. Shows two lateral and ant. lig. of the digits; and metacarpo- 1796 halangeal articulations. Shows two ant. and one post occipito atloid, two capsular lig., two 1797 alar or odontoid, lig. suspensorium :--- ant. post. atlo-axoid, and transverse lig., two capsular inter spinous lig., and lig. subflava. Shows two ant., two lateral, two capsular, one posterior lig. of the 1798 atlo-occipital articulation, ant. and post., two capsular atlo. axoi- MuseumNnmber.</p>
+<p>Preparations dissected and described by D. D. Basu,</p>
+<p>Assistant Demonstrator 1847. lig. and transverse lig. occipito-axoid and two odontoid, crucial lig. Between the vertebræ (their bodies) ant. and post. common, capsular, subflava, inter. and supra-spinous, inter-transverse and interd articular fibro-cartilage, external and internal lateral and capsular ligs., inter-articular fibro-cartilage of the temporo-maxillary articulation. 1799 Shows the inter-articular fibro-cartilage of the lower jaw and the two synovial cavities. Shows the capsular ligament of the temporo-maxillary articulation 1800 beautifully, as well as the external, lateral ligament of the same joint. 1802 Shows minute vessels, which are distributed around the condyles of the femur. 1804 A portion of the ascending colon inflated. The cellular structure is inflated also, showing the cottony character of the areolar tissue. A portion of intestine dried and spread out-showing beautifully the 1805 minute branches of the superior mesenteric artery. This portion was injected with burnt linseed oil. Anatomical Preparations described by Pundit Modusuden Guptoo, dissected by his class.</p>
+<p>(THE MILITARY 1847.)</p>
+<p>Unusual Distribution. The radial artery derived its origin from the inner side of the 1821 brachial (Quain's p. 30) three inches below artery of the axilla. It crossed the brachial two inches below its origin. The brachial artery three inches below the bend of the elbow divided into three branches, namely ; 1st, the median artery ; 2d, the uln ar artery ; 3d, inteross artery. The superficial palmar arch is wantingdissected by Kurimbux 1st.</p>
+<p>Usual Distribution. Of the arteries of the fore-arm. 1822 Of the arteries of the upper extremity-dissected by Emad Housen. 1823 Ditto of the palm of the hand-dissected by Emad Housen.Of the external and internal iliac arteries. The obturator artery 1824 1825 derived its origin from the internal epigastric artery-dissected by Mybu Khan.</p>
+<p>Unusual. Of the veins of the upper extremity-dissected by Mybu Khan. 1826 1827 The muscles of the palm of the hand-dissected by Manglue. 1828 Arteries of the upper extremity.</p>
+<p>Unusual. Of the arteries of the upper extremity. The superior profunda 1829 derived its origin from the axillary artery and it is divided into three branches on the middle of the arms, the 1st, branch is united with the posterior ulnar recurrent; the 2d, with the anterior ulnar recurrent, and the 3d, with the anterior radial recurrent. The anostomotica is absent. MuseumNumber.</p>
+<p>Anatomical Preparations described by Pundit Modusuden</p>
+<p>Guptoo, dissected by his class. (The Military 1847.)</p>
+<p>Usual. Of the external and internal iliac arteries-dissected by Mahomud Jan. 1830 Of the arteries of the inferior extremity-dissected by Mahomud Jan. 1831 1832 Of the arteries of the fore-arm-dissected by Mahomud Jan. 1833 Of the intercostal arteries-dissected by Mahomud Jan. 1834 Of the external, internal and femoral arteries-dissected by Mahomud Jan. Of the arteries of the palm of the hand-dissected by Mahomud Jan. 1835 1836 Of the arteries of an entire subject except the inferior extremities -- dissected by Mahomud Jan. 1837 Arteries of the upper axtremity-dissected by Mahomud Jan.</p>
+<p>Usual. 1839 Arteries of the upper extremity-dissected by Rumjan Ali 2d. 1840 Of the axillary artery-dissected by Rumjan Ali 2d. 1841 Of the arteries of the arm-dissected by Ramjan Ali 2d. 1842 Of the arteries of the neck and of the upper extremity-dissected by Abdul Wahub 2d, 1843 Of the arteries of the eye - dissected by Abdul Wahub 2d. 1844 Of the arch of the aorta and its branches-dissected by Abdul Wahub 2d.</p>
+<p>Unusual Distribution. Of the subclavian artery after passing on the anterior parts of 1838 transverse processes of the 7th, 6th, 5th and 4th cervical vertebra entered the vertebral foramina of the 3d, 2d and 1st of the cervical vertebra-dissected by Mahomud Afser.</p>
+<p>Unusual. Of the arteries of the leg. The anterior tibial artery is very small 1845 The peroneal artery is larger than the posterior tibial artery. The anterior peroneal artery has given origin to the dorsal and tarsal artery and digital arteries of the great toe-dissected by Abdul Wahub 2d. Of the arteries of the upper extremity. The inferior profunda is 1846 divided into two branches, one is united with the posterior ulnar recurrent, the 2d is united with the anterior radial recurrent, the superficial volar is very large-dissected by Abdul Wahub 2d. Of the arteries of the inferior extremity-dissected by Shaick Ali. 1847 The anterior tibial artery derived its origin from the popliteal artery 1848 in the middle of the popliteal space, the popliteal artery is againdivided into posterior tibial and peroneal arteries, the anterior tibial artery immediately perforating the interosesous ligament is divided into two large branches which are distributed to the muscles of the outer side of the leg.</p>
+<p>Usual. Of the arteries of the pelvis and thigh-dissected by Elahabux 1st. 1849 Of the arteries of the upper extremity-dissected by Rohumut Ali. 1850 Of the arteries of an entire subject-dissected by Foyjula Khan. 1851 MuseumNumber.</p>
+<p>Anatomical Preparations described by Pundit Modusuden</p>
+<p>Guptoo, dissected by his class. (The Military.) 1847.</p>
+<p>Unusual. 1852 The anterior tibial is very small-dissected by Emdad Housen. The anterior peroneal artery is larger than usual on reference, Quain p. 45, fig. 5-dissected by Mybu Khan. The middle thyroid artery derived its origin from the arteria innominata-dissected by Mahomud Ofsen. 1853 Of the arteries of an entire subject-dissected by Mahomud Jan and Mybu Khan.</p>
+<p>Usual. 1854 Of the arteries of the upper extremity-dissected by Meer Hydat Ali. 1855 Of the arteries of the leg, and sole of the foot-dissected by Meer Hydat Ali. 1856 Of the arteries of the foot-dissected by Meer Hydat Ali. 1857 Of the iliacs external, internal, and femoral arteries-dissected by Meer Hydat Ali. 1858 Of the lungs-dissected by Meer Hydat Ali.</p>
+<p>Unusual. 1859 Of the arteries of the upper extremity-dissected by Kurimbux 2nd. The superior profunda and posterior circumflex derived their origin</p>
+<p>The inferior profunda is derived from from a common trunk. the brachial artery immediately below the former. The inferior profunda communicated by the posterior ulnar recurrent</p>
+<p>The anastomotica is united with a and anastomotica magna. recurrentia branch of the brachial artery.</p>
+<p>Usual. 1860 Of the arteries of the neck-dissected by Kurimbux 2nd. 1861 Of the arteries or the superior extremity-dissected by Kurimbux 2nd. Of the veins of the superior extremity-dissected by Kurimbux 2nd. 1862 1863 Of the vessels of the liver-dissected by Kurimbux 2nd. 1864 Of the arteries of the inferior extremity, the profunda arose 4 inches below the Pouparts ligament-dissected by Emdad Khan. 1865 Of the spinal column. Of the arteries of the upper extremity. 1866 1867 Of the arteries of the leg. 1868 Of the arteries of the leg.</p>
+<p>Unusual. Of the arteries of the forearm-dissected by Roma Khan. 1869 The radial, ulnar and inteross derived their origin from the brachial artery two inches below the bend of the elbow. 1870 Of the arteries of the axilla.</p>
+<p>and a second second second second second second second second second second second second second second second</p>
+<p>Assistant Properties described by Panki Malanden</p>
+<p>Inesseril. be antimite this is not a super the line of the band of the second standard of the second standard of the second standard of the second standard of the second standard of the second standard standard standard standard stan and the second second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of t the second probability Of the errorise of the near external to discontrol by Theo That All, aces 1</p>
+<p>Mr. and and an and the second second and the Man Maker All the first stream, increas, and traces a receiver - illebracker Dr</p>
+<p>8.284</p>
+<p>03.85 the articles of the opport cutronic discounded by Marin and the sources produces and particular convertibles derived their origininto a manual write. The inderive products an derived fromthe provided schere interedically labor the former, of The info-tion products computations b construction forwards of the President arters. All of the extension of his reach - discound by Ferminess and re-
+and of the extension of his reaction of the reaction of the fermines of the ferminess and
+the of the extension of his sector of the sector of the reaction the price teacher and ard said in successive.</p>
+<p>and a second spin the second stands and the second second which all all a state will be an invited and their setting the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the sta which only is a warman which the and the second second second</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0170.jpg" alt="Page 170 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 170.</strong> Page 170 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0171.jpg" alt="Page 171 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 171.</strong> Page 171 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 144–171 of the <a href="https://wellcomecollection.org/works/sz9xc7nh">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p144-1">
+<p>Dr. T. Oxley, of Singapore Tarachand Raie, Sub-Assistant Surgeon .....</p>
+<p>Dr. Mouat ..... Mr. G. Daly, House Surg.</p>
+<p>Profr. O'Shaughnessy Name of Donors.</p>
+<p>Professor Stewart</p>
+<p>Professor Stewart</p>
+<p>Professor Stewart</p>
+<p>1846 ....</p>
+<p>1846 ... 31st March 1846 ...</p>
+<p>1846 ... 31st March 1846 ...</p>
+<p>1846 ....</p>
+<p>846 ...</p>
+<p>1846 ....</p>
+<p>846 ...</p>
+<p>846 ... 17th April 1846 ... 13th April 1846 ...</p>
+<p>1845</p>
+<p>1846</p>
+<p>846</p>
+<p>1845</p>
+<p>1846 Date.</p>
+<p>May</p>
+<p>24th April</p>
+<p>May</p>
+<p>MayMayMayMay</p>
+<p>24th April</p>
+<p>24th April</p>
+<p>May</p>
+<p>May</p>
+<p>24th April</p>
+<p>24th April</p>
+<p>May</p>
+<p>May</p>
+<p>27th</p>
+<p>21st</p>
+<p>16th</p>
+<p>16th</p>
+<p>6th</p>
+<p>16th</p>
+<p>16th</p>
+<p>16th</p>
+<p>16th</p>
+<p>16th</p>
+<p>16th 1310</p>
+<p>1320 1309</p>
+<p>1315</p>
+<p>1319 1308</p>
+<p>1312</p>
+<p>1313</p>
+<p>1316</p>
+<p>1317</p>
+<p>1318</p>
+<p>1322 1311</p>
+<p>1314</p>
+<p>1321</p>
+<p>323</p>
+<p>1324 Number.</p>
+<p>326</p>
+<p>330</p>
+<p>329 unesny&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>Tameez Khan, student ...</p>
+<p>Tameez Khan, student ...</p>
+<p>Coneylall Sen, student ...</p>
+<p>Dr. F. J. Mouat, .....</p>
+<p>Asiatic Museum through</p>
+<p>Professor Webb .....</p>
+<p>Dr. Mouat student .....</p>
+<p>student .....</p>
+<p>Prof. R. O'Shaughnessy</p>
+<p>Prof. R. O'Shaughnessy Jadub Chunder Ghose,</p>
+<p>Prof. R. O'Shaughnessy Jadub Chunder Ghose, student .....</p>
+<p>By the Pundit .....</p>
+<p>( Jadub Chunder Ghose, Unknown</p>
+<p>lst Feb. 1847 ..... 2nd January 1847 1847 2nd January 1847 1847 1847</p>
+<p>1st Feb. 1847 ..... 1847 1847 1847 1847 248 1847 January 1847 1847</p>
+<p>1st Feb. 1847 ..... 7th January 1847</p>
+<p>8th January 1847</p>
+<p>11th January 1847</p>
+<p>12th January 1847</p>
+<p>13th January 1847</p>
+<p>14th January 1847</p>
+<p>5th January 1847</p>
+<p>18th Junuary 1847 4th January 4th January 4th January January January 5th January 6th January</p>
+<p>lst Feb. 1847</p>
+<p>lst Feb. 1847 January January January 4th 4th 4th 5th 5th 5th 1454 1455 1456 1457 1458 1459 1460 1462 1463 1464 1466 1461 1465 1467</p>
+<p>1468</p>
+<p>1470</p>
+<p>1472</p>
+<p>1473</p>
+<p>475</p>
+<p>1469</p>
+<p>1478</p>
+<p>1479</p>
+<p>1480</p>
+<p>1477</p>
+<p>1471</p>
+<p>1481&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>Tameez Khan, student</p>
+<p>Dr. J. Mouat, Madras</p>
+<p>Prof. O'Shaughnessy March 1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>April 1847 ...</p>
+<p>April 1847 ...</p>
+<p>25th April 1847 ...</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>15th January 1847</p>
+<p>20th February 1847</p>
+<p>25th April 1847 ...</p>
+<p>1847</p>
+<p>1847</p>
+<p>1847</p>
+<p>15th January 1847</p>
+<p>15th January 1847</p>
+<p>20th February 1847</p>
+<p>13th May 1847 ...</p>
+<p>May 1847 ...</p>
+<p>6th May 1847</p>
+<p>20th April 1847</p>
+<p>25th April 1847</p>
+<p>20th April 1847</p>
+<p>13th May 1847</p>
+<p>March</p>
+<p>March</p>
+<p>March</p>
+<p>May</p>
+<p>May</p>
+<p>May</p>
+<p>May</p>
+<p>May</p>
+<p>5th 23d</p>
+<p>5th</p>
+<p>4th</p>
+<p>23d</p>
+<p>25th</p>
+<p>13th</p>
+<p>23d</p>
+<p>23d</p>
+<p>4th</p>
+<p>4th</p>
+<p>22d 1502</p>
+<p>1503</p>
+<p>1510</p>
+<p>1512</p>
+<p>1513</p>
+<p>1505</p>
+<p>506</p>
+<p>1509</p>
+<p>1514</p>
+<p>1515</p>
+<p>1516</p>
+<p>1518</p>
+<p>1519</p>
+<p>520</p>
+<p>1504</p>
+<p>1511</p>
+<p>1517</p>
+<p>1522</p>
+<p>508</p>
+<p>1525</p>
+<p>1524</p>
+<p>521</p>
+<p>1523</p>
+<p>1526 Professor Webb ..... Dr. J. Mouat, Madras ... Professor Webb ..... Professor Webb ..... Professor Webb ..... Professor Webb ..... Professor Webb ..... 1st June 1847 ... Mr. Thomas, student, ..... Name of Donors. Professor Webb Professor Webb Professor Webb Professor Webb Professor Webb May 1847 ... 28th May 1847 ... May 1847 ... May 1847 ... May 1847 ... May 1847May 1847May 1847 May 1847 1847 1847 1847 847 May 1847 May 1847 28th May 1847 May 1847 May 1847 Date. May 1 May May May 28th 26th 19th 26th 19th 26th 26th 26th 19th 9th 19th 9th 9th 19th 19th 26th 1548 1545 1546 1543 1544 1536 1539 1540 1412 1528 1530 1532 1538 1542 1533 1534 1535 Museum&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>11th Oct. 1847</p>
+<p>Date.</p>
+<p>1612</p>
+<p>1600</p>
+<p>1610</p>
+<p>1578</p>
+<p>1579</p>
+<p>1580</p>
+<p>1575</p>
+<p>1576</p>
+<p>1577</p>
+<p>1582</p>
+<p>1583</p>
+<p>1581</p>
+<p>Number</p>
+<p>unəsnW 6th November 1847 6th December 18476th December 1847 9th Dec. 1847..... 22d Dec. 1847..... 29th Nov. 1847 1691 1643 1649 1660 1641 1630 1693 1646 1662 1683 1667 1677 661 1681&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>Case.</p>
+<p>Diseased knee and ankle joints.A guinea-worm from the leg of a male prisoner,.....A dried skull to show the digital fœssa. A small adipose tumour removed from the left popliteal space....</p>
+<p>Dried preparations of all the bones of the skull,</p>
+<p>A skull showing the veins of diploë.A skull showing the veins of the diploë.Dried preparations of all the bones of the skull. Nature of Preparations. Years 1846-1847 and 1847-48.- (Continued.)</p>
+<p>PREPARED [Skt.] LOWER EXTREMITY.</p>
+<p>(ethmoid deficient.)</p>
+<p>M. Montaro.....M. Montaro.....M. Montaro..... Dr. W. H. B. Ross, CivilAssistant Surgeon of</p>
+<p>Professor Webb .....</p>
+<p>Dr. Shaw of Agra.....</p>
+<p>Jessore ..... Name of Donors.</p>
+<p>3d January 18484th February 18485th October 1847 29th Nov. 1847 ...</p>
+<p>20th Nov. 1847 ...20th Nov. 1847 ...</p>
+<p>15th January 184821st January 1848 Date. 1658</p>
+<p>1680</p>
+<p>1718</p>
+<p>1652</p>
+<p>1695</p>
+<p>1651 Museum.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-e.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX E.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX E.
+</div>
+</div>
+</a>
+<a href="../lib-b2491549x-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
