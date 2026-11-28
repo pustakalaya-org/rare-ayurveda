@@ -1,0 +1,2114 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b24751406-text/text.html">
+<link rel="prev" href="appendices.html">
+<link rel="next" href="../lib-b2814921x-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ca97c4b4ef"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#statistics-of-the-army" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Medical and sanitary reports of the native army of Madras for the year 1874 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-and-sanitary-reports-of-the-native-army-of-madras.html" class="md-nav__link">
+<span class="md-ellipsis">
+Medical and sanitary reports of the native army of Madras for the year 1874
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#statistics-of-the-army" class="md-nav__link">
+<span class="md-ellipsis">
+STATISTICS OF THE ARMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#statistics-of-the-army" class="md-nav__link">
+<span class="md-ellipsis">
+STATISTICS OF THE ARMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="statistics-of-the-army">STATISTICS OF THE ARMY<a class="headerlink" href="#statistics-of-the-army" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 144–144 of the <a href="https://wellcomecollection.org/works/srf5mjab">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>OF THE ARMY. in the Native Army of Madras for the Year 1874. Ratio of</p>
+<p>Invalid-</p>
+<p>Constitution of the Regiments. Deaths per</p>
+<p>Nights Cent the of th1874.</p>
+<p>Christi.</p>
+<p>Mnosnl.</p>
+<p>Hindus.</p>
+<p>of Consecutive</p>
+<p>TOD DR.</p>
+<p>ans.</p>
+<p>Rolls the RollsDecember</p>
+<p>Strength present.</p>
+<p>Of Total Deaths, Columns 4 &amp; to to Avenage Strength present</p>
+<p>Service. to Average</p>
+<p>Regiments.</p>
+<p>for Temporary ChangeClimate in India.</p>
+<p>Remarks. to Treated</p>
+<p>Year.</p>
+<p>Year.</p>
+<p>Year.</p>
+<p>31st present.</p>
+<p>the</p>
+<p>Average Numberin Bed.</p>
+<p>bornent on 3 the the</p>
+<p>Died during the</p>
+<p>For Discharge t during 1 trength boiRegiment o In Hospital tStrength p during Hospital</p>
+<p>Strongth.</p>
+<p>Strength.</p>
+<p>Strength.</p>
+<p>Died.</p>
+<p>Died.</p>
+<p>3.00</p>
+<p>111</p>
+<p>129</p>
+<p>Body Guard</p>
+<p>716 2-03 1-04 1-30</p>
+<p>380</p>
+<p>13th Regt. N.I ...</p>
+<p>3.44</p>
+<p>272 1.36 0.57 1.44 18</p>
+<p>412</p>
+<p>250</p>
+<p>710</p>
+<p>14th do. do ....</p>
+<p>6.00 1.31 1.17 1.40 55</p>
+<p>156</p>
+<p>15th do. do ...</p>
+<p>5.00</p>
+<p>Detachment at Saint</p>
+<p>175</p>
+<p>369</p>
+<p>Thomas' Mount.<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">1</a></sup><sup id="fnref:p144-2"><a class="footnote-ref" href="#fn:p144-2">2</a></sup></p>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>TABLE</p>
+<p>Statement showing the Sickness, Mortality, and Invaliding</p>
+<p>Deaths.</p>
+<p>Ratio per Cent. of the Total Treatedto Average Strength.</p>
+<p>the</p>
+<p>Com-</p>
+<p>Cent.</p>
+<p>presen mand, on Leave or Furlough.</p>
+<p>por</p>
+<p>2.0.1</p>
+<p>Strongth</p>
+<p>Yenr.</p>
+<p>Regiments.</p>
+<p>Stations.</p>
+<p>Movements in the Year</p>
+<p>Sick</p>
+<p>Guard.</p>
+<p>Duily bu</p>
+<p>Average Daily SicAverage Strength,</p>
+<p>Sick.</p>
+<p>Out of Hospital,Station, on Gu during the</p>
+<p>Average Daily</p>
+<p>Total Treated.</p>
+<p>during the</p>
+<p>Hospital.</p>
+<p>Remained</p>
+<p>Admitted. Divisions.</p>
+<p>Average</p>
+<p>Absont</p>
+<p>Total.</p>
+<p>204</p>
+<p>212</p>
+<p>50.00 1st Regt. L.C.</p>
+<p>102</p>
+<p>1.96</p>
+<p>Secunderabad</p>
+<p>None S. Porce. 3rd do. L.I.</p>
+<p>658</p>
+<p>658</p>
+<p>1,037</p>
+<p>1,097</p>
+<p>166.71</p>
+<p>10.63 166.715.10 148.19 29th do. N.I.</p>
+<p>666</p>
+<p>695</p>
+<p>963</p>
+<p>987</p>
+<p>4·34 130·597·05 224·23 40th</p>
+<p>644</p>
+<p>678</p>
+<p>805</p>
+<p>841 Det. S. and M.</p>
+<p>326</p>
+<p>364</p>
+<p>701</p>
+<p>731 Totals, Ratio per Cent. to Totals, and Average of Hyderabad Subsidiary Force. 159</p>
+<p>2,498</p>
+<p>109</p>
+<p>2,607 158</p>
+<p>3,600</p>
+<p>3,758</p>
+<p>6.36 150-44</p>
+<p>214 2nd Regt. L.C. (Kamptee ...</p>
+<p>241</p>
+<p>67-29</p>
+<p>None</p>
+<p>139</p>
+<p>2-80</p>
+<p>144 Nagpore Force.</p>
+<p>678</p>
+<p>2.11 35th do. N.I.</p>
+<p>663</p>
+<p>352</p>
+<p>54.60</p>
+<p>362</p>
+<p>Sectabuldee.</p>
+<p>644</p>
+<p>655</p>
+<p>823</p>
+<p>849</p>
+<p>3.57</p>
+<p>131-83 8th I.- (Continued.) in the Native Army of Madras for the Year 1874.</p>
+<p>Regiment RatioofDeaths Invalid-</p>
+<p>Constitution of the Regiments.</p>
+<p>Nights per Cent.</p>
+<p>Mussal-</p>
+<p>Christi-</p>
+<p>11 12 of the<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">3</a></sup><sup id="fnref:p146-2"><a class="footnote-ref" href="#fn:p146-2">4</a></sup></p>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>3-475-053-475-053-573-573-573-573-573-575-053-575-053-575-053-575-053-575-053-575-053-575-053-575-053-575-053-575-053-575-053-575-053-575-053-575-051-225-051-225-051-225-051-225-</p>
+<p>0-14</p>
+<p>28893</p>
+<p>5-27</p>
+<p>Lungs, 290 to 337.</p>
+<p>tpo</p>
+<p>Discuses</p>
+<p>4-374-343-963-4643-4643-4643-4643-4643-4643-464</p>
+<p>2.163.041.656.52</p>
+<p>5.74 Pear 1874.</p>
+<p>50.00</p>
+<p>20-00</p>
+<p>50.00</p>
+<p>33-33</p>
+<p>40.00</p>
+<p>22-22</p>
+<p>0.03</p>
+<p>'892 of 092 put</p>
+<p>Hcart, 219 to 214</p>
+<p>0-14 10-21 0-21 0-21 0-21 0-21 0-21 0-21 0-2</p>
+<p>12000</p>
+<p>0.15</p>
+<p>0-18</p>
+<p>Diseases off the Diseases. the different Diseases in the several Divisions and Districts of the Army for the</p>
+<p>111 60 182'</p>
+<p>3-132-292-292-19-4446-53</p>
+<p>3.13</p>
+<p>5.961.563.474.34</p>
+<p>2.63</p>
+<p>Diseases of the Eye. Local</p>
+<p>200-0</p>
+<p>11-11</p>
+<p>11-9</p>
+<p>1111</p>
+<p>Insanity, 105 to 110.</p>
+<p>0-24 0-09 0-12 3</p>
+<p>0.08</p>
+<p>0-40</p>
+<p>0.14</p>
+<p>0-12</p>
+<p>N.B....The numbers quoted are those of the "Nonenclature of Diseases."Column "T." shows the percentage of Treated to the Total Treated under the several Diseases in each Division or DistrictColumn "D." (deaths) shows the</p>
+<p>4-767-147-69</p>
+<p>3-33</p>
+<p>5.55</p>
+<p>29-41</p>
+<p>5.55</p>
+<p>89.9</p>
+<p>10.0</p>
+<p>&#36;01 of 69</p>
+<p>Nervous System,</p>
+<p>0.43</p>
+<p>1.91</p>
+<p>1-16</p>
+<p>0-89</p>
+<p>0-89</p>
+<p>Diseases</p>
+<p>92-0 tpe</p>
+<p>3-0516-669-09</p>
+<p>8-00</p>
+<p>15-68</p>
+<p>9-48</p>
+<p>13-04</p>
+<p>0-11</p>
+<p>12-12 evalO sidt lo</p>
+<p>Other Diseases</p>
+<p>2-28 1</p>
+<p>1.64</p>
+<p>1-20</p>
+<p>0-92</p>
+<p>1-46</p>
+<p>1-22</p>
+<p>16.66</p>
+<p>15-78</p>
+<p>0.02</p>
+<p>33-33</p>
+<p>16-66</p>
+<p>Dropsies, 57.</p>
+<p>0-13</p>
+<p>0-13</p>
+<p>0-160-260-110-36</p>
+<p>0-29</p>
+<p>0.15</p>
+<p>0.003 Classes of Discases in in</p>
+<p>20.00</p>
+<p>11118</p>
+<p>1111</p>
+<p>Sub-Division</p>
+<p>Affections, 54.</p>
+<p>Scorbutic</p>
+<p>0.13</p>
+<p>10.0</p>
+<p>0.01</p>
+<p>10.0</p>
+<p>0.003</p>
+<p>2.12</p>
+<p>0-32 TABLE II.</p>
+<p>1111</p>
+<p>11111</p>
+<p>Affections, 43.</p>
+<p>Syphilitic</p>
+<p>11-3922-4622-4622-460-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-280-12-2</p>
+<p>0-92</p>
+<p>1-30</p>
+<p>0.007 1-09</p>
+<p>0-48</p>
+<p>0.14<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">5</a></sup><sup id="fnref:p147-2"><a class="footnote-ref" href="#fn:p147-2">6</a></sup><sup id="fnref:p147-3"><a class="footnote-ref" href="#fn:p147-3">7</a></sup></p>
+<p>33-3342-8511-11</p>
+<p>14-28</p>
+<p>2.27</p>
+<p>0-00</p>
+<p>All other Diseases.</p>
+<p>0-13</p>
+<p>0-12 1-25 0-26 2-17</p>
+<p>0-33</p>
+<p>0-27</p>
+<p>0-54 and Deaths under the different Diseases in the several Divisions and Districts of the Army for the Year 1874.</p>
+<p>1 1 1</p>
+<p>1111</p>
+<p>1111</p>
+<p>Punishment</p>
+<p>0.02</p>
+<p>0-03</p>
+<p>0.04</p>
+<p>0.01</p>
+<p>0.01</p>
+<p>111 Injuries.</p>
+<p>94-0</p>
+<p>0.40</p>
+<p>0-02</p>
+<p>242</p>
+<p>0-98 of Feet, 1,148.</p>
+<p>Injuries, 992 toI,146, and Blisters</p>
+<p>7-716-134-087-399-158-848-848-84</p>
+<p>6-765-855-936-52</p>
+<p>6.06</p>
+<p>7-22</p>
+<p>200-0</p>
+<p>20.00</p>
+<p>6-25</p>
+<p>1 1 1 1</p>
+<p>Poissons, 906 to 991.</p>
+<p>0.090.120.0540.170.170.13</p>
+<p>0.24 0.22 10.02</p>
+<p>0.13</p>
+<p>0.11</p>
+<p>.—The numbers quoted are those of the ". Nomenclature of Diseases."mm "T" shows the percentage of Treated to the Total Treated under the several Diseases in each Division or District.mm "D" (deaths) shows the percentage</p>
+<p>2-663-128-00</p>
+<p>8.47 3:80 4.73</p>
+<p>4.61</p>
+<p>3-47</p>
+<p>0.08 Old Age and Debility,904 and 905.</p>
+<p>&lt;math display="block"&gt;begin{array}{c} +87 &amp; 408 &amp; 293 2 &amp; 233 &amp; 714 &amp; 244 3 &amp; 48 &amp; 229 &amp; 252 2 &amp; 410 &amp; 3 &amp; 15 2 &amp; 84 &amp; 1 &amp; 56 &amp; 3 &amp; 15 2 &amp; 84 &amp; 1 &amp; 56 &amp; 3 &amp; 84 2 &amp; 86 &amp; 1 &amp; 56 &amp; 2 &amp; 56 2 &amp; 84 &amp; 1 &amp; 56 &amp; 2 &amp; 56 2 &amp; 84 &amp; 1 &amp; 56 &amp; 2 &amp; 56</p>
+<p>2-33</p>
+<p>303429072144</p>
+<p>84.5</p>
+<p>2.63</p>
+<p>2.94</p>
+<p>20-0 this Class.</p>
+<p>Other Diseases of</p>
+<p>5-255-26715-265-265-265-265-265-265-265-26</p>
+<p>2.25</p>
+<p>3-00 Diseases.- (Continued.)</p>
+<p>'TOS 01</p>
+<p>16-261-021-0211-58119-455-985-985-986-25</p>
+<p>7.63</p>
+<p>5-926-663-633-62</p>
+<p>60.6</p>
+<p>Skin Diseases, 827 MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>867252525</p>
+<p>2,010</p>
+<p>2,010</p>
+<p>3,314</p>
+<p>103</p>
+<p>3,163</p>
+<p>13 88</p>
+<p>.IstoT</p>
+<p>All other Diseases.</p>
+<p>1111 several Divisions and Districts of the Native Army during 1874. Injuries.</p>
+<p>.Jaomdsian4</p>
+<p>9 651</p>
+<p>515</p>
+<p>Injuries, 992 to 1,146, andBlistered Feet, 1,148.</p>
+<p>146</p>
+<p>165</p>
+<p>155</p>
+<p>220</p>
+<p>111</p>
+<p>Poisons, 906 to 991.</p>
+<p>8 99</p>
+<p>9904</p>
+<p>8 9 0ª</p>
+<p>Old Age and Debility, 906 to 905.</p>
+<p>161</p>
+<p>10 31</p>
+<p>950</p>
+<p>Sick.</p>
+<p>Other Diseases of this Class.</p>
+<p>Sick.</p>
+<p>325</p>
+<p>19 308</p>
+<p>306</p>
+<p>341</p>
+<p>327</p>
+<p>108</p>
+<p>Skin Diseases, 827 to 901.</p>
+<p>Daily</p>
+<p>Average Daily</p>
+<p>21 02</p>
+<p>111</p>
+<p>Ulcer, 859.</p>
+<p>Average</p>
+<p>*0113 O1</p>
+<p>02 50</p>
+<p>00 10</p>
+<p>111 Abscess,819 and elsewhere according</p>
+<p>50 00</p>
+<p>19 3</p>
+<p>Gonorrhone, 585 to 594. Diseases of the Spleen, 524 to 530. Local Discases.</p>
+<p>Diseases of the Läver, 501 to 520.</p>
+<p>111</p>
+<p>1.00 StornachIntestines,19 to 500.</p>
+<p>Class.<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">8</a></sup><sup id="fnref:p149-2"><a class="footnote-ref" href="#fn:p149-2">9</a></sup><sup id="fnref:p149-3"><a class="footnote-ref" href="#fn:p149-3">10</a></sup><sup id="fnref:p149-4"><a class="footnote-ref" href="#fn:p149-4">11</a></sup><sup id="fnref:p149-5"><a class="footnote-ref" href="#fn:p149-5">12</a></sup><sup id="fnref:p149-6"><a class="footnote-ref" href="#fn:p149-6">13</a></sup><sup id="fnref:p149-7"><a class="footnote-ref" href="#fn:p149-7">14</a></sup><sup id="fnref:p149-8"><a class="footnote-ref" href="#fn:p149-8">15</a></sup><sup id="fnref:p149-9"><a class="footnote-ref" href="#fn:p149-9">16</a></sup><sup id="fnref:p149-10"><a class="footnote-ref" href="#fn:p149-10">17</a></sup><sup id="fnref:p149-11"><a class="footnote-ref" href="#fn:p149-11">18</a></sup><sup id="fnref:p149-12"><a class="footnote-ref" href="#fn:p149-12">19</a></sup><sup id="fnref:p149-13"><a class="footnote-ref" href="#fn:p149-13">20</a></sup><sup id="fnref:p149-14"><a class="footnote-ref" href="#fn:p149-14">21</a></sup></p>
+<p>621643939</p>
+<p>2,495</p>
+<p>730</p>
+<p>730</p>
+<p>59 2,436</p>
+<p>2,495</p>
+<p>2,2728316124</p>
+<p>104 18 0 153 3,314 8787193193</p>
+<p>\: 01 00 er 03</p>
+<p>20 01 :-- 111</p>
+<p>1111</p>
+<p>111 1 1 1</p>
+<p>504</p>
+<p>102</p>
+<p>8 66</p>
+<p>102 215 220</p>
+<p>111</p>
+<p>111 111</p>
+<p>63 53</p>
+<p>8 8 8 T 5000 644</p>
+<p>36 1</p>
+<p>200</p>
+<p>1 63</p>
+<p>111</p>
+<p>10 08 24-04 10 + 10 Average Daily Sick,</p>
+<p>Average Daily Sick,</p>
+<p>142</p>
+<p>01 m 10</p>
+<p>266</p>
+<p>282</p>
+<p>289 341 325</p>
+<p>4 80</p>
+<p>4 53 F E F</p>
+<p>111 &#36; 01 m 01 TIE</p>
+<p>1.1.1 111</p>
+<p>111</p>
+<p>H 1 1 1</p>
+<p>1.1.1 111</p>
+<p>111 111 120 12 137</p>
+<p>101</p>
+<p>8 80 5 :00 04</p>
+<p>111 111</p>
+<p>2510</p>
+<p>01 01 m</p>
+<p>892</p>
+<p>CO 10 110</p>
+<p>03 00 00 1 0 1</p>
+<p>188</p>
+<p>8 10 01 00 4 H : 01<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">22</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">23</a></sup><sup id="fnref:p150-3"><a class="footnote-ref" href="#fn:p150-3">24</a></sup><sup id="fnref:p150-4"><a class="footnote-ref" href="#fn:p150-4">25</a></sup><sup id="fnref:p150-5"><a class="footnote-ref" href="#fn:p150-5">26</a></sup><sup id="fnref:p150-6"><a class="footnote-ref" href="#fn:p150-6">27</a></sup><sup id="fnref:p150-7"><a class="footnote-ref" href="#fn:p150-7">28</a></sup><sup id="fnref:p150-8"><a class="footnote-ref" href="#fn:p150-8">29</a></sup><sup id="fnref:p150-9"><a class="footnote-ref" href="#fn:p150-9">30</a></sup><sup id="fnref:p150-10"><a class="footnote-ref" href="#fn:p150-10">31</a></sup><sup id="fnref:p150-11"><a class="footnote-ref" href="#fn:p150-11">32</a></sup><sup id="fnref:p150-12"><a class="footnote-ref" href="#fn:p150-12">33</a></sup><sup id="fnref:p150-13"><a class="footnote-ref" href="#fn:p150-13">34</a></sup><sup id="fnref:p150-14"><a class="footnote-ref" href="#fn:p150-14">35</a></sup><sup id="fnref:p150-15"><a class="footnote-ref" href="#fn:p150-15">36</a></sup><sup id="fnref:p150-16"><a class="footnote-ref" href="#fn:p150-16">37</a></sup><sup id="fnref:p150-17"><a class="footnote-ref" href="#fn:p150-17">38</a></sup><sup id="fnref:p150-18"><a class="footnote-ref" href="#fn:p150-18">39</a></sup><sup id="fnref:p150-19"><a class="footnote-ref" href="#fn:p150-19">40</a></sup><sup id="fnref:p150-20"><a class="footnote-ref" href="#fn:p150-20">41</a></sup><sup id="fnref:p150-21"><a class="footnote-ref" href="#fn:p150-21">42</a></sup> MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>42 2,206</p>
+<p>65 88</p>
+<p>9997</p>
+<p>2,250</p>
+<p>960129129</p>
+<p>2,250</p>
+<p>.LatoT</p>
+<p>1 17</p>
+<p>All other Diseases.</p>
+<p>111 Statement showing the Remained, Admitted, Discharged, Died, Sc., under the different Diseases in the second Divisions and Districts of the Native Army during 1874. Injuries.</p>
+<p>Punishment.</p>
+<p>111</p>
+<p>1.1.1</p>
+<p>1111</p>
+<p>Injuries, 992 to 1,146, andBlistered Feet, 1,148.</p>
+<p>8 1 10</p>
+<p>111</p>
+<p>205</p>
+<p>206</p>
+<p>206</p>
+<p>Sick.</p>
+<p>Sick,</p>
+<p>111</p>
+<p>Poisons, 906 to 991.</p>
+<p>111</p>
+<p>Daily</p>
+<p>Average Daily</p>
+<p>619</p>
+<p>88 :9 Old Age and Debility, 604 and 905.</p>
+<p>8 19</p>
+<p>8118</p>
+<p>Other Diseases of this Class.</p>
+<p>Average</p>
+<p>349</p>
+<p>0000</p>
+<p>0.00</p>
+<p>353</p>
+<p>353</p>
+<p>Skin Diseases, 827 to 901.</p>
+<p>Ulcer, 859.</p>
+<p>to site. Abscoss, S19, and elsewhere according</p>
+<p>111</p>
+<p>Gonorrhea, 585 to 594.</p>
+<p>111</p>
+<p>111</p>
+<p>111 Diseases of the Spleen, 524 to 530. Discases. Diseases of the Liver, 501 to 520.</p>
+<p>1 5 5 Diseases ofthe Stomachand Intestines,449 to 500.</p>
+<p>Class.</p>
+<p>01 01</p>
+<p>\: 60 00</p>
+<p>3 10</p>
+<p>29 : 10</p>
+<p>Other Diseases of this Local</p>
+<p>50004</p>
+<p>Dysentery.</p>
+<p>17 1</p>
+<p>13 7 28</p>
+<p>01 01</p>
+<p>43 20</p>
+<p>192</p>
+<p>Diarrhoea.</p>
+<p>- (Contd.</p>
+<p>01 8</p>
+<p>0 10</p>
+<p>01 03</p>
+<p>10 00 -1 8 Diseases of the Lungs, 290 to 337. Diseases of the Heart, 219 to 244 and250 to 258. TABLE III.- (Continued.)</p>
+<p>Canara. Diseases of the Eye, 111 to 185.</p>
+<p>818</p>
+<p>Division.</p>
+<p>Insamity, 105 to 110.</p>
+<p>111 and</p>
+<p>'TOI 03<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">43</a></sup><sup id="fnref:p151-2"><a class="footnote-ref" href="#fn:p151-2">44</a></sup><sup id="fnref:p151-3"><a class="footnote-ref" href="#fn:p151-3">45</a></sup><sup id="fnref:p151-4"><a class="footnote-ref" href="#fn:p151-4">46</a></sup><sup id="fnref:p151-5"><a class="footnote-ref" href="#fn:p151-5">47</a></sup><sup id="fnref:p151-6"><a class="footnote-ref" href="#fn:p151-6">48</a></sup></p>
+<p>636756</p>
+<p>3,600</p>
+<p>852</p>
+<p>735</p>
+<p>344</p>
+<p>198198126</p>
+<p>3,758</p>
+<p>3,758</p>
+<p>67 2,430</p>
+<p>2,497</p>
+<p>735</p>
+<p>10 01</p>
+<p>111</p>
+<p>111</p>
+<p>111</p>
+<p>1111</p>
+<p>379</p>
+<p>33166</p>
+<p>Average Daily Sick, 159.</p>
+<p>392</p>
+<p>392</p>
+<p>368 Average Daily Sick,</p>
+<p>111</p>
+<p>Average Daily Sick,</p>
+<p>58000 en 18</p>
+<p>53 193</p>
+<p>. 1 238</p>
+<p>810</p>
+<p>104</p>
+<p>101</p>
+<p>194</p>
+<p>50 00 00</p>
+<p>3 38</p>
+<p>FO 00</p>
+<p>818</p>
+<p>141</p>
+<p>11 218</p>
+<p>148</p>
+<p>235</p>
+<p>235</p>
+<p>111</p>
+<p>63 1</p>
+<p>111</p>
+<p>100</p>
+<p>111</p>
+<p>111</p>
+<p>111</p>
+<p>111</p>
+<p>111</p>
+<p>8 10</p>
+<p>01 90</p>
+<p>10 10</p>
+<p>111<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">49</a></sup><sup id="fnref:p152-2"><a class="footnote-ref" href="#fn:p152-2">50</a></sup><sup id="fnref:p152-3"><a class="footnote-ref" href="#fn:p152-3">51</a></sup><sup id="fnref:p152-4"><a class="footnote-ref" href="#fn:p152-4">52</a></sup><sup id="fnref:p152-5"><a class="footnote-ref" href="#fn:p152-5">53</a></sup><sup id="fnref:p152-6"><a class="footnote-ref" href="#fn:p152-6">54</a></sup><sup id="fnref:p152-7"><a class="footnote-ref" href="#fn:p152-7">55</a></sup><sup id="fnref:p152-8"><a class="footnote-ref" href="#fn:p152-8">56</a></sup><sup id="fnref:p152-9"><a class="footnote-ref" href="#fn:p152-9">57</a></sup><sup id="fnref:p152-10"><a class="footnote-ref" href="#fn:p152-10">58</a></sup><sup id="fnref:p152-11"><a class="footnote-ref" href="#fn:p152-11">59</a></sup><sup id="fnref:p152-12"><a class="footnote-ref" href="#fn:p152-12">60</a></sup><sup id="fnref:p152-13"><a class="footnote-ref" href="#fn:p152-13">61</a></sup><sup id="fnref:p152-14"><a class="footnote-ref" href="#fn:p152-14">62</a></sup><sup id="fnref:p152-15"><a class="footnote-ref" href="#fn:p152-15">63</a></sup><sup id="fnref:p152-16"><a class="footnote-ref" href="#fn:p152-16">64</a></sup><sup id="fnref:p152-17"><a class="footnote-ref" href="#fn:p152-17">65</a></sup><sup id="fnref:p152-18"><a class="footnote-ref" href="#fn:p152-18">66</a></sup><sup id="fnref:p152-19"><a class="footnote-ref" href="#fn:p152-19">67</a></sup><sup id="fnref:p152-20"><a class="footnote-ref" href="#fn:p152-20">68</a></sup><sup id="fnref:p152-21"><a class="footnote-ref" href="#fn:p152-21">69</a></sup><sup id="fnref:p152-22"><a class="footnote-ref" href="#fn:p152-22">70</a></sup><sup id="fnref:p152-23"><a class="footnote-ref" href="#fn:p152-23">71</a></sup><sup id="fnref:p152-24"><a class="footnote-ref" href="#fn:p152-24">72</a></sup><sup id="fnref:p152-25"><a class="footnote-ref" href="#fn:p152-25">73</a></sup><sup id="fnref:p152-26"><a class="footnote-ref" href="#fn:p152-26">74</a></sup><sup id="fnref:p152-27"><a class="footnote-ref" href="#fn:p152-27">75</a></sup> MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>52 57 52 52 52 52 52 52 52 52 52 52 52 52 52</p>
+<p>6 26</p>
+<p>2,181</p>
+<p>2,236</p>
+<p>163</p>
+<p>.IsteT</p>
+<p>01-1</p>
+<p>1.14</p>
+<p>All other Diseases. Statement showing the Remained, Admitted, Discharged, Died, Sc., under the Different Diseases in the several Divisions and Districts of the Native Army during 1874. Injuries.</p>
+<p>Punishment.</p>
+<p>Injuries, 992 to I,IBhIitered Feet, I,148.</p>
+<p>169</p>
+<p>158</p>
+<p>131 pue</p>
+<p>'9FT'T</p>
+<p>.100 to 306 to 391.</p>
+<p>10 00 01 Old Age and Debility, 904 and 905.</p>
+<p>200</p>
+<p>Sick,</p>
+<p>5--- 03</p>
+<p>920</p>
+<p>Other Diseases of this Class.</p>
+<p>148</p>
+<p>149</p>
+<p>148</p>
+<p>Average Daily</p>
+<p>111</p>
+<p>Skin Discasses, 827 to 901.</p>
+<p>Ulcer, 859.</p>
+<p>Abscess, 819, andaccording to site. elsewhere</p>
+<p>111</p>
+<p>63 22</p>
+<p>Gonorrhea, 585 to 594. Diseases of the Spleen, 524 to 530.</p>
+<p>1.17</p>
+<p>1.3.3 Local Diseases</p>
+<p>00 01 m</p>
+<p>Diseases of the Liver, 501 to 520. Diseases ofthe Stomachand Intestines,449 to 500.</p>
+<p>Other Diseasesthis Class.</p>
+<p>810</p>
+<p>100</p>
+<p>01 01 :01</p>
+<p>149</p>
+<p>150</p>
+<p>8:00</p>
+<p>Dysentry.</p>
+<p>111</p>
+<p>1.00</p>
+<p>Diarrhona.<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">76</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">77</a></sup><sup id="fnref:p153-3"><a class="footnote-ref" href="#fn:p153-3">78</a></sup><sup id="fnref:p153-4"><a class="footnote-ref" href="#fn:p153-4">79</a></sup><sup id="fnref:p153-5"><a class="footnote-ref" href="#fn:p153-5">80</a></sup><sup id="fnref:p153-6"><a class="footnote-ref" href="#fn:p153-6">81</a></sup><sup id="fnref:p153-7"><a class="footnote-ref" href="#fn:p153-7">82</a></sup><sup id="fnref:p153-8"><a class="footnote-ref" href="#fn:p153-8">83</a></sup> 3,2764824105</p>
+<p>5106</p>
+<p>00 -0 3,378 3,453</p>
+<p>276</p>
+<p>000 2,236 153 886.0</p>
+<p>276 86.98</p>
+<p>257 15 25 25 01 1-</p>
+<p>111 111 111 202 205 205 161 129 131</p>
+<p>111 111 Sick, 101 8.8.8 111 111 10 10 01 7 01 0001 \: 02 02 Sick, 2010100</p>
+<p>100 F :01 00 Daily Average Daily 115 113 122 146 149 111 Average 2 - : 01</p>
+<p>111 111 1 68 111 1 1 1</p>
+<p>111</p>
+<p>111 00 83</p>
+<p>111 111 111 11:18 111</p>
+<p>1111</p>
+<p>111 111 18.3 17 1 27 :7 111</p>
+<p>111 9 00 m m 00 03 6444 340 150 2000</p>
+<p>111 111</p>
+<p>111 24010 01 00 SPHH 8 03 03 \: 01 04 111 115 115 120 120 ND 08 : 08</p>
+<p>1111</p>
+<p>111 111 Division. 10:13 C2 50 8 00 : 01 10 10 Bengal. 30.19 8994 H 1 1</p>
+<p>1111</p>
+<p>111 Saugor PP 00 1 1 1</p>
+<p>2.00</p>
+<p>111</p>
+<p>111 111 1 1 1 1 1 1 1</p>
+<p>1111</p>
+<p>111 1111 01 13<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">84</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">85</a></sup><sup id="fnref:p154-3"><a class="footnote-ref" href="#fn:p154-3">86</a></sup> MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADEAS.</p>
+<p>23,754</p>
+<p>7.49</p>
+<p>22,981</p>
+<p>639</p>
+<p>836</p>
+<p>754</p>
+<p>885</p>
+<p>102</p>
+<p>126</p>
+<p>Total.</p>
+<p>200</p>
+<p>All other Discases.</p>
+<p>Punishment.</p>
+<p>Injuries Statement showing the Remained, Admitted, Discharged, Died, &#36;c., under the different Diseases among the Native Army of Madras during the Year 1874.</p>
+<p>Injuries, 992 to 1,146, and Blis-tered Feet, 1,148.</p>
+<p>46 1,671</p>
+<p>200</p>
+<p>1,717</p>
+<p>717.</p>
+<p>637</p>
+<p>81 8</p>
+<p>Poisons, 906 to 991.<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">87</a></sup><sup id="fnref:p155-2"><a class="footnote-ref" href="#fn:p155-2">88</a></sup><sup id="fnref:p155-3"><a class="footnote-ref" href="#fn:p155-3">89</a></sup><sup id="fnref:p155-4"><a class="footnote-ref" href="#fn:p155-4">90</a></sup><sup id="fnref:p155-5"><a class="footnote-ref" href="#fn:p155-5">91</a></sup><sup id="fnref:p155-6"><a class="footnote-ref" href="#fn:p155-6">92</a></sup><sup id="fnref:p155-7"><a class="footnote-ref" href="#fn:p155-7">93</a></sup><sup id="fnref:p155-8"><a class="footnote-ref" href="#fn:p155-8">94</a></sup><sup id="fnref:p155-9"><a class="footnote-ref" href="#fn:p155-9">95</a></sup><sup id="fnref:p155-10"><a class="footnote-ref" href="#fn:p155-10">96</a></sup><sup id="fnref:p155-11"><a class="footnote-ref" href="#fn:p155-11">97</a></sup><sup id="fnref:p155-12"><a class="footnote-ref" href="#fn:p155-12">98</a></sup><sup id="fnref:p155-13"><a class="footnote-ref" href="#fn:p155-13">99</a></sup> Discharged Service with.</p>
+<p>Died on Leave. Pensioned at end of orduring Leave.</p>
+<p>1111 1874. Deserted at end of Leave. Return of Non-commissioned Officers sent on Sick Certificate during the past four Years ending 31st December 1874 and the Result in each Case.</p>
+<p>TELEVISION CONTRACTOR CONTRACTOR</p>
+<p>Leave extended.</p>
+<p>Returned to Duty.</p>
+<p>62 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8</p>
+<p>Leave. Number sent on Sick</p>
+<p>.noisned tuo Discharged Service with.</p>
+<p>01 01</p>
+<p>C2 40</p>
+<p>3 7 7</p>
+<p>Died on Leave.</p>
+<p>1 - 03 during Leave. Pensioned at end of or 1873 Deserted at end of Leave.<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">100</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">101</a></sup><sup id="fnref:p156-3"><a class="footnote-ref" href="#fn:p156-3">102</a></sup><sup id="fnref:p156-4"><a class="footnote-ref" href="#fn:p156-4">103</a></sup><sup id="fnref:p156-5"><a class="footnote-ref" href="#fn:p156-5">104</a></sup><sup id="fnref:p156-6"><a class="footnote-ref" href="#fn:p156-6">105</a></sup><sup id="fnref:p156-7"><a class="footnote-ref" href="#fn:p156-7">106</a></sup><sup id="fnref:p156-8"><a class="footnote-ref" href="#fn:p156-8">107</a></sup><sup id="fnref:p156-9"><a class="footnote-ref" href="#fn:p156-9">108</a></sup><sup id="fnref:p156-10"><a class="footnote-ref" href="#fn:p156-10">109</a></sup><sup id="fnref:p156-11"><a class="footnote-ref" href="#fn:p156-11">110</a></sup><sup id="fnref:p156-12"><a class="footnote-ref" href="#fn:p156-12">111</a></sup> MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>TEEL</p>
+<p>1111111111</p>
+<p>4 08 : : =</p>
+<p>Died on Leave.</p>
+<p>during Leave.</p>
+<p>1117 111111 Return of Non-commissioned Officers sent on Sick Certificate during the past four Years ending 31st December 1874, and the Result in each Case.- (Continued.)</p>
+<p>Pensioned at end of or 1874.</p>
+<p>1111</p>
+<p>Deserted at end of Leave.</p>
+<p>Leave extended.</p>
+<p>11111111111</p>
+<p>10-01-0-</p>
+<p>03 00</p>
+<p>115</p>
+<p>Returned to Duty.</p>
+<p>14688984</p>
+<p>27 19</p>
+<p>Posto?</p>
+<p>628</p>
+<p>Number sent on Sick</p>
+<p>Discharged Service with-</p>
+<p>11111</p>
+<p>0.000</p>
+<p>01 01 m 4</p>
+<p>H 00 4 ...</p>
+<p>Died on Leave.</p>
+<p>during Leave.</p>
+<p>Pensioned at end of or 1873.</p>
+<p>111 1</p>
+<p>11111</p>
+<p>1111</p>
+<p>Deserted at end of Leave.</p>
+<p>11111</p>
+<p>1111</p>
+<p>Leave extended.</p>
+<p>8 9 1 9 B</p>
+<p>40000</p>
+<p>0000</p>
+<p>623</p>
+<p>Returned to Duty.</p>
+<p>red.</p>
+<p>967:</p>
+<p>9 4 9 4 9 4 9 4 9 4 9 4 9 4 9 4 9 4 9 5 3 5 3 5 3 5 3 5 3 5 3 5 3 5 4 9 4 9 4 9 4 9 4 9 4 9 4 9 4 9 4 9 4</p>
+<p>498</p>
+<p>'OBEO'I</p>
+<p>Number seat on Sick</p>
+<p>202</p>
+<p>Discharged Service with-out Pension.<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">112</a></sup><sup id="fnref:p157-2"><a class="footnote-ref" href="#fn:p157-2">113</a></sup><sup id="fnref:p157-3"><a class="footnote-ref" href="#fn:p157-3">114</a></sup> Average Number of Consecu-five Nights in Bed.</p>
+<p>5.03</p>
+<p>4.84</p>
+<p>Surgeon-General, Indian Medical Department.</p>
+<p>the Ratio per Cent. to Strengthof Mortality of Christiansin and out of Hospital.</p>
+<p>[2, 482]</p>
+<p>689</p>
+<p>1-07</p>
+<p>1-44</p>
+<p>1.05</p>
+<p>Ratio per Cent. of DeathsStrength of</p>
+<p>EDWARD BALFOUR, Surgeon-General, In and out of Hospital.</p>
+<p>937</p>
+<p>0-76</p>
+<p>0.74</p>
+<p>778,01 Ratio per Cent to Strengthof Mortality of Mussulmans rean periodia an Man Martin</p>
+<p>The second second second second second second second second second second second second second second second s of Van and wayhave likely greatof Clausity</p>
+<p>Desident andDesident of the</p>
+<p>1112 100.02</p>
+<p>Marial or of Decoderationin the Channel or DecidentDecomposity in Linky, or</p>
+<p>Jacob Dealer Dealer</p>
+<p>Rain of Desideate Freedom transfer to the state</p>
+<p>Line de</p>
+<p>True Treated in Daugetal.</p>
+<p>Standard and and and The second late that A, WILL</p>
+<p>Ser. 025</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0160.jpg" alt="Page 160 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 160.</strong> Page 160 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0161.jpg" alt="Page 161 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 161.</strong> Page 161 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0162.jpg" alt="Page 162 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 162.</strong> Page 162 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0163.jpg" alt="Page 163 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 163.</strong> Page 163 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 144–163 of the <a href="https://wellcomecollection.org/works/srf5mjab">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p144-1">
+<p>17th do. do....37th do. do.... 203 0.28 333 679</p>
+<p>3-30 1.50 1.19 1.49 187 465 700</p>
+<p>3-13 1-24 0-73 1.11 133 1,269 258 3,303</p>
+<p>3.97 1.776 1-02 0-83 1-39 16 2nd Regt. N.I. andHd.-Qrs. and R. W. 228 161 408</p>
+<p>4.25 3.00 2.76 2.76 Do. Left Wing.</p>
+<p>4.00 115 325 189 0-36 0-45 0.90 30 6th Regt. N.I .... 419 700 224</p>
+<p>4:48 1.16 6.06 1.52 220.96 0.59 0.59 50.34 0.44 0.59 35 7th do. do. ...12th do. do. ...41st do. do. ... 274 379 708</p>
+<p>5.75 295&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-2">
+<p>03 713 694 379</p>
+<p>8.00</p>
+<p>5.25 204 445 0.87 0.86 1.13 123 1,844 1,468 236 3,548</p>
+<p>5.28 0.74 1.23 1.84 33 231 19th Regt. N.L...</p>
+<p>6.00 687 417 0.57 266 32nd do. do ....</p>
+<p>4.75 374 695 0.40 0.30 0.75 385 280 38th</p>
+<p>5.31 711</p>
+<p>Det. at Trevandrum 1.33 0.70 1.23 277 24th</p>
+<p>5.50 378 711 0.63 0.28 0.85 435 218 711 26th</p>
+<p>5.00</p>
+<p>Do. at Trichoor. 0.64 0.84 1.03 126 1,272 3,515</p>
+<p>5.31 104 1.989 254 0-61 0-15 0-47 216 646 9th Regt. N.I ... 368</p>
+<p>5-00 1.35 0.60 0.900.36 0.14 0.14 207170 25th do. do ....34th do. do .... 401 676</p>
+<p>6.20 463 671</p>
+<p>10.50 0.82 0.30 0.51 56 1,232 593 1,993</p>
+<p>7.23 168 Hd.-Qrs. Sappersand Miners.23rd Regt. L.I.... 0.43 0.21 0.52 38 665 212 949</p>
+<p>5.00</p>
+<p>One company at</p>
+<p>Rangoon. 1.01 0.60 0.90 211 405</p>
+<p>3.16 702 36th Regt. N.I...28th do. do.... 1.65 0.78 1.09 363 309</p>
+<p>3.30 704 1.01 1.47 1.63 376 219 654</p>
+<p>4.13 0.95 0.32 0.32 30th do. do .. 342 323 714</p>
+<p>6.00</p>
+<p>Det. at Mysore. 0-97 0-63 0-86 110 2,132 1,153</p>
+<p>4.31 3,723 438 4th Regt. L.C ....4th do. N.I. ... 203</p>
+<p>5.03 261 0-62 0-30 0-75 354 271 677</p>
+<p>5.60 1.35 0.59 0.72 24 383 271 21st Regt. N.I .... 708</p>
+<p>3.75 745 1,646</p>
+<p>4.79 0.81 0.37 0.62 782 119 22nd do. Hooshunga- 658 712 517 532 77-32 2.03 bad. S1st do. L.I. Raipore 662 677 92.14 599 610 2.11 Totals, Ratio per Cent. to Totals, and 2,871 2,963 Average of Nagpore Force ... 2,430 2,497 2.47 86.97 635 72.44 39th Regt. N.I. Rangoon ... [Skt.] on 679 450 460 3.14 15th. Jan. B. B. Division. 1st do. Thyetmyo .... None 634 675 350 354 1.89 55.83 Youkthwa enroute to Mad- Left for 3.46 103.46 10th do. 577 661 579 597 Madras 30th Dec. ras. do. Moulmein ... None 606 631 4-62 136-13 27th do. 802 825 Totals, Ratio per Cent. to Totals, andAverage of British Burmah Division... 2,452 194 2,646 55 2,181 2,236 91.19 3-26 3.57 118.65 292 3rd Regt. L. [Skt.] None 252 295 999 5th do. N. I. Do.11th do. do. Nagode 683 715 838 3-80 125-91 860 Circle. 687 402 63-06 666 420 2.10 16th do. do. Jubbulpore. 674 700 516 78.18 527 2.37 6.05 211-52 20th do. do. Banda Arrived 347 357 714 734 Saugor Head-Quarters 15th Jan &amp; Left Wing.20th Regt. N. I. Nowgong .... 1874. 5.97 244.22 Arrived 251 251 613 613 Right Wing. Jan. 1874. Totals, Ratio per Cent. to Totals, and Average of Saugor Circle 101 2,873 129 3,002 3,378 3,453 3.51 120-19 Bengal 33rd Regt. N.I. Dorundah ... None 1.64 50-54 546 156 702 270 276 Total, Ratio per Cent. to Totals, andAverage of the whole Army ... 102 3.06 83.93 867 28,301 1663 29,964 773 22,981 23,754 195 Hindus. Consecutive mans. ans. Deaths Columns 4 &amp; 5,nore Strength Present. Strength borne on the RollsDecember 1874. Service. In Hospital to Average Stpresent.Of Total Deaths Columnto Average Strongth P. For Temporary ChangeClimate in India. Regiments. Remarks. In Rospital to Treated. Ycar. Died during the Year. Died during the Year. For Discharge the Number Died during the Strength bon 31st D Strength. Strength. AverageBed. Strength. 3.25 0.98 222 1st Regt. L.C. 177 0-82 1.36 1.51 375 236 3rd do. L.I. 3.82 674 0.50 0.75 1.35 387 245 682 29th do. N.I. 5.00&#160;<a class="footnote-backref" href="#fnref:p144-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>2</p>
+<p>40th do. do.Det. S. &amp; M.</p>
+<p>379</p>
+<p>5862 1.07 1.39 1.55</p>
+<p>2RR</p>
+<p>725</p>
+<p>4.00</p>
+<p>6.00 0.27 0.61 0.61</p>
+<p>249</p>
+<p>331 0.66 1.00 1.32 107</p>
+<p>1,418</p>
+<p>966</p>
+<p>250</p>
+<p>2,634</p>
+<p>4.41 1.35 0.93 1.40</p>
+<p>197</p>
+<p>252</p>
+<p>2nd Regt. L.C.</p>
+<p>4.25 0.55 0.30 0.45</p>
+<p>374</p>
+<p>240</p>
+<p>35th do. N.I.</p>
+<p>3.80</p>
+<p>687 0.23 0.31 0.46</p>
+<p>443</p>
+<p>227</p>
+<p>705</p>
+<p>Sth</p>
+<p>4.75</p>
+<p>Detachmenta 1.31 1.01 1.01</p>
+<p>346</p>
+<p>297</p>
+<p>698</p>
+<p>22nd do.</p>
+<p>4.00</p>
+<p>Chandah</p>
+<p>and</p>
+<p>Seroncha. 0.95 1.90 1.35</p>
+<p>372</p>
+<p>265</p>
+<p>683</p>
+<p>31st do. L.I.</p>
+<p>3.20</p>
+<p>Wing at Kamptee.</p>
+<p>1,226 0-76 0-66 0.87</p>
+<p>1,577</p>
+<p>222</p>
+<p>3,025</p>
+<p>4.06 1.30 0.94 2.36</p>
+<p>402</p>
+<p>226</p>
+<p>4.66</p>
+<p>682</p>
+<p>39th Regt. N.I.</p>
+<p>2122 0.56 0.31 0.63</p>
+<p>366</p>
+<p>256</p>
+<p>689</p>
+<p>3.00</p>
+<p>1st</p>
+<p>Detachment 1.50 1.55 3.29</p>
+<p>376</p>
+<p>225</p>
+<p>653</p>
+<p>10th</p>
+<p>4.75</p>
+<p>Shoaygheen.</p>
+<p>300 0-36 0-49 1.15</p>
+<p>359</p>
+<p>703</p>
+<p>27th do.</p>
+<p>4.00</p>
+<p>Detachments</p>
+<p>Port Blair and</p>
+<p>Nicobars. 0-89 0-81 1-83 15 130</p>
+<p>1,007</p>
+<p>1,503</p>
+<p>217</p>
+<p>2,727</p>
+<p>4.10</p>
+<p>622</p>
+<p>2176 1.00 1.19 1.58</p>
+<p>249</p>
+<p>288</p>
+<p>3rd Regt. L.C.</p>
+<p>9.66</p>
+<p>One Squadron at 0.90 1.17 1.31 0.71 0.45 0.60</p>
+<p>221</p>
+<p>405</p>
+<p>679</p>
+<p>5th do. N.I.</p>
+<p>5-34</p>
+<p>Jubbulpore.</p>
+<p>247</p>
+<p>399</p>
+<p>4483</p>
+<p>690</p>
+<p>11th</p>
+<p>7.01 0.44 0.44</p>
+<p>266</p>
+<p>348</p>
+<p>697</p>
+<p>16th</p>
+<p>4.00 1.44 1.44</p>
+<p>212</p>
+<p>125</p>
+<p>117</p>
+<p>454</p>
+<p>20th</p>
+<p>5.60</p>
+<p>Left</p>
+<p>Qrs.Wing. 0.32 0.79 0.79</p>
+<p>188</p>
+<p>125</p>
+<p>355</p>
+<p>20th Regt. Right</p>
+<p>3-31</p>
+<p>Wing. 0.69 0.83 0.94</p>
+<p>1,485&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-2">
+<p>1,320</p>
+<p>358</p>
+<p>3,163</p>
+<p>5.72 1.08 0.54 1.28</p>
+<p>383</p>
+<p>295</p>
+<p>709 33rd Regt. N.I.</p>
+<p>5.00 0.82 0.68 1.04 885</p>
+<p>636 16,121 184 11,314 86</p>
+<p>2,551</p>
+<p>29,986</p>
+<p>4.92 Diseases&#160;<a class="footnote-backref" href="#fnref:p146-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>01 52 per Cent. of Preated and Deaths under Affections,</p>
+<p>67667267259559510234433</p>
+<p>4-569-258-338-33</p>
+<p>4.90 Rheumatic</p>
+<p>18.9 General</p>
+<p>200-0</p>
+<p>4-76</p>
+<p>2.00</p>
+<p>1111 of this Class. Other Diseases</p>
+<p>0.14</p>
+<p>0-080-040-051-08</p>
+<p>0.16</p>
+<p>0.14</p>
+<p>0-15</p>
+<p>0-41</p>
+<p>1111 Cholera, 18. Malignant</p>
+<p>1.090.280.531.40</p>
+<p>0.60</p>
+<p>0-18</p>
+<p>0-53&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-2">
+<p>and 16. Sub-Division</p>
+<p>22-7342-1545-2919-4523-2023-2014-14</p>
+<p>46-4936-7650-1545-65</p>
+<p>Malarious,</p>
+<p>33-39</p>
+<p>1-59</p>
+<p>0-56</p>
+<p>0.02 Ratios</p>
+<p>1-26</p>
+<p>0.34 Fevers.</p>
+<p>P 10 14</p>
+<p>8:351:382:203:015:1516:596:77</p>
+<p>16-56</p>
+<p>3-16 Continued,</p>
+<p>5-94</p>
+<p>4-98 Relative</p>
+<p>200-0</p>
+<p>3-44</p>
+<p>0-73</p>
+<p>2.32</p>
+<p>111</p>
+<p>1111&#160;<a class="footnote-backref" href="#fnref:p147-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-3">
+<p>to 9' the.</p>
+<p>'anigdnig</p>
+<p>1-440-960-361-911-760-21</p>
+<p>4-480-130-100-72</p>
+<p>114 Statement showing</p>
+<p>Cotal showing the Ratioper Cent. of Treatedand Deaths under theseveral Diseases to theDaily Average Strangth. 0</p>
+<p>Disease to theof each Disease</p>
+<p>Division ...</p>
+<p>age of the different Dis-eases to the whole TotalTreated</p>
+<p>Mortality. The Total per</p>
+<p>Total showing the Percent- Divisions and Districts</p>
+<p>MysoreCeded DistrictsCeded DistrictsHyders had SubsidiaryForce.Nagpore ForceBritish Burmah Division.Saugor Urolo</p>
+<p>Presidency ....Northern ... ...Southern ... ...Malabar and Canara</p>
+<p>Total showing the the Army.</p>
+<p>Treated</p>
+<p>Total</p>
+<p>Cont. 1111 Uloer, 859. TABLE II.- (Continued.) 2-381-872-483-153-152-312-312-312-312-31 1-94 2-563-661-910-72 2.31 1.63 2-38 100-0 0-40 .otis of But claewhere accord. 1.521.471.153.62 2-381-841-881-882-851-801-80 pus '618 'ssoosq v 2.08 Classes 0-007 1-74 2.00 1-20 12:0 Diseases.-(Continued.) 169 Gonorrhea, 585 to 0.60 0.58 1-390-650-520-520-570-500-50 69-0 1111 230 ot the 'useids 0-15 0-13 0-160-220-23 0-24 0-18 Diseases 15-00 12-50 16-66 07-2 0-02 14-28 Local Liver, 502 to 520. off the Diseases 0-490-280-280-210-23 0-260-34 0.28 0.34 Treated 3-12 2-18 6-06 1.50 1.63 0.03 this Class. sassa Diseases of the Stomach andIntestines, 449 to 500. Other Dis- 3-184-132-083-514+484+484+48 1-844-471-760-36 2-34 Cent. 64-2 N.B.-The numColumn "T" sColumn "D" ( 4-654-543-60 2.66 4-083-223-22 1.36 20.0 3.06 Statement showing the Relutive Ratios per Dysentery. 2-131-993-233-233-333-331-901-90 8-708-703-26 2.33 11.0 3-252-2-092-2-092-2-092-2-092-2-092-2-092-2-092-2-092-2-092-2-092-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2- 2.30 0-02 2-35 .smdrasid 4-222-263-163-426-442-440-87 1-843-801-333-98 21.2 2.28 Ratio Total showing the Percent-age of the different Dis- Total of each Disease enses to the whole TotalTree ted centage of Deaths from per Cent. of Treatedand Deaths under the several Diseases to theDaily Average Strength. 1111 Mortality. The Total Per- Subsidiary Divisions and Districts the of the Army. MysoreCeded Districts showing Treated .... Hyderabad Presidency Force. Total&#160;<a class="footnote-backref" href="#fnref:p147-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>63</p>
+<p>137</p>
+<p>Other Diseases of this</p>
+<p>\: 03 03</p>
+<p>111</p>
+<p>Dy sentery.</p>
+<p>449 Dis</p>
+<p>8-010</p>
+<p>128</p>
+<p>Diarrhea. the</p>
+<p>8000-&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-2">
+<p>88&#160;<a class="footnote-backref" href="#fnref:p149-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-3">
+<p>16 Diseases of the Lungs, 290 to 337. under the different Diseases in</p>
+<p>.852 of 052 has</p>
+<p>[Skt.] 1m Diseases of the Heart, 219 to 244&#160;<a class="footnote-backref" href="#fnref:p149-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-4">
+<p>00</p>
+<p>-1 08&#160;<a class="footnote-backref" href="#fnref:p149-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-5">
+<p>20 Diseases of the Eye, 111 to 185. TABLE III.</p>
+<p>Insanity, 105 to 110.</p>
+<p>Division Diseases of the Nervons System,</p>
+<p>116&#160;<a class="footnote-backref" href="#fnref:p149-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-6">
+<p>00&#160;<a class="footnote-backref" href="#fnref:p149-6" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-7">
+<p>18</p>
+<p>Northern District&#160;<a class="footnote-backref" href="#fnref:p149-7" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-8">
+<p>01&#160;<a class="footnote-backref" href="#fnref:p149-8" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-9">
+<p>- 10 co</p>
+<p>120</p>
+<p>131</p>
+<p>Other Diseases of this Class.</p>
+<p>Presidency</p>
+<p>111</p>
+<p>Dropsies, 57. Sub-Division</p>
+<p>111</p>
+<p>Scorbutic Affections, 54. Statement showing the Remained, Admitted, Discharged, Died, Sc.,</p>
+<p>Syphilitio Affections, 43.</p>
+<p>130 General Diseases</p>
+<p>136&#160;<a class="footnote-backref" href="#fnref:p149-9" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-10">
+<p>03</p>
+<p>136&#160;<a class="footnote-backref" href="#fnref:p149-10" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-11">
+<p>207</p>
+<p>223 Rheumatic Affections, 34 to 42.</p>
+<p>Other Diseases of this Class.</p>
+<p>111</p>
+<p>1111</p>
+<p>Malignant Cholora, 18. Sub-Division&#160;<a class="footnote-backref" href="#fnref:p149-11" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-12">
+<p>10&#160;<a class="footnote-backref" href="#fnref:p149-12" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-13">
+<p>1,375</p>
+<p>1,397&#160;<a class="footnote-backref" href="#fnref:p149-13" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-14">
+<p>436</p>
+<p>457</p>
+<p>457 Fevers.</p>
+<p>Malarious, 15 and 16.</p>
+<p>168</p>
+<p>168</p>
+<p>168</p>
+<p>161</p>
+<p>111</p>
+<p>Continued, 6 to 14.</p>
+<p>Eruptive, I to 5.</p>
+<p>111</p>
+<p>during the year.</p>
+<p>Total Treated.</p>
+<p>Total</p>
+<p>Strength, 3,352.</p>
+<p>3,394.</p>
+<p>Total Treated</p>
+<p>Discharged curved during the yearDischarged " otherwise " during theDied in hospital during the year ...Remaining on 31st December 1874</p>
+<p>sick on 1st January 1874</p>
+<p>sick on 1st January 1874</p>
+<p>Strength,</p>
+<p>Remained sick on 1st JanuaryAdmitted during the year ...</p>
+<p>Admitted during the year ...</p>
+<p>Invalided dObtained siDied out of</p>
+<p>Remained Malabar and Canara.&#160;<a class="footnote-backref" href="#fnref:p149-14" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>50&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>2&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-3">
+<p>02 P0 P0&#160;<a class="footnote-backref" href="#fnref:p150-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-4">
+<p>.4 Southern District&#160;<a class="footnote-backref" href="#fnref:p150-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-5">
+<p>m :&#160;<a class="footnote-backref" href="#fnref:p150-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-6">
+<p>3 m&#160;<a class="footnote-backref" href="#fnref:p150-6" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-7">
+<p>1 1 111</p>
+<p>0.02 --- 03</p>
+<p>200--</p>
+<p>131&#160;<a class="footnote-backref" href="#fnref:p150-7" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-8">
+<p>02 : 03&#160;<a class="footnote-backref" href="#fnref:p150-8" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-9">
+<p>00</p>
+<p>CD 01 :</p>
+<p>101&#160;<a class="footnote-backref" href="#fnref:p150-9" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-10">
+<p>7 7 8 123&#160;<a class="footnote-backref" href="#fnref:p150-10" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-11">
+<p>04</p>
+<p>3819&#160;<a class="footnote-backref" href="#fnref:p150-11" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-12">
+<p>00 04 - 10 50 00</p>
+<p>8.8.8</p>
+<p>1111</p>
+<p>1111</p>
+<p>111 1111</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p150-12" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-13">
+<p>30 3440</p>
+<p>114 195</p>
+<p>108&#160;<a class="footnote-backref" href="#fnref:p150-13" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-14">
+<p>6</p>
+<p>194&#160;<a class="footnote-backref" href="#fnref:p150-14" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-15">
+<p>52</p>
+<p>120 223</p>
+<p>120&#160;<a class="footnote-backref" href="#fnref:p150-15" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-16">
+<p>m 111 111</p>
+<p>1111&#160;<a class="footnote-backref" href="#fnref:p150-16" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-17">
+<p>1</p>
+<p>1111 1111 111</p>
+<p>111</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p150-17" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-18">
+<p>01 4&#160;<a class="footnote-backref" href="#fnref:p150-18" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-19">
+<p>03</p>
+<p>141 1,31014370</p>
+<p>1,120</p>
+<p>1,0801482</p>
+<p>1,130</p>
+<p>142</p>
+<p>142 10.0</p>
+<p>1,130 1,397&#160;<a class="footnote-backref" href="#fnref:p150-19" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-20">
+<p>69</p>
+<p>111 111 3,277.</p>
+<p>Strength, 1,960&#160;<a class="footnote-backref" href="#fnref:p150-20" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-21">
+<p>30 111 Discharged cured during the year ...Discharged "otherwise " during the year.Died in hospital during the year...Remaining on 31st December 1874 .... Strength,</p>
+<p>Discharged cured during the yearDischarged " otherwise" " during the year.Died in hospital during the year ....................................</p>
+<p>Diacharged cured during the year ...Diacharged "otherwise" "during the year.Died in hospital during the year ...Remaining on 31st December 1874 ...</p>
+<p>Total Total</p>
+<p>Total</p>
+<p>Total Treated</p>
+<p>Total Treated Invalided during the year ... ...Obtained sick leave during the yearDied out of hospital during the year</p>
+<p>hospital during the year</p>
+<p>Remained sick on 1st January 1874Admitted during the year</p>
+<p>1st January 1874</p>
+<p>Obtained sick leave during the yearDied out of hospital during the yea</p>
+<p>during the year</p>
+<p>during the year</p>
+<p>sick.</p>
+<p>Remained a</p>
+<p>Invalided Discases of the Nervous System, 59 Malabar Mysore. 200&#160;<a class="footnote-backref" href="#fnref:p150-21" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>10</p>
+<p>4:108 Other Discases of this Class.</p>
+<p>-1 03</p>
+<p>200 2</p>
+<p>Dropsies, 57. Sub-Division</p>
+<p>111</p>
+<p>111 Scorbutic Affections, 54.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-2">
+<p>00&#160;<a class="footnote-backref" href="#fnref:p151-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-3">
+<p>83 Syphilitic Affections, 43. Discases</p>
+<p>01.10</p>
+<p>134 Rheumstic Affections, 34 to 42. Other Diseases of this Class. General</p>
+<p>111</p>
+<p>Malignant Cholera, 18.</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p151-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-4">
+<p>15 15 Sub-Division&#160;<a class="footnote-backref" href="#fnref:p151-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-5">
+<p>509</p>
+<p>522</p>
+<p>Malarious, 15 and 16. Fevers.</p>
+<p>116</p>
+<p>116</p>
+<p>116</p>
+<p>110</p>
+<p>Continued, 6 to 14.</p>
+<p>3,476.</p>
+<p>Strength, 1,960.&#160;<a class="footnote-backref" href="#fnref:p151-5" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-6">
+<p>411</p>
+<p>111</p>
+<p>111</p>
+<p>Eruptive, I to 5.</p>
+<p>Strength,</p>
+<p>111</p>
+<p>the year.</p>
+<p>Total</p>
+<p>Total Treated</p>
+<p>Invalided during the year...Obtained sick leave during the yearDied out of hospital during the year</p>
+<p>Invalided during the year...Obtained sick leave during the yearDied out of hospital during the year</p>
+<p>sick on 1st January 1874</p>
+<p>Discharged cured during the yearDischarged "otherwise" during theDischarged "otherwise" during theDied in hospital during the yearRemaining on 31st December 1874.</p>
+<p>the year</p>
+<p>Remained sick onAdmitted during&#160;<a class="footnote-backref" href="#fnref:p151-6" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>19 111 111&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-2">
+<p>16</p>
+<p>101</p>
+<p>1841&#160;<a class="footnote-backref" href="#fnref:p152-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-3">
+<p>03 09 03 F0 1m</p>
+<p>113</p>
+<p>113&#160;<a class="footnote-backref" href="#fnref:p152-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-4">
+<p>00 00</p>
+<p>Hyderabad Subsidiary Force.&#160;<a class="footnote-backref" href="#fnref:p152-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-5">
+<p>00&#160;<a class="footnote-backref" href="#fnref:p152-5" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-6">
+<p>00 Ceded Districts.</p>
+<p>147</p>
+<p>Nagpore Force.</p>
+<p>611 111</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p152-6" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-7">
+<p>15&#160;<a class="footnote-backref" href="#fnref:p152-7" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-8">
+<p>00&#160;<a class="footnote-backref" href="#fnref:p152-8" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-9">
+<p>03</p>
+<p>O 00 m 2-&#160;<a class="footnote-backref" href="#fnref:p152-9" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-10">
+<p>= 01&#160;<a class="footnote-backref" href="#fnref:p152-10" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-11">
+<p>61 -1 03</p>
+<p>1111 111</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p152-11" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-12">
+<p>10</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p152-12" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-13">
+<p>00</p>
+<p>1: 22&#160;<a class="footnote-backref" href="#fnref:p152-13" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-14">
+<p>3&#160;<a class="footnote-backref" href="#fnref:p152-14" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-15">
+<p>100&#160;<a class="footnote-backref" href="#fnref:p152-15" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-16">
+<p>4&#160;<a class="footnote-backref" href="#fnref:p152-16" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-17">
+<p>33&#160;<a class="footnote-backref" href="#fnref:p152-17" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-18">
+<p>II&#160;<a class="footnote-backref" href="#fnref:p152-18" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-19">
+<p>83&#160;<a class="footnote-backref" href="#fnref:p152-19" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-20">
+<p>01&#160;<a class="footnote-backref" href="#fnref:p152-20" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-21">
+<p>13&#160;<a class="footnote-backref" href="#fnref:p152-21" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-22">
+<p>29 13</p>
+<p>114</p>
+<p>113 1111</p>
+<p>111 1111</p>
+<p>111 111</p>
+<p>51512020&#160;<a class="footnote-backref" href="#fnref:p152-22" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-23">
+<p>3101&#160;<a class="footnote-backref" href="#fnref:p152-23" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-24">
+<p>4</p>
+<p>1,859 104 101&#160;<a class="footnote-backref" href="#fnref:p152-24" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-25">
+<p>m</p>
+<p>1,859</p>
+<p>1,131</p>
+<p>1,161&#160;<a class="footnote-backref" href="#fnref:p152-25" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-26">
+<p>557 122 122</p>
+<p>232</p>
+<p>123</p>
+<p>232 122</p>
+<p>2,498. Strength, 1,602.</p>
+<p>Strength, 2,871.&#160;<a class="footnote-backref" href="#fnref:p152-26" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-27">
+<p>13</p>
+<p>112 year.</p>
+<p>Strength,</p>
+<p>year. 111</p>
+<p>111 Total</p>
+<p>Total Total Treated</p>
+<p>Total Treated</p>
+<p>Treated Discharged cured during the yearDischarged "otherwise" during theDied in hospital during the year ...Remaining on 31st December 1874</p>
+<p>Discharged cured during the yearDischarged “ otherwise” during theDied in hospital during the year ...Remaining on 31st December 1874 Invalided during the year ... ...Obtained sick leave during the yearDied out of hospital during the year</p>
+<p>Invulided during the year ...Obtained sick leave during the yearDied out of hospital during the year Remained sick on 1st January 1874Admitted during the year ...</p>
+<p>l sick on 1st January 1874during the year ...</p>
+<p>Remnined sick on 1st January 1874</p>
+<p>Total</p>
+<p>Admitted during the year ...</p>
+<p>Remained a Diseases of the Lungs, 290 to 337. TABLE III.- (Continued.) Diseases of the Heart, 219 to 244and 250 to 258.&#160;<a class="footnote-backref" href="#fnref:p152-27" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>01 01</p>
+<p>C2 C2 --- Diseases of the Eye, 111 to 185.</p>
+<p>149</p>
+<p>Nagpore Force.-(Continued.)</p>
+<p>Insanity, 105 to 110.</p>
+<p>111</p>
+<p>British Burmah Division. Diseases of the Nerrous System, 59to 104.&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>52&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-3">
+<p>00 00 10&#160;<a class="footnote-backref" href="#fnref:p153-3" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-4">
+<p>H H</p>
+<p>Other Diseases of this Class.</p>
+<p>Dropsies, 57.&#160;<a class="footnote-backref" href="#fnref:p153-4" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-5">
+<p>1 1 Sub-Division</p>
+<p>Scorbutic Affections, 54.</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p153-5" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-6">
+<p>0</p>
+<p>Syphilitic Affections, 43.</p>
+<p>111 General Diseases.</p>
+<p>114</p>
+<p>10.10</p>
+<p>207 Rheumatic Affections, 34 to 42.&#160;<a class="footnote-backref" href="#fnref:p153-6" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-7">
+<p>44</p>
+<p>Other Diseases of this Class.</p>
+<p>Malignant Cholom, 18.</p>
+<p>111 Sub.Division A.</p>
+<p>1,1139633&#160;<a class="footnote-backref" href="#fnref:p153-7" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-8">
+<p>812</p>
+<p>1,161</p>
+<p>828</p>
+<p>Malarious, 15 and 16. Fevers.</p>
+<p>111</p>
+<p>Continued, 6 to 14.</p>
+<p>112</p>
+<p>Eruptive, 1 to 5.</p>
+<p>112</p>
+<p>111</p>
+<p>Discharged cured during the year ...Discharged " otherwise " during the year ...Died in hospital during the year ...Remaining on 31st December 1874 ....</p>
+<p>111</p>
+<p>Total</p>
+<p>Total Treated</p>
+<p>Invalided during the yearObtained sick leave during the yearDied out of hospital during the year</p>
+<p>Strength, 2,452.</p>
+<p>sick on 1st January 1874</p>
+<p>Remained sick on 1st JanuaryAdmitted during the year ... 1111 111 189 202 136 125 136 111 111 111 111 1111&#160;<a class="footnote-backref" href="#fnref:p153-8" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>1 1</p>
+<p>111</p>
+<p>611 7950120 1,704</p>
+<p>1,732</p>
+<p>1,732</p>
+<p>[Skt.] 822</p>
+<p>126</p>
+<p>125</p>
+<p>126 570</p>
+<p>572</p>
+<p>229 1111 111</p>
+<p>1111</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>\: : 01</p>
+<p>111&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-3">
+<p>1 1</p>
+<p>Discharged cured during the year ...Discharged “ otherwise ” during the year.Died in hospital during the year ... ... ... Discharged cured during the year ...Discharged " otherwise" during the year...Died in hospital during the year ... ...Remaining on 31st December 1874 ... 111</p>
+<p>ged "otherwise" during the year...hospital during the year ....ing on 31st December 1874</p>
+<p>111 Total</p>
+<p>Total</p>
+<p>Total Treated</p>
+<p>Total</p>
+<p>Total Treated Invalided during the yearObtained sick leave during the yearDied out of hospital during the year</p>
+<p>Invalided during the year ... ...Obtained sick leave during the yearDied out of hospital during the year</p>
+<p>Invalided during the year ... .....Obtained sick leave during the yearDied out of hospital during the year on 1st January 1874</p>
+<p>Remained sick on 1st January 1874Admitted during the year ... 2,873.</p>
+<p>Disoharged cured during the yearDisoharged "otherwise" during theDisoharged "otherwise" during theDied in hospital during the year ...Remaining on 31st December 1874</p>
+<ol>
+<li>Strength,</li>
+</ol>
+<p>Strength, during the year sick Remained Admitted d&#160;<a class="footnote-backref" href="#fnref:p154-3" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>618</p>
+<p>662</p>
+<p>662 Old Age and Dobility, 904 and 905.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-2">
+<p>35</p>
+<p>555</p>
+<p>714</p>
+<p>632&#160;<a class="footnote-backref" href="#fnref:p155-2" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-3">
+<p>34</p>
+<p>714</p>
+<p>564 Other Discases of this class.</p>
+<p>2,160 867</p>
+<p>2,160</p>
+<p>2,071</p>
+<p>.994</p>
+<p>124</p>
+<p>Skin Diseases, 827 to 901. Average Daily Sick,</p>
+<p>650</p>
+<p>181</p>
+<p>550</p>
+<p>Ulcer, 859.</p>
+<p>Abscess, 819, andaccording to site.</p>
+<p>495</p>
+<p>468</p>
+<p>495</p>
+<p>477 ejsempere</p>
+<p>166</p>
+<p>Gonorrhong, 585 to 594.</p>
+<p>122 Diseases of the Spleen, 524 to530.&#160;<a class="footnote-backref" href="#fnref:p155-3" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-4">
+<p>02 Local Diseases.&#160;<a class="footnote-backref" href="#fnref:p155-4" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-5">
+<p>10 Diseases of the Liver, 501 to 520. Stomach andIntestines, 449to 500. Diseases of the</p>
+<p>class.</p>
+<p>613</p>
+<p>663</p>
+<p>602</p>
+<p>663</p>
+<p>Other Diseases of this</p>
+<p>099</p>
+<p>191</p>
+<p>660</p>
+<p>611</p>
+<p>D'soutery.&#160;<a class="footnote-backref" href="#fnref:p155-5" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-6">
+<p>(34</p>
+<p>648</p>
+<p>590</p>
+<p>648</p>
+<p>Diarrhea. Diseases</p>
+<p>776</p>
+<p>776 Diseases of the Lungs, 290 to 337.</p>
+<p>626&#160;<a class="footnote-backref" href="#fnref:p155-6" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-7">
+<p>88 TABLE IV&#160;<a class="footnote-backref" href="#fnref:p155-7" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-8">
+<p>20 Diseases of the Heart, 219 to246 and 250 to 258. Classes</p>
+<p>745</p>
+<p>745</p>
+<p>603 Diseases of the Eye, 111 to 185.</p>
+<p>122</p>
+<p>355</p>
+<p>Insamity, 105 to 110. Diseases of the Nervous System,59 to 104.&#160;<a class="footnote-backref" href="#fnref:p155-8" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-9">
+<p>53</p>
+<p>213</p>
+<p>213</p>
+<p>158</p>
+<p>348</p>
+<p>348</p>
+<p>214</p>
+<p>Other Disenses of this class</p>
+<p>311</p>
+<p>808&#160;<a class="footnote-backref" href="#fnref:p155-9" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-10">
+<p>-1</p>
+<p>Dropsies, 57. 28,301 Sub-division&#160;<a class="footnote-backref" href="#fnref:p155-10" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-11">
+<p>00</p>
+<p>Scorbutic Affections, 54.</p>
+<p>311</p>
+<p>265</p>
+<p>311</p>
+<p>Syphilitic Affections, 43. Strength,</p>
+<p>1,388</p>
+<p>212</p>
+<p>388 General Diseases</p>
+<p>103</p>
+<p>.24 of&#160;<a class="footnote-backref" href="#fnref:p155-11" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-12">
+<p>,anotroffA oitamuoda&#160;<a class="footnote-backref" href="#fnref:p155-12" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-13">
+<p>3</p>
+<p>Other Diseases of this class</p>
+<p>Malignant Cholers, 18. Sub-division</p>
+<p>9,022</p>
+<p>176 9,276</p>
+<p>9,452</p>
+<p>9,452</p>
+<p>252</p>
+<p>Malarious, 15 and 16.</p>
+<p>1,412</p>
+<p>412</p>
+<p>Fevers</p>
+<p>1.347</p>
+<p>Continued, 6 to 14.</p>
+<p>271</p>
+<p>273</p>
+<p>260</p>
+<p>2- 03</p>
+<p>273</p>
+<p>Eruptive, I to 5.</p>
+<p>Invalided during the year ...Obtained sick leave during the</p>
+<p>the</p>
+<p>Discharged " otherwise" during</p>
+<p>the yearDied in hospital during the year.Remaining on 31st December1874 ....................................</p>
+<p>the</p>
+<p>Romained sick 1st January</p>
+<p>Total</p>
+<p>Total Treated</p>
+<p>Died out of hospital during</p>
+<p>during</p>
+<p>1874 ....Admitted during the year</p>
+<p>cured</p>
+<p>Discharged</p>
+<p>year 111 111411 11111111111 Leave extended. sent 145850&#160;<a class="footnote-backref" href="#fnref:p155-13" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>00</p>
+<p>1-10</p>
+<p>1233</p>
+<p>Returned to Puty.</p>
+<p>information beyond number</p>
+<p>4221080945</p>
+<p>45.1</p>
+<p>414</p>
+<p>120.2415&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>6 8</p>
+<p>Leave. Number sent on Sick Discharged Service with.</p>
+<p>111</p>
+<p>\: mi es es&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-3">
+<p>00 0-</p>
+<p>Died on Leave. Pensioned at end of orduring Leave.</p>
+<p>not received.</p>
+<p>eived.</p>
+<p>red.</p>
+<p>11111</p>
+<p>received</p>
+<p>not rece</p>
+<p>not rec 1872.</p>
+<p>Return affords Deserted at end of Leave.</p>
+<p>not</p>
+<p>arm</p>
+<p>urn</p>
+<p>unu</p>
+<p>urn</p>
+<p>11111111111</p>
+<p>Leave extended.</p>
+<p>81984848484848484848484848484</p>
+<p>H so al</p>
+<p>-wees+R</p>
+<p>Returned to Duty.&#160;<a class="footnote-backref" href="#fnref:p156-3" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-4">
+<p>34&#160;<a class="footnote-backref" href="#fnref:p156-4" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-5">
+<p>283</p>
+<p>1020108</p>
+<p>Leave. Number sent on Sick Discharged Service with-&#160;<a class="footnote-backref" href="#fnref:p156-5" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-6">
+<p>04</p>
+<p>-110&#160;<a class="footnote-backref" href="#fnref:p156-6" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-7">
+<p>01 01</p>
+<p>\: - + 00 03</p>
+<p>Died on Leave. Pensioned at end of orduring Leave.</p>
+<p>111 1 1&#160;<a class="footnote-backref" href="#fnref:p156-7" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-8">
+<p>i i 1871 Deserted at end of Leave.</p>
+<p>1111111111</p>
+<p>111</p>
+<p>11111</p>
+<p>Leavo extended.&#160;<a class="footnote-backref" href="#fnref:p156-8" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-9">
+<p>03&#160;<a class="footnote-backref" href="#fnref:p156-9" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-10">
+<p>2&#160;<a class="footnote-backref" href="#fnref:p156-10" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-11">
+<p>(2) 10</p>
+<p>1911 - 641044</p>
+<p>Returned to Duty.</p>
+<p>1221148025&#160;<a class="footnote-backref" href="#fnref:p156-11" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-12">
+<p>18</p>
+<p>-1-20004</p>
+<p>18138</p>
+<p>Leave. Number sent on Sick</p>
+<p>[Skt.]</p>
+<p>Ist Regiment ISud do.4th do.8th do.8th do.7th do.7th do.10th do.11th do.11th do.11th do.11th do.11th do.12th do.12th do.12th do.23th do.23th do.23th do.23th do.23th do.27th do.27th do.27th do.27t</p>
+<p>Corps. 11111 Died on Leave. received \: 00 01 Pensioned at end of orduring Leave. rn not 1872. 11111 11111 1111 Deserted at end of Leave. Retur 1111 1111 Leave extended.&#160;<a class="footnote-backref" href="#fnref:p156-12" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>4 H H</p>
+<p>114 8 9 119</p>
+<p>15850</p>
+<p>435</p>
+<p>Returned to Duty.</p>
+<p>33386&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-2">
+<p>1 8 1 8 1 9 1 9 1 9 1 9 1 9 1 9 1 9 1 9</p>
+<p>823288</p>
+<p>628</p>
+<p>T'OBAO'T Number sent on Sick</p>
+<p>out Pension.</p>
+<p>1111</p>
+<p>1111 Discharged Service with-</p>
+<p>--- 01 01</p>
+<p>\: -- + 01 00</p>
+<p>Died on Leave.</p>
+<p>.evesd gairub</p>
+<p>C 10 Pensioned at end of or 1871</p>
+<p>11111</p>
+<p>1111 Deserted at end of Leave.</p>
+<p>11111</p>
+<p>11111</p>
+<p>1111</p>
+<p>Leave extended.&#160;<a class="footnote-backref" href="#fnref:p157-2" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-3">
+<p>33 33 33 33 33 33 33 33 33 33 33 33</p>
+<p>1888881</p>
+<p>1458</p>
+<p>103</p>
+<p>Returned to Duty.</p>
+<p>115 115 115 115 115 115 115 115 115 115</p>
+<p>519</p>
+<p>Leavo. Number sent on Sick</p>
+<p>ent N.I.do.L.I.N.I.do.do.do.do.do.Miners.</p>
+<p>Total</p>
+<p>do.do.do.do.do.do.do.do.do.do.</p>
+<p>Regimen</p>
+<p>Corps.</p>
+<p>28th Reg29th30th31th31th33th33th33th33th33th33 Ratio per Cent. to Strengthof Mortality of Hindus inand out of Hospital. [146] 0.68 15,975] 1-14 1-14 Of Men sent awayfrom Head-quar-ters for Changeof Climate. Ratio per Cent. to the MeanStrength, Column 9. 2.13 1.53 2.11 '09900 Discharged theBervice for Dis- 2.98 1-96 2.94 of Invalided and 0-99 0-76 86.0 Of Total Mortality. Statistics for the Year 1874. Columns 5 and 8. 288 162 Total Deaths during 1874,in and out of Hospital, N.B.-The figures in brackets represent strength. Strength of the Armyas borne on the Regi-mental Rolls 31stDecember 1873.30,167. December 187429,986. Mean 30,071 Mean Mean 1173 28,898 Monn 30,071 31st Descha out of Hospital, i.e.,in the Station or Gaard, onCommand, on Leave orFurlough. of the Army 102 Ratio of Deaths in Hospitalper Cent. to Treated. 0.82 0-68 0.82 Summary Ratio of Deaths in Hospitalper Cent. to AverageStrength. 69-0 0.68 19-0 190 195 Deaths in Hospital. to the Average Daily Strength. 3-08 2.38 3.06 Average Daily Sick per Cent. 69-87 14.48 83-93 to Average Strongth. Eatio per Cent. of the Treated 23,021 23,754 733 Total Treated in Hospital. FORT SAINT GEORGE. Average Daily Strengthpresent throughoutthe Year. 1,049 27,252 19th July 1875. Totals and Averages ofall ... 28,301 Infantry Cavalry&#160;<a class="footnote-backref" href="#fnref:p157-3" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendices.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDICES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDICES
+</div>
+</div>
+</a>
+<a href="../lib-b2814921x-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
