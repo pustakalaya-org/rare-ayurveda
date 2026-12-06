@@ -1,0 +1,969 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-in-ernet-dli-2015-196157-text/health.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="fever.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. HEALTH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-health" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. HEALTH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Ayurvedic System Of Medicine (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ayurvedic-system-of-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE AYURVEDIC SYSTEM OF MEDICINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. HEALTH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="health.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. HEALTH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-health" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 HEALTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fever.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FEVER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. TREATMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="liver.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LIVER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fever-with-diarrhcea.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FEVER WITH DIARRHCEA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diarrhgea.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DIARRHGEA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dysentery.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DYSENTERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hemorrhoids-or-piles.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HEMORRHOIDS OR PILES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anorexia-loss-of-appetite-and-indigestion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ANOREXIA, LOSS OF APPETITE AND INDIGESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visuchika-or-cholera.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VISUCHIKA OR CHOLERA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tympanites.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. TYMPANITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="worms.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. WORMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chlorosis-anemia-and-jaundice.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHLOROSIS, ANEMIA, AND JAUNDICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hemorrhage-or-rakta-pitta.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HEMORRHAGE OR 'RAKTA-PITTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bronchitis.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BRONCHITIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hiccup-and-asthma.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. HICCUP AND ASTHMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hoarseness.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HOARSENESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="disgust.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. DISGUST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vomiting-and-nausea.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. VOMITING AND NAUSEA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirst.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THIRST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swoons-vertigo-and-apoplexy.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. SWOONS, VERTIGO, AND APOPLEXY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-intoxication.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. DISEASES OF INTOXICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="burning-of-the-skin.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. BURNING OF THE SKIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="insanity.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. INSANITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epilepsy.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. EPILEPSY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-the-nervous-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. DISEASES OF THE NERVOUS SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="leprosy.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. LEPROSY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paralipsia.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. PARALIPSIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="acute-rheumatism.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ACUTE RHEUMATISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abdominal-pains.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. ABDOMINAL PAINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intestinal-obstructions.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. INTESTINAL OBSTRUCTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abdominal-tumours.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. ABDOMINAL TUMOURS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="heart-disease.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. HEART-DISEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="strangury-and-retention-of-urine.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. STRANGURY AND RETENTION OF URINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calculus-or-stone.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CALCULUS OR STONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prameha.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. PRAMEHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diabetes.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. DIABETES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impotence-and-thinness-of-the-vital-seed.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. IMPOTENCE AND THINNESS OF THE VITAL SEED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obesity.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. OBESITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="excessive-leanness.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. EXCESSIVE LEANNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abdominal-dropsy.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. ABDOMINAL DROPSY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oedema-or-inflammation.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. OEDEMA OR INFLAMMATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="enlargement-of-the-scrotum.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. ENLARGEMENT OF THE SCROTUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bronchocele.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. BRONCHOCELE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elephantiasis.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. ELEPHANTIASIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abscess-and-sores.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. ABSCESS AND SORES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fistula-in-ano.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. FISTULA-IN-ANO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="syphilis-and-bubo.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. SYPHILIS AND BUBO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tubercular-and-white-leprosy.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. TUBERCULAR AND WHITE LEPROSY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="urticaria.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. URTICARIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dyspepsia.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. DYSPEPSIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="erysipelas-and-boils.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. ERYSIPELAS AND BOILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="measles-and-small-pox.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. MEASLES AND SMALL POX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minor-diseases.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. MINOR DISEASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-the-mouth.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. DISEASES OF THE MOUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-the-ear.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. DISEASES OF THE EAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-the-nose.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. DISEASES OF THE NOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-the-eye.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. DISEASES OF THE EYE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="head-aches.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. HEAD-ACHES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-women.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. DISEASES OF WOMEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="treatment-of-pregnant-women.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. TREATMENT OF PREGNANT WOMEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-after-delivery.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. DISEASES AFTER DELIVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-the-breasts.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. DISEASES OF THE BREASTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-children.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. DISEASES OF CHILDREN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poisons-and-their-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. POISONS AND THEIR TREATMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="treatment-of-persons-suffocated-by-drowning-and-hanging.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. TREATMENT OF PERSONS SUFFOCATED BY DROWNING AND HANGING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="heat-apoplexy.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. HEAT-APOPLEXY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religious-excitement.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. RELIGIOUS EXCITEMENT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-health" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 HEALTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-health">Chapter 1: HEALTH<a class="headerlink" href="#chapter-1-health" title="Permanent link">&para;</a></h1>
+<h2 id="11-health">1.1 HEALTH<a class="headerlink" href="#11-health" title="Permanent link">&para;</a></h2>
+<p>keeping his health, bdnstitiite this branch of Medical Science which is known by the name of JHygiene. Health is certainly a very ‘desirable possession, for upon it depends the proper performance of every act needed fo^ this life and the Jifc to come. If health be absent, all exertion becomes pain- • ful that has for its object the acquisilioti of knowledge and wealth and fame, in fact, the fulfilment of elvery legitimate desire. Those observances and sacrifices, again, which lead to felicity in the life to come, become impossible in the absence of health. It has been said that if a person possesses all the advantages of life, such as palaces and parks and beautiful gardens and large estates and loving children and relatives, but is bereft of health, his condition is infinitely more miserable than that of one who while bereft of these is in possession of health. Led by such considerations, the authors of ancient Indian medical treatises gave prominence to the subject of health. Their works begin with instructions in respect of those niles by the due observance of which the inestimable boon of health may be within every oneV reach. As this work professes to be a repertory of those ancient treatises, it is desirable that the rules relating to the preservation of health should, in brief, be first laid down.</p>
+<p>Jhose persons who are in the enjoyment of health, that Healthy peraone and their is, they in whose constitutions the three practices. forces or conditions, called wind, bile, and phlegm, are in harmony, and who possess the eight constituent elements, wV., the fluids, blood, flesh, fat, bones, marrow, vital seed, and thb vital fluid called Ojas, in a normal measure, and whose urine, stools, perspiration, and other secretions do not exceed the measure that is proper, should rise from bed at early dawn, i. e., about an hour and a half before sunrise. They should then answer the calls of fAKT 1. nature ; and wash their teeth and mouth, sitting with face towards the east or the north. They should wash their teeth, using as tooth-brush sticks of Karanja ((Jaledupa indica), or Karavira (Nerium odorum), or Akanda (Calatropis gigantea) or Milati (Echites caryophyllata), or Arjuna (Pentaptcra Arjuna), or Pitasila (Pentaptera tomentosa), or Khadira (Accacia mimosa), or of any other tree or plant that is pungent, or bitter, or astringent in taste, taking care to first chew one of its ends repeatedly till it assumes the form of a soft brush. They should perform the operation in such a way as not to hurt the gums or draw blood therefrom. They should next clean the tongue with a hook made of gold or silver, or copper, or lead, or brass. The edge of the instrument must not be sharp. Thus washed, the mouth becomes freed from every kind of foetid smell and, as the result thereof, a relish arises for food. Those who are suffering from dispepsia, or indigestion, nausea, asthma, consumption, fever,, abnormal thirst, sores in the mouth, or diseases of the chest, the eye, the head, and the ear, should pever use tooth-sticks. They should use powdered chalkor charcoal or burnt earth, or burnt cow-dung. One should wash one’s mouth in the afternoon also as in the morning.</p>
+<p>The process of washing being over, one should undergo Phy.ic.1 Exercise.</p>
+<p>measure. That is regarded as the proper measure which brings on drops of perspiration on the forehead accompanied by partially quick and heavy breathing. In other seasons than winter and spring, the measure of exercise should be even less than this, for excess in this direction may lead to such diseases as abnormal</p>
+<p>PART r. thirst, waste, shortness of breath, palpitation of the heart,, bilious hemorrhage, consumption, fever, and irritability of the stomach accompanied by vomiting, &amp;c. Physical exercise,, indulged in proper measure, brings about a lightness of the limbs, capacity to bear fatigue and pain, keenness and strength of th^ digestive fire, loss of fat, and symmetry of shape. Children, those that are aged, and those that are suffering, from excitement of windy or bite, or indigestion, should not indulge in physical exercises. After exercise the body should be gently rubbed, inasmuch as this dispels fatigue and restores^ ease to all the limbs.</p>
+<p>After fatigue has been perfectly dispelled, one should Rules about the use of ^athe, having first rubbed the whole of the body with oil, particularly the^ head, the soles of the feet, and the orifices of the ears.</p>
+<p>use of oil makes the body firm, enhances its growth, imparts to it the capacity to endure fatigue and paiiv renders the skin agreeable tc^ the touch, and improves^ the complexion; further, it keeps off decrepitude, dispels fatigue, checks all disorders brought about by vitiated wind, and promotes longevity. Oil rubbed on the head prevents baldness or alopecia, canities or premature whiteness of the hair, as also its decay or falling away. It Strengthens the head and forehead and the roots of the hair, promotes the growth of hair, and gives it a fine dark colour, Alt the organs of the person who rubs oil on the head become cheerful, and sound sleep visits him at night. By rubbing oil on Itie soles of the feet, their roughness and dryness are dispelled, and sensitiveness kept unimpaired. The other salutary effects of this practice are freedom from restlessness, increase of strength, delicacy of all the limbs, and vigorous vision. The soles arc protected from ugly cracks and the person himself from liability 10 sciatica, and other forms of contraction of muscles due to excitemfent or vitiation of the wind. By^rubbing 011 in the orifices of the ears, deafness is prevented, • as also wry neck and dislocation of the cheek-bone and othep disorders of the face and head H^ich are due to excitement of the wind. The rubbing of oil on every part of the body is highly necessary. The body, in consequence of this, becomes strong and capable of action. Its durability is secured even as oil rubbed on leather and wood preserves them from decay. After the administration of such correctives as emetics and purgatives, the the practice of rubbing oil on the body should not be indulged in. Nor should persons suffering from disorders brought about by excitement of the phlegm, as also those who are suffering from indigestion, use oil for rubbing.</p>
+<p>After rubbing the body with oil, one should bathe in a Rulesaboutbaths. s‘^eara. If no good stream be available, water first boiled and then cooled should be used, If one wishes to bathe in warm water, such water should rtpt be poured upon the head. The rest of the body may be washed with warm water but cold water should be used for the head. Baths in warm water may promote strength of the body, but if warm water is daily poured on the head, strength of vision as also of the hair is deteriorated. Baths destroy foetid odours of the body and every kind of filth accumulating on the skin. Besides, they prevent a burning sensation of the skin. Sweat and the rest being washed off, good looks are restored. The limbs become light Sleepiness and itching disappear. The body becomes strong ; longevity is promoted, and the digestive fire is rendered keen. After a bath, one should first carefully rub the body with a wet towel and then with a dry one. One should next^^•ear clean white clothes and apply sandal-paste and other fragrant unguents. Those who are suffering from facial paralysis, or diseases of the eye, the ear, and the month, or fever with diarrhoea, or inflammation of the Schneiderian membrane with loss of the sense of smell, or indigestion, should not indulge in baths. One should not, again, lake a bath after having filled the stomach with food. Indeed, baths, when the stomach, is full, are productive of many evil effects ♦ After bath, one should, sitting in a clean place and erect Rul« about food. posture, eat. The food eaten should be lukewarm and oily. It should consist of different kinds of edibles, so that all the six tastes may be present, viz,, sweet, sour, pungent, bitter, saline, and as* tringent It should be nutritive and so prepared that one may have a relish for it. It should, again, be served by a person who bears affeefion or love for the eater. One should not eat very quickly or very slowly. Silence should be observed during eating. One should not, again, eat without the attention being concentrated on the act. That is the proper measure of food which docs not overload the stomach, or produce pain, or cause a sensation of pressure in the chest and the sides. The body should remain light after eating. One should eat till hunger and thirst are appeased and all the organs of sense<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">1</a></sup></p>
+<p>HJSALTH. PAM7 become cheerful. That is the proper measure of food which does not prevent ode from sitting, or lyipg down, or walking, or breathing, or talking with ease. The measure of food may depend upon another consideration, w&gt;., the heaviness or lightness of the food itself. As regards food that is heavy or richly cooked, the measure should be much less than that which would bring about gratificatioa While, as regards all food that is light, the measure should be that which leads to gratihcatioa Hindu physicians use two words in this connection that are very useful. They are TripH or Sauhitya^ and Atisaukitya. Tripti means gratification, that is, the appeasing of hunger and thirst to the full extent Atisauhitya is satiety. Generally speaking, one should eat food that is light till one attains to Tripti. If the food happens to be heavy or rich, one should stop at a point below Tripti. Atisauhitya must, in the case of food that is even light, be abandoned. If the correct measure of food be not observed, various evil consequences are sure to follow. If the measure be insufficient, cpistasis or suppression of urine, may result ; the several ingredients of the body will begin to decay, and strength, complexion and longevity also will decline. The mind will be gradually enfeebled, so that memory and intelligence will at last disappear. Manu mentions that on the occasion of a long-extending famine, many of the most noted Rishis entirely forgot their Vedas. When plenty came back, they had to re-acquire their lost knowledge with as mjtich toil as on the first occasion. Insufficiency of food brings about all the disorders that arc due to vitiated wind. Excess of food causes wind, bile, and phlegm to be excited simultaneously and brings about many diseases ^f ik very grave character, such as indigestion, loss of appetite cholera and tympanites. One should not cat sitting in k</p>
+<p>TART I. dirty place, or at the house of an enemy, or that of a person belonging to the lowest castes, or at such improper times as the morning or the evening twilight, or sitting with face towards the north, or at a time when the food previously taken has not been digested, or with a mind, dwelling upon something «lse, or when one is suffering from such disorders as fever and the rest. Food that is cold, or stale, or dry, or that consists of articles which do not harmonise, such as meat and milk, should be avoided.</p>
+<p>After the act of eating is over, one should chew spices What one should do after enclosed in' betel leaves. The spices laid down are nutmegs, the* scented seeds of Hibiscus Moschatus^ the fruits of Cocculus Indicus^ cloves, Elettaria cardamomum, camphor, and areca nuts. Such chewing helps digestion by causing a considerable •quantity of saliva to go down and drenchi the food taken. All foetid odours, again, disappear, and the mouth becomes fragrant After this, one should lie down for a short space of time, resting on the left side. One should never sleep during daytime after eating. Such sleep excites phlegm and 1)116 and brings on such diseases as jaundice, painful headaches, langour and unsteadiness, as also heaviness of the limbs, loss of lightness of the body, loss of appetite, dropsical swellings, hiccough, inflammation of the schneide/ian membrane, loss of memory and intelligence, hemicrania, urticaria evanida, eruptions, itches, procrastination, consumption, sore-throat, nervous debility, fever, and v eakness of all the senses. Sleep during daytime is beneficial to those who are fatigued by singing, study, drinking, night-keeping, sexual indulgence, bearing of heavy loads, travel, &amp;c, as also to those who are suffering from indigestion, wounds, thirst, fever with diar^ rhoea, sharing pains, asthma, hiccup, insanity, or the pains resulting from falls and blows, and who are of a wrathful disposition^ or subject to grief, or aje timid, or aged, or weak and eiUaciated. It is beneficial to children also. Although sleep during the day is generally interdicted, yet it may be indulged in summer whi(?h is exceedingly dry .and when the rays of the sun are Very hot and the measure of the night is much less than in * other seasons. Those persons, however, who are of a fatty constitution, or in whom the phlegm predom* mates, or who are already suffering under diseases due to excited phlegm, or from disorders brought about by poison introduced into the system through food or drink, should not sleep during daytime. One should hot, immediately after eating, do any act that involves bodily toil, or travel in a fast-runnirtg conveyance, or expose oneself to the heat of the sun or of fire. It is not proper to take food before noon or a long time after it In the afternoon, when the heat of the sun has abated, one should have a walk in a garden. This conduces to excite the disgestive fire, and makes the mind cheerful, and disposes every organ for action. During such a walk one should have one’s shoes on. Shoes protect the soles of the feet and also the vision from being weakened. If one has to walk in sunshine, rain, or dew, one should use an umbrella which effectually protects the body against the consequences of these. Within the first fourth part of the night one should take one’s second meals. The food should be as described before, and the place and manner of eating the same. Curds should be avoided at night After finishing one’s meals, one<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">2</a></sup> sho^ild be from six to eight hours. It should never be less thaifi six or more than eight hours. Sleep enjoyed in proper measure conduces to nourishment and increase of strength, and promotes cheerfulness, intelligence, and longevity. Sleep * of less or more than the proper measure leads to emaciation and weakness, loss of intelligence, and even death. For pro* tectingthe body, therefore, sleep of the required measure is as much necessary as food of adequate quantity. For protecting health it is necessary to indulge in sexual congress in proper measure. The consideration of season should not be disregarded. Summer is ill-suited to the indulgence. The woman selected should be full of desire and should be a willing party. A woman in her menses, of one afflicted with leprosy and venerial and other infectious diseases, or whose features are ugly or create aversion or whose conduct and practices are opposed to what one can approve, or one who is unwilling or in love with another person, or one who is the wedded wife of another, should never be selected for sexual indulgence. Similarly, in sexual congress, one should not act against the course of nature. The morning and the evening twilight, the day of the full m^on and of the new moon, the last day of the month when the sun proceeds from one zodiacal sign to another, and the day also on which a religious rite is performed, for the benefit of one’s ancestors, should be rigidly excluded as unfit for sexual indulgence The places also that should , be excluded are temples and houses of worship, the spot where four roads meet, the crematorium, the bank of river or lake or tank, the houses of Brahmans* and preceptors, wjne-shops or their vicinity, and open spots exposed to the gaze of people. Persons afflicted with fever and other diseases should carefully abstain from sexual congress. Excessive inclulgc’ice, again, produces numerous consequences of a baneiiil nature. The year is divided into six seasons, Winter Different courses of con- and Winter’s end, Spring, Sumirfer, duct for the different Rainy, and Autumii. Others divide it seasons. Winter and other ways, such as Summer, Rainy, and Winter, and the periods intervehig between each two of those ; that between winter and summer being called spring ; that between summer and the rainy being called Pr^vish or ante-rainy ; and that between the rainy and winter being called autumn. Following, however, the distribution first set forth, we shall' take up winter and its end first. Both these periods are alike and the course of conduct laid down is almost the same for both. In consequence of the constant touch of cold air with the exterior surface of the body, the inner or digestive fire becomes keener. At these periods of the year, therefore, a larger measure of food is needed. If one does not take a larger measure of food in these seasons, the digestive fire consumes the very elements or ingredients of the body. Food consisting of powdered wheat, of sweet and saline taste as also sufficiently oily in the form- of cakes, should be taken. The meat of animals living in marshy regions, wine, if one is accustomed to it, milk, diverse kinds of food prepared from milk, and also various kinds of confectionery, are proper for these seasons. Lukewarm water should be used for bathing, drinking, washing the feet and hands, and cleaning the body after answering calls of nature. Warm rooms, and warm beds should be used. Warm cloths made of silk, cotton, and the hair of animals, should fbrm one’s apparel in these seasons. Indulgence in sexual</p>
+<p>PART f. congress does not weaken the body at such .periods. Food possessed of a pungent, or bitter or astringent taste^^^f food that is light and that is provocative of the wind, exposure to the air, and sleep at day time, should be abstained from, i^lthough the practices prescribed for those seasons are nearly the same&gt; yet some differences must be observed dependent on the severity or otherwise of the cold.</p>
+<p>The phlegm that accumulates at the end of winter is The practices prescribed capable ofbeing excited and vitiated by for Spnng. exposure to the sun’s rays in the spring and of producing various diseases. Correctives&gt; in the form of emetics, should be administered in this season for mitigating the accumulated phlegm. The food that should be taken in this season should be such as is easily digested. The tastes prescribed are the pungent, the bitter, the astringent, and .the saline. The meat that should be taken is of the deer, the hare, and such game as francoline partridges and sparrows. If accustomred to it, one may* take a little wine of old grapes, and one should also use water that is slightly warm for one’s baths, drink, and other purposes, Beds and apparel should be of nearly the same kind as those prescribed for the two previous seasons. Sexual congress with young women is prescribed for this season. Heavy and oily food, the sour and the sweet tastes, and sleep during the day, are not beneficial at this season.</p>
+<p>In the summer season, one should eat sweet, cool, and The practices prescribed ^ily fqod. The drinks also should he Jor Summer. Qf jjjg animals and birds belonging to the forest, ghee, milk, and Cili rice, are beneficial. In a cool room one may indulge in a little sleep at day time. At night one should sleep in a cool room on a cool FART X. bed. One should also at this season walk in cool gardens and on the banks or shores of clear lakes and rivers. The garments to be used should be made of coftton. Food of saline, sour, and pungent taste, or of heating quality, sexual indulgence, and the drinking of wine, are interdicted. One accustomed to wine may drink a little, mixing it largely with cold water.</p>
+<p>In the season of rains the wind accumulated during The practices for the summer becomes excited. Hence it is Rainy season. necessary to alleviate it by the administration of oily enemata. The digestive fire becomes very weak in this season ; hence food that is very light and easily digestible should be taken. Owing to the presence or absence of rain, this season sometimes puts forth the appearance of winter or summer. Taking note of the character of the weather, one should alter* one’s practices in respect of food, drink, dress, beds, sleep, and the rest. All drinks and food that one takes in this season should be mixed with a little honey. The meat of wild animals, the flour of old barley and wheat, old rice, and sour, saline, and oily food in a copious measure, are prescribed for this season. The water to be used both for bathing and drinking should be that which falls from the clouds or that which is obtained from wells and tanks, cooled after being boiled. If wine be at all drunk, it should be old, and largely mixed with water and a little honey. Clean cloths made of cotton should be used. One should not expose oneself to the rain or to the vapours that rise from the earth after a shower. Sleep during the day, exposure to the night dew or the rays of the sun, bathing in river-water, physical exercises, and sexual congress, are interdicted.</p>
+<p>PART I.</p>
+<p>In Autumn the bile accumulated during the rainy season^ The practices for Au- Coming into contact with the sun’s rays, becomes excited. It is necessary, therefore, to alleviate it by administering purgatives, and. applying leeches. Food and drink that are easily digestible, and cooling, and possessed of the sweet and the bitter tastes, are regarded beneficial. Flour of barley and wheat, rice, the meat of francoline partridges and sparrows and deer and hare and sheep should be taken. One should bathe in rivers and streams or in water obtained therefrom. Such water should also form one’s drink. Clean and fine clothes should be worn. The beds to be used should be soft and pleasing to the touch. One should also enjoy a little of the moon-light in this season. Alkaline ashes, curds, the meat of aquatic animals as also of those that live in marshy regions, the rubbing of oil on the body, and long exposure to the night dew and the east winds, are productive of evil consequences. Generally speaking,* the administration of emetics has been E,p«ial remarks. *P""8 !</p>
+<p>of purgatives for the autumn ; and of oily enemata for the season of rains. Especial months have been laid down for administering these. Chaitra (March- April) has been indicated as the time for emetics ; Srdv^^'a (July- August) for oily enemata ; and Agrahdyana (November-December) for purgatives. The different practices laid down for the different seasons Especial practices for should be slightly varied for suiting especial individuals. persons of particular constitutions. A person in whose constitution the wind prodbminates should, in every season, indulge in only such food and drink and such other- practices as keep the wind ia a proper state, without, that is, exciting it at all. After the same manner, one in whose constitution the bile or the phlegm predominates, should confine oneself* to such indulgences as do not excite the bile or the phlegm. Food that is oily, warm, and sweet, or .sour or saline, ‘total immersion of the body in cold water for bathing, the use of cold water for other purposes, kneading the body, indulgence in agreeable acts, the use of ghee, oil, and oily substances, the administration of oily enemata, and such medicines as promote the strength of the digestive fire, and as are called Pichanas, are beneficial in allaying the wind of those persons in whose constitutions the wind predominates. Cooling food and drink, of sweet, bitter, and astringent tastes ; use of fragrant scents; 'Avearing garlands of pearls, gems, and flowers, hearing sweet music both vocal and instrumental, conversation with dear and agreeable persons ; exposure to cool breezes as also the rays of ■ the moon, roving in delightful gardens and woods, banks of rivers, or breasts and summits of mountains and hills and other agreeable places, as also the use of purgatives and bitter ghees allay the bile of persons in who.se constitution the bile predominates. The use of food and drink that are of pungent, bitter and astringent tastes and that are of keen and heating virtue ; swimming in water ; riding on horses ; physical exercise ; night-keeping; rubbing the body with substances that are dry, smoking and fasts ; wearing of warm cloths and administration of emetics, are resorted to for allaying the phlegm of persons in whose constitution the phlegm'' predominates. Hence every one carefully noting his individual nature should, according to ,the best of his power, indulge in these various practices.</p>
+<p>I^ART I.</p>
+<p>Besides these daily practices, and the especial acts What one'should do who especial seasons, there are others js jn search of health. persons (Jesirous of keeping up their health. These are meditation on the deity as also prayers and worship, after the performance of ablutions in the morning and also in course of the evening twilight ; reverence for the deities, Brahmans, preceptors and other seniors worthy of respect, assistance rendered to the best of one’s power to people in distress and due discharge of the duties of hospitality. One should, to keep health, always keep one’s passions under control, drive away all anxieties; practice humility ; be fearless, modest, forgiving, agreeable in speech, pious, and steady in one’s behaviour. One should always wear clean clothes. One’s rule of conduct should be to show compassion towards all creatures. One should never seek to appropriate another person’s wife or wealths One should never commit a sinful act or associate with sinners. One should never give out the faults or secrets of others. One should never fall out with good or great men* One should abstain from riding vicious animals or broken cars, or climb tall trees or steep summits of mountains and hills. One should never laugh aloud or sit in awkward attitudes, or lie down on beds spread over uneven or narrow places. One should never yawn, or laugh, or sneeze without covering the mouth. One should abstain from such acts as rubbing the nose for nothing, or grinding the teeth, or striking* nail against nail, or bone against bone, or beholding planetary or stellar bodies, or residence alone in house, penetrating into a forest, disuse of napkins and handkerchiefs and use of cloth that is worn for washing the body and rubbing the head during a PART I. suppressing the urgings of nature ; meals, sleep , and sexual congress during the evening twilight ; sojourn at jiight to any unknown place ; and similar other acts. If it is necessary to go out at night, one should wrap one’s head with a long piece of cloth, wear shoes, take a stick in hand, and also a companion and a light One should never go to an unknown place at night It should generally be stated, in laying down the rules about health, that one should never do any bodily or mental act that may bring about any evil consequence.</p>
+<p>By properly observing these rules about health The results of observing one succeeds in avoiding disease and the above rules. enjoying the allotted period of life. As a consequence of this, one succeeds in discharging, without any obstruction, all those duties that relate to this and the other world. One secures, by this, happiness both here and hereafter. It is clear, therefore, that every human being should strive his best to keep his health.</p>
+<p>If the rules in respect of health be not observed, various The consequences of a diseases spring up in the body, neglect of the rules. Sometimes, it is seen, that one, though observant of the rules of health, becomes the victim of wounds and other sudden causes of pain. Whatever the cause, one should always strive to allay a disease when it appears. No disease should be disregarded as slight, since even slight diseases, neglected at the outset, become serious and destructive of life itself. Hence as soon as k disease appears, one should consult a physician and endeavour to apply a remedy. If a disease comes to be regarded as incurable, one should not abstain from tSUg oneself to treatment, for even incurable diseases</p>
+<p>Asiatic Calouttji</p>
+<p>Acc.No.</p>
+<p>PART I. have sometimes been removed by patience and skill. When one becomes afflicted with a disease, one should not yield to fear, but quickly approach a physician and informing him of everything proceed according to his advice., Indeed, if the disease becomes serious or incurable, the physician, or parents, relatives, and friends, should not inform the patient of what has happened. They should, on the other hand, comfort the patient by telling him that the disease is slight and curable, since if the patient yields to fear or becomes hopeless, many diseases that are curable become incurable. One or two persons who love the patient and who are agreeable to and trusted by him should be always in attendance upon him and comfort him with agreeable and consoling talk. A patient should never have many people by his bedside, since the presence of many men may soon taint the air in his room and thereby injure him and retard his recovery. The patient should always have a room assigned to him that is dry, clean, and well ventilated. The patient’s dress should consist of dry and clean clothes. It should be changed at least twice a day. His bed also should be dry, soft, and clean. If the bed gets fouled for any reason, it should be immediately changed. Ordinarily, the bed should be changed at intervals of two or three days. The attendants should always be watchful and carry out the injunctions of the physician. They should prevent the patient from indulging in any act that may be hcftmful to him. For treatment, a competent physician should always be called in. Only such physicians should be called as are well versed in the medical scriptures, as are possessed of practical experience, as are properly equipt with medicines and appliances, and as are rompassionate towards men in distress. One should never place )neself under an ignorant or unskilful physician. Evep death ihould not be regretted when it happens in spite of the efforts nade by a competent physician to bring about a cure, still one hould not place oneself under an unskilful and ignorant physi- * ian in expectation of recovery. On this subject the following iphorism, occurring in Charaka's great treatise, is perinent : —</p>
+<p>Vdsava*s bolt, falling on the head, may spare,</p>
+<p>But cure by a quack in the world is rare.</p>
+<p>CHAPTER H,</p>
+<p>DIAGNOSIS OF DISEAl^E. At ih( outset must the disease be ascertained ; after this, the medicine; alter this, thouid the physician treat the disease with full knowtAgt^Charaka, One of the essential requisites of treatment is the The necessity of diag. ascertainment of the disease under nosis.</p>
+<p>which th^ patient is suffering. If the disease be not correctly ascertained, the proper medicine cannot be prescribed. It has been remarked by an ancient writer that if a man be not called by his own name, he will not answer : if, again, he be called by a name that is not his, he may answer but never willingly and without wrath. After the same manner, if a disease be not rightly diagnosed, it will never answer or obey the physician's commands. Indeed, if the physician proceeds to treat a disease without understanding its true character, he will never succeed in allaying it On the other hand, he will only increase its severity and even bring about death instead of cure.</p>
+<p>Briefly speaking, there are three aids to correct diagnosis. They are (i) Instructions re- The aids of diagnosis.</p>
+<p>ceived from books and teachers, (ii) Observation, and (iii) Inference. At the outset, the physician should carefully ascertain every particular about</p>
+<p>DIAGNOSIS, PART I. the patient and his sufferings, and then compare the patient*s state with what he has read in books pr heard from living teachers. After this he should exercise his power of inference about the causes which have led to the disease and their strength. While ascertaining ever^ particular about the patient, the physician should use all his senses for examining him. For example, the patient’s complexion, features, size (leanness or fatness) , aspect, as also his stools, urine, eyes, etc., being objects of vision, should be examined by the eye. The history given of the patient’s malady and the antecedent circumstances, his groans, if any, the sounds produced from his chest, stomach and other parts of the body, being objects of hearing, should be heard. The smell of the patient’s body, of his stools, urine, semen, and ejected matter, etc., should be examined by the nose. The heat of the body, and the course of the pulse, etc., should be examined by the touch. It is not alv/ays possible for the physician to employ his own tongue for examining the patient; but in diabetes and other complaints, the sweetness or otherwise of the urine, and in certain diseases, the tastelessness of the whole body, and in bilious haemorrhage, the taste of the blood, may be ascertained through other creatures, such as ants, crows, dogs, etc. The appearance of little vermin all over the body shows its tastelessness ; while swarms of flieis sitting over the body show its sweetness. Ants prove the sweetness of the urine. In bilious haemorrhage, doubts often arise ar to whether the blood is life-blood or any vitiated liquid extraneous to the system. In such cases, a little of the liquid should be given to crows and dogs. If these animals drink the blood offered, it should be regarded</p>
+<p>PART L</p>
+<p>DIAGNOSIS, as life-blood ; otherwise it is not so. The strength of the digestive fire, the strength of body, the presence and absence of consciousness, the strength of memory and general habits of the patient, should be ascertained by •observation of special acts. Appetite, thirst, liking or* disgust for food, ease or uneasiness of both body and piind, sleep, dreams, etc, should be ascertained by questioning the patient or his attendants. Diseases sometimes differ very slightly. In such cases, by administering, in a slight dose, a well-ascertained medicine, and marking its effect upon the patient in respect of aggravation or amelioration, the precise disease may be diagnosed. By observing the general and special symptoms of disease, its character about curability or incurability or suppressibility should be settled. By marking those symptoms, again, which go by the name of Arishtas, the remoteness or proximity of death should be ascertained.</p>
+<p>Amongst the several topics of examination in connection with the diagnosis of disease, the following are of great importance, vis., the urine, the eye and the tongue. Each of these will be taken up separately in the following chapters. The ascertainment, again, of those symptoms which are called Arishtas which help the physician in inferring the proximity of death, is attended with great difficulty. Hence, a separate chapter will be devoted to this topic also.</p>
+<p>CHAPTER in. An examination of the pulse consists in feeling the pulse<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">3</a></sup></p>
+<p>VkiLT 1 heat of the sun or of fire, or after one has gone through hard exercises, or after a walk, or, indeed, after any exertion or movement of the body involving toil or labour, one’s pulse should not be examined. At such times, the pulse becomes excited and quick, and its natural charac- * teristics do not appear.</p>
+<p>The pulse of a healthy man is slow and regular. The beats are distinct from one another; A healthy man's pulse.</p>
+<p>their strength also is uniform. For all that, the pulse of a healthy child differs from that of a healthy adult ; the former is quicker than that of a latter. Again, the pulse of a healthy adult is not uniform all day long. In the morning it appears to be cool ; at midday it seems to be hot ; while in the evening it becomes quicker.</p>
+<p>Hindu physicians in describing the pulse in disease liken its course to the motions of The pulse in disease.</p>
+<p>several animals. Further explanations are given, although they lay it down that a pupil cannot hope to understand the subject without such practical instructions as are capable of being imparted by the preceptor at the patient's bedside. Generally, it is said that in any disease due to excitement of the wind, the pulse is said to assume a curvilinear motion. In any disease due to excitement of the bile, the pulse becomes quick. In any disease due to excitement of the phlegm, the pulse-beats become slow, regular, and heavy. The curvilinear motion, under excitement of the wind, may, it is said, be like the course of the serpent, a leech, &amp;c. The quickness of the pulse due to excitement of the bile may, it is said, be like the motion of the crow, or of the francoline partridge, or of the frog. The slow, regular, and heavy pulse which is due to excitement of the phlegm, it is similarly said, re- TART I sembles the motion of the swan, the peacock, the pigeon, the dove, the cock, &amp;c. In diseases due to excitement of both the wind and the bile, the pulse assumes the motion sometimes of the snake and sometimes of the frog. When the wind and the phlegm are excittd, the pulse resembles the motion sometimes of the snake and sometimes of the swan and the peacock. So when the bile and the phlegm are excited, the motion of the pulse resembles sometimes that of the frog and the other anfmals named, and sometimes that of the peacock and the other animals already named. In diseases due to the excitement of all the faults, the pulse presents the motion successively of all the animals named. If the pulse, when all the faults are excited, pesents re-semblances with the motions of the different animals with perfect regularity, that is, if one kind of motion succeeds another in a uniform order, the disease is regarded as easily curable. On the other hand, if the motion becomes irregular, that is, if no uniformity of succession is presented, the disease is regarded as exceedingly difficult</p>
+<p>The course of the pulse, before one has fever, resembles the motion of the frog. It is cnly The pulse before Fever. Some time, however, that such a course becomes observable. If the frog-like motion remains u.ichanged for some time, the fever that will set in will be one accompanied with burning sensation. In fevers due to the excitement of all the faults, the pulse, before their accession, at first presents a curvilinear motion, then an upward motion, and then a slow and quick motion.</p>
+<p>PART I. When fever has set in, the pulse becomes hot and quick. After sexual congress the The pulse during Fever. becomes hot but not quick. Indeed, this is the difference between the pulse in fever ^ and the pulse after sexual congress. Generally, in fevers due to excitement of the wind, the course of the pulse resembles the The pulse in Fevers due. t««cit.™ntofthewind. ‘I*®</p>
+<p>If the fever sets in during those times when the wind begins to accumulate, that is, the summer, the period when digestion goes on, the midday and midnight, the pulse becomes slow and weak. If, on the other hand, it sets in at such times when the wind becomes naturally excited, that is, the season of rains, after digestion, the afternoon, and the close of the night, the pulse becomes heavy, hard, and quick. In fevers due to excitement of the bile, the pulse shows an absence of indistinctness of The pul« in Fever, due beats. It is distinctly felt by the to excitement of the bile.,<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">4</a></sup> PAtT I phlegm in the system. If fever sets in when the phlegm b^ins to accumulate, vis,, autumn and winter, during meals, evening and close of night, or when phlegm is naturally excited, vis., spring, after meals, morning, and after evening, the pulse becomes as weak and thin as a thread, and slightly cold. The pulse presents no difference of characteristics either at the time when the phlegm begins to accumulate or when it becomes fully excited.</p>
+<p>In fevers due to excitement of the two faults, vis,, wind and bile, the pulse becomes The pul« in Fever. du« to excitement of two of .,</p>
+<p>PART I tional characteristics of the pulse require to be studied. The fact is, even if the characteristics of all the faults discover themselves in fevers due to excitement of all the faults, yet if, when the pulse is examined in the afternoon, the natural curvilinear motion of the wind be first perceptible, and then the quickness natural to bile, and then the slow motion natural to phlegm, the fever is regarded as easily curable. If the characteristics of the pulse be of a different kind, the fever is regarded as difficult of cure or even incurable. Some other incidents establish the incurability of fevers due to excitement of all the three faults. These are as follow: the pulse sometimes becomes slow, sometimes destitute Of tightness, sometimes irregular, sometimes as quick as that of a person in fear, sometimes thready, and sometimes imperceptible. Sometimes it may be felt at the root of the thumb and sometimes not at all. If these characteristics, however, be due to the bearing of heavy weights, or swoons, or fear, or grief, or other reasons of a similar character, the disease does not then become incurable. One thing, however, should be said. Even if all the signs of incurability appear, still if the pulse be perceptible at the root of the thumb, the fever should not* be regarded as truly incurable. In other diseases also, as long as the pulse is perceptible at the root of the thumb, they should not be regarded as incurable.</p>
+<p>In intermittent fevers appearing on alternate days, the</p>
+<p>„ pulse is sometimes felt at the root of the* thumb and sometimes by its side. In fevers appearing on every third or fourth day, the pulse very generally becomes hot and its course PAST 1 appears at first to be gyratory and then seems to gradually recede further and further away. In other diseases, if they happen to be incurable, the pulse shows this very characteristic, but then the heat is not perceptible. In fevers due to the action of Evil Spirits, the pulse becomes quicker and hotter. In fevers F««.daetoth..ctlon of the pulsC of Evil Spirits and other seems to be curvilinear, and further, two courses seem to combine with each other. In fevers due to violent love, or lust, the same characteristic is presented, but if these fevers become violent or gain in strength, the pulse becomes hot and very quick.</p>
+<p>In fevers due to love or lust, the pulse becomes Fevers due to love or irregular in its beats and hesitating even as the motions of a person who having expected to find at a particular spot a thing on which he has set his heart fails to find it there. If sexual congress be indulged in during fever, tile pulse becomes weak and slow. If curds are eaten during fever, the intensity of the fever increases and the pulse becomes hotter.</p>
+<p>In fevers brought about by excessive indulgence in food Feret. due to «ce»ive P"'*® indoi,a.ce in thing, that very hot In fevers due to drinking are sour. sour gruel of rice in copious measures, the pulse becomes very slow.</p>
+<p>In indigestion.</p>
+<p>the pulse becomes hard, the beats seem to be indistinct and slow. There are two Indigestion.</p>
+<p>kinds of indigestion, wj., that which</p>
+<p>PART I, relates to the dmdcaya and that which relates to the pakkdcaya., These are the two divisions of the stomach; the former is that into which the food taken finds a place first ; the latter is that into which the food passes in ' its second stage. In indigestion relating to the dmdcaya, the pulse becomes thick, heavy, and slightly hard ; in that relating to the pakkdcaya, it becomes thin and slow. In indigestion brought about by excitement of the wind, the pulse, besides presenting the ordinary characteristics, becomes harder. In fever with diarrhoea (called Visuchikd) the course The pulse in Fever with of the pulse resembles the motion of Diarrhoea. the frog. At times, which are frequent, the pulse becomes imperceptible in this disease. For all that, as long as the pulse is capable of being felt at the root of the thumb, the disease should be regarded as curable. In that form of the disease which is known by the name of Vilamvikd (Tympanites), the course of the pulse, as in Visuchiki, resembles the motion of the frog. In loss of appetite and in diseases characterised by waste of the ingredients of the body, the pulse becomes thready, cool, and very slow. If the digestive fire be keen, the pulse becomes light and strong.</p>
+<p>In diarrhoea, the pulse, after a motion, becomes very weak. In that form of this disease The pulse in Dlarrhcea. affects only the (tnuUaya, the pulse becomes heavy and composed.</p>
+<p>In diseases of the Grahani (the principal duct by The pulse in diseases of which food-juice passes into those the Grahani. organs whcrc it is converted into PART I blood), the course of the pulse resembles the motion of the swan.,</p>
+<p>In Strangury, Epistasis, Dysuria, Calculus and other • The pulse in suppression diseases in which difficulty is felt iij jf urine and stools, &amp;c. passing urine, whether these are or are not accompanied by suppression of stools due to intussusception or obstruction of the bowels, the pulse becomes subtile, and its course resembles that of the frog. In Epistasis and Strangury, the pulse generally becomes hard and heavy.</p>
+<p>In all diseases whose principal symptom is deep-seated The pulse in Cula or Sumach Or abdomen, &amp;c., deep-seated pains in the when these are caused by excite- Stomach, abdomen, &amp;c. ment of the wind, the course of the pulse becomes curvilinear ; but when caused by excitement of the bile, the pulse becomes very hot. In that form of this disease which affects only the dmdcaya. or in that which is due to the action of worms, the pulse appears to be heavy. The pulse in Diabetes seems now and then to have J-he pulse in Diabet«. Diabetes there be any disease affecting the dindcaya the pulse becomes slightly hot. The motion of the pulse, when the patient suffers ^ from a contraction of the bowels or The pulse in contraction . i i j of the bowels &amp;c deep-seated tumours in the abdomen, becomes curvilinear. Before, however, the symptoms of these diseases are fully developed, the pulse seems to have a quick upward motion. In tumours of the abdomen, the pulse becomes restless and some-</p>
+<p>PAET 1. times seems to have a gyratory motion like that of pigeons ‘when they sport in the air, In lunacy, the pulse presents similar characteristics. In boils, when these are not ripe, the pulse presents the characteristics of excited bile. The pulse in boils, kc.</p>
+<p>In internal boils, it presents the characteristics of excited wind.</p>
+<p>In cases of poisoning, that is, when one has swallowed</p>
+<p>, poison or when one has been bit The pulse In cases o£ f by a piosonous snake, the pulse, as the poison begins to permeate the system, begins to beat very restlessly. The difference in the course of the pulse is not perceptible in other diseases. It is General remarks.</p>
+<p>not necessary to speak of them. Besides ascertaining diseases by observation of the pulse, the nearness of death itself is frequently ascertained by the presence of certain characteristics of the pulse. We proceed to state what those characteristics are. If the pulse of a patient, having coursed quickly for sometime, becomes slow or very The pulse that indicates slow at once, and if the patient is death.</p>
+<p>not suffering under any dropsical swelling, death comes on the seventh or eighth day. If the pulse sometimes becomes weak and smooth and curvilinear in its course, and sometimes strong and full and curvilinear, and sometimes, again, very weak and even imperceptible, or, if the pulse becomes weak or full, agreeably to the leanness of the body or its obesity due to dropsical swellings, death comes about a month after. If i:xA.)//XATJ0X dr the pulse. FRT I the pulse falls o/f by the breadth of half a barle}- seed from the root of the thumb, death comes ithi« three days, without doubt. If the pulse be perceptible only below' the second finger without being perceptible below the third and the fourth, death comes on the fourth day* If in feer.s due to e.Kcitement of all the faults, the heat of the body be excessive but the pulse very cool, death takes place at the end of three days. If the pulse for a few seconds becomes very quick and then becomes imperceptible, and again becomes quick and then imperceptible, death takes place within one day. If the pulse b,2Comcs sometimes perceptible at the end of the second finger and sometimes imperceptible, death takes place w'ithin a day and a half. The person w'hose pulse beats •once or twice as quickly as a flash of lightening at the end of the .second finger and then disappears, dies within four and twenty hours from the commencement of such a f(henomenon. One whose pulse falls off from the root of the' thumb and becomes perceptible for only a few seconds and who experiences a burning sensation in the heart, meets with death as soon as the burning sensation ceases. In other words, his life continues as long as the burning sensation lasts. The difficulties connected with the examination of the Difficuitie. conn«t.d feaHy Very great Mere instfuc- With the examination of however elaborate, cannot teach The pulse. the Student ipuch. ^ne should repeatedly examine the pulse of as many patielits as one can, and carefully observe the peculiarities of its coursa A good deal of time must elapse before one can succeed in mastering the subject Thie 'help of the preceptor is absolutely necessary. The patient's bedside and not the lecture-hall</p>
+<p>PART I. is the place where the subject is to be studied. European physicians recommend the use of the watch for examining the pulse. A rough knowledge may be gained by this method. That minute knowledge, however, which it is the aim of Hindu Medical Science to impart to its practitioners can never be acquired by a reference to the' watch alone or the watch and the thermometer also. These are mere machanical appliances which can never help the practitioner in ascertaining what particular fault has been excited in what precise measure. Generally, in the case of healthy persons, the pulse-</p>
+<p>. beats vary between 6o and 75 in a of pulse.beats according n^*nute. With some healthy persons, to age. the beats come so low as 50, or so high as 90, a minute. The number of beats varies according to variations in age. The pulse of the infant in the womb beats about a hundred and sixty times in a minute. After birth, it beats from 140 to 130 times a minute. Till the child attains the age of one year, the beats count from 130 to 115 a minute. Till the age of two years, they count from 115 to 100; till three years, from 100 to 90, From the age of three to seven years, they count from 90 to 85. From seven to fourteen, the number is from 85 to 80, In youth and manhood, the pulse ' beats about 80 times a minute. In old age the beats count from 65 to 80 a minute.</p>
+<p>There are other circumstances according to which the pulse varies as regards its number Other circumstances ot beats. During the time of eating according to which the and drinking, the action of the heart pulse varies as regards its number of beats.</p>
+<p>increases in intensit)'. The pulse- PART I beats accordingly increase in number at sucl^ times. Naturally, the pulse of women is quicker than that of men. If the motion of the pulse becomes slower than usual, the person should be taken as having become wcakeif Such slowness also is a premonitory indication of congestion of blood in the brain. During fever, the pulse becomes quicker than usual and also hotter. In weakness of the nervous system, the pulse becomes slower and a little full. In all diseases which exist with fever, the pulse becomes quicker than usual. According, again, to the intensity or otherwise of the fever, the pulse becomes quicker or otherwise. In a person of full age, or in diseases due to burns, the pulse seldom counts more than 120 in a minute. If that number is exceeded, the disease must be taken as growing in intensity. If it exceeds 150 a minute, the person is sure to die.</p>
+<p>CHAPTER [V In the diagnusih of disease, particularly in ascertaining which fault has been excited, The urine that should form Ih. subject of ‘h® exainitbition of the urine is an examination important aid Examination of the urine includes observation of the colour of the urine as also of the signs of its vitiation for ascertaining the fault or faults whose excitement marks the morbid condition of the patient. The urine which the patient passes before day-break after awaking from sleep, should be taken for examination. That which comes out during the first few seconds should be allowed to escape. That which follows should be taken. The vessel which is to be used for holding it should be of glass. During examination, the urii^e should be repeatedly stirred, and a little oil should be poured upon it drop b)' drop. The urine, in health, of a person in whose constitution the wind predominates, is ,ccording.odiffcrc„.eof T'® »r»&gt;e of oiie ill whcse constitution constitution the bile predominates, or the bile and the phlegm, rocmblcs oil. The urine of a person in whose constitution the phlegm predominates is muddy. CX one in who&gt;e t«'iislitution both wind and</p>
+<p>/■:xAM/XAJ7ox Of ////; ciaxi: rvRT I phlegm prccloinijiale, ihc urine is thitk and white. (^1 (»ne in whose constitution the bi^od and wind predominate. the colour of the urine is red Of one in whose constitution the blood and bile predominate, the urine has the colour of the flow era of the Kmunibhii If that* known characteristics of diseases do not manifest themselves, it is not safe to conclude the presence of disease from onl an examination of the urine 'I'he urine that is vitiated by the wind becomes oily ^ . and pale, or of that darkish hue The indicalions of vitiajgjl which is the result of a mixture of black and yellow, or even of a reddish hue. If a drop of oil be poured upon such urine, it spreads all over the surface and small bubbles forthwith begin to ri.se, topped by minute particles of oil. The urine that is vitiated by bile a.s.sumcs a red colour. If a drop of oil be poured upon it, bubbles begin to rise. The urine that is vitiated by 'phlegm is frothy. It looks very much like the muddy water of a small pond. The urine that is vitiated by raw bile, looks like the oil of white mustard seeds. If a drop of oil be poured upon urine vitiated by wind and bile, bubbles will begin to ri.se of a darkish colour. By pouring oil upon urine itiated by wind and phlegm, the urine becomes immediately mixed with the oil and looks like fermented gruel of rice. The urine that is itiated by both bile and phlegm, becomes of a pale colour. If all the faults are excited, the colour of the urine becomes either red or black. The urine of a person in whom all the faults are excited but the bile more than the two other.'i, becomes yellow and red. that is. the upper portion becomes yellow and the lowci led. If the</p>
+<p>PART I. wind be more excited in such a person, the colour of the uring becomes black below the surface ; while, if the phlegm be more excited than the two others, the urine appears white in the middle portion. By observing these characteristics of the urine the physician should conclude which of Especial indications. * /. i, the faults has or have been excited in what measure. In some diseases, the urine presents certain especial characteristics. Thus, in fevers, if the element called Rasa (J. food-juice undigested or unconverted into blood) predominates, the urine resembles the juice of the sugar-cane. In fevers which have reached a stage of maturity, the urine resembles that of the goat. In the urine of patients suffering from dropsy of the abdomen, something resembling particles of ghee is ob.scrvable. In diseases characterised by copious discharges of urine, the urine looks red at the bottom of the vessel. If one’s food be properly digested, one’s urine looks as shining as oil. In indigestion, the urine assumes an appearance that is the reverse of this. In phthisis the urine assumes a black colour. If in this disease the urine assumes a white colour, the death of the, patient is certain.</p>
+<p>The various aspects of urine in the diverse forms of diabetes will be laid down in the chapter on that disease.</p>
+<p>CHAPTER V.</p>
+<p>If the wind be excited, the eyes look fierce, dry, and of a smoky colour. The middle The different indications. of iho oye under excite- Portions become either yellow or redment of the different dish, and the pupils are restless. In faults. fact, the pupils appear to be continually rolling. If the bile be excited, the eye becomes hot, yellow in hue, or red, or even green. The patient feels a burning sensation in the eyes and becomes urlable to bear the light of a lamp. If the phlegm be excited, the eyes become oily, tearful, white, divested of brilliance, and heavy and fixed as regards their gaze. Under the excitement of two faults, the respective indications of each fault present themselves. If all the three faults are excited, the eyes become either black or red. The gaze loses its straightness. They become sunken. Tne pupils, losing their normal aspect, become fierce, and at times appear to be covered by a thin film. The eyelids open and shut constantly. Besides these symptoms, the pupils at times disappear. Diverse colours also are seen in the whites. As the disease under which the patient is suffering is gradually conquered, the eyes begin to resume their normal character.</p>
+<p>CHAPTER VI. If the wind predominates in the constitution, the colour Indications of a vitiated of the tongue resembles that of the leaves of the teak {'fectona gj'andis). It may also present a yellow hue, besides being dry, and rough to the touch like a cow’s tongue, and cracked. If the bile predominates, the tongue presents a red or darkish hue, while if the phlegm predominates, it becomes white and thick. The prickles over it become confluent, and it constantly secretes saliva. If two faults predominate, the characteristics of each present themselves. If all the three faults are excited, the tongue becomes dark, rough, dry, covered all over with pimples, and looks like a burnt surface. If the blood predominates and if the patient experiences inoKcations of the tongue ^ burning sensation, the tongue beunder other circums- comes red and hot to the touch.</p>
+<p>In fever accompanied by a burning sensation the tongue becomes deprived of moisture. In acute fever, in diseases characterised by a violent sensation of burning, in indigestion, and in the first stage of the excitement of the wind, the tongue looks white. Besides, it seems to be covered with a* foreign coating. In fevers due to excitement of all the faults, the tongue becomes thick and dry and seems to be covered with a dry coating.</p>
+<p>EXAiVIXATIOX OF THE TONGUE. Besides, it assumes a dark hue and presents the appearance of a piece of extinguished charcoal. If tl;e action of the liver becomes irregular, and if the bile and stools become obstructed, the tongue presents tlc appearance of being covered by a coating of pale matter. In eiflargements of the spleen or of the liver, during the last stages, as also in consumption, sores appear on the tongue. In acute diarrhoea with fever, swoons due to epilepsy, and asthma, the tongue becomes cool to the touch. In excessive weakness, as also in all diseases accompanied by a burning sensation, the tongue becomes larger. The tongue of a healthy person is always wet. The tongue of one who is given to hard drinking shows a'acks and, during reaction, becomes dry.</p>
+<p>CHAPTEk VI r.</p>
+<p>EXAMINATION OK THE TASTE OF THE MOUTH. For ascertaining disease, an examination of the taste the patient experiences is highly necessary. The fact is well known that in different diseases different tastes are cxperieixed. Thus, when the wind is excited, one experiences a saline taste in the mouth. When the bile is excited, the taste that is experienced is bitter. Under excitement of the phlegm, one experiences a sweet taste in the mouth. If two faults are excited, the taste that is peculiar to each is experienced. Similarly, if all the faults are excited, the taste peculiar to each is experienced by the patient. In the two last cases, the taste is the result of a combination, but it is easily capable of analysis. The fact is, two or more tastes, combining together, do not form a single indivisible taste. On the other hand, each is experienced separately or at successive instants of time. The physician who questions his patient for ascertaining the taste the latter experiences, seldom goes wrong in his diagnosis of disease. Sometimes the taste in the mouth proves the existence of disease even if definite symptoms be absent.</p>
+<p>CHAPTER Vlll.</p>
+<p>THE INDICATIONS OF DEATH.</p>
+<p>The faults being excited induce disease which spreads over the whole physical system. The indications of death.</p>
+<p>When disease gains in force, it presents certain symptoms that are regarded as unmistakable prognostications of death. These are • called Arisktas in Hindu Medical Science. In fact, any symptom from which the nearne.ss of death is inferred, is called an Arishta. It is very necessary to note these symptoms in course of treatment The physician, failing to note them, may take up the treatment of a patient on the point of death. His failure, again, to note them, may cause the greatest inconvenience to the friends and relatives of a patient The physician should be able to apprise in time the friends and relatives of a patient of the approach of death. From whatever causes death may arise, its premonitory symptoms are sure to appear. The fact is, in some cases these symptoms, though manifested, are not read rightly. The particular symptoms of death, that are manifested in particular diseases, will be laid down in the chapters dealing with those diseases. In this chapter certain general symptoms of death will be noticed that do not belong to any particular disease.</p>
+<p>Any sudden change in the constitution or character of a person, involving a direct reverse General symptoms of of what was, i.s looked upon as an death.</p>
+<p>Arishta, Thus a person who is of</p>
+<p>THE INDICATIONS OF DEATH. a fair complexion suddenly becomes dark, or one that is of a feddish hue suddenly becomes yellow or of some other complexion. Similarly one that is of hard limbs, suddenly finds his limbs become soft A part naturally soft becomes hard, or a limb that is naturally active * suddenly becomes inactive, or one that is inactive suddenly becomes active. These changes are regarded as Arishtas. So' a contraction of some limb that was extended or extension of some that was contracted, shortness of that which was long and length of that which was short, coolness of that which was hot or warmth of that which was cool, dryness of that which was oily or oiliness of that which was dry, and similar changes would be called indications of death. So also a falling down of the eye-brows or their contraction in an upward direction, rolling of the eye-balls, incapacity to hold the head and the neck up, a change in the voice, perspiration on the forehead in the cool of the morning, the appearance of swollen veins on the forehead, the appearance of red pimples in the nostrils, and the sudden appearance of black pimples and pigmentary naevi or moles on the whole body, are also regarded as Arishtas. If the complexion of half the body or of the face becomes different from that of the other half of the body or of the face, it is regarded as an Arishta. If the lips of the patient become black as the fruits of the Ugenia Jambolana^ it indicates the approach of death. If the patient’s teeth become black, or red, or darkish, and if they be covered by a coating of filth, his death is near. A swollen, or black, or rough tongue is an indication of death. If the eyes become contracted, or unequal, or steadfast, or red, and if they discharge foetid secretions continuousl)^, or</p>
+<p>THE INDICATIONS OF DEATH if they lose their compactness, the patient’s death must be regarded as near. If the hair on the heac? become parted of itself, showing lines similar to those made with the help of the comb or the brush, and if it appears oily although no oil has been used, it is regarded as an indication of death. If the eye-lashes drop off or become matted together, if the nose becomes swollen, if dropsical swellings appear when the patient’s disease is not dropsy, death should be regarded as near. The patient whose hands, feet, and breath become cool, who inhales air through the mouth, or whose breath is obstructed, or who goes off into a swoon when he attempts to speak, and who lies on his back for a longer time than in any other attitude, and who stretches his legs restlessly hither and thither; generally dies before four and twenty hours elapse. So one who picks at the bed-clothes as if in search of something, or who frequently endeavours to rise up from the bed, is regarded as about to die.</p>
+<p>In Ayurvedic works, numerous other symptoms have been spoken of as Arishtas. It is scarcely necessary to mention them here. A few will be referred to that are peculiar to particular diseases while those diseases will be treated of.</p>
+<p>CHAPTER IX.</p>
+<p>THE ASCERTAINMENT OF DISEASE.</p>
+<p>Niddna (causes), Purva-rupa (premonitory indications), Rupa (symptoms), Upacaya (administration of drugs and diet), and Samprdpti (fulness or development) are the five principal means for the ascertainment of disease.* That is called Niddna through which the faults become excited and induce disease. Niddna is of two kinds, viz.^ immediate and remote. Food and drink and acts which are hostile to the constitution, are regarded as the remote Niddna of disease ; while the excited faults that bring about the disease are regarded as its immediate Niddna, Purva-rupa^ or premonitory indications, are those which manifest themselves before a disease has invaded the system. They are those indications which help the physician to ascertain the kind of disease that is about to appear and the time it will take to appear. Purva-rupa is of two kinds, viz,^ general and special. That by which the mere approach of disease is inferred without the physician’s being able to ascertain which of the faults has or have been excited, falls within the first of these two classes. That, again, by which not only the<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">5</a></sup> PART I THE A SCER TA INMENT OF DISEA SE. approach of a disejise but also the particalar fault or faults which has or have been excited, are ascertained, is regarded as of the second class. When this special Purva-rupa becomes fully developed, it becomes what is called Rupa or the symptoms of the disease that has actually set in. Sometimes doubts arc entertained about the true disease that has invaded the patient. What the intelligent physician does under these circumstances is to administer to the patient such drugs and subject him to such courses of regimen as are contrary to the causes as conjectured of the disease, or to the disease itself as tentatively diagnosed, or to both, and as bring about a mitigation of the symptoms or convelescence or cure. The drugs administered and the regimen prescribed may, at the same time, bring about an aggravation of the symptoms manifested and thus lead to a complete or partial abandonment of the diagnosis. Such administration of drugs and such courses of regimen as the physician has recourse to for more precise ascertainment of the patient's disease and its causes, are called Upacaya and Anupacaya, Of course, by Upacaya is meant the administration of drugs and the subjection of the patient to courses of regimen which bring about either an alleviation of the symptoms, or convalescence, or cure. Anupacaya incli/des the reverse of this, that is, drugs and regimen which produce an aggravation. Upacaya is sometimes used as synonymous with successful treatment. It is sometimes also called Sdtmya, for the drugs and regimen prescribed are seen to be assimilable by or well-suited to the system. It is by Upacaya and Anupacaya that diseases which are hidden, or those whose symptoms are not manifest, are detected. By Samprdpti is meant the full development</p>
+<p>THE ASCERTAimiENT OF DISEASE. part i of disease through the action, local or e3ctei&gt;ding over the vht)le body, of the excited fault or faults which constitute the immediate Niddna of that disease. ^ SanMfd (number or variety), Vikalpa (measure), Prddhdnya (importance or prominence), Vala (strength), Avala (weakness); and Kdla (time), are different incidents of Samprdpti. Thus there are 8 kinds of Fever, 5 kinds of abdominal tumours, and 18 kinds of Leprosy, &amp;c. The varieties of each disease are known by the name of Sankhyd (number) as an incident of Samprdpti. In fevers induced by the excitement of two faults or three, the physician has to determine what particular fault has been more excited than the other or others, and what also is the degree or intensity of that excitement The ascertainment of these particulars is known by the name of Vikalpa (measure). Amongst the faults excited, there may*be one whose excitement is due to the Niddna or the cause, as inferred, of the disease. That fault is called Pra- &lt;dhdna (prominent) ; the others are called Apradhdna (unprominent or latent). That disease which is induced by its Hiddna^ and whose Purva-rupa or premonitory indications, as also Rupa or symptoms, are fully developed, is regarded as strong. The reverse of this is regarded as weSik. Time, as an incident of Samprdpti, indicates those special seasons or special hours which favour the excitement of the faults whose excitement has induced the •disease.</p>
+<p>Diseases may generally be classed under two heads.</p>
+<p>These are Constitutional and Acci- Classification of Diseases.</p>
+<p>dental. Those diseases which are due to the excitement of the faults are called Constitu-</p>
+<p>THK ASCERTAimfENT OE /)ASXKSi/i’ tutionnl. If one of the faults be excited, it fausds. IIk two others lo be excited at least partiall)i Hence, there is no disease in which only one fault is seen to be excited. That fault, however, which has been Hr^t excited, is rci:jankd a.s the characteristic of the disease. I'hose disease.s which are brouidil about by wounds and blows, or curses, or incantations, or the influence of evil s(3ints, aie calk'd Accidental As retrards Constitutional di'^eases, these are brou^dU about by th,' excitement’of the faults due to projier causes. As ret^ards .Acen dental disc-ases, these have for their NidUna an wound or l)lo&gt;v ()i a curse, or incantations, These (aiist's, h()V('vei, brim^ pain in the first instance and then ihc excite ment (d some fault. IC&lt; ited wind and bile and phh'^in constitute the immediate or proximate cau.se of all (Ajustitutiona! diseases, that is, of the.se disca.ses which arc especial iy rec^arded as brou^i^ht about by excited faults ; while injurious food and drink and harmful courses of c'onduct, which lead to excit( mi'iit of the faults, are remote causes of such diseases. Sometimes it is seen that particular diseases themselves, already developed, bring about other diseases The former are rcgarrled as the Niddna or causes of the latter. I’hose di.scases which produce others may be merged in them, or may remain side by side with them.</p>
+<p>The five incidents mentioned here of Samprapti have been treated in a general way. They shall be treated with particularity in connection with particular disea.scs</p>
+<p><em>Scan pages 103–150 of the <a href="https://archive.org/details/in.ernet.dli.2015.196157">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p107-1">
+<p>Regarding the capacity of baths to dispel sleepiness and lethargy, the experience of all men agree. It is said that Napoleon Bonaparte, who was frequently obliged to forego sleep, found that a bath in cold water refreshed hina greatly in the morning. He regarded a</p>
+<p>bath as a good substitute for sleep.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>;^ould sleep in a dry, clean, and well-ventilated room, stretch-</p>
+<p>ing the bed on a wooden bedstead or platform. The bed should be soft and suited to the seasoa The duration of sleep&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>, with the tips of one*s fingers. The</p>
+<p>pulse is to be felt at the wrist. In the case of male patients, it is to be felt at the wrist of the right hand and in that of female patients at that of the left hand. There are many other parts of the body where the course of the circulation of blood may be felt For convenience’s sake, however, the wrist is preferred. When the patient is in the last state, his pulse, which cannot be felt at the wrist, may be felt below the ankle-joint, or at the throat or at the chest The physician should hold with the second, the middle and the ring finger the wrist of his patient, supporting the latter’s elbow with his left hand. He should examine the quickness or slowness of the beats and their various other characteristics which may be better learnt from the practical instructions of the preceptor given at the patient’s bedside than from any remarks which the writer of a medical text book can lay down.</p>
+<p>After one has rubbed one’s body with oil, or while one is Times unsuited to the ex- aslccp, Of while one is eating, or imtmination of the pulse. mediately after one’s meals, or while one is hungry or thristy, or while one is oppressed by the&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>three fingers, vtsi., the second, the third, and the fourth. It becomes quicker than in other fevers. If fever sets in during such times when the bile begins to accumulate, w&gt;., the season of rains, after meals, the morning and the evening, the pulse shows only these characteristics. If, however, fever sets in at times when the bile becomes naturally excited, autumn, during digestion, midday and midnight, the pulse becomes hard and quick and strong as if it would burst the arteries.</p>
+<p>The course of the pulse in ordinary fevers due to The pulse in Fevers due excitement of the phlegm, shows to excitement of the those characteristics which appear P*****™’ when there is a marked excess of the faults undulatory motion. In fevers due to excitement of wind and phlegm, it becomes slow and hot If in these fevers the measure of phlegm becomes less than that of wind, it becomes dry, and continuously quick. In fevers due to excitement of bile and phl^m, it becomes thready and weak, sometimes slightly cool and sometimes more so. Its motion also becomes slow. The pulse in fevers due to excitement of all the three faults, presents the same cha- The pulse in Fevers due rgetcristics as it docs when the three to Mcitement of all the excited without bringing faults., in an accession of fever. Besides this, there are some other incidents of these fevers that should be noted in order to judge of their curability or otherwise. All fevers that are due to excitement of all the three c«uin special Incident, faults, soon become alarming. The of the pulse in Fevers due premonitory symptoms of death make to excitement of all the their appearance without much delay. In such fevers, therefore, certain addi-&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>♦ It ia exceedingly difficult to give accurate renderings of the Sanskrit words Niddna, kc. I, therefore, reftiin them in the sentence, explaining their meanings as nearly as I can. Further explanations are given in the sentences that follow. These, it is hoped, will enable the reader to understand what is meant by the words.&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="fever.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. FEVER">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. FEVER
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
