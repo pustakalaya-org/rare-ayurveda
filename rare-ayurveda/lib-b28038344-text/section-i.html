@@ -1,0 +1,1208 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b28038344-text/section-i.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="section-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Section I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-section-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Section I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Age and length of service as affecting the sickness and mortality of the European army (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="age-and-length-of-service-as-affecting-the-sickness-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+Age and length of service as affecting the sickness and mortality of the European army
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Section I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="section-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Section I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-section-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Section I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Conclusion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-section-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Section I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-section-i">Chapter 1: Section I<a class="headerlink" href="#chapter-1-section-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-section-i">1.1 Section I<a class="headerlink" href="#11-section-i" title="Permanent link">&para;</a></h2>
+<p>THE GENERAL STATISTICS OF SICKNESS, MORTALITY, AND INVALIDING IN</p>
+<p>NEWLY-ARRIVED REGIMENTS CONTRASTED WITH THE STATISTICS</p>
+<p>OF THE ARMY GENERALLY.</p>
+<p>It is a mistaken belief that the death-rate of the army of India is apt to fluctuate greatly, without the intervention of any The death-rate of the Army of Indiafluctuates, within limits, from causeswhich are appreciable.</p>
+<p>cause sufficient to explain the increase or decrease of the mortality.</p>
+<p>So long as cholera accounts for one-third of the deaths of the European</p>
+<p>Army, no standard for the comparison of one year Fluctuation due to exceptional causes.</p>
+<p>with another can be formed without excluding the Cholera.</p>
+<p>deaths from this epidemic cause. This, however, is a cause of variation readily appreciable, and, therefore, I place it on one side before showing to what extent diseases more purely climatic enter into the composition of the death-rate of any year :---</p>
+<p>Fluctuation in the death-rate due to Cholera.</p>
+<p>Died from Cholera per 1,000 ofStrength.</p>
+<p>Cholers deaths out of each hundred deaths from all causes.</p>
+<p>1860</p>
+<p>32.74</p>
+<p>12.04<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup></p>
+<p>INFLUENCE OF AGE AND LENGTH OF SERVICE AS AFFECTING THE the eleven years, 1860-70, are given, and also the composition of the standard derived from the aggregate statistics of the ten-year period, 1860-69 :- Composition of the Death-rate of the Army in each year of the eleven years from 1869 to</p>
+<p>1870, Cholera being excluded.</p>
+<p>Standardof the 10 years1860 to 1869.</p>
+<p>CAUSES OF DEATHS.</p>
+<p>1862.</p>
+<p>1863.</p>
+<p>1660.</p>
+<p>1861.</p>
+<p>1864.</p>
+<p>3-31 2-92 Hepatitis</p>
+<p>3.52</p>
+<p>2.89</p>
+<p>3.03</p>
+<p>3.64</p>
+<p>2.95 Remittent and Continued Fevers</p>
+<p>3.21</p>
+<p>2.76 2.66</p>
+<p>2.10 2.94</p>
+<p>4.26</p>
+<p>2.13</p>
+<p>2.72</p>
+<p>4.68</p>
+<p>3.67</p>
+<p>1.63 Dysentery Heat Apoplexy</p>
+<p>2.15</p>
+<p>2.56</p>
+<p>1.34</p>
+<p>1.19</p>
+<p>1:09</p>
+<p>1.46 Phthisis pulmonalis ....Injuries and deaths from violence</p>
+<p>1.73</p>
+<p>2.15</p>
+<p>1.70</p>
+<p>1.85</p>
+<p>1.86</p>
+<p>1.61 out</p>
+<p>1.39</p>
+<p>1.94</p>
+<p>1.42 of hospital</p>
+<p>1.32</p>
+<p>1.45</p>
+<p>1.81 Heart diseases</p>
+<p>1.00</p>
+<p>1:36 Respiratory diseases</p>
+<p>1:01</p>
+<p>1.69 Diarrhosa Intermittent Fevers</p>
+<p>1.01 Delirium tremens</p>
+<p>2.16 All other causes</p>
+<p>2.66</p>
+<p>2.84</p>
+<p>3.19</p>
+<p>2:63</p>
+<p>3.00 Died per 1,000 from all causes</p>
+<p>20.74</p>
+<p>24.73</p>
+<p>22-20</p>
+<p>18:50</p>
+<p>20.03</p>
+<p>18:55</p>
+<p>CAUSES OF DEATHS.</p>
+<p>1865.</p>
+<p>1866.</p>
+<p>1807.</p>
+<p>1868.</p>
+<p>1869.</p>
+<p>2870.</p>
+<p>3·714·19</p>
+<p>2.71 2.43 Hepatitis</p>
+<p>3.49</p>
+<p>2.57</p>
+<p>3:42</p>
+<p>4.94 Remittent and Continued Fevers</p>
+<p>2.66</p>
+<p>4-33</p>
+<p>2.99</p>
+<p>1.93 Heat Apoplexy ....Phthisis pulmonalis ...Injuries and deaths from violence</p>
+<p>1.52</p>
+<p>3-23</p>
+<p>2.07</p>
+<p>2.23</p>
+<p>1.97</p>
+<p>1.68</p>
+<p>2.78</p>
+<p>3-78</p>
+<p>2.98</p>
+<p>1.57</p>
+<p>2.40</p>
+<p>1.62<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">2</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">3</a></sup></p>
+<p>This period of eleven years affords two seasons of excessive sickness, 1860 and 1869, to both of which a special history is The aggregate death-rate for newregiments compared with the death-rates for the Army from 1860 to 1870,and with the standard for the tenyears 1860-69.</p>
+<p>attached. The excess of these years is a fair counterbalance against the exceptionally healthy years,</p>
+<p>1862, 1864, 1866, and 1868, and the standard of the ten years is evidently a correct representation of a year of average health. That 1867-a notoriously unhealthy year as regards cholera-shows the smallest death-rate of these eleven years, is due less to the fact that it was an unusually healthy year, than to the circumstance that of the 479 men who died from cholera as many bad lives would have succumbed to climatic diseases as would have brought up the ratio to that of other ordinarily healthy years. Death-rate per 1,000 of Strength, for the Army of Bengal from 1860 to 1870, after excluding</p>
+<p>Cholera.</p>
+<p>Unhealthy Years,</p>
+<p>Healthy and Ordinary Years.</p>
+<p>Standard of Ten Years,</p>
+<p>17·1118·30</p>
+<p>1867</p>
+<p>1868</p>
+<p>1862</p>
+<p>18.50</p>
+<p>1860-69</p>
+<p>... 20.74</p>
+<p>1860</p>
+<p>24.73</p>
+<p>1864</p>
+<p>18.5518.74</p>
+<p>Cholera</p>
+<p>1866</p>
+<p>26:43</p>
+<p>1869</p>
+<p>20.03</p>
+<p>1863</p>
+<p>29.98</p>
+<p>21.12</p>
+<p>1865</p>
+<p>1870</p>
+<p>21.27</p>
+<p>1861</p>
+<p>22.20</p>
+<p>It is with this standard that the death-rate of new regiments is to be compared.</p>
+<p>Death-rate of New Regiments compared with the above standard.</p>
+<p>Excluding Cholera.</p>
+<p>Cholera.</p>
+<p>All Causes.</p>
+<p>32-58</p>
+<p>15.52</p>
+<p>48.10</p>
+<p>First year scond year</p>
+<p>24.61</p>
+<p>3.33</p>
+<p>21.28</p>
+<p>16.32</p>
+<p>2.09</p>
+<p>18:41</p>
+<p>Third year</p>
+<p>These figures seem to teach that a new regiment landed in India attains the normal standard of health in its third year of residence, and that in the first year both climatic and epidemic causes tell powerfully against the new material, which suffers in the second season also from the same causes in a modified form.</p>
+<p>This will be more clearly defined by placing the Composition of the death-rate of components of the death-rate of the three first years new regiments, after excluding choleraand deaths from violence.</p>
+<p>of residence in contrast :- Composition of the Death-rate of New Regiments during the first three years of Indian Service contrasted.</p>
+<p>(CHOLERA AND DEATHS FROM VIOLENCE EXCLUDED.)</p>
+<p>First Year(1864-69).</p>
+<p>Second Year(1865-70).</p>
+<p>Third Year(1868-70),</p>
+<p>CAUSES OF DEATH.</p>
+<p>Strength,14,304</p>
+<p>Strength,14,423</p>
+<p>Strength,13,415*</p>
+<p>8.46</p>
+<p>3.43</p>
+<p>Fevers</p>
+<p>5.20</p>
+<p>Heat Apoplexy</p>
+<p>8.18</p>
+<p>2.01</p>
+<p>3.98</p>
+<p>1.49</p>
+<p>Dysentery</p>
+<p>2.42</p>
+<p>Hepatitis ...Phthisis pulmonalis</p>
+<p>3.71</p>
+<p>3.33</p>
+<p>2.83</p>
+<p>2-16</p>
+<p>2.38</p>
+<p>2.15</p>
+<p>Respiratory diseases</p>
+<p>1.40</p>
+<p>·751·12</p>
+<p>Heart diseases</p>
+<p>1.25</p>
+<p>Delirium tremens</p>
+<p>All other diseases</p>
+<p>2.29</p>
+<p>2.09</p>
+<p>2.23</p>
+<p>All diseases ...</p>
+<p>31-74</p>
+<p>19.69</p>
+<p>15-13</p>
+<p>The ratio of liability to death from purely climatic diseases-heat fevers, heat apoplexy, and acute dysentery—steadily diminishes during the first three years; and hepatitis, heart disease, and phthisis, the diseases to which the older soldier is more peculiarly subject, have not yet begun to make a decided impression on the death-rate of the new body.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">4</a></sup></p>
+<p>INFLUENCE OF AGE AND LENGTH OF SERVICE AS AFFECTING THE</p>
+<p>While the ratio of liability to climatic diseases diminishes, the causes of death alter, showing that the body is passing The components of the death-rate through distinct changes in its relations to climatic alter much during the first three years of Indian Service.</p>
+<p>influences. Heat fevers continue to account for one-fourth of the mortality, and dysentery for one-eighth; but heat apoplexy, which in the first year caused 26 per cent. of the total mortality, affords but 10 per cent. in the second year and 5.50 in the third. Again, hepatitis, which caused 12 per cent. of the total mortality in the first year, gives 17 per cent. in the second and 19 per cent. in the third year; heart disease in the first year made up 3 per cent. of the total, in the second 6.34 per cent., and in the third 7.50; and the proportion attributed to phthisis was, in the first year 7.49, in the second 10.92, and in the third 14.50.</p>
+<p>Died out of each hundred deaths.</p>
+<p>First Year.</p>
+<p>Second Year.</p>
+<p>Third Year.</p>
+<p>26:41</p>
+<p>26.65</p>
+<p>23.00</p>
+<p>Fever</p>
+<p>25.79</p>
+<p>10-21</p>
+<p>5.50</p>
+<p>Heat Apoplexy</p>
+<p>10.00</p>
+<p>12.32</p>
+<p>DysenteryHepatitisPhthisis pulmonalis</p>
+<p>19.00</p>
+<p>11.67</p>
+<p>16.90</p>
+<p>7-49</p>
+<p>10.92</p>
+<p>14:50</p>
+<p>4.40 2.86</p>
+<p>Respiratory diseases</p>
+<p>3.17</p>
+<p>5.00</p>
+<p>6.34</p>
+<p>Heart diseases</p>
+<p>7.50</p>
+<p>1.98</p>
+<p>2.11</p>
+<p>2.00</p>
+<p>Delirium tremens</p>
+<p>11.62</p>
+<p>13.50</p>
+<p>All other diseases</p>
+<p>6.61</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>Under exposure to the extreme of climatic influences, the same manifestations in disease occur in the case of a new Under exposure, the same compo-tents of the death-rate which rise to body.</p>
+<p>Heat fevers, heat apoplexy, and dysentery the top in new regiments, are develop-ed in an exaggerated form.</p>
+<p>rise to the top; but the proportion is reversed, and dysentery occupies the first place.</p>
+<p>Ratios for diseases developed under exposure among Troops new to the climate of India.</p>
+<p>Died out of each hundred deaths in 1858 and 1859.</p>
+<p>Army of 1858-Army of theWar Provinces.</p>
+<p>Army of 1858-Army as a body.</p>
+<p>Army of 1859,</p>
+<p>38.6820.421.94 left{begin{array}{c} 38.71 21.92 21.63end{array}right} 82.26 left{begin{array}{c} 38.68 20.42 91.63end{array}right} wott bill ten</p>
+<p>35.61 )</p>
+<p>Dysentery</p>
+<p>202010.97</p>
+<p>Heat Apoplexy</p>
+<p>12.54</p>
+<p>66.80</p>
+<p>18.65</p>
+<p>Fevers</p>
+<p>6.722.782.52</p>
+<p>6.58</p>
+<p>Hepatitis</p>
+<p>13-77</p>
+<p>Respiratory diseasesPhthisis pulmonalis</p>
+<p>2.62</p>
+<p>5.04</p>
+<p>1.58</p>
+<p>17.74</p>
+<p>19.56</p>
+<p>&#36; 33.20</p>
+<p>1.95</p>
+<p>Delirium tremens</p>
+<p>Heart diseases</p>
+<p>1.60</p>
+<p>6.09</p>
+<p>6.33</p>
+<p>8.22</p>
+<p>All other diseases</p>
+<p>100.00</p>
+<p>100:00</p>
+<p>100.00 Ratio per 1,000 in which the new Army of 1858 died in 1858 and 1859 from the chief causes of mortality.</p>
+<p>(CHOLERA AND DEATHS FROM VIOLENCE EXCLUDED.)</p>
+<p>Army of the WarProvinces, a body,</p>
+<p>Army of 1859.</p>
+<p>12.58</p>
+<p>DysenteryHeat Apoplexy</p>
+<p>39.25</p>
+<p>33.67</p>
+<p>17.77</p>
+<p>22.23</p>
+<p>4:40</p>
+<p>18.57</p>
+<p>21.93</p>
+<p>6.58</p>
+<p>Fevers</p>
+<p>Hepatitis</p>
+<p>5.84</p>
+<p>6.67</p>
+<p>4.86</p>
+<p>Respiratory diseasesPhthisis pulmonalis</p>
+<p>2.42</p>
+<p>2.57</p>
+<p>1.78</p>
+<p>2.19</p>
+<p>1.60</p>
+<p>Delirium tremens</p>
+<p>Heart diseases</p>
+<p>All other diseases</p>
+<p>5.51</p>
+<p>6.17</p>
+<p>2.89</p>
+<p>All diseases</p>
+<p>87.02</p>
+<p>101.39</p>
+<p>35-26</p>
+<p>The figures for these two years stand alone. They afford an estimate for the loss likely to occur, should the occasion arise for throwing a new army into the field, and exposing it during the hot season and the rains with insufficient shelter. And the estimate is not overstated, for 1858 was essentially a healthy and a non-epidemic year. The Daily Sick-rate of New Regiments compared with that of the Army in general.</p>
+<p>Daily sick from all causes per 1,000 of Strength. The daily sick-rate of new regiments comparedwith that of the army in</p>
+<p>Army of 1859 inthe field, (a newbody under ex-posure.)</p>
+<p>Army as a body,average of the tenyears, 1860-69.</p>
+<p>New regimentsin first year,1864-69,</p>
+<p>New regimentsin second year,1865-70. general-(a) Under ex-posure in 1858, and (b) in newly-arrived regimentsin the first and second year, as compared with(c) the standard for the</p>
+<p>82.7</p>
+<p>54·853·751·5</p>
+<p>57.7</p>
+<p>48.0</p>
+<p>January</p>
+<p>74.185.2</p>
+<p>February</p>
+<p>58.8</p>
+<p>47.5 ten years, 1860-69.</p>
+<p>March</p>
+<p>61.2</p>
+<p>49-1</p>
+<p>AprilMay</p>
+<p>113-7137-4157-0</p>
+<p>64.9</p>
+<p>57.4</p>
+<p>582</p>
+<p>69-2</p>
+<p>61.8</p>
+<p>68.1</p>
+<p>June</p>
+<p>70.5</p>
+<p>75 cdot 372 cdot 3</p>
+<p>70.1</p>
+<p>July</p>
+<p>140.6</p>
+<p>69-3</p>
+<p>143·1153·7</p>
+<p>AugustSeptemberOctober</p>
+<p>75.0</p>
+<p>71.1</p>
+<p>76.3</p>
+<p>79-2</p>
+<p>80-7</p>
+<p>81.1</p>
+<p>137.5</p>
+<p>74.4</p>
+<p>81.1</p>
+<p>80-9</p>
+<p>November</p>
+<p>100.0</p>
+<p>64.3</p>
+<p>65.8</p>
+<p>67.0</p>
+<p>December</p>
+<p>83.6</p>
+<p>54.8</p>
+<p>55.4</p>
+<p>48.1</p>
+<p>117.8</p>
+<p>67.1</p>
+<p>64.0</p>
+<p>64.5</p>
+<p>Landing in India at the healthiest season of the year, new regiments naturally give in the first months a lower daily sick-rate than those regiments which have their sick remaining from the previous year. This point is illustrated in looking at the daily sick-rate of the same body in the second year, which, although still below the average for the army regarded as a body, is beginning to approximate to the general standard. These remarks apply tothe daily sick-rates of January, February, and March; the new body showsconsistently the lowest rate, the same body in the year following comes next and it is superior to the standard formed for the army generally from the statistics of the years 1860-69. With the setting in of the hot season, the daily sick-rate increases month by month, rising from 57 per 1,000 in April to 62 in May, and to 75 in June. With the clouding over of the sky, and the setting in of monsoon influences, further rise is arrested during July and August; but the persistence of heat and moisture brings about special manifestations in disease, and the highest sick-rate of the year is attained in September and October, when 8 per cent. of the strength is constantly undertreatment. The ratio of November indicates that the sick are rapidly leaving the hospital, and from December to March following, the sick-rate remains steadily between 52 and 55 per 1,000.</p>
+<p>In the second year the same is repeated. There is the sudden rise from 52 to 58 in April; and for the next four months the daily sick continues fixed at 7 per cent., and it rises to 8 per cent. in September and October. The diminution of sickness in November and the fall to a minimum in December is parallel with the diminution and fall observed in the previous year.</p>
+<p>In the case of the army of 1858, the daily sick-rate of the hot season was consistently double of that of the standard, for each month from May to October. In May and October the ratio was the same, 137 per 1,000; the maximum was attained in June and September, when the ratios were 157 and 154, the former indicative of the predominance of diseases due to heat influence, and the latter to the almost universal prevalence of the visceral affections determined by heat, moisture, and exposure. In July and August, the interval between the maxima, 140 and 143 per 1,000, were constantly under treatment. The occurrence of high ratios in the cold months implies merely the accumulation of cases of serious sickness remaining over from the unhealthy season.</p>
+<p>It is unfair to place the standard of the ten years in comparison with the monthly sickness of new regiments. The statistics The statistics of old and new troops cantoned together in the same yearafford the proper contrast of sick-rates.These are much in excess in the case of bad stations and bad years, which, as I have said, have had no special effect in raising the sick-rate of the new.</p>
+<p>of new regiments, have in every year added much to the sick-rate of the army as a body. The opening paragraph of the third section of this paper, where the statistics of old and new troops cantoned in the same station in the same year are exhibited in contrast, shows that the daily sick-rate is very much in excess in the case of the young regiments-being in the aggregate of the examples tabulated as 84 to 52 on the average for the out ni year.</p>
+<p>INFLUENCE OF AGE AND LENGTH OF SERVICE AS AFFECTING THE These remarks apply to the admission-rate also. The statistics of the new The admission-rates of the same and old troops cantoned together show the admisbodies compared, and their composi-tion in the new bodies contrasted with sion-rate of the new regiments as 2,026, in contrast with 1,219 per 1,000 in the case of the old. the standard for the Army. Admission-rates of newly-arrived Regiments contrasted with the standard for the Army in general.</p>
+<p>Admission-rate per 1,000 of Strength.</p>
+<p>NEWLY-ARRIVED REGIMENTS.</p>
+<p>Standard of the</p>
+<p>New Army inthe field, 1858.</p>
+<p>CAUSES OF ADMINIOUSS.</p>
+<p>10 years1860-69.</p>
+<p>1864-09, (firstyear.)</p>
+<p>1865-70,(seconyear.)</p>
+<p>Cholera</p>
+<p>14.7</p>
+<p>18-7</p>
+<p>Intermittent Fevers</p>
+<p>345-77</p>
+<p>439.0</p>
+<p>140.0</p>
+<p>Remittent and Continued</p>
+<p>1333.3</p>
+<p>237-7)</p>
+<p>Fevers</p>
+<p>194-0</p>
+<p>383-9</p>
+<p>Heat Apoplexy</p>
+<p>16.8</p>
+<p>55.8</p>
+<p>6·2231·7</p>
+<p>Delirium tremens</p>
+<p>66.2</p>
+<p>48.9</p>
+<p>Dysentery</p>
+<p>47.3</p>
+<p>109.4</p>
+<p>Diarrhosa</p>
+<p>153.1</p>
+<p>88.0</p>
+<p>303.5</p>
+<p>HepatitisPhthisis pulmonalis</p>
+<p>59.2</p>
+<p>35.6</p>
+<p>52.4</p>
+<p>69.0</p>
+<p>117</p>
+<p>12.2</p>
+<p>11.3</p>
+<p>Respiratory diseases</p>
+<p>74.7</p>
+<p>87.3</p>
+<p>68.9</p>
+<p>92.3</p>
+<p>Venereal diseases</p>
+<p>265.5</p>
+<p>235-4</p>
+<p>238.6</p>
+<p>270.6</p>
+<p>All other causes</p>
+<p>532-3</p>
+<p>485.6</p>
+<p>456-1</p>
+<p>725.0</p>
+<p>1754-9</p>
+<p>1638-4</p>
+<p>1560-4</p>
+<p>3098.4</p>
+<p>ALL CAUSES.</p>
+<p>Many circumstances conduce to make the aggregate of the admission-rate of new troops approach to the aggregate of the standard for the army in general. New troops come from England with constitutions which are supposed to be sound, while the older soldier is constantly liable to the recurrence of disease in the course of the deterioration which his system naturally undergoes under the prolongation of exposure to the climate of India. The radical distinction is, that the newly-arrived soldier suffers from acute disease, and the older soldier from chronic disease; while the admission-rate of the new soldier is very much in excess as regards acute disease, it is much below the average when the statistics of chronic disease are placed side by side.</p>
+<p>The same diseases which determine the special constitution of the death-rate in the case of new regiments appear in excess The characteristic components ofthe admission-rate are the same shown in the admission-rate. The fevers of the hot season in the case of the death-rate.</p>
+<p>are doubled, and the liability to heat apoplexy is quadrupled in the case of the new soldier, and dysentery and diarrhœa also rise much above the standard rate. On the other hand, fevers returned as intermittent are shown to be three times more prevalent among the old than the young, and hepatitis, which in the young gives a ratio of 36, stands on the average of the ten years at 59.</p>
+<p>In the second year of residence the admission-rates are rapidly approaching the standard. Heat fevers, heat apoplexy, dysentery, These approximate to the standardas regiments become older in relation to and diarrhœa are running down in the scale; and the climate of India.</p>
+<p>hepatitis and intermittents have risen in proportion.</p>
+<p>But the ratio for intermittents shown in the table for troops in the second year is exaggerated. The 92nd, 85th, and 1-6thRegiments had the misfortune to be cantoned within The relation of new troops to theinfluence of epidemic malaria is acontingency. The consequences ofexposure may be very serious in thecase of newly-arrived regiments.</p>
+<p>the area covered by epidemic malaria in 1869; and these three regiments alone, stationed at Jullundur, Meean Meer, and Rawulpindee, out of a strength of 2,500, furnished upwards of 3,000 admissions from malarious fevers between August and December. The remainder of the body in its second year, cantoned on the east of the line limiting the epidemic malaria of the year, gave, in the same months, less than 1,000 admissions out of a strength of 12,000.</p>
+<p>It is a contingency, and a fortunate one, that regiments in their first year have suffered so little from intermittents; the history of former years tells how terrible in some cases has been the mortality when a regiment new to India, after the suffering incident to the first hot season, has in the later months chanced to be included in a provincial area suffering universally from an epochal visitation of malarious fever. An example of this occurring in the period under consideration, was that of the 21st Fusiliers, at Kurrachee, in 1869.</p>
+<p>Standing as the figures do in the preceding table, the comparative exclusion of the element of malarious fevers is of advantage, The fevers from which new regiments suffer are, as the rule, purely of climatic as teaching that the fevers from which the young origin men chiefly suffer are of climatic and not of specific origin. The figures for 1858, taken month by month, show this perfectly. The characteristic of a non-epidemic year is the fall of the fever-rate from the hot season to the end of the year; while a rapid rise culminating in October and November marks an epidemic season. The fever-admissions of 1858 shown month by month, to indicate the characteristics of a non-epidemic year.</p>
+<p>ALL VARIETIES OF FEVER IN A STRENGTH OF 30,000.]</p>
+<p>January. February.</p>
+<p>March</p>
+<p>April.</p>
+<p>May.</p>
+<p>June.</p>
+<p>July.</p>
+<p>August.</p>
+<p>Sept.</p>
+<p>October.</p>
+<p>Nov.</p>
+<p>Dec. 1858 ....</p>
+<p>706</p>
+<p>836</p>
+<p>1,710</p>
+<p>3,672</p>
+<p>5,908</p>
+<p>6,547</p>
+<p>5,190</p>
+<p>5,011</p>
+<p>4,146</p>
+<p>3,458</p>
+<p>1,675</p>
+<p>1,090</p>
+<p>Although 1858 was a healthy and non-epidemic year, the admission-rate, as shown in the last column of the table on the previous page, was excessively high, heat fevers, dysentery, and heat apoplexy having prevailed to an enormous extent. And this is no exaggerated estimate; for the very same ratios will certainly re-appear, should a new army again be subjected to the same degree of exposure as in 1858. Invaliding- ates of newly-arrived regiments contrasted with the rates for the</p>
+<p>Army as a body.</p>
+<p>We are prepared to find that the invaliding-rate for new regiments is below the average for the army; and while the Invaliding-rate and its composition,for troops in the first and second yearsof Indian Service, contrasted.</p>
+<p>tables which follow show that it is so, they show also that even in the second and third years almost as many men are invalided as from old regiments. It is in the third year that the new body furnishes very nearly the same ratio of invaliding, and the same details in the composition of the ratio, as the army taken on the average.</p>
+<p>Invaliding-rates in the first and second years of Indian Service contrasted. [REGIMENTAL STRENGTH REPRESENTED-14,498 IN FIRST YEAR AND 15,016 IN SECOND YEAR ]</p>
+<p>NUMBER INVALUED</p>
+<p>INVALIDED FEE 1.000. OT INT</p>
+<p>CAUSES OF INVALIDING.</p>
+<p>Army of 1858.</p>
+<p>Secondyear.</p>
+<p>Second year.</p>
+<p>First year.</p>
+<p>First year.</p>
+<p>Fever</p>
+<p>1.66</p>
+<p>2.26</p>
+<p>5.41</p>
+<p>Sunstroke, results of</p>
+<p>·833·32</p>
+<p>·403·53</p>
+<p>Dysentery and Diarrhoa</p>
+<p>5.66</p>
+<p>HepatitisSpleen enlargementScrofula</p>
+<p>122</p>
+<p>3 38</p>
+<p>8.12</p>
+<p>4.66</p>
+<p>Phthisis pulmonalisRheumatism</p>
+<p>1.39</p>
+<p>6.55</p>
+<p>5.46</p>
+<p>1.72</p>
+<p>2.53</p>
+<p>4:36</p>
+<p>SyphilisStricture of urethra</p>
+<p>1.72</p>
+<p>2.06</p>
+<p>1.01</p>
+<p>Heart disease</p>
+<p>2.28</p>
+<p>5 93</p>
+<p>1.85</p>
+<p>Palpitation</p>
+<p>Bronchitis and Pleurisy</p>
+<p>1116 frac{32}{12}</p>
+<p>2.13</p>
+<p>1.58</p>
+<p>Mental affections ...</p>
+<p>1.11</p>
+<p>CephalæaEpilepsyOphthalmia and defective vision<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">5</a></sup></p>
+<p>INFLUENCE OF AGE AND LENGTH OF SERVICE AS AFFECTING THE Invaliding of third year (1866-70) compared with the Invaliding of the Army as a body, on the average of the years 1865-69.</p>
+<p>ARMY OF BEN-GIL., 1865-69.</p>
+<p>TRIAD.</p>
+<p>Fever</p>
+<p>2.54</p>
+<p>3.14</p>
+<p>Dysentery</p>
+<p>1.94</p>
+<p>2.62</p>
+<p>Hepatitis ....Spleen diseasePhthisis pulmonalis</p>
+<p>6.93</p>
+<p>6.86</p>
+<p>54.3</p>
+<p>3.65</p>
+<p>3.43</p>
+<p>Rheumatism ...</p>
+<p>3.88</p>
+<p>4.17</p>
+<p>Syphilis ...Heart disease</p>
+<p>2.98</p>
+<p>3.19</p>
+<p>3.21</p>
+<p>3.74</p>
+<p>Bronchitis and Pleurisy ...</p>
+<p>2.09</p>
+<p>1.55</p>
+<p>Apoplexy and EpilepsyOphthalmia ...Debility from climate</p>
+<p>1.27</p>
+<p>-678:05</p>
+<p>10.19</p>
+<p>Injuries</p>
+<p>7:69</p>
+<p>All other causes</p>
+<p>8.41</p>
+<p>Invalided per 1,000</p>
+<p>46.74</p>
+<p>49-19</p>
+<p>In the invaliding-rates of the first year, debility from climate, heart disease, and hepatitis are repressed; the aggregate rate per The invaliding-rate of the third year approximates to that of the Army</p>
+<p>1,000 for these three causes of invaliding is in the generally.</p>
+<p>first year 6.76, and in the second 20.78. Heat fever, sunstroke, and dysentery do not in any year send home a large proportion of the invalids, climatic influences seeking other manifestations by which in the end the constitution is sapped; the aggregate ratios for the three amount only to 5.81 per 1,000 in the first year, and to 6.19 per 1,000 in the second. Phthisis gives a ratio representing nearly one-fourth of the invaliding from disease in the first year; and this disease probably appears naturally in this position, for reasons to which I shall afterwards allude. The ratio, however, as it stands, is higher than what is normal; for one regiment (Her Majesty's 36th in 1864) contributed 39 out of the total of 95 cases, as a sequel to the fever from which it suffered so severely.</p>
+<p>As I have said above, it is less acute climatic disease than continued exposure which determines the extent of invaliding. Characteristics of the invaliding-rate</p>
+<p>Hence, with all its exposure and all its suffering, the of troops exposed in the first year ofIndian Service, army of 1858 gives an invaliding-rate of only 37:59 per 1,000, after excluding injuries, of which one-third is made up of dysentery, fever, and apoplexy. Hepatitis, heart disease, and debility from climate, represented in the standard of 1865-69 by a ratio of 20.89, show in 1858 a ratio of 8.51 per 1,000 only; and, what is remarkable, phthisis shows a ratio of only 1.39 per 1,000, a result very much at variance with that shown in the case of the new troops in the first and second years, and, indeed, much more favorable than that of any year between 1858 and 1870. It is difficult to account for the phenomenon, unless we suppose that the enormous increase of acute disease afforded in many cases an outlet for the elements of disease which, if retained, would have become manifest in tubercular deposit. It is true that in the case of the army in the field, the death-rate from phthisis is higher than that of the army in any year since 1858; but the increase is not excessive, as might have been expected, and, indeed, it is almost identical with that of the new troops in the later years :---</p>
+<p>Death-rate per 1,000 from Phthisis.</p>
+<p>NEW TROOPS.</p>
+<p>ABMY IN THE FIELD.</p>
+<p>NEW TROOPS.</p>
+<p>1858.</p>
+<p>1864-69.</p>
+<p>1865 - 70.</p>
+<p>2:19</p>
+<p>2:15</p>
+<p>2.16</p>
+<p>The very interesting question of the etiology of the lung deposit which is apt to take place in young men soon after arrival in India, is further alluded to in the third section, in connection with the consideration of the nature of the typhoid of the unacclimatised,</p>
+<p><em>Scan pages 18–25 of the <a href="https://wellcomecollection.org/works/ghzdrf6j">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>23.73 9.61</p>
+<p>1861</p>
+<p>51.65</p>
+<p>1862</p>
+<p>34:19</p>
+<p>4.09</p>
+<p>1863</p>
+<p>16.95</p>
+<p>12.09</p>
+<p>2.55</p>
+<p>1864</p>
+<p>1865</p>
+<p>12.86</p>
+<p>3.12</p>
+<p>1866</p>
+<p>6.82</p>
+<p>1.37</p>
+<p>1867</p>
+<p>44.72</p>
+<p>13.84</p>
+<p>8.98</p>
+<p>1868</p>
+<p>1.81</p>
+<p>38-39</p>
+<p>16:46</p>
+<p>1869</p>
+<p>2.87</p>
+<p>1870</p>
+<p>I shall have occasion subsequently to exhibit the exaggeration of the</p>
+<p>death-rate caused by exposure in the field, when Finctuation due to exposure, and tothe exaggerated prevalence in cer-tain years of climatic and epidemic</p>
+<p>comparing the statistics of the new army of 1858</p>
+<p>with those of recently-arrived regiments; and the influences.</p>
+<p>figures of the ten years, 1860-69, afford two examples of the increase of mortality which is caused by the persistence of generally prevailing climatic or epidemic agencies, the presence of which stamp the character of the year as one of general sickness, and distinguish it from others in which disease shows itself according to a standard or little above it, or is limited in its geographical distribution. The latter reservation is important, because the area of increased prevalence of both climatic and epidemic disease is in almost every epidemic year provincially defined, although the tract affected may be so extensive as to cover several natural provinces.</p>
+<p>But with such limitations of disease I have no concern in the present</p>
+<p>chapter. The aggregate figures for the army as a New regiments have, as the rule,been cantoned in stations which have</p>
+<p>body, will here be placed against the aggregate a good reputation, and have not suffer-ed from exceptional causes of mortalityexcept, perhaps, from cholera.</p>
+<p>produced under ordinary or peculiar conditions in</p>
+<p>bodies of a special constitution. In the aggregate of the statistics for new regiments, no allowance need be made for exaggeration due to epidemic agencies, after cholera is excluded; for, as the new regiments have been cantoned, they have been beyond the area of exceptional sickness, and the statistics represent most fairly the average results of climatic, and not of epidemic, agencies, as exhibited in relation to a body of men brought for the first time in contact with the influences detrimental to health special to the climate of India. The composition of the death-rateof the Army as a body for the yearsfrom 1860 to 1870.</p>
+<p>The average death-rate for the army as a body is</p>
+<p>shown in the Table which follows : the details for 1.36 1.55 2.11 1.47 1:38 1.57 out 1.45 1.62 of hospital 2.09 1.30 1-62 1.83 Heart diseases 1.36 1.59 1.02 1.00 1.16 1.50 1.23 1.53 Respiratory diseases Diarrhosa Intermittent Fevers Delirium tremens 2.80 2.99 2-90 2.80 2.08 All other causes 1.81 Died per 1,000 from all causes 21.12 18.74 17.11 18.30 26.43 21.27 Deaths from different causes out of each hundred deaths in each year of the eleven years from 1860 to 1870, Cholera being excluded. Standard ofthe 10 years1860 to 1869. [Skt.] OF [Skt.] 1800. 1861. 1862. 1863. 1864. 16-35 18.11&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>- 96</p>
+<p>15.89 Hepatitis</p>
+<p>1421</p>
+<p>13:04 Remittent and Continued Fevers</p>
+<p>14:06</p>
+<p>17.19</p>
+<p>10.51</p>
+<p>14.44</p>
+<p>14.97</p>
+<p>11:47</p>
+<p>13-14</p>
+<p>16.55</p>
+<p>18.93</p>
+<p>14.34</p>
+<p>14.61</p>
+<p>8.81 Dysentery</p>
+<p>6.12</p>
+<p>6:67</p>
+<p>6.40</p>
+<p>8.54</p>
+<p>10.55</p>
+<p>11.65</p>
+<p>8.33</p>
+<p>6.86</p>
+<p>8-32</p>
+<p>10.06</p>
+<p>10.75</p>
+<p>8.68</p>
+<p>6.54</p>
+<p>6:47</p>
+<p>3.55+</p>
+<p>5.92</p>
+<p>7-49</p>
+<p>8:41 of hospital</p>
+<p>4.80</p>
+<p>3.52</p>
+<p>5.34</p>
+<p>2.98</p>
+<p>2.11</p>
+<p>4.23 Heart diseases Respiratory diseasesDiarrhœa* ...</p>
+<p>3.72</p>
+<p>6.12</p>
+<p>5.41</p>
+<p>4.71</p>
+<p>5.48</p>
+<p>3.63</p>
+<p>3.89*</p>
+<p>7.62*</p>
+<p>4.91</p>
+<p>3-99</p>
+<p>3.60 Intermittent Fevers</p>
+<p>3.20</p>
+<p>2:40</p>
+<p>3.41</p>
+<p>3.14</p>
+<p>3.62</p>
+<p>5.48</p>
+<p>2·3911·70</p>
+<p>2.14 Delirium tremens</p>
+<p>2.31</p>
+<p>3.14</p>
+<p>2.01</p>
+<p>2.42</p>
+<p>13.16</p>
+<p>12-80</p>
+<p>16.16 All other causes</p>
+<p>11:48</p>
+<p>14:34</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>ALL [Skt.]</p>
+<p>1969.</p>
+<p>[Skt.] OF DEATHS.</p>
+<p>1965.</p>
+<p>1865,</p>
+<p>1967.</p>
+<p>1968.</p>
+<p>1870.</p>
+<p>18.69</p>
+<p>17.47</p>
+<p>16.54</p>
+<p>14:48</p>
+<p>15:04</p>
+<p>18.69 Hepatitis Remittent and Continued Fevers</p>
+<p>14.53</p>
+<p>19.72</p>
+<p>14.12</p>
+<p>12.95</p>
+<p>11.15</p>
+<p>16.39</p>
+<p>10.56</p>
+<p>9.00</p>
+<p>8-30</p>
+<p>12.24</p>
+<p>9.72</p>
+<p>11.49</p>
+<p>14:36</p>
+<p>15.27</p>
+<p>8.69</p>
+<p>15.57</p>
+<p>14.32</p>
+<p>7.61</p>
+<p>6.20</p>
+<p>8.38</p>
+<p>7.94</p>
+<p>8.48</p>
+<p>7.98</p>
+<p>6.89</p>
+<p>4:58</p>
+<p>9.60</p>
+<p>8:30</p>
+<p>6.12</p>
+<p>8.59</p>
+<p>7.26 of hospital</p>
+<p>7.04 7.18</p>
+<p>5.98</p>
+<p>7.61</p>
+<p>6.01 Heart diseases</p>
+<p>6.56</p>
+<p>6.76</p>
+<p>4.45</p>
+<p>6.56</p>
+<p>4.89</p>
+<p>4.33</p>
+<p>2.62 Respiratory diseases Diarrhœa*</p>
+<p>3.05</p>
+<p>2.59</p>
+<p>2.36</p>
+<p>1-04</p>
+<p>1.20 Intermittent Fevers</p>
+<p>1.42</p>
+<p>3.43</p>
+<p>4.27</p>
+<p>4.22&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>- 21</p>
+<p>2.36</p>
+<p>2.08</p>
+<p>2.41</p>
+<p>1.27</p>
+<p>1.65</p>
+<p>1.98 Delirium tremens</p>
+<p>12.17</p>
+<p>9.86</p>
+<p>10.60</p>
+<p>14.09</p>
+<p>13-87</p>
+<p>14.94 All other causes</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>100:00</p>
+<p>ALL [Skt.]</p>
+<p>100.00</p>
+<p>100.00</p>
+<p>100.00 Am indefinite term which has of late years nearly disappeared, as the Returns have become more accurate; on this accountI have not associated diarrhoma with dysentery in the table. The diarrhoma of the earlie&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>The strength of the 1-14th and 62nd Regiments is excluded, since the statistics of 1871 are not yet available.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>39 Deafness DropsyGeneral debility ...</p>
+<p>2.00</p>
+<p>101</p>
+<p>6.73</p>
+<p>1.10 Injuries</p>
+<p>6.00 All other causes ... [Skt.]</p>
+<p>2.07</p>
+<p>2.93</p>
+<p>6.82 Jullin (2</p>
+<p>418</p>
+<p>717</p>
+<p>28.83</p>
+<p>47.75</p>
+<p>43.59</p>
+<p>di mi of</p>
+<p>avi pdi&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="section-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Section II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Section II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
