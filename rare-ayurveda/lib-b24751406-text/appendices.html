@@ -1,0 +1,940 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b24751406-text/appendices.html">
+<link rel="prev" href="index-2.html">
+<link rel="next" href="text.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDICES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendices_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Medical and sanitary reports of the native army of Madras for the year 1874 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-and-sanitary-reports-of-the-native-army-of-madras.html" class="md-nav__link">
+<span class="md-ellipsis">
+Medical and sanitary reports of the native army of Madras for the year 1874
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendices.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendices_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendices_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendices">APPENDICES<a class="headerlink" href="#appendices" title="Permanent link">&para;</a></h1>
+<h2 id="appendices_1">APPENDICES<a class="headerlink" href="#appendices_1" title="Permanent link">&para;</a></h2>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>unit I white milit increase what to Pasing with the Stat Bond whether brids stranger whether a fact these very start San APPENDICES. A1.-On the ill-health of the B Battery, 23rd Brigade, while on the Begumpet site now occupiedby the 29th Madras Native Infantry, in letter dated 22nd December 1865, from Deputy</p>
+<p>Inspector-General Inglis, C.B.Inspection Report of 1865, by Deputy Inspector-General Inglis, C.B.Extract from remarks by Sanitary Commissioner, 1865.</p>
+<p>Deputy Inspector-General Balfour's 1866 Report. A2.-Return showing the numbers of each Company of the 3rd P.L.I. sick in hospital on the</p>
+<p>19th September 1874.</p>
+<p>Return showing the number of admissions from each Company of the 3rd P.L.I. in 1874.</p>
+<p>Return showing the followers of the 3rd P.L.I. sick on the 17th September 1874. B .- Monthly rainfall in Secunderabad in 1870 to 1874. C .- Note on the Sappers' Lines. D.— Do. do. 29th Madras Native Infantry. E.—Return showing rice money paid to Native soldiers, 1872—74, and cost of food grain inSecunderabad in 1871 to 1874. F.-Water-supply of regiments.G.-Letter to Major-General Blake, Commanding Hyderabad Subsidiary Force.</p>
+<p>the find he is dependent in the substantian to I wind the back and a state of the state of the state of the state should be added and the state of the state and state of the</p>
+<p>APPENDIX A 1. Showing former unhealthy character of site called Begumpet, on which the Lines of Her Majesty's 29th</p>
+<p>Madras Native Infantry have since been constructed. Letter from Deputy Inspector-General of Hospitals J. G. INGLIS, M.D., to Quartermaster-General,</p>
+<p>Madras, dated Bangalore, 22nd December 1865, No. 120.</p>
+<p>Since my return yesterday from tour of inspection, Secunderabad, I received a telegram from the Officer Commanding Hyderabad Subsidiary Force requesting me to forward to you my opinion as to the advisability of removing the B Battery, 23rd Brigade, Royal Artillery, from that station,which I have now the honor of doing. I hoped to have been able to forward my inspection reports of the hospitals and sanitary conditions of the Royal Artillery, and the other troops at the stationsI have visited, but as the Christmas holidays commence immediately, I cannot complete the transcription of so much work at present in my office. With reference to the removal of B Battery, 23rd Brigade, I certainly consider a change is necessary to some other station. I found thirty-nine men composing the collective sick of the Royal Artillery at Secunderabad(Royal Artillery, Trimulgherry, not included), via, Head-Quarters B Battery, 23rd Brigade, andB Battery, D Brigade, Royal Artill (Garrison) quartered in the bombproof buildings, and of the total number as stated in hospital, twenty-seven men alone were from the battery under special reference, viz., B Battery, 23rd Brigadeor with regard to the strength of that battery alone, eighteen per cent. of the strength were under medical treatment. This marked difference in the health of the respective batteries is caused by the large number of cases of relapses of dysentery, periodic fever, and hepatic disease in B Battery 23rd Brigade, and though, with one exception, none were in a positively dangerous condition, still considering the large proportion of such cases requiring changes of climate, the peculiarities of the climate of Secunderabad itself in predisposing to hepatic and dysenteric ailments combined withthe malign influences at work in the neighbourhood of that portion of the temporary barracksoccupied by the particular batter inspection report, I am of opinion a change to another station will prove highly beneficial to the health of the men. I believe the battery has been stationed at Secunderabad since February 1863, having for some time previously been at Jaulna, and under all the circumstances combined, including long residence in inland stations together with a proclivity to types of diseases induced and aggravated thereby, my opinion further is that a change to the neighbourhood of the sea (Saint Thomas' Mount, if practicable) would prove most efficacious.</p>
+<p>When at Secundrabad, I had an interview with Brigader-General Grant, Commanding Hyderabad Subsidiary Force, and Brigader-General Brice, who also considers a change advisable. I may mention that I found the battery under canvas, General Grant having judiciously moved the men from their objectionable barrack before my arrival, General Grant also proposed a changelikely to be productive of much temporary relief, viz., to move the B Battery, 23rd Brigade, to theArtillery Barracks, Trimu In conclusion, I would quote from my inspection report that six men of this battery died from the beginning of the year to date of inspection, 9th December 1865, which gives a very high mortality rate, viz., 39.73 to 1,000 of strength, much above the rate of the other troops at Secunderabad.</p>
+<p>(Signed)</p>
+<p>J. G. INGLIS, M.D.,</p>
+<p>Dy. Inspr.-Genl. of Hospitals, and</p>
+<p>P.M.O. British Troops.</p>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>Inspection Report by Deputy Inspector-General INGLIS.</p>
+<p>Head-quarters</p>
+<p>'B Battery, DBrigade, RoyalHorse Artillery.</p>
+<p>No. 5 Battery, and B Battery,</p>
+<p>20th Brigade,</p>
+<p>Batteries.</p>
+<p>23rd Brigade,Royal Artillery.</p>
+<p>Royal Artillery.</p>
+<p>151.38</p>
+<p>79.65</p>
+<p>131.28 Average strength during the year ...</p>
+<p>151</p>
+<p>120 Strength on day of inspection</p>
+<p>14.95</p>
+<p>7.76</p>
+<p>2.68 Average sick for the year ... Number in hospital on day of inspection</p>
+<p>3.37</p>
+<p>9.87</p>
+<p>5.90 Percentage of sick to strength for the year.</p>
+<p>1.25</p>
+<p>3.96 deaths</p>
+<p>1.02</p>
+<p>1.86 to sick treated Number of cases registered during the year. Do. under registration on day of inspection.</p>
+<p>Hepatitis ac.</p>
+<p>Insolatio 1</p>
+<p>(died out of</p>
+<p>Dysentery ac. 1</p>
+<p>Hospital.) Total number of deaths during the year ...</p>
+<p>Dysent. ac ...</p>
+<p>Feb. Int. ...Feb. Remit. Strength of women ...</p>
+<p>children ...</p>
+<p>None.</p>
+<p>None. Deaths of women ...</p>
+<p>Do. children</p>
+<p>None. Proportion of enthetic to all other diseases,</p>
+<p>1.02 to 10</p>
+<p>1.13 to 13</p>
+<p>1.07 to 8 since last inspection</p>
+<p>Station.</p>
+<p>SECUNDERABAD.</p>
+<p>Names of Medical Officers. Assistant-Surgeon W. B. Ramsbotham, M.D.</p>
+<p>R. W. Berkley.</p>
+<p>Time of inspection-9th December</p>
+<ol>
+<li>* * * I found the collective sick of the three batteries under medical treatment to be thirty-nine, twenty-seven cases alone being furnished by the head-quarters and B Battery, 23rd Brigade, or with reference to the strength of that battery nearly 18 per cent. in hospital.</li>
+</ol>
+<p>This marked difference in the health of the respective batteries is caused by a large number of cases of relapses of dysentery, periodic fever, and hepatic ailments being under medical treatment, but all, with one exception, improving, or at all events not exhibiting symptoms of any severity. I desired the Medical Officer after careful observation of each case, in regard to the peculiar benefit likely to be derived by change to the sea coast or hills, as may be indicated by symptoms, to submit his selections with the usual abstracts of causes for my examination and approval in view to removal. It would appear the average daily sick of this battery for the year has approximatedfifteen, and the admission and discharge register shows collectively from the 1st of January todate, 321 admissions more than t much of this has been occasioned by the relapses in the cases I have alluded to, for I have foundin most of the instances adduced, men who had each four and five separate admissions throughout the year. The sickness I consider depends much on the insanitary site of the temporary blocks occupied by this battery, which are situated on the sloping ground in the vicinity of a stagnanttank rendered otherwise impure by being the receptacle for all the drainage of a filthy native neighbourhood. In my last inspection report, I mentioned my objections to this position for troops on sanitary grounds, and I need not repeat them. I may mention, however, that the Medical Officer in charge impressed with the same opinion, apparently, and, considering the sickness in the battery under review dependent on sick causes, has prudently taken the precaution of recommending the building to be aband battery in a sanitary camp with five men in each tent, which I hope may be attended with happyresult. By reference to the detail inspection report it will be noticed the sickness in the other batteries at Secunderabad has been so moderate as to render remark unnecessary."</p>
+<p>REPORT OF THE SANITARY COMMISSION IN 1865.</p>
+<p>B Battery, 23rd Brigade, Royal Artillery.</p>
+<p>Site .- These barracks are situated at the western extremity of the cantonment directly adjoining and to the north of the horse artillery barracks, on the site previously occupied by the native corps alluded to. The road from the cantonment to Sholapore runs immediately in front of the lines.</p>
+<p>The barracks run due east and west on ground which is slightly lower than that of the adjoining site, and the eastern block approaches very close to low swampy ground under wet cultivation and to Rassulpur tank, which presents an extensive surface, is very shallow, and flooding a large area in the rains, rapidly evaporates in the dry season and pollutes the neighbourhood with bad odours and miasms very detrimental to health. The horse artillery lines have, as before stated, a belt of 'trees to protect the barracksfrom ground of this nature, but here all is quite open, and the close proximity of such is quite sufficient to condemn the site in a sanitary point of view. The great prevalence of diseases of the miasmatic class amongst the Europeans of thisbattery, as compared with those occupying other sites together with the greater prevalence ofsickness amongst the families residing in very inferior barrack accommodation, are grounds for urging the speedy removal of theEuropeans located here to the proposed site at Trimulgherry.</p>
+<p>Low swampy ground .- The east end of these barracks approaches very close to some low ground made marshy and swampy by the neighbouring wet cultivation, and the Rassulpur shallow tank which receives all the surface drainage from the valley as far north as Bowenpilly. This low swampy ground has been observed to have decided influence upon the healthof the men living in No. 1 barrack, as it has been for some time past noted by Commanding and Medical Officers that by far the greater proportion of men suffer from miasmatic diseases who live in this part of the barrack than in any of the other rooms. The same may be said of a bungalow taken up by Government for the families in proximity to this ground where the inmates suffer much from the same class of diseases.</p>
+<p>These statements could be verified by returns of the men of this battery, showing the admissions from the different parts of the barrack, and attention was drawn to these facts by Dr. Ranking when in charge of the battery in his annual report as follows :- " I have shown that the B Battery, 23rd Brigade, is located upon the slope of a gently rising ground elevated not more than from 15 to 20 feet above the level of a large sheet of water with marshy edges and from land irrigated from it, while the right division barrack is within, at certainperiods of the year, 180 yards of the edge of the tank and without the slightest protection from any intervening belt of trees. Moreover the admissions from the different division barracks have been in direct ratio to proximity to this low ground. " Further, that the batteries generally at this end of the cantonment are influenced by malarious exhalations to an extent not experienced by other European troops at the station is proved by the following figures, contrasting the rate of prevalence of diseases of malarious origin in the different batteries under my medical charge with the troops located on the high ground of the new Cantonment of Trimulgherry.</p>
+<p>Admissions by Miasmatic</p>
+<p>Regiments and Batteries.</p>
+<p>Remarks.</p>
+<p>Diseases.</p>
+<p>B Battery, 23rd Brigade ...B do. D. do. ...</p>
+<p>1,340 per 1,000)</p>
+<p>Means (</p>
+<p>603 Secunderabad</p>
+<p>Located near swamp.</p>
+<p>842.</p>
+<p>No. 5 do. 17th</p>
+<p>523</p>
+<p>On high ground away</p>
+<p>Her Majesty's 18th Royal from swamp except</p>
+<p>307 per 1,000</p>
+<p>Infantry.</p>
+<p>Means two barracks of Her Trimulgherry</p>
+<p>108th do.</p>
+<p>311</p>
+<p>320.</p>
+<p>Majesty's 108th Foot</p>
+<p>14th Brigade Royal Arty.</p>
+<p>343 not occupied during the year. We have no doubt that the proximity of this swamp does exercise a pernicious effect upon the health of the men of this battery, and it adds one more reason for speedily abandoning this portion of the cantonment as proposed by Mr. Yule. Since the above was written, the Officer Commanding, in letter to the Secretary of this Commission, dated December 12th, writes as follows :- " As regards the ' Barracks of my Battery," it is unnecessary I should make any remark as they have so lately been visited by you. But since then the men have been more unhealthy than at any period since the same time last year, and yearbefore last; the regularity with which sickness (chiefly dysentery and liver complaints) culminates and waves according to season is remarkable ; a fortnight ago there were twenty eight, now there are twenty-two men sick out of 146 present. The cubical space averages more than 2,100 cubic feet, and the superficial more than 180 per man. The following is a summary of remarks on this battery :- 1st .- Site of barracks bad ; west end of barracks too close to low swampy ground. Most of the cuses of miasmatic diseases admitted into hospital come from these blocks.</p>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>2nd .- The barracks are of bad construction, but no overcrowding.</p>
+<p>3rd .- Three Serjeants sleep in No. 1 Serjeants' room, and four orderlies in the Serjeants' quarters of No. 2 barrack; both overcrowded-air close and foul.</p>
+<p>4th .- The bath-rooms are open to the same objections as the Royal Horse Artillery.</p>
+<p>DEPUTY INSPECTOR-GENERAL BALFOUR'S REPORT OF 26TH DECEMBER 1866. "There never has been any mention of sickness in the Native cavalry lines at Bowenpilly.Dysentery, diarrhea, and hepatic diseases have been constantly noticed in the Battery of Artillery west of the Rassulpur tank, and he acts in the very constantly induced in the battery of interingof that valley. The lines of the Native Infantry Regiment on the western side of the dip or valleywhich runs from the Europ this year particularly so; and the occupants of the barracks in which the European Cavalry now reside have been so through a long series of years. The Foot Artillery Barracks have always been healthy.</p>
+<p>APPENDIX A2. Showing the influence on Her Majesty's 3rd P.L.I. of exposure to, and shelter from, the wind. Return showing the Number of Men belonging to each Company sick in the Hospital of 3rd P. Light</p>
+<p>Infantry on 19th September 1874.</p>
+<p>Companies.</p>
+<p>Total. Number sick .... Return showing Number of Admissions for Fover from each Company of the 3rd P. Light Infantry during the Years 1871, 1872, and 1873. Copied from Report on Fever in the 3rd P.L.I.</p>
+<p>Total.</p>
+<p>Companies.</p>
+<p>703</p>
+<p>106</p>
+<p>100</p>
+<p>100</p>
+<p>133 1872 ....</p>
+<p>148</p>
+<p>163</p>
+<p>141</p>
+<p>110</p>
+<p>130</p>
+<p>1,080</p>
+<p>159</p>
+<p>103</p>
+<p>111</p>
+<p>108</p>
+<p>100</p>
+<p>724 1873 ....</p>
+<p>335</p>
+<p>362</p>
+<p>352</p>
+<p>253</p>
+<p>307</p>
+<p>307</p>
+<p>273</p>
+<p>318</p>
+<p>2,507</p>
+<p>Total ... Return showing the Number of Admissions in each Company of the 3rd Regiment P.L.I. from January</p>
+<p>1874 to 31st August 1874.</p>
+<p>Number of</p>
+<p>Number of</p>
+<p>Companies.</p>
+<p>Companies.</p>
+<p>Admissions.</p>
+<p>Admissions.</p>
+<p>101</p>
+<p>Total ...</p>
+<p>727<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">1</a></sup> Return showing the Number of Women and Children and Followers of the 3rd Regiment P. Light Infantry who were sick on the 17th September 1874.</p>
+<p>Women.</p>
+<p>Children.</p>
+<p>Total.</p>
+<p>Men.</p>
+<p>Strength.</p>
+<p>Remarks.</p>
+<p>813.</p>
+<p>924.</p>
+<p>182.</p>
+<p>1,919.</p>
+<p>4 Native Com- A Company<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">2</a></sup> MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>E. and W.W. by W. andS. S. W.W. by W. andW. by</p>
+<p>In charge of Meteorological Observatory.</p>
+<p>From 1st to 20th</p>
+<p>E. and W. E. E. and N. E.</p>
+<p>September.</p>
+<p>Wind. 1874.</p>
+<p>E. LEVINGE, Surgeon,</p>
+<p>3.62</p>
+<p>6-27</p>
+<p>5-49</p>
+<p>7.88</p>
+<p>24.69</p>
+<p>Inches and Cents.</p>
+<p>APPENDIX C.</p>
+<p>NOTE ON THE LINES OF THE SAPPERS AND MINERS. The lines of the Sappers and Miners are erected on the north of the travellers' bungalow, on a hummock of granite of considerable extent, on which, a little to the north-east, is the cantonment hospital and the line of bombproof barracks hitherto occupied by the artillery.</p>
+<p>The particular part of the hummock occupied by the lines of the Sappers has two slopes, one from south to north, the other from east to west, and the lines are drawn from north to south. At one part, therefore, on the west, they cross the drainage, but this was unavoidable unless the lines had been drawn in different directions. The little courtyards, however, might have been made to face down hill to the west, so as to keep the backs of the houses up the slope. As it is, in a heavy fall of water, the floors of the huts might be flooded from the courtyards.The drains may be a little deepened. The water for drinking used by the Hindus is obtained chiefly from a large open well, in the grounds of a chuttrum to the west of the Sappers' lines. It has a small round well outside somewhat puddled. There is another small well at the edge of the Rassulpur tank to which the Pariahs resort. It has no masonry coping.</p>
+<p>(Signed)</p>
+<p>EDWARD BALFOUR,</p>
+<p>Surgeon-General.</p>
+<p>APPENDIX D.</p>
+<p>NOTE ON THE LINES OF HER MAJESTT'S 29TH REGIMENT, MADRAS NATIVE INFANTRY.</p>
+<p>The houses in the lines are tiled. In dimensions they are in strict accordance with regulations, and are higher in the ridge thanin any other lines I have observed. They are,</p>
+<p>Single however, in two forms-as single houses, each with its own roof tree, and double houses, with the roof ridge supported by a partition wall.</p>
+<p>The latter form is not liked by native soldiers who prefer to have their huts separate, and it utterly prevents all perflation.</p>
+<p>The wood used in supporting the roofs has been green, and the roofs are bent and wavy.</p>
+<p>The huts are in number such as are needed for Double.</p>
+<p>the strength.</p>
+<p>The bazaar huts and the drummers' huts are single.</p>
+<p>EDWARD BALFOUR,</p>
+<p>(Signed)</p>
+<p>Surgeon-General.</p>
+<p>APPENDIX E.</p>
+<p>COST OF FOOD IN SECUNDERABAD. Table showing the Monthly Amount of Rice-money drawn by the Sepoys of the 3rd P. Light Infantry during their residence in Secunderabad.</p>
+<p>December.</p>
+<p>Novomber</p>
+<p>February</p>
+<p>Lanuary</p>
+<p>October</p>
+<p>Auguat</p>
+<p>March.</p>
+<p>April.</p>
+<p>Fume.</p>
+<p>May.</p>
+<p>RS. A. P</p>
+<p>4 8 10</p>
+<p>6 7 4</p>
+<p>BR. A. P.5 0 7</p>
+<p>6 4 6</p>
+<p>507</p>
+<p>4 14 0</p>
+<p>5 0 7</p>
+<p>4 14 0</p>
+<p>5 0 7</p>
+<p>6 4 0</p>
+<p>6 7 4 1871</p>
+<p>4 11 5</p>
+<p>674</p>
+<p>6 4 0</p>
+<p>674</p>
+<p>5 0 7</p>
+<p>4 14</p>
+<p>4 0 4 1872</p>
+<p>6 4 0</p>
+<p>507</p>
+<p>4 14</p>
+<p>3 4 2</p>
+<p>2 9 4</p>
+<p>2 10 9</p>
+<p>2 10 9</p>
+<p>2 3 2</p>
+<p>2 10 9</p>
+<p>2 10 9 1873.</p>
+<p>1 15 9</p>
+<p>2 9 4</p>
+<p>2 9 4 1874</p>
+<p>3 4 2</p>
+<p>2 15 2</p>
+<p>4 0 4</p>
+<p>4 0 4</p>
+<p>3 4 2</p>
+<p>3 14 3</p>
+<p>3 14 3</p>
+<p>3 4 2</p>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS. Price Current of the following Articles sold at Secunderabad during the Years 1872, 1873 and 1874 :--</p>
+<p>1872.</p>
+<p>1873.</p>
+<p>1874.</p>
+<p>For Govt. Rupee. For Govt. Rupee. For Govt. Rupee.</p>
+<p>Rice lbs.</p>
+<p>22.4</p>
+<p>Wheat „</p>
+<p>33,5</p>
+<p>Raggy „</p>
+<p>Jawara „</p>
+<p>Ghee „</p>
+<p>SECUNDERADAD,</p>
+<p>(Signed) 22nd September 1874.</p>
+<p>Assistant Cantonment Magistrate.</p>
+<p>APPENDIX F.</p>
+<p>NOTE ON THE WATER-SUPPLY OF SECUNDERABAD. There has been no change since 1866 as to the wells from which the drinking water of the several native corps is obtained. 3rd Light Infantry, Chilkalgoodum.-The water is obtained from three wells. Two of these are on the north of the lines and one on the south. The waters of all three are used for drinking, and are considered by the people to be pure. Of the two wells on the north, one is small and circular, with a considerable coping wall, and is crossed by bars of stone, on which pakhalies were standing over the water and drawing it up with their leather buckets. The other is a large open well to which the people descend by a flight of steps. 6th Madras Native Infantry, Maredpilly .- The water is drawn from a large open well on theeast of the lines, from another similar well on the north of the lines, each of them provided with a broad flight of steps down to the water to which the people, principally women, descend. The pakhalies who draw water obtain it from two narrow circular wells in a garden enclosure to the north of the lines. Many trees were growing out of the wall of the open well on the north and should be removed. The southern open well is exposed, but its water during the rains is used by Christians.There are seven wells in all. The large open well on the cast is not in use, having been supposed to have been a source of Guinea-worm. 29th Native Infantry, Begumpet .- There are three wells, one open well on the level ground at the bottom of the western slope, another among date trees beyond. 40th Madras Native Infantry, Tarban .- The water for the families is chiefly obtained from a well at the north-west angle of the lines, but the water of a well on the lines near the school-room is also used.</p>
+<p>EDWARD BALFOUR,</p>
+<p>(Signed)</p>
+<p>Surgeon-General.</p>
+<p>APPENDIX G.</p>
+<p>Letter sent to Major-General Commanding Hyderabad Subsidiary Force.</p>
+<p>Sir,-I have the honor to report my intended departure to-morrow morning.</p>
+<p>2. I beg to mention as the result of my examination of the lines of the Native Regiments and of other Native Military bodies which I have examined here under the order of the Right Honorable the Governor in Council in G.O., No. 2,770, of 25th August 1874, that their annually recurring sickliness in my opinion is caused by their exposure to the cold damp winds and weather of the south-west monsoon, and every protection that can be given to the lines where sickness is presentyear by year should be so. In the Chilkalgoodum lines, almost every year, in the Sapper linessince they were occupied, and these are the least sheltered of all the lines.</p>
+<p>In Begumpet, in the Sappers and in the Chilkalgoodum lines, trees might be very largely grown.</p>
+<p>I will submit this and other subjects to Government.</p>
+<p>EDWARD BALFOUR,</p>
+<p>(Signed)</p>
+<p>Surgeon-General.</p>
+<p>Referred for the observations of the Sanitary Commissioner-to be submitted through His Excellency the Commander-in-Chief, (Quartermaster- General's Department).</p>
+<p>9th October 1874. From Brigadier-General A. HOWLETT, c.B., Quartermaster-General, to Colonel</p>
+<p>A. C. SILVER, Secretary to Government, Military Department, dated Fort</p>
+<p>St. George, 19th December 1874, No. 8,663.</p>
+<p>I have the honor, by order, to forward the papers, as per margin, having reference to the proposal made in this 1. Letter No. 1,130, from Secretary to Government ofIndia, dated 21st September 1874, referred to His Excel-lency the Commander-in-Chief in docket of 1st October office letter of the 24th June last, No.</p>
+<p>146-4,583, to make a change in the 1874. 2. Report by Surgeon-General, Indian Medical Service,referred to Sanitary Commissioner in docket of 9th hutting site of the 3rd Regiment L.I.</p>
+<p>at Secunderabad, in consequence of October 1874.
+3. Letter on the above report from Sanitary Commis-
+sioner, No. 14, dated 19th November 1874.
+4. Letter No. 118, dated 9th December 1874, from Offi-
+cer Commanding Hyderabad Subsidiary Force.</p>
+<p>the long continued unhealthy state of that regiment.</p>
+<p>2. After careful consideration of the question, with reference to the report from the Surgeon-General, Indian Medical Department, the Commander-in-Chief decides that, for the present at all events, the proposal to move this regiment should be abandoned.</p>
+<p>3. From the Surgeon-General's report the great cause of sickness (fever), especially in the 3rd and 29th Regiments, is attributed to the unsheltered state of the lines of both regiments from the malarious winds which prevail during south-west monsoon. Those of the 3rd Regiment are stated to be on a higher site than the surrounding ground and fully exposed to the full force of those winds, and in reference to the site to which it was proposed to move the Regiment, Dr. Balfour observes that it is in his opinion worse than that of the present lines at Chilkalgoodum.</p>
+<p>4. Dr. Balfour proposes that, with a view of affording the necessary shelter, the planting of quick-growing trees should be taken in hand, and, as a more immediate means of giving shelter from the winds, that high mud walls should be run up in the south and south-west of each flank of the lines at Chilkalgoodum, and that other partition walls be erected as required.</p>
+<p>5. The Sanitary Commissioner in his observations remarks that the recommendations of the Surgeon-General are sound and judicious, and although he is doubtful whether any marked benefit will be derived from the screen walls, still he recommends that the experiment should be tried in the lines of the 3rd Regiment.</p>
+<p>6. The Commander-in-Chief fully concurs in the view, and recommends to Government to sanction the planting of belts of trees to shelter the lines both of the 3rd and 29th Regiments, and the erection of the screen walls in the lines of the former corps. The probable cost for these walls, as reported by the Officer Commanding Hyderabad Subsidiary Force, will be between 3 and 4,000 Rupees, and Major-General Blake recommends that the work should be taken up by the Public Works Department. If Government is pleased to approve of this proposal for screen walls, the work should be carried out immediately, in order to allow of the walls becoming thoroughly dry and consolidated before the south-west monsoon sets in, and also that the regiment may have the benefit of the experiment through the entire season.</p>
+<p>7. The Sanitary Commissioner, in paragraph 7 of his letter, further states his opinion that quinine might be used as a prophylactic during the prevalence of the south-west monsoon with the native troops at Secunderabad, and His Excellency commends this proposal for the favorable consideration of Government. From Surgeon-Major W. R. CORNISH, F.R.C.S., Sanitary Commissioner for Madras, to</p>
+<p>Brigadier-General A. HOWLETT, C.B., Quartermaster-General, Fort St. George, dated</p>
+<p>Ootacamund, 19th November 1874, No. 14.</p>
+<p>I have the honor to submit, for the consideration of His Excellency the Commanderin-Chief and Government, in reference to endorsement on letter No. 4,646, of 3rd October 1874, from the Surgeon-General, Indian Medical Department, the following observations in regard to the prevalence of fever amongst the native corps stationed at Secunderabad.</p>
+<p>2. The Surgeon-General has pointed out that the hospital admissions at Secunderabad are largely influenced by seasonal causes, and that the sick season is always more or less</p>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS. connected with the appearance of the south-west monsoon, which is the chief rainy season in that part of the country. He observes, moreover, that the native lines, which from their geographical position are most exposed to south-west monsoon winds, are the localities in which the sepoys are most liable to fever, while the lines which are naturally sheltered from prevailing winds are always the healthiest.</p>
+<p>3. There is nothing new in this observation. The facts have been long established that certain localities in the cantonment, from their exposure, are more liable to malarious action than others, and the marked deterioration of the health of European troops at this station, during the south-west monsoon months, which shows itself in the form of dysentery and hepatic disease, rather than in the form of intermittent fever, points clearly to the fact that the causes are of a general nature, though influenced to some extent by site and locality</p>
+<p>4. The recommendations of the Surgeon-General in regard to the shelter of native lines by planting trees are, in my opinion, sound and judicious. I am not so clear that any marked benefit would be derived from the erection of screen walls as suggested, but the experiment might be tried in the lines of the 3rd Regiment Native Infantry, which are I think the most persistently unhealthy of any. Experience has demonstrated that in the choice of new lines in this locality, we should not select sites that are naturally exposed to the high bleak winds of the south-west monsoon, but situations that are sheltered from their violence. I am aware, however, that the choice of sites is limited, and that these conditions are not always attainable. 5. The essential point to be borne in mind is that the climate of Secunderabad is especially a malarious one during the prevalence of the south-west monsoon. The winds of this monsoon coming up from the Indian seas have to cross a long stretch of country that is but scantily inhabited, and badly cultivated; exposed alternately to rain and sunshine, to wetting and drying, conditions which are known to be powerful in the generation of malaria. The malarious influences are general at this season, but they show themselves more markedly in the native troops, who are but imperfectly protected in their houses from damp, cold, and high winds, and who perhaps are but scantily or indifferently fed. Amongst the European troops and residents this is the season of bowel disorders, and derangements of the liver. 6. The type of fever which usually affects the native troops is generally mild, and it does not occasion any great loss of life. But I have myself noticed during a residence of two and a half years at the station in charge of a Native Regiment that there is a great tendency for these fevers to recur in the same individual man coming into hospital every fortnight, or month, with a recurrence of his fever, while the malarious season lasts. As a rule these fevers are readily amenable to medical treatment. Amongst the European troops, however, the type of dysentery which prevails during this malarious season of the year is usually of a very serious character, and attended by a higher mortality than is common at most stations.</p>
+<p>7. Taking into account the general character of the diseases in Secunderabad during the south-west monsoon months, I am of opinion that the use of quinine as a prophylactic might be generally encouraged, in addition to the sanitary measures considered practicable and advisable. About two grains of quinine, or the cheaper salts of cinchonidine, or cichonine, per man, given three times a week throughout the months of June, July, August and September, would probably have an excellent effect in protecting those who used it from the malarious influences which prevail. The expenditure of a few lbs. of cinchona alkaloids for a purpose of this kind is a matter of no moment, now that the Government have large supplies of these valuable remedies in its own plantations. 8. The Sepoy huts at Secunderabad and elsewhere are mere temporary buildings, and naturally have all the defects of such buildings; but in this respect they are no better and no worse than the habitations of about 10 ths of the population of India, whose homes are simply mud built huts. The sepoys' huts are subjected to regimental and sanitary supervision, and cleanliness in and about them is enforced, and in this respect the military are better off than the inhabitants of rural villages; but as I have stated on former occasions I think there are good grounds for recommending that the house accommodation of theNative Army should be made of a more substantial and permanent character in those stations which are in permanent military occupation.</p>
+<p>9. Contrasts are frequently drawn between the health condition of natives of a locality and of troops to the disadvantage of the latter, and it is often inferred that the sanitary surroundings of the troops must be primarily in fault, forgetful of the fact that all natives of India are most susceptible to changes of climate, and that persons born and bred in a locality will enjoy fair health under conditions which are extremely obnoxious to strangers. The Native Army is of necessity exposed to frequent changes of scene and climate. At one time in the forests of Burmah, at another on the sea coasts of the Carnatic orMalabar, and again on the table-lands of Mysore, Deccan, or Central India. In these different localities the troops are not only exposed to great vicissitudes of climate, but to changes in food, water, &amp;c., and it is, therefore, the more necessary that, in these several localities, every care should be given to the adequate housing and clothing of the men, to guard as much as possible against the natural tendency which is inherent in the native of India to suffer in health from removal from his own country. Wherever there are permanent stations for Native troops, substantial lines should be constructed for them, duly protected and sheltered by trees, and supplied with good drainage and all other accessories necessary for the preservation of health. 11. In this way only can the State be said to make adequate arrangements for the protection of the health of the Native Army. I am aware that the consideration of these questions involve a remodelling of the system of Government advances for hutting money, but I believe the time has come when this important matter should be reconsidered, and when efforts should be made to do for the native soldier what has already been done for the European, viz., provide him with house accommodation that shall efficiently protect him from undue exposure to heat, cold, damp and other climatic changes likely to impair his efficiency in a military point of view. From Major-General H. W. BLAKE, Commanding Hyderabad Subsidiary Force, toBrigadier-General A. HOWLETT, C.B., Quartermaster-General, Fort St. George, dated Secunderabad, 9th December 1874, No. 118.</p>
+<p>I have the honor to acknowledge the receipt of your letter No. 8,022, dated 25th</p>
+<p>November 1874, accompanied by the corre- * 1. Surgeon-General, Indian Medical Department, Report spondence as per margin* herewith returned No. 453, dated 3rd October 1874.Letter No. 1,130, dated 21st September 1874, from as requested, relating to the lines occupied by the 3rd Regiment Light Infantry, and</p>
+<p>Secretary to the Government of India, with one enclosure.</p>
+<p>calling for a final expression of my viewsrelative to the transfer of those lines to the 3. Two plans. site marked A in the plan, or to some other more eligible site in another locality.</p>
+<p>2. I have minutely examined the site A, and am of opinion that it possesses considerable advantages over any other that could be found ; those advantages, as compared with another site B marked on the plan, have already been described in my letter No. 45, dated 20th March 1874, so that any recapitulation of them would be superfluous. 3. The only doubt I had regarding the site A was that the drainage from it might runinto the lines lately vacated by the 6th Regiment Native Infantry, known as the Mahareddi-pully lines; but since the receipt of your let series of levels, which would take a considerable time in doing, he is not prepared to say whether the whole of the drainage from site A can be diverted from the 6th lines. At present the whole of the drainage passes along the north end of those lines, and if this drain was lined with stone in lime, he does not think the drainage would in any way affect the lines.</p>
+<p>4. Under these circumstances, I am of opinion that the site A is the best that could be selected for new lines if it be decided that the 3rd Regiment Light Infantry are to be removed from the lines they at present occupy.</p>
+<p>5. With reference to paragraph 2 of your letter regarding Dr. Balfour's suggestion of building walls at the south end of each flank, and other partition walls at different parts of the lines to shelter them from the wind, the Executive Engineer reports that such construc-tions would cost from 3,000 to 4,000 Rupees. As to carrying out the work, I consider it would be advisable to have it done by the Department Public Works.</p>
+<p>Order thereon, 18th February 1875, No. 814.</p>
+<p>The Right Honorable the Governor in Council approves His Excellency the Commander-in-Chief's decision, not to press at present for a new site for the lines of the 3rd Regiment Light Infantry at Secunderabad.</p>
+<p>2. The proposals that quickly-growing trees should be planted to screen the lines of both 3rd and 4th Regiments from the winds of the south-west monsoon, and that high mud walls should be built with the same object in the lines of the former corps, will be referred to the Government of India, with the request that, if approved, the necessary orders on the subject may be issued, without delay, to the Public Works Department for early attention.</p>
+<p>3. The use of quinine, recommended by the Sanitary Commissioner, is a question for the medical authorities. The Surgeon-General, Indian Medical Department, will, if he concur in opinion with Mr. Cornish, adopt measures accordingly.</p>
+<p>(True Extract.)</p>
+<p>(Signed)</p>
+<p>A. C. SILVER, Colonel,</p>
+<p>Secretary to Government.</p>
+<p>MEDICAL AND SANITARY REPORT OF THE NATIVE ARMY OF MADRAS.</p>
+<p>STATISTICS</p>
+<p>TABLE</p>
+<p>Statement showing the Sickness, Mortality, and Invaliding</p>
+<p>Deaths</p>
+<p>Treated</p>
+<p>Out of Hospital, i.e., in theStation, on Guard, on Com-mand, on Leaveor Furlough.Average Daily Sick per Cent. t</p>
+<p>Total</p>
+<p>Strengththe Year.</p>
+<p>Yonr.</p>
+<p>Year.</p>
+<p>ent. of theStrength.</p>
+<p>i.e., 1 Regiments.</p>
+<p>Stations.</p>
+<p>Daily Sick 1Strength.</p>
+<p>Sick during the the</p>
+<p>Dailyduring</p>
+<p>Cent.</p>
+<p>Daily</p>
+<p>Total Treated.</p>
+<p>Ratio per Cento Average S</p>
+<p>In Hospital.</p>
+<p>Movements</p>
+<p>Remained</p>
+<p>Admitted.</p>
+<p>Average</p>
+<p>Average Divisions.</p>
+<p>Average</p>
+<p>Absent</p>
+<p>Total.</p>
+<p>Madras ... None</p>
+<p>127</p>
+<p>130</p>
+<p>2.36</p>
+<p>52-75 Body Guard .....</p>
+<p>Do.Vellore</p>
+<p>773</p>
+<p>2.87 13th Regt. N.I.</p>
+<p>766</p>
+<p>370</p>
+<p>394</p>
+<p>51.43</p>
+<p>Arrived 26th</p>
+<p>693</p>
+<p>1.58</p>
+<p>42-42 14th do. do.</p>
+<p>277</p>
+<p>294 Presidency.</p>
+<p>&amp; 28th Jan.</p>
+<p>427</p>
+<p>457</p>
+<p>2.10</p>
+<p>89-22 15th do. do ... Palaveram ..</p>
+<p>Arrived 17th</p>
+<p>369</p>
+<p>381</p>
+<p>Feb. &amp; 1st</p>
+<p>March. 17th do. do... Madras37th do. do... Do.</p>
+<p>712</p>
+<p>717</p>
+<p>48-03</p>
+<p>None</p>
+<p>328</p>
+<p>349</p>
+<p>1.82</p>
+<p>669</p>
+<p>689</p>
+<p>501</p>
+<p>2.84</p>
+<p>79-52</p>
+<p>532 Totals, Ratio per Cent. to Totals, andAverage of Presidency Division.</p>
+<p>3,394</p>
+<p>3,476</p>
+<p>103</p>
+<p>59-25</p>
+<p>1.907</p>
+<p>2.010</p>
+<p>2.26 2nd Regt. N.I. &amp; Berhampore ... NoneHd.-Qrs.&amp; R.W.Do. Left Wing... Sumbulpore... Do.</p>
+<p>358</p>
+<p>367</p>
+<p>294</p>
+<p>3.07</p>
+<p>82-12</p>
+<p>278</p>
+<p>92-02</p>
+<p>326</p>
+<p>326</p>
+<p>282</p>
+<p>300</p>
+<p>3.06 Northern. 6th Regt. N.I. Cocanada en Left for</p>
+<p>664</p>
+<p>734</p>
+<p>812</p>
+<p>3-31 124-39</p>
+<p>826 route to Thyetmyo,</p>
+<p>2nd Dec.</p>
+<p>Thyetmyo. 7th do. do...Vizagapatam. None12th do. do...Viziansgrum. Do.41st do. do...Cuttack ... Do.</p>
+<p>91-78</p>
+<p>657</p>
+<p>702</p>
+<p>563</p>
+<p>603</p>
+<p>10.50</p>
+<p>2.66</p>
+<p>676</p>
+<p>709</p>
+<p>385</p>
+<p>61.53</p>
+<p>416</p>
+<p>697</p>
+<p>843</p>
+<p>4.61</p>
+<p>130-40</p>
+<p>671</p>
+<p>875 Totals, Ratio per Cent. to Totals, and 161Average of Northern District.</p>
+<p>4.80</p>
+<p>3,352</p>
+<p>183</p>
+<p>3,535</p>
+<p>151</p>
+<p>3,163</p>
+<p>3,314</p>
+<p>98-86 19th Regt. N.I.|Trichinopoly. None</p>
+<p>2.77 164.56</p>
+<p>649</p>
+<p>693</p>
+<p>1,061</p>
+<p>1,068 32nd do. do... Do. ...38th do. do... Do. ... Southern</p>
+<p>45.95</p>
+<p>1.87</p>
+<p>692</p>
+<p>692</p>
+<p>299</p>
+<p>318</p>
+<p>661</p>
+<p>698</p>
+<p>487</p>
+<p>496 24th do. do... Palameottah...</p>
+<p>2.81</p>
+<p>285</p>
+<p>568</p>
+<p>123</p>
+<p>691</p>
+<p>999</p>
+<p>52-B4</p>
+<p>304</p>
+<p>1-27</p>
+<p>314</p>
+<p>707</p>
+<p>44-41 26th do. do... Quilon</p>
+<p>707<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">3</a></sup></p>
+<p><em>Scan pages 131–143 of the <a href="https://wellcomecollection.org/works/srf5mjab">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p135-1">
+<p>1871 from date of arrival at Secunderabad. missioned Officers sick on same date.&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>Non-commis-sioned Officers</p>
+<p>and men same</p>
+<p>date. Adjutant's Department .... Quartermaster's do.Bazaar ... ...</p>
+<p>Total ....</p>
+<p>C. [Skt.] M.D., [Skt.]</p>
+<p>(Signed)</p>
+<p>Surgeon, 3rd Regt. P.L.I. 18th September 1874. S. W. by W. N. W. by W. W. and E. Wind. Monthly Rainfall and Prevailing Wind at Secunderabad for the Years 1870 up to 20th September 1874. 1873. (Signed) 4.07 20.9 21-83 1-05 4-66 5.17 Inches and Cents. S. E. and S. E.by E. and S. E.S. E. N. W. and N. W. by W. S. W. and N. W. W. and N. W. S. W. by W. N. E.E. Wind. 1872. APPENDIX B. 4-09 7-41 4.76 8-19 35.52 Inches and Cents. N. E. and S. W.by W.E. and S. E. N. W.and N. W.by W. E. by S.and S. E.and S. W. and N. W. E. by S. Wind. 1871. to ito ito 9.74 4.16 2.62 20-45 2-20 Inches and Cents. N. W. by W. andN. W. by N. E. B. by E. E. N. W. and N.N. W. and N. W. and N. and N. Iand S. ] E. and S. Wind. 1870. 7-23 6.03 6.60 1.38 2-27 30.91 Inches and Cents. 20th September 1874. Total Rain [Skt.] SeptemberOctober November FebruaryMarchApril... July .. January August May June A. ANDERSON, Captain, (Signed) Adjutant, 3rd Light Infantry.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>Totals, Ratio per Cent. to Totals, andAverage of Southern District.</p>
+<p>3,481</p>
+<p>2,436</p>
+<p>1.98</p>
+<p>3,277</p>
+<p>204</p>
+<p>2,495</p>
+<p>76-13 # 9th Regt. N.I.. Cannanore ... None 25th do. do... Do. ... 34th do. do... Mangalore Malabar</p>
+<p>1.42</p>
+<p>631</p>
+<p>685</p>
+<p>153</p>
+<p>162</p>
+<p>25.67</p>
+<p>1.81</p>
+<p>283</p>
+<p>44-62</p>
+<p>661</p>
+<p>694</p>
+<p>295</p>
+<p>261</p>
+<p>1.49</p>
+<p>717</p>
+<p>273</p>
+<p>668</p>
+<p>40-86 Totals, Ratio per Cent. to Totals, andAverage of Malabar and Canara.</p>
+<p>1-58</p>
+<p>1,960</p>
+<p>2,096</p>
+<p>697</p>
+<p>730</p>
+<p>37.24</p>
+<p>136</p>
+<p>[Skt.] None Hd.-Ora.</p>
+<p>949</p>
+<p>949</p>
+<p>447</p>
+<p>462</p>
+<p>2.00</p>
+<p>48-68 pers &amp; Miners.23rd Regt. L.I. VSOP0.</p>
+<p>1-95</p>
+<p>59-18</p>
+<p>699</p>
+<p>664</p>
+<p>393</p>
+<p>393</p>
+<p>2.02 36th do. N.I.</p>
+<p>641</p>
+<p>689</p>
+<p>293</p>
+<p>302</p>
+<p>47-11</p>
+<p>6-54 144-68 28th do. do. Mercara</p>
+<p>Arrived 17th</p>
+<p>611</p>
+<p>677</p>
+<p>864</p>
+<p>884</p>
+<p>February. 30th do. do. French Rocks None</p>
+<p>611</p>
+<p>712</p>
+<p>209</p>
+<p>209</p>
+<p>1.14</p>
+<p>34.20</p>
+<p>101 Totals, Ratio per Cent. to Totals, andAverage of Mysore Division.</p>
+<p>2,206</p>
+<p>2-64</p>
+<p>64-72</p>
+<p>3,476</p>
+<p>250</p>
+<p>3,726</p>
+<p>2.250 4th Regt. L.C. Bellary ... None ....4th do. N.I. Palasamu- Left for Ran-</p>
+<p>1.19 Ceded Dists.</p>
+<p>312</p>
+<p>119</p>
+<p>48.01</p>
+<p>252</p>
+<p>121</p>
+<p>312</p>
+<p>1-66</p>
+<p>48-25</p>
+<p>659</p>
+<p>697</p>
+<p>318</p>
+<p>drum en rosteto Rangoon. December</p>
+<p>... None 21st do do ... Bellary</p>
+<p>282</p>
+<p>1-73</p>
+<p>691</p>
+<p>721</p>
+<p>296</p>
+<p>42-83 Totals, Ratio per Cent. to Totals, andAverage of Ceded Districts.</p>
+<p>1-62</p>
+<p>128</p>
+<p>1,730</p>
+<p>713</p>
+<p>735</p>
+<p>45.88</p>
+<p>1,602&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="index-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INDEX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+</a>
+<a href="text.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Text">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Text
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
