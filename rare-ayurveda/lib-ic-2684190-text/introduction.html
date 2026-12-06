@@ -1,0 +1,564 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-2684190-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Memories of Seven Campaigns (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memories-of-seven-campaigns.html" class="md-nav__link">
+<span class="md-ellipsis">
+MEMORIES OF SEVEN CAMPAIGNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CHAPTER XXVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Ir would be difficult to find a more interesting period in the modern history of our Empire than that at which the author of these Memoirs began his career as a military surgeon. Dr. Thornton, recently appointed as a medical officer to the Bengal army, had only passed a few months in the discharge of the duties assigned ‘to him at Benares when the news was spread through India that the native army was in open revolt. ‘The two years which followed, during which the Mutiny lasted, were years of severe apprenticeship +» the service of his country. It was an experience which proved in many respects profitable to him. Hes duties at Cherra Poonjce which followed almost immediately upon his returm from the famous expedition to Peking demanded the practical knowledge which the fortunes of war had bestowed. The grave responsibility which devolves upon medical officers af military stations in India is well ' exemplified n this work. Such an appointment often comprises the medical charge of the jail, the police, and other civil establishments of the station, in addition to wnilitary obligations. Besides _- being arduous in the. extreme, such a position frequently proves perilous to the health of the officer. During the summer months rain often falls in torrents, and in spite of every precaution the officer in medical charge of a hill station gets wet through fre- _quently, and is sometimes, laid up by illness. Rain is indeed one of the most relentless foes gj tropical elimates against which the soldier has to contend. In many an expedition, when the rainy season begins, the men come into hospital every day by dozens, as it happened in Assam, attacked with malarious fever. At one time during the Bhootan war, so picturesquely described by Dr, 'Fhornton, scarcely a suldier remained in camp who was fit for duty. This Bhootan expedition was indeed remarkable among frontier wars in India for the excessive amount of sickness among the troops, It was quite sufficient, as Dr. Thornton observes, to convince the most sceptical of the existence of some special agent, commonly called malaria, as the chief cause of intermittent and remittent fevers, The fact that the ‘chill’ theory was discarded by most, if not all, the medical officers who served with the Bhootan Field Force, is the most incontrovertible argument that can be brought forward, While Dr. Thornton had charge of the station at Julpigoree, his duties were even more arduous than at Cherra Poonjee; and his practical recommendation of a month’s holiday each year to every medical officer, in order to prevent a breakdown in health and the consequent application for leave of absence to Europe on medical certificate, appat's well worth consideration at headquarters.</p>
+<p>Another foe against which the military surgeon has to take prompt action is cholera, and Dr, Thornton’; account of the outbreak of this disease at Arrah in 1873, during the season of intense heat, is extremely suggestive. His plan of placing his cholera patients in empty sheds, at a short distance from the station, was attended with marked success. A supply of pure water is no doubt one of the chief means of preventing these outbreaks: and where improverients in the water supply to Indian stations have been carried out, it is gratifying to learn from this worn that the result has proved satisfactory..</p>
+<p>During the rebellion in Egypt headed ° by Arabi Pasha, the general hospital of the Indian Division at Suez was admirably managed by Dr. Thornton. The manner in which the beds were</p>
+<p>INTRODUCTION 1X arranged on board the P, and O. steamer in Suez docks showed excellent judgment and foresight. The ship was moored close to the sea wall, and thus presented her broadside to the prevailing wind. Complete ventilation was obtained, and the sanitary state of this floating hospital was perfect from first to last. While Dr. Thornton occupied the position of principal medical officer of the Indian contingent at Suakin he wisely adopted the same plan. A hospital ship was moored in the southern harbour near the shore. Excellent work was done at Suakin, not only in his superintendence of the hospitals, but in the improvement of the sanitary condition of the camps as well as the environs of the town. Lord Wolseley, at the time of his visit to Suakin, spoke of the order and cleanliness of the hospitals in the highest terms. Indeed this praise was well deserved, for at that time there had only been six deaths ‘reported in the hospitals of the Indian contingent, two cases being from wounds receivec in actian and four from disease, out of more than 1000 sick and wounded, admitted and treated there since the landing at Suakin. In Lord Welseley’s despatches relative to the Nile and Suakin expeditions, Dr. Thornton’s name was among the list of officers whose services were considered deserving of special mention,</p>
+<p>The value of the recorded experiences m India of men like Dr. Thornton can hardly t2 overrated ; for they serve admirably to acquaint the British nation with the immense importance of our Indian Possessions, as well as with the overwhelming responsibility such Possessions.involve.</p>
+<p>The fact that the British Indian Empire - was not established by the democracy which now governs it, nor by any of the monarchs or statesmen who preceded the democracy, goes a long way to explain the surprising indifference regarding these enormous possessions displaved by the average Briton and by the various representatives of the British people, be it in Parliament or in the Press. The Indian Empire was the result of the intelligence, the pluck, the enterprise, of a handful of British individuals, and now stands among the many monuments bearing witness to the immense potency of our national character, and to the capabilities of private initiative when unhampered by State interference. If the transfer of the management of our Indian Possessions from the Fast India Company to the British Government has not evoked a keener interest in them on the part ot the British people, the cause must be sought in the turn taken by the political aspitations of the nation during the past half century. In Great Britain, as in most other civilised countries, the progress of art, literature, scienee, and popular education fostered irresistible aspirations towards -greater political liberty, and, by a long succession of reforms, the masses of Europe have acquired a large share in government, The transference of political power from the classes to the masses has in Great Britain been more complete, more rapid, and especially more peaceful, than in any other country, Theoretically the people had the power since the time of Cromwell, though existing legal restrictions, privileges, and above all political corruption, prevented the masses from turning it to practical account. Thanks to the British Constitution, it was vatural that all reforms should be asked for in the name and carried through the influence of the masses. Henee it became necessary for those politicians who were anxious to pass political reforms, or to assume prounnent positions, to espouse such causes as really, or apparently, furthered the interests of the masses, and to discard measures, however important to the country, which appeared at all recondite, remote, or abstruse. Tn this way the parish pump became the all-absorbing object of pobtical attention.</p>
+<p>The immense importance to the English people of our Colonial Empire, and still more of India, was not a subject that lent itself</p>
+<p>INTRODUCTION Xxi to platform orations. If our Eastern Empire was referred to at the hustings, it was done more frequently with the object of hoiiting it up as a source of weakness and corruption than with any other intent. It was frequently asserted that India had an interest. only for the aristocracv, the official and. the military classes, who there found the me .. of enriching themselves, and a pretext for — imposing themselves on the British.Nation. ‘Perish India’ was almost a Party cry, and the Little England Party was almost a power.</p>
+<p>During the last twenty years man&gt;: events have happened which should have, and no doubt to some extent have, opened the eyes of the parish pump politicians. The experience of almost every civilised State, including those of North and South America, has proved beyond. the possibility of doubt the fallaciousness of the supposition that national and democratic government does not suffice to secure prosperity, and that, so far—from no inherent fault in nationalities or democracies, but in consequence of ignorance, prejudice, and corruption—economic misery for the masses has been the result. With the examples of Italy, France, the Argentine Republic, and the United States before the world, no sensible man would counsel us to leave India to herself in order to increase her prosperity and our trade.</p>
+<p>The universal Free Trade which was to be the outcome of progress, of general enlightenment, 1s as far off as ever, and the obstacles to the export of British products have been enormously increased, The few markets that we have under our own control have therefore acquired immense importance. —</p>
+<p>Other powerful Continental nations who, some time ago, had no ambition for colonial expansion, now seek to counteract the evil consequences of their foolish economy by aiming at monopolising colonial markets, and there is an universal scramble both for continents and islets. Many of our self-geverned colonies seem fatally bound to repeat all the errors ui the old countries, and, by every conceivable economic mistake, to keep down trade with England to a ludicrously small fraction of what it ought to be. The high Protective duties, bad as they are, represent only a part of the obstacles that block the way to British commerce. Far greater evils are the reduced consumption of the colonial populations, the artificial arrest of progress, the bar to healthy immigration, the ruinous indebtedness, the chronic financial troubles; and many similar effects of perverted economic legislation tend to render the colonies poor markets for British goods.</p>
+<p>It is under such circumstances that the value of a possession like India begins to stand out prominently. It does so all the more when we bear m mind that cur present trade with India is entirely in its infancy, and that this immense source of wealth and prosperity Is hardly yet essayed. [know that this stutement will be looked at askance by those who know India simply by superficial reports, or by those who have visited the country and carried away no other imnpression save that of its apparent poverty. "Chose who wish to form an adequate idea of what India miyht be to England, should study that depeudency in the light of economy. A time will come when the question of the trade and prosperity of the British people will take precedence of all the barren Party questions which now monvpolise the best brains of the country, and then the reseurces of our Indian Empire and how to utilise them will be adequately considered, It would be premature and bootless to enter upon a question of such magnitude. It will suffice to remind those whe are Interested in economic questions that in India dwell nearly 300,000,000 of iidustrious, frugal, intelbeent, honest Iionan bemgs, cager to produce wealth and to consume British manutfactured goods to the full extent that their economic conditions</p>
+<p>INTRODUCTION SX111 permit; that this easily governed population has a strong tendency to imcrease ; that in spite of these enormous numbers, there are in India immense tracts of land waiting for cultivation and irrigation; that the soil is fertile, the climate intensely fructifying, and the products of the highest value. ‘When the British nation is aware of the economic and commercial results which may be achieved by a closer and free co-operation between India and these Islands, when India is freed from such obstacles to her prosperity as Protection Duties, the Salt Tax, State money-borrowing, and the ruinous usury system, the litework of such men as Dr. Thornton will be appreciated at its full value. The doing and daring of such men is made doubly useful when they record m2 work like the present one their experience and their observation. bor every word that can be written or spoken with the view to evoking a greater naiteresl among Our people 1 our Hastern Empire ts invaluable.</p>
+<p>Yt is natural that different minds should receive different Impressions, and that consequently there should be a slight diverpence WD Views and appreciations betwee the many works that have been written i connection with India. As far as I can judge, Dr. Thornton’s work acquires « special value frou, the freedom from prejudice with which he has recorded his views and his observations. Asa proof of this it will suffice to call attention to his reinatks on the opium question. As a military officer, as a medical man, and as one intimately acquainted with many districts of India, his opinions should carry great weight with many thinking men. Students of sociology will rejoice to find that, on entirely practical erounds, Dr. Thornton’s conclusions harmonise completely with those arrived at by their own abstract reasoning. It was to be expected that that class of reasoners who swell our teetotal ranks would ery out for prohibition of the opium traffic in India as a panacea against the opium-consuming proclivities of the Hindoo, Ft was not likely that they would listen to the irrefutable sociological arguments, nor to the conclusions drawn from aluost universal experience, all tending to show that Government prohibition against the use of any article of consumption invariably intensifies and vitiates the use of it. It would have been useless to try to convince our fanatical prohibitionists that the tabooing of opium in India on the part of alien rulers, and the application of such supervision as, at the cost of many millions, could be applied to the vast Indian Empire, would unfailingly produce not only a largely increased consumption of opium, but the worst forms of abuse. But the stubborn facts which Dr. Thornton calmly places before the world must convince the prohibitionists that this important question has other aspects than those of sentimentalisn.</p>
+<p>The prohibitionists are not the only faddists to whom India presents the temptation of a vast tirgin field for mischievous cant. To judge from certain platform utterances, the long distance which separates England from India alone deprives the latter country of the benefit of an invasion on “the part of agitators in favour of all sorts and kinds of social nostrums. As it 1S, efforis are beng made to create in India a demand for representative Local Government, national Parliaments, and even Home Rule, The lnrpracticability and the danger of fostering such aspirations are clear to all who have a practical or theoretical knowledge of Tudian ctreumstances. But, unfortunately, the advocates of such reforms seem to have as little know ledge of India as they have of the real nature of the panaceas about which they preach. ‘They belong, as a rule, to that school of politicians who, eyen in Great Britain and Ireland, are bringing about an economic and social retrogression—a school eager to multiply what they</p>
+<p>INTRODUCTION XXV mean to be democratic and paternal administrators, but what turn ont to be bureaucratic authorities. If these men would only stop to consider the mission of the new governing bodies they are so anxious to create, if they would realise for themselves that the mission of all authorities should be to protect liberty and prosperity, they would considerably modify their doings at home, and understand that these objects could be attained for India through British rule, but never through Socialism in India. To incite the natives of India to take the government of the country into their own hands would be to emulate the French revolutionary socialists who preach revolution for revol ution’s sake, without having a definite programme for reform. A revolution in France would simply bring back the Monarchy or the Ennpire, but a successful revolt against British rule im India would mean chaos, Dr. Thornton's interesting account of his experiences during the Mutiny, ar well as the history of that dreadful period, should deter every truc Briton from fanning into a flame any spark of discontent that may show itself, It has often been predicted, and especially by Tngland’s enemies, that one day India must escape from the leading-strings of Great Britain. It has been pointed out that causes tending towards this result are at work every day. ‘The contact of natives with Europeans, the spread of education, the fading of caste prejudices, the arising of new sects and religious movements, the growing power of the native press, the increased self-reliance among the native troops springing from flattery, military distinctions, and employment outside the dependency, and the assimilation of socialistic doctrines by the numerous young Indians who come. to complete their education in these Islands—all these facts may well be supposed to pave the way for an independent Indian Empire in the distant future. On the other hand, those who believe in the endurance of our Eastern Empire say that these very signs of progress in India tend to strengthen England's hold, because with ‘more. enlightenment, with more freedom from prejudice, the natives will better appreciate the advantages of British rule, and wisely recommend the gradual removal of all causes of poverty, suffering, and discontent w ith our Government, Such an aim has no doubt been pursued by the successive British administrations, but, strange to say, there is one great fundamental cause of w idespread misery and untold suffering among the natives, the removal of which seems never to have been ‘taken into consideration by either Englishmen or Anglo-Indlans—I refer to the atrocious usury system which crushes the producers in India, which renders their life a burden, which compels British officials and British soldiers to act the part of extortionists against the poor debtors on behalf of the merciless usurers,</p>
+<p>That Dr. Thornton, a military and medical man, has not paid any special attention to this vile system of usury or its ruinous effect on the natives, on Indian finances, and on British trade, can well be understood. But that the administrators of India, experienced English financiers, university ceonomists, pragmatical philanthropists, merchants and shipowners in search of business, should have paid hardly any attention te the fundamental cause of poverty in India is at the least, be it said, surprising,</p>
+<p>It seems that Anglo-Indians look. upon the usury system not as the outcome of bad economic legislation and pernicious Statemeddling, but as an indispensable feature of civilisation on Indian soil. Even when forcibly brought under their notice, they seem to say, ‘ Kismet, kismet, and think no more about jt. Thus, for instance, an old retired Anglo- Indian who in conversation enumerated the causes of discontent among the Indian people did not refer to usury at all) When asked whether the system was not a most pernicious one, ke,’ said it certainly was, ‘and that even his success in life had been marred by it.. He then told how once, in an up-country station, he was’ obliged te raise a large amount in cash, and how the native money-lender charged him fifty per cent: interest per annum, and thus rendered the repayment of the capital with the interest en extremely slow and difficult matter. He is. probably not the only Englishman who has thus been severely struck by a calamity which he is in part instrumental in perpetuating among the struggling natives.</p>
+<p>It is. strange that in times like these the great majority of Anglo-Indian officials who have seen their income dw indle in consequence of the fall in silver, should not have looked to the abolition of the usury system as the most practical means for the redress of this great grievané&gt;. They have a moral right to a nominal increase im their emoluments, and, if they do not get it, it is because the Indian Budget does not allow of it, the prosperity of the dependency stending at too low anebb. Once the usury system is superseded by more rational financing, the prosperity of India will permit justice to be done to the officials, and enable British mé¢zchants to realise profits large enough to stand such fluctuations in the rates of exchange as henceforth are probable..</p>
+<p>But, instead of any such attempt to strike at the chief cause of bad Budgets, it is exasperating to find that our Government has thought fit to fall back on American currency tamperings at the very time when the evil consequences of such manoeuvres have been made manifest to the whole civilised world. Having said this much on Indian finance, I feel bound to. add that Dr. Thornton merits the gratitude of his readers in having carefully avoided any reference to this vexed and much bemuddled rupee question,</p>
+<p>If politicians, financiers, and business men, connected with india, would expend the same amount of thought and observation within their spheres, as Dr. Thornton has in his, we should witness a prosperity in India which would outstrip anything experienced either in ancient or modern States.</p>
+<p>A. EGMONT HAKE,</p>
+<p>CHAPTER I My medical education-—I obtain an appointment as assistant-surgeon in the East</p>
+<p>India Company's service—My voyage fe India round the Cape—First impresgions of Calcutta—Brief sketch of the city—My journey up the country—</p>
+<p>Description of Benares—I pass the language examination and obtain medica!</p>
+<p>charge of a native infantry regiment—My march to Allahabad and back-——Dak bungalows—I am transferred to 8 battery of artillery. I exrerep as a medical student at King’s College, London, in</p>
+<p><em>Scan pages 27–38 of the <a href="https://www.indianculture.gov.in/rare-books/title=Memories_of_Seven_Campaigns:_A_Record_of_Thirty.../nid=2684190">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
