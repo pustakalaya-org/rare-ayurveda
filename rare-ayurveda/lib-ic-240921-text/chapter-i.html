@@ -1,0 +1,562 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-240921-text/chapter-i.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Chapter I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-chapter-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Chapter I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Advice to Officers in India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advice-to-officers-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Advice to Officers in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Chapter I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Chapter I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Chapter I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advice-to-officers-in-india-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Advice to Officers in India (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Chapter I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-chapter-i">Chapter 1: Chapter I<a class="headerlink" href="#chapter-1-chapter-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-chapter-i">1.1 Chapter I<a class="headerlink" href="#11-chapter-i" title="Permanent link">&para;</a></h2>
+<p>When change of air is thought necessary, the y [ [ Surgeon’s recommendation for leave to visit his home for six or more months is almost always granted; and the invalid generally returns to his regiment in robust health.</p>
+<p>10. EECRUITING.—One of the most important duties of medical officers is the examination of recruits, for without their certificate of efficiency no sepoy is enrolled in a regular regiment; and his firmness will often be put to the test by the men of his regiment trying to pass inefficient youths, their relations, into the service.</p>
+<p>Every recruit should therefore be stripped and carefully examined from head to foot, in private, of course. The natives of the upper provinces from which recruits are chiefly drawn, are not liable to many constitutional disorders unfitting them for arms. Scrofula, that blight of British climate, is little known amongst them.</p>
+<p>Eew races have so little deformity; and young lads of fourteen or sixteen, though tall, slender, and even feminine, provided they are straight and have well-developed chests, will improve wonderfully after having eaten the Company’s salt for a year, and turn out effective men. 11. ffALIlVGERIffG.—This is not a common prac­ tice amongst sepoy;.</p>
+<p>W hen such is suspected, the state of the pulse, the temperature of the skin, the colour of the eyes, or of the tongue, (if not a pawn cater ) are good guides to a diagnosis.</p>
+<p>One 2 0 4 a d v ic e t o o f f ic e r s V J1 should, when any obscurity exists, give the man die benefit of the doubt, for it is better to be im­ posed upon for a time than run the risk of refus­ ing admission to a man actually unwell, and who might die in the lines.</p>
+<p>The sepoy is at no period of his service so apt to malinger as when he has served long enough to be entitled to his pension, for he has perseverance enough to induce stiff joints', contraction of muscles and tendons, and shrivelled limbs, by sitting doggedly in one posture.</p>
+<p>On such occasions, I have seen both natives and Europeans convicted of gross malin­ gering by chloroform, the contracted joints that resisted all means of extension immediately be­ coming relaxed.</p>
+<p>E ck tnussuck thunda panee, prescribed a posteriori, is with sepoys a funda­ mental cure for many doubtful ailments, and can do no harm.</p>
+<p>GENERAL CHARACTER OP S E P O Y S .-I be­ lieve I am correct in saying that in no army of the world is there less crime and less punishment than in a regiment of- native infantry.</p>
+<p>Courts martial are therefore very rare. Flogging, though at one time abolished and since made legal, is so uncommon that I have never seen a sepoy flogged. Their fidelity to their colours is as conspicuous as their good conduct in cantonments and their courage in the field.</p>
+<p>During the late Punjaub war, the strongest temptations w ere held out to them to desert; but, I believe, not half-a-dozen men went over to the enemy.</p>
+<p>The sepoy is born r [ l a soldier, and the esprit do corps grows with him as he grows; his father has, perhaps, died in battle, and his mother and his sisters are com­ fortably pensioned by Government.</p>
+<p>He looks to the Company’s service as the means o f an easy and honourable livelihood, to his pension as the support of his old age, and to his old regiment as the sphere in which his sons and his sons’ sons may follow his example.</p>
+<p>Such men are, there­ fore, worthy of our respect and esteem!</p>
+<p>BELIEFS,—llegiments seldom remain longer at one station than three years, when they are removed to some other, two or three months’ march distant.</p>
+<p>The order for the relief of all troops for the season generally appears in Augusi, and few subjects give rise to so much speculation and excitement.</p>
+<p>In Bengal all marches, unless on emergencies, are made in the cold weather, the 15th November being the general time for break­ ing ground and the 15th March as late as is found agreeable in tents. Most officers look for-, ward to a long march, not as an inconvenience, but as an agreeable tour and a welcome release from the dull monotony of a life in cantonment. Probably the regiment may be ordered to take the field, and form part of a grand army against some powerful enemy. 1 2 6</p>
+<p>ADVICE TO OFFICERS</p>
+<p>C H A P T E R V III.</p>
+<p>1 SERVICE IN TEE F IE L D ,-W i.thin the last four­ V 1 i I teen years, the armies of India hare been engaged in no less than seven great wars j viz., in Afghan­ istan and China; in Gwalior and Scinde; in the Sutlej and Punjaub campaigns; and latterly, in Burmah; and honorary distinctions have been granted for no less than eighteen general actions; viz., Kclat-i-Gilzee, C'andahar, Ghuznee, Cabul, Jellalabad, Meeanee, Hyderabad, Maharajpore, Punniar, Moodkee, Eerozeshahur, Alliwal, So-braon, Mooltan, Chillianwalla, Goojerat, to which may be added the numerous actions in China and Burmah.</p>
+<p>Extending over the same period, nearly as many little wars have been carried on within our own refractory provinces, of which Fame now takes no account.</p>
+<p>.Few armies in the world have therefore seen so much service, or had their discipline and efficiency so urgently put to the test; and hence the reason for their being at all times, and in all places, ready to take the field. 2. RENDEZVOUS.—-When a campaign is about to open, a point o f rendezvous is given, and troops</p>
+<p>1 2 7 are ordered thither from distant stations through- VIII out India.</p>
+<p>Time enough is in general allowed to provide extra camp equipage, and the medical officer takes care that his own department is complete.</p>
+<p>Ife makes indents on the engineer or the barrack department for doolies ; on the com­ missariat department for hearers and carriage; and on the nearest medical clepdt for instruments and medicines, special directions for which will be found in the Medical Code.</p>
+<p>BAGGAGE.—For his own personal use, an assistant-surgeon, entering upon bis first campaign, will find a single pole tent, nine feet square inside, with a verandah of three feet, and double kanats or walls, the best description.</p>
+<p>This gives perfect protection against heat and cold, wind and rain; is easily pitched and loaded, and is easily carried by a couple of camels.</p>
+<p>I think the regulation tent of twelve or fourteen feet square inside, with a four-feet verandah and outer walls, unnecessarily large, and so much more unwieldy, as not to be worth the great extra trouble attending it.</p>
+<p>When camels are procurable, a couple of camel trunks, a low legged charpay or bed to fit over the trunks, a good tarpaulin, a folding table and a chair, form the usual load for another camel, while the crockery, pots and pans, &amp;c., &amp;c., form a load for a Cooly, who carries them in a couple of baskets, called petarahs, suspended from the ends of a</p>
+<p>ADVICE TO OFFICERS VIII bamboo, called a bangy.</p>
+<p>With a horse, three camels and a Oooly, and a well regulated mess in his regiment, an officer is fit for any campaign, and few enter upon one with less baggage. 4. LINE OP MARCH.—Troops upon the march in India always start very early, so as to be at their journey’s end before 8 A .M ., or before the heat of the day is disagreeable. The reveillie sounds in the darkness of the night, at four, three, or even two in the morning, when every man starts to his feet, and before he has had time to dress, the tent is un­ laced, ready to be struck, and before the hour has expired, the whole canvas city is down, packed up, and fast upon the camels.</p>
+<p>Each regiment forms line upon the front of its own camp; and, when the advance is sounded, takes its place in the order of march.</p>
+<p>The surgeon falls in in rear of his regiment, along with the adjutant, closely fol­ lowed by his doolies.</p>
+<p>The baggage follows in rear of the whole force, and when that is large, the last camel has not left the old camp when the first, enters the new, the line of march being one continued stream of beasts of burden. Nor is there the least confusion on the march, nor delay in finding their position in the new camp. 5. CAMP.—Every regiment has its large distin­ guishing flag; every tent its perch stuck into the<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">1</a></sup> y S f y w in in d ia.</p>
+<p>1 : : l j i j always go forward in the aftern oon; and,before nine, VIII or at latest ten o’clock, the new camp is again com­ plete, in all the order and regularity o f the pre­ ceding day, with its streets and squares and bazars ; its baking ovens, and its shambles.</p>
+<p>The camp of a large army is a sight worth seeing, and may extend, from flank to flank, two or three miles, and with as much, or even more, regu­ larity and order than that of a city.</p>
+<p>Each regi­ ment occupies its place in front of the line, the tents for the soldiers first and those for the officers, one continuous street from right to left, the bag­ gage and bazars in rear.</p>
+<p>Fresh meat, fresh but­ ter, warm loaves and new laid eggs, are as easily got as in a cantonment.</p>
+<p>Tradesmen of all sorts ply their trades; cutlers, shoemakers, tinkers, blacksmiths, carpenters, tailors, corn dealers, cloth merchants, confectioners, jewellers and money­ changers ; in fact, all the necessaries, and many of the luxuries, of life, are procurable in every large camp. Nor are amusements wanting. After the fatigue of the march is over, in the afternoon, quoits, cricket, &amp;c., are practised.</p>
+<p>Some stroll out with their gun, and supply an extra dish of game to the mess-table, whilst others transfer the features of the landscape to their portfolios. Upon the line of march, it is remarkable that very little sickness takes place, and the Surgeons never have so little professionally to do. 1 3 0</p>
+<p>ADVICE TO OFFICERS V III 6. FOEEIGN SE1WICE.-A campaign, under the above circumstances, will appear mere feather-bed work; but affairs undergo a wonderful change on foreign service, and the tug of war is then felt in real earnest.</p>
+<p>Every idea of luxury and comfort must then be left behind, and a new regime must be sub­ mitted to, consistent with the nature of the country, the seat of war. On board ship, the utmost discom­ fort is to be expected; such a thing *as a cabin is entirely out of the question ; room on deck for a chair by day and a mattrass by night, and a seat at the dinner-table, is the utmost accommodation to be looked for.</p>
+<p>The deck, from stem to stern, is crowded with soldiers, and the very ship heels from side to side with the top weight. Government pay liberally on account of officers embarking on foreign service.</p>
+<p>They are not charged for passage, and their table expenses are also in a great measure paid by Government. Great confusion in embarking and disembarking, is almost unavoidable ; tents and stores are in the hurry mislaid, or unapproachable, and on landing are not to be found.</p>
+<p>Hence, exposure to the in­ tense heat of the sun by day and the comparative cold at night; to wind, and rain, and damp, and malaria; to hunger and thirst, and great bodily exertion and fatigue iu getting into position to meet the enemy.</p>
+<p>As the army advances into the interior, its difficulties probably increase.</p>
+<p>Car-</p>
+<p>JN INm'- i s k X L j riage may not be procurable, unless for a very y j j j limited quantity of essentials, and the means of transporting a tent out of the question.</p>
+<p>The country may be found desolate and deserted; the crops destroyed ; the cattle driven far beyond reach; the towns burnt to the ground; the roads broken up, and the bridges broken down ; the wells poisoned by putrid carcasses ; the means of subsistence— the rough rations of the commis­ sariat; and the bivouac the only alternative; and even that disturbed by midnight attacks along the line of outposts.</p>
+<p>7. DISCIPLINE.—-Military discipline is as rigidly adhered to, even in the presence of the enemy, as in a cantonment.</p>
+<p>I f a petty theft be committed by a camp follower, the thief, if caught,is immediately punished; if a soldier be detested plundering, he is liable to be flogged by a provost sergeant, upon the spot; if an officer be guilty of any gross breach of duty, he may be brought, before a court martial, and be cashiered; if even a Cooly be found dead in camp, a court of inquest is imme­ diately assembled, to ascertain the cause of his death.</p>
+<p>Even divine service is performed when the bugle may summon the congregation to dis­ perse, and stand to their arms; ar.d a funeral party may be hurried from the graves of their comrades that fell in battle., to meet the enemy in another battle equally destructive of life. 132 advice To officers 8. ROUTINE. — The amount o f official corre­ spondence on all matters of duty is in India very great, but on emergencies in the field these are not invariably exacted.</p>
+<p>Supplying the wants of the service is the first duty.</p>
+<p>Official adjustment of accounts the second!</p>
+<p>For example, when in medical charge of a brigade of troops at the out­ post of Sultanpote, Guile, I indented amongst other things fo r -------quinine, and the quantity was sanctioned by the Superintending-surgeon, though only a portion could be spared from the medical depot.</p>
+<p>I knew that there was plenty of quinine in the private dispensary at Cawnpore, ;uid ordered the remaining portion from it, and forwarded the bill to the proper authorities for payment, and it was paid. Again, on my assuming medical charge of the civil station of Gowhatty in Assam, I found scurvy epidemic amongst the prisoners, and that many had died of it.</p>
+<p>In the K assy a Hills, adjoining, limes are indigenous. bought them by the basketful, served them out as a daily ration to the prisoners, with the most bene­ ficial effect, and was reimbursed by the payment of the contingent bill.</p>
+<p>Again, after the capture if Rangoon, and before I had access to my hospital stores, cholera broke out in a very violent form, and I had most of my wants supplied from the commissariat on my simple receipt roughly written in camp.</p>
+<p>Had that department acted up to the strict order of duty, many days might have passed V III before I could have got the supplies, and dis­ astrous consequences might have ensued.</p>
+<p>After­ wards, when an extensive ruin was allotted as an hospital for the artillery, instead of making official indents for repairs, and pressing the already over­ worked barrack department to have done what they could not do for weeks, I borrowed a lot of tools, set all my dooly bearers to collect materials, engaged carpenters, bought what I could not find in the ruins of the town, and by personal superintendance, in a few days, made a comfortable hos­ pital.</p>
+<p>My own house I began on the 4th of May and took possession of it on the 12th of May, and I was better quartered than most, officers. surgeon who knows his duty is embarrassed by the dread of responsibility, and when the public stores are not available, he buys what be wants if he can, and his contingent bill, when forwarded through the proper channel, is paid.</p>
+<p>9. CONVEYANCE OP SICK,-T h e usual mode of conveying the sick and wounded is the same now as in the days of Clive, viz., by the dooly— a sort of bed, with four low logs and corded bottom, suspended on a bamboo pole, over which is fixed a waterproof top with dependant curtains; the patient reclining at full length.</p>
+<p>For the convey­ ance of a dooly six men called bearers are allowed; two in front and two in rear, the other two 134</p>
+<p>ADVICE TO OFFICERS kU-l^J y I j I relieving them alternately.</p>
+<p>When an army takes the field, one dooly is allowed for every hundred natives, and for every ten European soldiers; so that the hearers alone of a European regiment of 1000 strong amount to 600 men.</p>
+<p>I f the bearers were equal to their work and the doolies always serviceable, officers would not, complain of the dooly as a mode of transport, for it has the advantage of being waterproof and of forming a good bed in camp.</p>
+<p>But the system is notoriously inefficient.</p>
+<p>The doolies arc all sup­ plied by contract from the barrack department most rickety constructions, always breaking down and always undergoing repairs.</p>
+<p>Indeed it is the interest and the practice of the bearers to render them unserviceable, for a broken dooly is much easier carried than a sound one, with a wounded soldier m it.</p>
+<p>The heavers are men collected by the commissariat by a sort of press-gang or con* scriptive system-—men who never carried a dooly before, mere Coolies; and passed into the service to he discharged at the end of the campaign, their number, not their efficiency, being the chief object.</p>
+<p>1 have rarely found the bearers equal to their work, and have often been obliged to set apart two sets to one dooly, having the other conveyed on a cart.</p>
+<p>They are a troublesome, unmanageable set of men, at all times a great incumbrance to an army, and in a general action.</p>
+<p>in xndia.</p>
+<p>135 k J -l—i when most needed, they are too often dispersed y j [ J in search of plunder.</p>
+<p>They are told to look on the superintending surgeon as their commanding officer, and the regimental surgeon, who ought to have the control over them, with magisterial power to inflict corporal punishment for neglect of duty, finds his authority quite limited.</p>
+<p>Several great improvements upon the dooly have at various times been suggested to the au­ thorities |Hphfficer8 of experience, but the old rotten antiquated system is to this day adhered</p>
+<p>When lately at Sebastopol, 1 could not help admiring the transport system of the French army, and copied from it into the English army, the Cacolet and the Ambulance. The Cacolet is a sort of iron chair, folding up like the step of a coach, with arms, belts, and cushions, either for the sitting or the recumbent posture, one being fixed on each side of a mule, by which a brace of sick men are carried smartly along with ease and comfort to themselves and credit to the transport establishment.</p>
+<p>The ambulance is a large waggon on springs, and on four wheels drawn by four mules, capable of containing four patients in the recumbent posture in rear, and four or six in the sitting posture in front, with compartments under the front seats for medicine and instruments.</p>
+<p>The interior is fitted with four portable beds, two above two, that slide into</p>
+<p>A D V IC E TO O FFIC E R S V II! grooves arul admit of being pulled out in rear and carried like a hand-barrow to a distance to receive a wounded man, and again of being slid bodily into their places.</p>
+<p>It struck me forcibly that both of these modes of conveyance were admirably adapted for India, the Cacolet on the back of a camel and the Ambulance drawn by bullocks.</p>
+<p>There is another very essential article of which hospitals are much in want, and that is a pair of stout compact trunks with compartments for medicines and instruments, to be carried on a bangy by a Cooly.</p>
+<p>At present these essentials are stowed away in bulk in a pair of petarahs, o f all shapes and sizes, often made of basket work.</p>
+<p>These ought to be of sonic regulation pattern.</p>
+<p>Iron would be the best material, and Government could not supply such things so cheap or so efficient as by sending out from England a pair of such boxes for every regiment in India.</p>
+<p>The freight would cost nothing, as they could he filled with articles sent out for the public service. Much as the transport for the sick in the Crimea excels that in India, so much docs our tent system in India surpass the Crimean; and the Indian army may congratulate itself in being the best tented army in the world. 10. PREPARATIONS FOR A C TIO N .- T h e doo-</p>
+<p>IN IN»fA. lies are entrusted to the hospital sergeant, c r V U I havildar, whose duty it is to see the wounded brought to the rear immediately, lire best way of carrying the instruments and dressings, is to have them laid out in order in a dooly, to be distinguished from the rest by a couple of yards of bandage, tied to either end of the pole; a dozen or more rollers should be ready pre­ pared ; ligatures waxed, and cut into convenient lengths; the tourniquets made to run easy; the saws found not to lock; the knives and needles oiled ; the sponges washed and wet; chloroform and a bottle or two of port wine ; and last, and yet of most importance, a nmssuek, or sheepskin of good water.</p>
+<p>A few portable tourni­ quets should be distributed amongst the officers, with instructions how to apply them, in case of haemorrhage.</p>
+<p>An amputating table should not be forgotten, which can be stowed in a dooly. The young assistant will do well to wrap a pillow and a counterpane, a bottle of beer and a few bis­ cuits, up in a bundle, and stow them away in the dooly; he may have occasion to dine on the one, and to bivouac in the other, and think himself lucky in having them.</p>
+<p>To take care of others the ■ first thing is to take care of ones’self! It may appear ridiculous to warn him against the risk of losing his regiment in a dark night; but when many columns are moving at tire same 1 3 8</p>
+<p>ADVICE TO OFFICERS VIII time, some direct, some oblique, and some retro­ grade, and all at a rapid pace, a sharp look out is necessary to prevent losing one’s regiment; for, if once separated from it, it is no easy matter to find it again.</p>
+<p>11. POSITION OP SURGEONS.- During a gene­ ral action, the position of the medical officers is immediately in rear of their regiments, far enough away to be beyond the reach of round shot, and yet near enough to see the last graze.</p>
+<p>The surgeons of brigades generally' unite, and establish a joint hospital in rear of the centre regiment, thus affording the very great advan­ tage of mutual advice and assistance.</p>
+<p>Should the line advance, the surgeons advance with it; should it fall back, they fall back accordingly; should the rear be threatened, they must advance to the column ; or should the brigade be broken, they must take shelter under the nearest regi­ ment, or in the field hospital; for no guard is allowed to regimental hospitals, further than the band boys.</p>
+<p>Most operations are performed on the spot, either with or without chloroform. Wounded men, of all arms, that come their way, are to be attended to as readily as those of their own brigade, even the wounded men of the enemy. During the Punjaub campaign, wounded Seiks were to he found in most hospitals, receiving the same care as our own soldiers.</p>
+<p>It must be borne</p>
+<p>189 in mind, that more substantial dressing, and a VIII freer use of the suture are more necessary in the field than in a cantonment, so as to meet the pro­ bable failure of straps of plaister on the march,</p>
+<p>12. FIELD HOSPITAL.—The field hospital is gene­ rally placed about 500 yards in rear of the centre of the line, and is distinguished by a large red flag. A field surgeon, a medical Storekeeper, and a number of Assistant-surgeons, are attached to it ; and an ample supply of every article requisite for the sick and wounded. A strong mounted guard is allowed for its protection.</p>
+<p>After a general action, every exertion should be made to get the hospital tents pitched and the wounded collected and attended</p>
+<p>Should'an immediate advance he made in pursuit of the enemy, all the wounded should be sent to the field hospital, or should time not admit o f that, they must he left on the ground, sending information to the superintending surgeon, who will make arrangements for their care. 13. A STANDING CAMP.—But a general action is not the most trying part of a surgeon’s duty in an enemy’ s country.</p>
+<p>Circumstances and seasons may render long halts unavoidable; and the ease and in­ dolence, and suspense of a fixed position, becomes a very serious matter.</p>
+<p>Seeing no enemy, and yet not thinking it safe to go beyond the picquets; every day rife with its rumours of the approach of the enemy, next day to be contradicted; hoping from i 'lU advice to officers .VX&amp;^S VIII month to month for terms of peace, yet doomed to prolonged uncertainty.</p>
+<p>A ll standing camps become unhealthy generally from neglect in the conservancy department.</p>
+<p>The excitement that kept all well during active service, is now followed by its collapse ; suspense becomes burdensome; the soldier’s mind rusts like the sword in the scabbard, for want of exercise. Keeping it cheerful and healthy becomes burdensome, and a task that he neglects.</p>
+<p>“ Hope deferred maketh the heart sick;” men’s minds become morbid; the body sympathises with the mind, and in its turn be­ comes predisposed to disease and Cholera, D y ­ sentery or Fever becoming epidemic, may, in a few weeks, decimate the force.</p>
+<p>During eighteen months continuance of the late Burin esc war, the European troops were decimated three times, a rate of mortality equal to that of the Crimea.</p>
+<p>14, EXPOSURE OP SURGEONS.—A prevailing opinion exists that the medical officers in action are never exposed to the fire of the enemy, This is a great mistake; for in the returns of every battle, their names will be found in the lists o f killed or wounded.</p>
+<p>I myself have on different occasions seen men killed and wounded, within a few yards o f me; and at the capture of the Great Pagoda of Rangoon, two of my party standing round me, were wounded by musketry, whilst I was performing an amputation; yet, he-</p>
+<p>141 cause surgeons are put clown as non-combatants, y j[| they get no credit for such exposure.</p>
+<p>Even their attendance upon their patients, labouring under malignant contagious diseases, is not appreciated. No small share of moral courage is necessary to approach the bed side of a patient suffering from confluent small-pox, or typhus, or yellow fever, and administer to his wants.</p>
+<p>I have known offi­ cers who would have led their companies into action with the greatest heroism, shrink from the contagion of a sick room, and even dread coming in contact with a Doctor after such a visit, through fear of contagion.</p>
+<p>15. NEGLECT OF STOGEONS.-’Tis strange, but no less true, that the world is unjust to the medical profession; of all the most difficult.</p>
+<p>A soldier may sacrifice thousands of lives by his ignorance and incapacity, yet no tribunal awaits him. judge may pass the most unjust sentence, and be convicted o f having done so by his superior judges reversing his sentence; yet the world think nought the worse of him for his want of skill.</p>
+<p>Even in the Church, the greatest heresies are introduced, but the reverend apostate only becomes more popular, and rejoices in his converts; but if a physician makes a mistake, and prescribes a wrong medi­ cine, or an over-dose, or is unsuccessful in the reduction of a dislocation, or the union of a fractured limb, chough from no fault of his, hut 1 4 2</p>
+<p>ADVICE TO OFFICERS</p>
+<p>K J M^ J V III l’rom some hereditary taint in the patient’s consti­ tution, his professional character is materially inj tired ; probably he is prosecuted for damages, or arraigned for culpable homicide.</p>
+<p>Even our greatest generals have been neglectful of the service;, of their medical officers.</p>
+<p>How seldom do their names appear in a gazette ? and, even though mentioned, how seldom does that lead to honour or reward?</p>
+<p>Every surgeon in India, who has seen much service, has had the mortification o f seeing officers of the same stand­ ing, and of the same service as himself, promoted by brevet to the rank of major and lieutenant-colonel, probably with C.B. in addition, whilst the batta and the medal have been thought enough for him!</p>
+<p>Let us look over the medical list o f the Indian army consisting of nearly nine hundred officers, and we will find only two with C.B. attached to their names, and only one raised to the rank of Knight.</p>
+<p>Every public department has its honours and rewards, as the highest incentive to the effective performance of duty, and the higher these honours are in proportion to its importance.</p>
+<p>W ho will say that the restoration to health of the sick thousands of all armies is not an impor­ tant charge ? but how few are the rewards!</p>
+<p>The Surgeon’s sense of duty, and his philanthropy, are expected to do for him (and how seldom do they</p>
+<p>113 k X L j fiilf?) what promotion and royal honours do for his y j j j brother officer of the line.</p>
+<p>The fortunes of indi­ viduals are often influenced by accidents, and that of departments appears subject to the same laws; and I have often thought that it would have been better for the profession, had Marlborough or Wellington suffered the amputation of an arm or a limb upon the field o f battle, and under fire.</p>
+<p>The spirit of army discipline seems to he to place the Surgeons in a subordinate position in all public duty.</p>
+<p>When a medical officer is tried by court martial upon matters entirely medical, such a thing as one or two medical officers being members of the court, is unheard o t; and yet it would contribute greatly to the efficiency of such a court that they should form part o f it.</p>
+<p>Even in courts of inquest, where the opinion of the Surgeon is paramount, he must hold a place subordinate to a young ensign as president.</p>
+<p>Indeed, he is generally ordered to attend the court of inquest and give in his report for the comment of the young ensign.</p>
+<p>Even in the article of dress, army surgeons have been treated with indignity.</p>
+<p>About four years ago, Assistant-surgeons wore the dress of lieutenant, and Surgeons that of captain of the regiment to which they were posted.</p>
+<p>But as the occasional change o f regiments entailed the ex­ pense o f a change c f uniform, it was ordered that</p>
+<p>ADVICE TO OFFICERS</p>
+<p>O J L j y [ J f the medical officers should have one standing uni­ form in all regiments.</p>
+<p>This was a move in the right direction; but it was done, as usual, in a humiliating w ay! by stripping off their lace and facings and reducing their dress below the re­ spectability of a staff’ sergeant.</p>
+<p>No soldier can be indifferent as to his dress.</p>
+<p>The French army can give us good examples in it.</p>
+<p>The time was, when Divinity, Law and Physic stood on the same pedestal on the world’s Acro­ polis ; hut the latter has been shuffled off into the streets.</p>
+<p>Y et an unprejudiced examination will show that their fortunes are in inverse ratio to their deserts.</p>
+<p>W e have in these late days seen medicine confer the greatest blessings on suffering humanity that man can confer upon man; viz., surgical operation without pain, and parturition without consciousness, and we have seen the dis­ coverer of that blessing still unhonoured beyond his profession; but we are not aware that law and divinity have made corresponding improvements: that the crooked path to justice has been made more straight, or that the morality of the world has made any remarkable advances.</p>
+<p>In the days of ancient Greece—in the days of Machaon, Hippo­ crates and JEsculapius, such men were treated ns guardian angels, when pestilence was monthly decimating the population; they were raised to the highest honours when alive, and worshipped</p>
+<p>115 as gods when dead.</p>
+<p>W e are proud to imitate y j j j these refined people in most of their manners and customs, but on a 'subject which all men hold most sacred, the health of our armies, we haggle with the profession as if we were bar­ gaining for haberdashery or horse power.</p>
+<p>It is not so h</p>
+<p>’ ' French Army neither of the present</p>
+<p>Oi ;ne First Napoleon.</p>
+<p>Divinity and Law have their numerous repre­ sentatives in the Councils of the land who watch over their interests with a jealous eye, and pre­ serve their status in society; but Medicine has no representative either in Parliament or in the Court of Directors, and till it has, there seems no hope of its position being restored to it.</p>
+<p>I make these remarks with no disrespectful feelings towards our Honourable Masters ; for if I had my career to begin again, I should wish for no bcttdr field than entering their service as an Assistant-surgeon, in hopes of seeing it raised from its present degraded position. My present object is the improvement of that service, in which I have spent the best years of my life; and if 1 have probed old sores rather deeply, and applied the cautery somewhat freely, it is only in accordance with the precepts of the profession, that must often give pain in order to cure. 1 46</p>
+<p>ADVICE TO OFFICERS</p>
+<p>C H A P TE R LX.</p>
+<p>1. ECONOMY OE EUROPEANS. - HOUSES. - Those of Bengal are of the Grecian style of archi­ tecture, large, airy, elegant, commodious, and self contained; with numerous office houses detached; the whole inclosed with a mud wall, the area of which is called by the name compound.</p>
+<p>They are built of burnt brick and mortar, plastered out­ side as well as inside; the roofs flat, with a ter­ race upon the top convenient for walking on ; the floors either paved with marble, or made of a composition of lime and pounded brick, hard as stone, called puckah; the floors covered with finely woven grass mats, stretched smoothly; the windows all glazed with an internal shutter of Venetians; the ceiling, with the timbers all ex­ posed, in order to detect the inroads of the white ants, and admit of their being easily replaced when destroyed.</p>
+<p>It is somewhat unaccountable that the roofs of houses in India, especially of govern­ ment buildings, are not arched and alcoved, as in the Italian style; the original cost would not be much more, the expense of keeping them in repair</p>
+<p>1 4 7 would be trifling, their duration would be infinitely greater, and the immense sums spent in the annual renewal of timber would be saved.</p>
+<p>In the interior of the country houses are gene­ rally built of sun-burnt bricks cemented, and plastered with mud, and whitewashed, with a ceiling made of a curtain stretched neatly enough overhead, and a roof of thatch.</p>
+<p>This style is known by the name of Bungalow.</p>
+<p>In Assam and in Burmah the houses are constructed o f large timbers, let into the ground, on which the roof is supported; the walls made of mats tied, to the timbers; the floors planked and raised four or six feet above the ground, with a free ventilation underneath.</p>
+<p>This construction is well adapted to prevent damp, and as earthquakes are prevalent they suffer no damage when more substantial fabrics are injured or thrown down.</p>
+<p>There are no bells in any houses, but when any thing is wanted, the person cries out, qui Me, and a ser­ vant appears</p>
+<p>Bolts and bars, and door knockers, are also unknown, but a porter sleeps at the door and, when awoke, receives messages.</p>
+<p>Houses are generally built with their front to the north and in so far as the sun is concerned, this is, no doubt, the best.</p>
+<p>In the hot weather, the sun passes from east to west in au arch almost vertical, the northern and southern aspects are sheltered from the direct rays, and the ends only</p>
+<p><em>Scan pages 135–159 of the <a href="https://www.indianculture.gov.in/rare-books/title=Advice_to_Officers_in_India/nid=240921">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p140-1">
+<p>place for its pole, all laid off by line and compass the evening before, by the quartermasters o f corps, who&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Introduction">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Introduction
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Chapter II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Chapter II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

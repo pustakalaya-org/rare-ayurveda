@@ -1,0 +1,620 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-240921-text/contents.html">
+<link rel="prev" href="advice-to-officers-in-india.html">
+<link rel="next" href="introduction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Contents - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Contents
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Advice to Officers in India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advice-to-officers-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Advice to Officers in India
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Contents
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="contents.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Chapter I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advice-to-officers-in-india-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Advice to Officers in India (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="contents">Contents<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h1>
+<h2 id="contents_1">Contents<a class="headerlink" href="#contents_1" title="Permanent link">&para;</a></h2>
+<p>li. Exposure of Surgeons.</p>
+<p>CHAPTER IX. 1. Economy of Europeans.—Houses.</p>
+<p>2. Subterra­ nean Chambers.</p>
+<p>3. Effects of Closed Doors. Shrubberies.</p>
+<p>5. Furniture,</p>
+<p>0. Punkahs. Thermnntidotes. 8. Tatties. 9. Eire and Lights. 10. Clothing. 11. Bathing. 12. Diet. 13. Fruits and Vegetables.</p>
+<p>14. Drinks.</p>
+<p>15. Ice. Smoking.</p>
+<p>17. Exercise.</p>
+<p>18. Amusements. Domestic. Plague. 20. Wild Animals. 21. Earth­ quakes.</p>
+<p>22. Storms and Inundations.</p>
+<p>23. Fa­ mines.</p>
+<p>24. Assassination.</p>
+<p>25. Accidents and Offences.—Lightning.</p>
+<p>CHAPTER X. 1. Civil Stations. 2. Duty and Pay of Civil Surgeons. 3. Prisoners and Jails.</p>
+<p>4. Native Character. 5. Education.</p>
+<p>6, Seclusion of Females. Worship. 8 Conversion. 9. Easy Circumstance*. 10. March of Intellect.</p>
+<p>11. Houses.</p>
+<p>12. Cloth­ ing. 13. Diet. 14. Impure Water. 15. Battling. 16. Exposure of the Dying. 17. Eunuchism. 18. Coolinism.</p>
+<p>19. Widowism.</p>
+<p>20. Polygamy.</p>
+<p>CHAPTER XI. 1. Diseases in General.</p>
+<p>2. Catarrh.</p>
+<p>3. Calculus. 4. Goitre.</p>
+<p>5. Elephantiasis,</p>
+<p>6. Leprosy.</p>
+<p>7. Cho* lera,</p>
+<p>8. Scurvy.</p>
+<p>9. Mahamurry.</p>
+<p>10. Predis­ posing Causes of Disease.</p>
+<p>11. Malaria. Marshes'.</p>
+<p>13. Rico Fields.</p>
+<p>14. Tanks, Pools, and Drains.</p>
+<p>15. Floating Corpses</p>
+<p>. 214 . vx&amp;y Xli</p>
+<p>CONTENTS.</p>
+<p>CHAPTER X II.</p>
+<p>Page. 1, Sanitaria.</p>
+<p>2. The Sick Room.</p>
+<p>3. Mental Affectione.</p>
+<p>4. Love of Change.</p>
+<p>5. Medical Certifi­ cates.</p>
+<p>6. Hill Stations of Bengal.</p>
+<p>7. Scenery o f the Himalayah. 8. Climate. 9. Darjiling. 10.</p>
+<p>Nuinee-thai.</p>
+<p>11. Almorah.</p>
+<p>12. Miseourie and</p>
+<p>Landour. 13. Simlah, Subathoo, &amp;c. 14. Murree.</p>
+<p>CHAPTER X III. 1. Neilgherry Hills.</p>
+<p>2. Ootacamund.</p>
+<p>3. The Lake.</p>
+<p>4. Routes to Ooty.</p>
+<p>8. Climate.</p>
+<p>0. Coonoor.</p>
+<p>Kotagherry.</p>
+<p>8. Jackatnlla.</p>
+<p>9. Malmbleshwur</p>
+<p>Hills.</p>
+<p>10. Defects of Hill Climates.</p>
+<p>.265</p>
+<p>CHAPTER X IV. 1. Loave to Sea— Forms. 2. Precautions.</p>
+<p>3. Penang.</p>
+<p>4. Malacca.</p>
+<p>5. Singapore.</p>
+<p>6. Java.</p>
+<p>7. Macao.</p>
+<p>8. Hong Kong.</p>
+<p>CHAPTER X V. 1. Ceylon and Mauritius.</p>
+<p>2. Mauritius.</p>
+<p>3. Cape o f Good Hope.</p>
+<p>4. Climate and Seasons.</p>
+<p>Cape Town.</p>
+<p>6. Wyuberg.</p>
+<p>7. Green Point. 8.</p>
+<p>Kalk Bay.</p>
+<p>9. Australia.</p>
+<p>10. Syria</p>
+<p>. 289</p>
+<p>CHAPTER X V I. 1. The Rail, the Surf, and the Breakwater at</p>
+<p>A D V I C E O F F I C E R S</p>
+<p>I N D I A.</p>
+<p>C H A P T E R I.</p>
+<p>1. AN OUTLINE OF INDIA.—Though every one I knows that India is the brightest gem in the British Crown, and the most important colony on the surface of the globe, yet few young officers arrive in the country with correct ideas of its geographical extent; the amount of its population; the quantity of its resources; the variety of its climate and seasons; or the strength of its army and navy.</p>
+<p>Its length from north to south, viz., from Peshawur to Cape Comorin, is about 1500 geogra­ phical miles, and its breadth from the Kybur Pass to Suddya in Assam about the same distance. Its population is computed at 150 millions (about double the population of Russia); its revenue at</p>
+<p>ADVICE TO OFFICERS 1 30 millions; its army at 400,000 m en; its navy of ships equipped for war, at 40 ; and its Euro­ pean officers nearly as follows :—</p>
+<p>Officers of the Line</p>
+<p>6000</p>
+<p>600</p>
+<p>160</p>
+<p>Surgeons</p>
+<p>662</p>
+<p>260</p>
+<p>8082</p>
+<p>Its inhabitants are of all shades of colour from the sombre to the fair o f all stamina fi om the most slender to the most athletic ; and of all fea­ tures from the hideous to the most handsome specimens of human nature. At the extreme east — at Singapore— we hnd the coarse, rugged, bony features of the Chinese.</p>
+<p>Proceeding westwards, we find the countenance rounding off through the Malays, the Burmese, and the Assamese, till it arrives at the utmost pitch of elegant form and feature, and effeminacy in the Bengali.</p>
+<p>Turning to the north-west, we find the mould expanding, the stature lengthening by degrees, and attaining the very beau ideal of manly form and feature, in the RohiUa.</p>
+<p>Crossing the Sutlej, we find in the Seikh, men of still further strength and stature, but with less polish; and on entering Afghan­ istan, still further development of muscle, though with reduced stature and less refinement; fit companions for horses and camels; beasts of but den I as -well as stalwart men.</p>
+<p>Its climate and seasons embrace all varieties, from the tropics to the arctic regions ; from the pestiferous savannahs to the most healthy hills.</p>
+<p>The face o f the country is diversified by the most extensive plains and the loftiest mountains in the world; intersected by the mightiest navigable rivers ; with a fertility unknown in temperate countries; where vege­ tation is never suspended; but a series of crops innumerable double upon one another from one end of the year to another.</p>
+<p>2, GOVERNMENT. — The Government of this mighty empire may be classed under two different heads: viz., the home authorities, and those resident in India.</p>
+<p>Under the former are placed the Board of Control and the Court of Directors; under the latter, the Governor-General of India, the Governors of Bengal, of Madras, of Bombay, of Agra, of the Punjaub, of Oude, and of the Straits of Malacca; each of these delegating his authority, viz., the collection of the revenue and the preservation of the peace, to innumerable commissioners, collectors, judges and magistrates, and downwards through the native grades to the peon or policeman of a village. 3. CIVIL AND MILITARY ESTABLISHMENTS. — The armies of the three presidencies of Bengal, Madras and Bombay are as distinct as their go-</p>
+<p>ADVICE TO OFFICERS I veri.ments, and differ nearly as widely as if they belonged to different kingdoms.</p>
+<p>Each presi­ dency has its own commander-in-chief, its own grade of promotion, its own dress, its own code of laws and regulations; even its own language ; and unless on the frontier, or on general field service, the armies do not come in contact, nor interchange duties.</p>
+<p>The European officers are picked men who enter the service as a profession for life, with honours and preferment held out as rewards for professional zeal and talent.</p>
+<p>4. QUALIFICATIONS AND APPOINTMENTS.— All appointments to the Service were, till lately, made either by the Board of Control or the Direct­ ors.</p>
+<p>A t certain seasons of the year, an estimate was made of the probable vacancies.</p>
+<p>These were portioned out amongst the Home Authorities, who selected their own candidates. Those destined for the Civil Service had to undergo an efficient preparatory education at Haileybury, those, for the military at Addiscombe.</p>
+<p>Chaplains had to receive their license from Oxford or Cambridge, whilst Assistant-surgeons had to receive their diploma from the royal colleges of London, Edin­ burgh, or Dublin.</p>
+<p>Lately these rules have un­ dergone great changes ; Haileybury is now abol­ ished as a preparatory college, and the wants of the Civil Service are supplied by public competition; candidates, educated wherever they please, presenting themselves at certain times before a BSaril 1 of Examiners assembled on purpose, and if found duly qualified, they are passed into the Service. A ll medical appointments are now filled up in the same way by a medical board of examiners; but all other appointments remain subject to tin; old mode of nomination.</p>
+<p>The examination for medical appointments takes place at the India House in July and January ; and all information respecting particulars can be got from the secre­ tary in the military department at the India House.</p>
+<p>Besides the professional qualifications required, young officers cannot be too careful to improve themselves in education, in the most comprehen­ sive sense of the word.</p>
+<p>I am of opinion, that general education is too much neglected, and that cadets are too apt to he satisfied with having passed their curriculum without caring much for anything more.</p>
+<p>To write a good hand; a good essay ; to he a good accountant, or a good mathe­ matician ; to play a piece of music, or paint a good picture, are no mean accomplishments. Besides, it will be very desirable to have a favourite pur­ suit to follow when they have nothing else to do. All officers in India may expect to be much left to themselves, to be cast entirely upon their own resources; and happiest are they who have some pleasant hobby to mount independent of the world, *</p>
+<p>ADVICE TO OFFICEKS 1 and' can take a quiet canter along the monotonous high-ways and bye-ways of tropical existence. But the possession of a hobby is not enough; they ought tc&gt; he able to physic their own horses and dogs; to superintend the construction of their own houses and baggage carts; to know how to man­ age a farm-yard and a garden ; how to cook their own dinner; brew their own ale; how to ride and how to drive; how to shoot and how to sail; how to calculate their pay in vulgar and decimal frac­ tions; and how to balance the debit and credit side of their accounts to the utmost farthing.</p>
+<p>The cadet, after having passed a creditable examina­ tion as a young soldier, may therefore find he has still a great deal to learn.</p>
+<p>I f an assistant-surgeon, he must be prepared to practice Ids profession in the most comprehensive sense o f the word : no distinction is made between medicine and surgery.</p>
+<p>Every medical officer must act in either capacity, as circumstances de­ mand, (which is more reasonable after all than drawing a line between two branches which can­ not be separated), and perform the duty of aurist, oculist, accoucheur, chemist, and medical jurist, as occasion presents itself.</p>
+<p>A cadet cannot enter the service before sixteen, years of age, nor after twenty-two.</p>
+<p>An assistant-surgeon before twenty-two years, nor after twenty-eight. A civilian before eighteen,nor after twenty-three. I A chaplain before being two years in orders, nor after forty.</p>
+<p>PHOTOGRAPHY,— I would strongly recom­ mend every assistant-surgeon to make himself master of photography in all its branches, on paper, on plate glass, and on metallic plates. have practised it for many years, and know of no extra professional pursuit that will more icp.iy him for all the expense and trouble (and both are very considerable) than this fascinating study — especially the new process by Collodion for the stereoscope.</p>
+<p>During the course of his service in India, he may make such a faithful collection of representations of man and animals, of architec­ ture and landscape, that would be a welcome con­ tribution to any museum.</p>
+<p>The camera should be made of good substantial mahogany, clamped with brass, made to stand extremes of heat. The flimsy, folding portable cameras, made light for Indian use, soon become useless.</p>
+<p>It is a great mistake to make things light and portable for Indian use, as |f the owner himself had to carry them.</p>
+<p>Carriage for every piece of apparatus is cheap, safe, and abundant.</p>
+<p>French paper, Canson fibres is the best, and does not get damaged by damp so soon as English paper.</p>
+<p>MEDICAL LIST.-The present strength of the</p>
+<p>Of these, the first 22 arc Bengal list is 414.</p>
+<p>ADVICE TO OFFICERS l Called senior-surgeons; the next 120, surgeons; and the remainder, assistant-surgeons.</p>
+<p>O f the senior-surgeons, the first 3 compose the medical board, and are styled physician-general, surgeongeneral, and inspector-general.</p>
+<p>The next 12 are denominated superintending-surgeons, one of whom is posted to a division of the army, and to whom is intrusted the superintendence of the medical duties; the remaining senior-surgeons and the surgeons are posted to regiments and staff’ appointments.</p>
+<p>By far the majority of the assistant-surgeons have independent charges of their own, being qualified to hold regimental and civil stations after having been two years in India, and having passed a colloquial examination in Hindostanee. LIST OK MEDICAL OFFICERS BY LATEST CENSUS.</p>
+<p>ij Service or Promotion, Medical Establiniments.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">2</a></sup> x g X</p>
+<p>Senior Surgeons as Majors.</p>
+<p>Surgeons as Captains.</p>
+<p>Assistant Surgeons as Lieutenants.</p>
+<p>Promotion from assistant to surgeon is regu­ lated by seniority alone.</p>
+<p>All surgeons o f thirty years’ standing are promoted to be senior sur­ geons, but the offices of superintending surgeon and member of the Board were, in 1842, declared staff appointments, to which seniority gave no claim ; however, with a few exceptions, these hav&lt; been filled up by seniority.</p>
+<p>It is somewhat re­ markable, that promotion to the rank of Senior surgeon is but an empty name, for by G. O. it “ confers no claim whatever to superior allow­ ances, and will make no change whatever in the nature of their employment.”</p>
+<p>They get the rank of major at thirty years’ service, hut no corres­ ponding increase of pay.</p>
+<p>In my opinion, this restriction is calculated to injure the public ser­ vice most materially.</p>
+<p>An increase of pay, after having served 16 years as surgeon, was urgently calledfor. No surgeon can calculate upon anyfuture increase of emolument n ow ; and large numbers discouraged by this invidious distinction, retire from the service in the prime of life, when their skill and experience are of the greatest value to the state, and the higher duties of the profession •are carried on by the aged and the infirm, or by</p>
+<p>ADVICE XO OFFICERS 1 men tied to the service by large debts or large families.</p>
+<p>RANK—Previous to embarkation, the assist­ ant-surgeon must take the oath of allegiance to the hast India Company at the India House j and then he will receive a certificate of his appoint­ ment to one or other Presidency, for which he will have to pay £5.</p>
+<p>Some months after his arrival in India, he will be presented with two commis­ sions j one signed by the Governor General and Council, confirming him in the Company’s army; the other by the Commander-in-chief, conferring upon him the same privileges in the royal army in India.</p>
+<p>The fees upon these two commissions amount to about £4.</p>
+<p>Formerly, the rank o f all Company’s officers was limited to India and to the eastward of the Cape of Good H ope; but in Europe, and westward of the Cape, it was null and void, and a major, a colonel, or a general returning home, became a ■simple layman.</p>
+<p>O f late, this invidious anomaly was abolished, and the Company’s officers are allowed to rank on the same grounds with those of the royal army all over the world.</p>
+<p>They are thus qualified for entering the royal army. 8. MEDICAL BOARD,—The highest grade in the Medical Service is the Medical Board, composed o f the three senior surgeons on the list, with a secretary, who is either a surgeon or an assistant. 1 Members of the Board are obliged to vacate office after having held their appointments five years, hut superintending surgeons are not so restricted. Their duties are to superintend the whole medical department; to receive health reports; to check supplies; and t» make such suggestions for th ‘ health of the army as they may think proper ; in fact, their duties are almost executive.</p>
+<p>They are allowed no exercise of patronage; they may re­ commend, medical officers to the favourable consi­ deration of Government; but all nominations are made either by the Governor-General, the Deputy Governor, or the Commander-in-chief.</p>
+<p>Their in­ fluence in their own department is, therefore, very circumscribed, and the Board has become a refuge for the three longest livers, rather than a college of health, omnipotent over their profession.</p>
+<p>9. SUPERINTENDING SURGEON.-The grade o f superintending surgeon (as has been before men­ tioned) was, in 1842, abolished, as a step between that of surgeon and the Board.</p>
+<p>The office is con­ sidered that of u staff appointment, to which any one of any standing is eligible to be nominated* However, the twelve seniors have hitherto held office, one being attached to each division of the army*</p>
+<p>The duty of superintending surgeon is to make an annual inspection of all the hospitals in</p>
+<p>ADVICE TO OFFICEBS I his division; to collect weekly, monthly, or quartorly’reports from the various medical offices ; to receive and pass indents for articles wanted for the public service; to give such directions to his subordinates respecting the treatment of the sick, as he deems proper; in short, he is comjnanding officer on medical matters, and commu­ nicates the results to the Medical Board. But fur­ ther than making temporary recommendations for the performance of duty, he is allowed no patron­ age.</p>
+<p>10. SURGEONS AND ASSISTANTS.- It is not possible to draw a distinction between the duties of surgeons and assistants, as both are for the most part independent of each other.</p>
+<p>In Euro­ pean regiments, every surgeon has two or three assistants under him, but by far the greater num­ ber of those enrolled as assistants hold independ­ ent charges quite as important as the surgeons. N o regiment of Native Infantry has more than one surgeon or an assistant, and the duties of all civil stations are entrusted to assistants.</p>
+<p>Most civil appointments must be given up on promo­ tion, or promotion must be given up to retain the appointment.</p>
+<p>Most staff appointments ale now open to assistant-surgeons.</p>
+<p>Numerous appoint­ ments, exclusively filled by surgeons, are now filled by assistants.</p>
+<p>In fact, the greater number of the prizes of the seniors have been withdraw n, I and the duties assigned to the juniors on greatly •reduced allowances. 11. SLOWNESS OP PROMOTION.—Of late years, in consequence of the annexation of Scinde, of the Punjaub and Pegu, large additions were made to all branches of the army, and almost every officer. received substantial steps of promotion.</p>
+<p>’Tis true that corresponding additions were made to the medical list.</p>
+<p>On one occasion twenty or thirty were added to the bottom of the list of assistant surgeons which benefitted nobody, and on another occasion, twelve were added to the bottom of the list of surgeons which benefitted the surgeons of that day nothing.</p>
+<p>The juniors alone reaped the advantages and got their promotion in thirteen years, whereas the surgeons who had served six­ teen and seventeen years as assistants, were over­ looked and got no corresponding promotion. deed the spirit of the times seems to he to lower the emoluments of the seniors and reduce the inducements to continue in the service, as the pagerness with which the fund annuities are taken up, amply demonstrates.</p>
+<p>The medical officers have again and again memo­ rialized against their grievances but to no purpose; they feel that they have been looked upon as a discontented troublesome set of men, and that they have been treated accordingly with neglect.</p>
+<p>ADVICE TO OFFICERS</p>
+<p>These remarks are penned with no desire to decfy the medical service of the Indian army, but with the best intentions o f pointing out circum­ stances that are calculated to lower it in the estimation of the world and to operate against its efficiency.</p>
+<p>They are written unbiassed by self . interest and unprejudiced by any feelings of re­ sentment, and in the hope that the still small voice uttered in this chapter may not be in vain.</p>
+<p>SUBORDINATE MEDICAL DEPARTMENT.- The “ Subordinate Medical Department” is prin­ cipally intended for European troops, and consists of Apothecaries and Stewards, the former for the compounding and distribution of medicines and minor surgical operations; the latter for the clothing and diet of the hospitals.</p>
+<p>Most of them are Europeans, some, the sons of European soldiers who have not had the benefit of an education in Europe.</p>
+<p>They enter the service as hospital ap­ prentices on the pay of thirteen rupees a month, after two years service they may be promoted to assistant apothecaries or assistant stewards on seventy rupees a month, and after about nine years spent in that grade, they are promoted with pay of 120 or 140 a month.</p>
+<p>To every European regiment there is an apothecary and a steward attached with one or more assistants, and an important part ot their duty is to write the i eiy numerous returns required from all such hospitals.</p>
+<p>13. NATIVE DOCTORS.—Every medical officer in I charge of native troops and jails, is assisted by one or two native doctors whose duty is to compound medicines mid see that they are taken; to attend the sick in the absence o f the surgeon} and perform the minor operations of surgery.</p>
+<p>Previous to 1835, these young men were educated at the Calcutta Medical School, superintended by the late Dr. John '1 ytler, and all expressly for the public service.</p>
+<p>About this time the above school was abolished and the New Medical College instituted in its stead.</p>
+<p>14. NEW MEDICAL COLLEGE.—This institution was founded in 1885 as an improvement upon the old Tytler school to supply the demands of the subordinate medical department and to diffuse European skill amongst the native community. At first, there were only three professors appointed to it, but these have from time to time been in­ creased in number, till the College is placed on a scale of efficiency equal to our Home Schools of Medicine.</p>
+<p>The professors now amount to twelve, al * members of the medical service; the students amount to about 240, and there is a magnificent new hospital attached, capable of containing two or three hundred patients.</p>
+<p>The prejudices of the natives against the taint of dead bodies has been overcome, and practical dissection is carried on at all seasons and with alacrity; degrees and J diplomas are granted, and the course or study is acknowledged by our English schools to qualify for English degrees.</p>
+<p>The students of highest at­ tainments, are styled sub-assistant surgeons, and are appointed to the numerous dispensaries estab­ lished in most large cities, or to minor civil sta­ tions ; during their course of study most of the Students receive subsistence from Government, at the rate of five or more rupees a month.</p>
+<p>Their education costs them nothing, and their pay as sub-assistant surgeons runs from two to three hundred rupees a month.</p>
+<p>A ll lectures are given in English, and the stu­ dents exhibit a degree of zeal and application and even of proficiency highly creditable to them. Having officiated for a year as lecturer in clinical medicine in the College, I have had the best means of judging of native talent guided by Euro­ pean tuition.</p>
+<p>In the provincial dispensaries, I have seen them perform the capital operations ot surgery with a degree of coolness, and self possession and dexterity worthy of all approbation.</p>
+<p>Several of the Calcutta students have highly distinguished themselves and taken high honours in our London schools, and one of their number . lately passed a successful examination for a com­ mission, and now is enrolled in the Bengal list oi assistant surgeons— Dr. Chuckerbutty.</p>
+<p>In all the principal cities of the Bengal Presidency there are dispensaries supported by Govern-1 ment, and placed under the medical charge of a sub-assistant-surgeon.</p>
+<p>By a recent return, I find that the following is the result for one half-year only, inclusive of the Punjaub :—</p>
+<p>Patients (out-door).</p>
+<p>127,778 resident</p>
+<p>4,719</p>
+<p>Surgical operations</p>
+<p>1,127</p>
+<p>It is remarkable, that the natives generally have a great aversion to vaccination, and prefer the old mode of inoculation; for I believe this is still allowed, without any infringement of the law, as it would be if practised in England.</p>
+<p>15. NATIVE SKILL.—-The healing art has been practiced from time immemorial, amongst the na­ tives, by self taught practitioners, and their pre­ cepts have been handed down from generation to generation as a valuable inheritance to their children.</p>
+<p>Every village has its doctor, and every village doctor has his thousand cures for all the ills that flesh is heir to.</p>
+<p>Many of their remedies are worthy of a place in our more enlightened codes, and have indeed been adopted, and their success in surgery in cases of cataract and calculus is wonderful, considering then ignorance of anat­ omy.</p>
+<p>Of course superstition, charms and philters form a large portion of their treatment. 16. MEDICAL LITERATURE.-T h is , like other branches of periodical literature in India, has X V .w X fg</p>
+<p>ADVICE TO OFFICERS 1 hitherto not been of that healthy progressive cha­ racter peculiar to temperate climates where its contributors have fixed abodes and are dependent in a great measure upon the position they can occupy in public journals ; Calcutta once had a medical society with a numerous list of subscribers and a very creditable series of transactions, but, like most other societies it declined with the demise o f its original members and long has ceased to exist. Since then, various journals conducted by indivi­ dual enterprise have followed, but even these died prematurely.</p>
+<p>Lately a valuable new journal, called the Indian Annals of Medicine, published half-yearly, has been established in Calcutta, and is at present the only representative of the profession in Bengal, its pages being occasionally enriched by official communications sent to and presented by the Medical Board.</p>
+<p>About 20 years ago, the Supreme Government called upon the medical service for topographical reports of their respective charges holding out patronage and promotion to distinguished con­ tributors.</p>
+<p>Contrary to what was expected, com­ paratively few came forward, and not more than half a dozen treatises met with approbation, the first of the series being the topography of Calcutta, by Dr. Martin.</p>
+<p>These were published at very considerable expense by Government, and dis­ tributed throughout the public offices of the presidency, and my topography of Assam was one of I that number, but I fear the rewards bestowed on such successful candidates, were not such as to encourage the Service generally to go and do likewise.</p>
+<p>When men win prizes in the race of competition and receive nothing but the ordinary rations served out to those who never entered the lists, it is not encouraging towards the performance of extra professional services, and the Government is a loser by the neglect.</p>
+<p>The medical department as a body yield to none in a well grounded education, and a diversity of talent well fitted to advance the cause of science in all its departments, but where extra professional labours are required, and satis­ factorily complied with, some adequate remunera­ tion is necessary to insure a continuation of them.</p>
+<p>17. MEDICAL ETIQUETTE.—A very good feeling generally prevails throughout the profession, re­ markably contrasting with the fierce rivalry and wrangling so often seen at home. Medical etiquette forbids the surgeon of one corps attending the officers or families o f another corps without the knowledge and consent of its surgeon.</p>
+<p>Officers who do not wish to give offence to their appointed medical attendant, will always express to him their wishes if they want the opinion o f another surgeon, and a ready compliance will always he found, and a consultation the result. At the same time it must be borne in mind that it is the duty of any surgeon</p>
+<p>ADVICE TO OFFICERS 1 to visit any patient on any emergency when called on to do so, transferring the case afterwards to the surgeon of the corps that the sick officer belongs</p>
+<p>18. DUELLING.—This has now become an obso­ lete practice.</p>
+<p>The world and the legislature have put it down, officers have seen the folly, the barba rity of the old mode of demanding satisfac tion, and a duel is now a much rarer occurrence than a deliberate murder. It is now a branch of military law (to fight a duel.</p>
+<p>In all cases, both principal and seconds must undergo the ordeal of a court martial, involving the risk of loss of commission, and in fatal cases the risk of being indicted for manslaughter or murder.</p>
+<p>N or are insults and outrages more frequent from the suppression of the duello; on the contrary, I believe they are reduced in number; nor is the vindication of insulted honour the less, but satisfaction is obtained by other measures.</p>
+<p>IV hen an insult is offered, the usual course to follow is to leave the spot immediately and without altercation, and either by letter or the medium of a friend, to demand explanation and apology.</p>
+<p>In most cases, this is complied with, but if it is not, then the alternative is to make a public complaint to the comm mding officer and leave the affair in his hands.</p>
+<p>To take no measures to obtain reparation for insulted honour, subjects the officer insulted to the ordeal o f a court martial.</p>
+<p><em>Scan pages 11–32 of the <a href="https://www.indianculture.gov.in/rare-books/title=Advice_to_Officers_in_India/nid=240921">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>Members of Board . .. Superintending Surgeons. Surgeons.</p>
+<p>. 126 Assistant</p>
+<p>Sur­ geons.</p>
+<p>. 274</p>
+<p>171&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>I</p>
+<p>247_ _ 201</p>
+<p>Total, 862. Members of the Medical Board rank as Brigadier</p>
+<p>General.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="advice-to-officers-in-india.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Advice to Officers in India">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Advice to Officers in India
+</div>
+</div>
+</a>
+<a href="introduction.html" class="md-footer__link md-footer__link--next" aria-label="Next: Introduction">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Introduction
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

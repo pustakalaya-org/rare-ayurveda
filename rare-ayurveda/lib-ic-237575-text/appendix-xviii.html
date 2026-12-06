@@ -1,0 +1,693 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-237575-text/appendix-xviii.html">
+<link rel="prev" href="appendix-xvii-a.html">
+<link rel="next" href="appendix-xix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX XVIII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-xviii_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX XVIII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Report on Indian Labour Emigrating to Ceylon and Malaya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-indian-labour-emigrating-to-ceylon-and-malaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT ON INDIAN LABOUR EMIGRATING TO CEYLON AND MALAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-on-indian-labour-emigrating-to-ceylon-and-malaya-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+REPORT ON INDIAN LABOUR EMIGRATING TO CEYLON AND MALAYA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-malay-peninsula.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART II. – MALAY PENINSULA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III-A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V (d)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V (e)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V (f)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-vi-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VI (b)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices-to-part-ii-malaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES TO PART II-MALAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (a)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (c)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (f)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xv-g.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XV (g)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xvi-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVI (a)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xvi-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVI (b)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xvii-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVII (a)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX XVIII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-xviii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX XVIII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-xviii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-xviii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XVIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-xviii">APPENDIX XVIII<a class="headerlink" href="#appendix-xviii" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-xviii_1">APPENDIX XVIII<a class="headerlink" href="#appendix-xviii_1" title="Permanent link">&para;</a></h2>
+<p>(See paragraph 43 of Malaya Report.)</p>
+<p>Supplement to the Federated Malay States Government Gazette of Friday, the</p>
+<p>8th of December 1916.</p>
+<p>Tuesday, 12th December 1916.</p>
+<p>The following notifications are, by direction of the Ohief Secretary to Government, published for general information.</p>
+<p>M. S. H. McAsthub,</p>
+<p>Under Secretary, F.M.S.</p>
+<p>THE LABOUR CODE, 1912. No. 3904.—In pursuance of the powers vested in him by sections 5, 75, 199 and 258 of"The Labour Code, 1912," the Chief Secretary to Government hereby makes the following rules under the said Enactment in substitution for the rules published in Notification No. 3147 in the Gazette of the 6th December 1912, which are hereby cancelled</p>
+<p>1. "Controller" means the Controller of Labour appointed under section 5 of the Enactment and, subject to the limitations which may from time to time be prescribed under the said section, includes Deputy Controllers of Labour and Assistant Controllers of Labour appointed under the said section. appointed under the said section.
+“Depôt” means a depôt established under section 8 of the Enactment.
+“The Enactment” means “The Labour Code, 1912.”
+“Medical Officer” has the meaning ass</p>
+<p>2. Port Swettenham is prescribed to be a port at which all classes of immigrant ships may call. 3. No person shall communicate or attempt to communicate with a tongkang or lighter in which immigrants are being disembarked under the provisions of Part II of "The Labour Code. 1912," or with the immigrants who are being conveyed therein.
+4. The depôts shall be used primarily for the accommodation of immigrants who have received a free passage from India provided from the Indian</p>
+<p>5. No person shall without the written permission of the Controllor enter or attempt to enter a depôt or communicate or attempt to communicate with any immigrant detained therein.</p>
+<p>6. Any immigrant detained in a depôt who shall be found to be suffering from any infections or contagious disease may be sent to a hospital or quarantine station.</p>
+<p>7. Any employer, or any person acting on behalf of an employer, who removes any immigrant from a depôt shall if so required by the officer in charge of the depôt sign at the time of such removal an acknowledgment that such an immigrant has been so removed.</p>
+<p>8. The Controller may refuse to re-admit to a depôt any immigrant who has been removed therefrom by an employer or by any person acting on behalf of an employer.</p>
+<p>9. Immigrants detained in a depôt will be provided with food. No immigrant will be permitted to bring food into a depôt.</p>
+<p>HOUSE ACCOMMODATION.</p>
+<p>10. House accommodation shall not be deemed to fulfil reasonable sanitary requirements if each married couple is not provided with a separate room nor if more than three adults are accommodated in a standard room of which the floor measures 10 feet by 10 feet.</p>
+<p>HOSPITAL ACCOMMODATION. 11. New hospitals shall be erected in open clearings as far removed as possible from jungleand swamps. A space of not less than 200 feet all round all hospitals shall be kept clear ofjungle. No cultivation of any kind sh sanitary condition of such hospital.</p>
+<p>12. The accommodation for the number of patients for which accommodation is from time to time required by order of the Controller to be made shall be in a proportion of not less than three beds for every 200 labourers employed on the estate, exclusive of the provision requiredto be made under rule 14, and may be in such higher proportion, not exceeding eight beds for every 100 labourers, as the Controller shall direct, and shall, unless the sanction of the Controller is obtained to the contrary, consist of buildings of a permanent character.</p>
+<p>13. Separate accommodation to the satisfaction of the Medical Officer shall be provided for females, and separate accommodation shall also be provided if the Controller so directs for patients of any particular nationality or race.</p>
+<p>14. A separate additional ward or wards shall be kept for use in special cases (e.g., for dysentery and diarrhoea cases); each such separate ward shall be not less than 22 feet wide and shall provide accommodation to the extent of one bed for every 100 labourers employed on the estate.</p>
+<p>15. Unless special sanction in writing from the Controller has been obtained wards must be constructed in accordance with approved type plans, copies of which may be obtained from the Medical Officer. 16. A bed shall be provided for each patient, and the minimum superficial area allowed for each bed in ordinary wards shall be 60 square feet. In the wards for use in special cases it shall be 90 square feet.</p>
+<p>17. A kitchen, bathing tanks, latrines and a mortuary shall be erected for each hospital under separate roofs at a suitable distance from the wards and from one another. None of these buildings shall be constructed except in accordance with a plan approved by the Medical Officer.</p>
+<p>18. A suitable dispensary shall be provided at each hospital to the satisfaction of the Medical Officer.</p>
+<p>19. The beds for the patients shall consist of three separate hardwood planks, each ten inches wide, and of uniform thickness, resting on iron trestles.</p>
+<p>EQUIPMENT.</p>
+<p>20. Mosquito curtains of a type approved by the Medical Officer shall be provided in the proportion of three for every two beds. 21. Two suits of hospital clothing and one pillow shall be provided for every bed and blankets in the proportion of three for every two beds.</p>
+<p>22. Bed pans and other utensils shall be provided for the use of patients unable to leave their wards.</p>
+<p>Enamelled iron chamber pots with covers shall be provided for all diarrhœa and dysentery s. The excreta of all such cases shall be disinfected before being disposed of. -08808.</p>
+<p>23. All articles of equipment shall be cleansed as often as may be necessary-and those used in the wards for use in special cases shall not be used in the ordinary wards.</p>
+<p>DIETS, MEDICINES, INSTRUMENTS, ETC.</p>
+<p>24. The scales of diets shall be those set out in schedule A attached ", but extra articles of diet and medical comforts shall be provided as ordered by the visiting medical practitioner or by the person in charge of the hospital. Copies of the scales of diets in English, Tamil, Malay and Chinese shall be hung up in each ward.</p>
+<p>25. There shall be kept in stock in each hospital the medicines and preparations specified in schedule B hereto, to the amounts mentioned in the said schedule, with the necessary apparatus for compounding and dispensing, and such other medicines and preparations as may be speciallyordered by the medical practitioner or dresser in charge of the hospital or by the Medical Officer.</p>
+<p>26. For the purpose of satisfying himself that food and drugs are sound and of good quality the Medical Officer may from time to time without payment take samples of any food or drug for analysis.</p>
+<p>27. The following instruments and appliances shall also be provided in each hospital, mamely :-</p>
+<p>One pocket case of surgical instrumen</p>
+<p>One Higginson's enema syringe;</p>
+<p>One rubber stomach tube and funnel;Three catheters, sizes 1, 3 and 9, or 2, 4 and 8;Three clinical thermometers;</p>
+<p>One hypodermic syringe;</p>
+<p>A sufficiency of surgical dressings;</p>
+<p>Two bed pans;<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">1</a></sup></p>
+<p>A microscope of a type approved by the Medical Officer if ordered by him</p>
+<p>Such other instruments and appliances as may be specially ordered by the Medical</p>
+<p>Officer with the approval of the Controller.</p>
+<p>SUBORDINATE STAFF. 28. The number of resident dressers shall be not less than one for every 36 patients or less for whom there is accommodation and the number of attendants (male and female) shall be such as the Medical Officer, subject to the approval of the Controller, may require. Oocks, dhobies and scavengers shall be employed in such numbers as the Medical Officer considers necessary according to the number of patients in hospital. Resident dressers shall not be allowed to visit estates other than the estate on which the hospital is situated except in case of energency.</p>
+<p>MANAGEMENT. 29. The registered medical practitioner mentioned in section 202 of the , enactment or dresser in charge, as the case may be, shall live in the immediate vicinity of his hospital; he shall, subject to the supervision of the private medical practitioner mentioned in section 206, have the immediate care of all hospital patients and shall see that all treatment ordered is carried out. The hospital staff shall, for the performance of their duties, be under his direction and he shall report any neglect of duty on their part to the private medical practitioner and to the resident manager of the estate.</p>
+<p>30. The registered medical practitioner or the dresser in charge, as the case may be, shall see that his hospital is kept clean and in order and that any directions of the private medical practitioner or the Medical (fficer with regard to these points are carried out. Each ward shall be swept twice a day and the floor washed at least once a week. Latrines shall be cleaned daily and their contents buried or otherwise disposed of to the satisfaction of the Medical Officer. 31. The registered medical practitioner or the dresser in charge, as the case may be, shall see that the supply of medicines is kept up and that poisons are kept under lock and key and that the instruments and general equi that may be necessary and shall report to the private medical practitioner or to the resident manager any delay in the supply of such diets and extras. 32. An attendance register of the staff shall be kept in every hospital.
+33. An in-patient register shall be kept. In-patient registers, temperature charts and treatment sheets shall be in the forms used in Gover and whether the patient is at work or not. 34. Monthly and annual returns shall be furnished to the Medical Officer in the form in schedule C, whether an estate has its own hospital or not. The return for each month shall reach the Medical Officer not later than th not later than the 20th of January.</p>
+<p>35. There shall be kept in every hospital a visitors' book in which the Medical Officer and the visiting medical practitioner shall, and any other inspecting officer may, record his visitsand any remarks regarding the management of the hospital. 36. Every employer shall forthwith, after receipt of a notice in writing from the Medical Officer notifying him that any of the above rules has not been or is not being complied with in any particular specified in such notice, take such steps as may be necessary to secure that the rule is thereafter complied with.</p>
+<p>LATRINE ACCOMMODATION, ETC.</p>
+<p>37. On every estate there shall be sufficient sanitary accommodation provided to the satisfaction of the Medical Officer for all persons residing or employed thereon.</p>
+<p>38. Pit, trench or other latrines shall be constructed on every estate for the use of all labourers employed on the estate.</p>
+<p>39. No pit, trench or other latrine shall be constructed in any such position as shall, in the opinion of the Medical Officer, cause it to be likely to become a nuisance or dangerous to the health of persons residing or employed in the vicinity.</p>
+<p>40. A sufficient supply of disinfectants, dry earth or lime shall always be available for the purpose of keeping all latrines in a sanitary condition.</p>
+<p>SCHEDULE B.</p>
+<p>List of Medicines. Carbolic acid (pure).</p>
+<p>1 lb.</p>
+<p>Quinine</p>
+<p>2 lb.</p>
+<p>2 lb.</p>
+<p>Common liniment ... Dilute sulphuric acid.Nitrate of silver</p>
+<p>Santonine ...</p>
+<p>1 oz.</p>
+<p>Prepared chalk</p>
+<p>Tincture of asafoetida</p>
+<p>Sulphur</p>
+<p>1 lb. (lunar caustic) ...</p>
+<p>1 oz.</p>
+<p>l oz.</p>
+<p>catechu ..</p>
+<p>Calomel Saiphate of copper</p>
+<p>Ipecacuanha powder-Vàseline iron (steel er, 8,,... 10 lb. (blue stone)</p>
+<p>8 oz.</p>
+<p>drop) .,</p>
+<p>3 lb.</p>
+<p>iodine Resin plaster</p>
+<p>Boracic acid</p>
+<p>Tannic ,,Ammon. carb</p>
+<p>4 oz. Lint kino Blistering fluid</p>
+<p>8 oz.</p>
+<p>8 oz.</p>
+<p>2 lb.</p>
+<p>opium Sulphate of magnesia</p>
+<p>2 oz.</p>
+<p>Hydrarg. perchlorid.</p>
+<p>ginger</p>
+<p>2 lb.</p>
+<p>Jeyes' or other puri (Epsom salt)</p>
+<p>Liq. arsenicalis</p>
+<p>81 lb.</p>
+<p>.. 10 gals. Extract of opium ...</p>
+<p>Chloroform ..</p>
+<p>1 oz.</p>
+<p>fier</p>
+<p>2 qts.</p>
+<p>Goa powder Castor oil ...</p>
+<p>• 8 oz.</p>
+<p>Liq. ammon. acetatis. Oil of peppermint ...</p>
+<p>1 oz.</p>
+<p>1 oz.</p>
+<p>Spirit nitrous</p>
+<p>Phenacetin Compound</p>
+<p>Beta-naphthol jalap æther</p>
+<p>1 lb. powder.</p>
+<p>1 lb.</p>
+<p>Zine sulphate</p>
+<p>Eucalyptus oil</p>
+<p>4 oz. Dover's powder</p>
+<p>8 oz.</p>
+<p>178</p>
+<p>Lead acetate</p>
+<p>Liq. strychnine Iodide of potassium.Iodoform</p>
+<p>Wine of ipecacuanha.Nitrate of potash ...</p>
+<p>Æther, pure</p>
+<p>SCHEDULE C. I.— RETURN of sick for the frac{year}{month}</p>
+<p>Estate or Estate Hospital at</p>
+<p>Romained fromprevious month ferred</p>
+<p>Remaining.</p>
+<p>Diseases.</p>
+<p>Remarks.</p>
+<p>Absconded</p>
+<p>Admitted</p>
+<p>Died.</p>
+<p>DysenteryDiarrhœa</p>
+<p>Anchylostomiasis</p>
+<p>Malaria</p>
+<p>Anæmia</p>
+<p>Beri heri</p>
+<p>Phthisis</p>
+<p>PneumoniaSyphilis</p>
+<p>Gonorrhœa</p>
+<p>सत्यमेव जयने</p>
+<p>Ulcer ..</p>
+<p>AbscessWound</p>
+<p>Ophthalmia</p>
+<p>Otherdiseases</p>
+<p>Total II. frac{mathbf{Y}_{early}}{Monthly} summary of admissions, deaths and labour force of each estate served by the above hospital.</p>
+<p>Deaths amongst labour force only.</p>
+<p>Labour force</p>
+<p>Name of estate.</p>
+<p>Admisof each nation-ality.</p>
+<p>Nationality.</p>
+<p>sions.</p>
+<p>Outside hospital.</p>
+<p>hospital.</p>
+<p>MalaysIndians<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">2</a></sup></p>
+<p><em>Scan pages 99–102 of the <a href="https://www.indianculture.gov.in/rare-books/title=Report_on_Indian_Labour_Emigrating_to_Ceylon_an.../nid=237575">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p100-1">
+<p>Not printed.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Chinese Javanese ... JapaneseOthers Date Registered Medical Practitioner or</p>
+<p>Dresser in Charge.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-xvii-a.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX XVII (a)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX XVII (a)
+</div>
+</div>
+</a>
+<a href="appendix-xix.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX XIX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX XIX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

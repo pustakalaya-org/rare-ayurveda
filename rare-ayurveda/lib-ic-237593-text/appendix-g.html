@@ -1,0 +1,1083 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-237593-text/appendix-g.html">
+<link rel="prev" href="appendix-e.html">
+<link rel="next" href="appendix-k.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX G - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-g_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX G
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">General Report on Eight Investigations into the Finance and Marketing of Cultivators Cotton (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-report-on-eight-enquiries-into-the-finance-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Report on Eight Enquiries into the Finance and Marketing of Cultivators' Cotton
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-report-on-the-cotton-finance-and-marketing.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Report on the Cotton Finance and Marketing Inquiries 1925–28
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX "A"
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX "C"
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX "E"
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX G
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-g.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX G
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-g_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX G
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-k.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX K
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-g_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX G
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-g">APPENDIX G<a class="headerlink" href="#appendix-g" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-g_1">APPENDIX G<a class="headerlink" href="#appendix-g_1" title="Permanent link">&para;</a></h2>
+<p>...Markets :---Bavla, Dhanduka, Koth.</p>
+<p>KHANDESH (1925-26) (9). West Khandesh District . . Markets :- Dhulia, Nandurbar, Dondaicha, Shahada, Shirpur. East Khandesh District ...</p>
+<p>Jalgaon, Amalner, Pachora, Maheji.</p>
+<p>KHANDESH (1927-28) (10). West Khandesh District ... Markets :--- Dhulia, Nandurbar, Dondaicha, Shahada</p>
+<p>Shirpur. East Khandesh District ...</p>
+<p>Jalgaon, Amalner, Pachora, Chalisgaon. Nasik District</p>
+<p>Malegaon.</p>
+<p>MIDDLE GUJERAT (1927-28) (20).</p>
+<p>...Markets :—Broach, Derol, Palej, Amod, Jambusar...., Dabhoi, Bahadarpur, Bodeli, Samalaya, Broach District Baroda State</p>
+<p>Bhatpur, Jojawa, Itola, Antoli, Desar</p>
+<p>Road. Panch Mahals District ... Markets :--Godhra, Halol, Champaner Road, Derol,</p>
+<p>Timba Road, Tulsigam.</p>
+<p>SIND (1927-28) (5).</p>
+<p>Markets :---Hyderabad (Sind.) Hyderabad District. Nawabshah District</p>
+<p>Nawabshah, Tando Adam, Shahdadpur. Thar &amp; Parkar District</p>
+<p>Mirpurkhas.</p>
+<p>THE PUNJAB (1927-28) (12).</p>
+<p>yallpur, Jaranwala, Chak Jhumra,Toba-Tek-Singh. Lyallpur District</p>
+<p>...Markets :---Lyallpur; Multan District</p>
+<p>Khanewal, Mian Channu, Jahania. Lahore District</p>
+<p>Pattoki, Chunian, Kot- Radha-Kishan. Rohtak District</p>
+<p>Rohtak, Sonepat.</p>
+<p>MADRAS (1927-28) (2).</p>
+<p>...Bellary District :-- Market :-- Adoni. Westerns Tract Northerns Tract</p>
+<p>...Kurnool District :---</p>
+<p>Nandyal.</p>
+<p>APPENDIX "F."</p>
+<p>Weight Systems in the Areas Investigated.</p>
+<p>BERAR. (a) Villages.---</p>
+<p>Yeotmal District—I Maund=19 seers and sometimes 16 seers.</p>
+<p>20 Maunds=1 Khandi.</p>
+<p>Amroati District—I Maund=15 seers.</p>
+<p>20 Maunds=1 Khandi.</p>
+<p>Buldana District — Asalgaon—I Maund=20 seers &amp; 14 seers indiscriminately.</p>
+<p>20 Maunds=1 Khandi.</p>
+<p>Kherda—I Maund = 28 seers.</p>
+<p>20 maunds=1 Khandi.</p>
+<p>Shegaon—I Maund = 14 seers.</p>
+<p>28 Maunds=1 Khandi.</p>
+<p>Akola District-(No information). (b) Markets— I Maund=28 lbs.</p>
+<p>28 Maunds = I Khandi = 784 lbs.</p>
+<p>North Gujerat.</p>
+<p>1 Bhar=16 Maunds.</p>
+<p>I Maund=40 lbs.</p>
+<p>Khandesh.</p>
+<p>No. of seers No. of Ibs.</p>
+<p>in a maund. (a) Villages.—</p>
+<p>West Khandesh :----</p>
+<p>72 &amp; 44 used 144 or 88 as indiscrimi- the case may nately.</p>
+<p>East Khandesh :---</p>
+<p>144 (b) Markets :---(1) West Khandesh :-</p>
+<p>(a) Dhulia.</p>
+<p>144</p>
+<p>(b) Nardana</p>
+<p>(c) Shirpur</p>
+<p>100</p>
+<p>(d) Nandurbar</p>
+<p>(e) Sindkheda</p>
+<p>(f) Shahada</p>
+<p>(g) Navapur</p>
+<p>(2) East Khandesh :-</p>
+<p>(a) Pachora</p>
+<p>160</p>
+<p>(b) Parola</p>
+<p>148</p>
+<p>(c) Dondaicha</p>
+<p>144</p>
+<p>(d) Amalner(e) Maheji</p>
+<p>104</p>
+<p>(f) Dharangaon</p>
+<p>100</p>
+<p>(g) Jalgaon(h) Jamner</p>
+<p>(i) Chalisgaon</p>
+<p>461</p>
+<p>(j) Kajgaon</p>
+<p>(k) Chopda</p>
+<p>(l) Faizpur</p>
+<p>(m) Yawal</p>
+<p>(n) Shendurni<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">1</a></sup></p>
+<p>Middle Gujerat. (a) Villages.—</p>
+<p>In Broach District :-- I Bhar</p>
+<p>=20 "Dhadsi"</p>
+<p>=25 Maunds.</p>
+<p>I Dhadi</p>
+<p>= 50 Seers</p>
+<p>= 1] Maunds.</p>
+<p>I Manud</p>
+<p>=40 Scers</p>
+<p>=41 lbs.</p>
+<p>therefore</p>
+<p>I Bhar</p>
+<p>=1025 lbs.</p>
+<p>=20 Dhadis</p>
+<p>In Baroda State :---</p>
+<p>I Bhar</p>
+<p>=24 Maunds.</p>
+<p>I Dhadi</p>
+<p>=48 seers</p>
+<p>= I_{5}^{1} Maund</p>
+<p>I Maund</p>
+<p>=40 Seers</p>
+<p>=41 lbs.</p>
+<p>therefore</p>
+<p>1 Bhar</p>
+<p>=984 lbs.</p>
+<p>(In some villages of the Baroda State the weight system is the same as in Broach).</p>
+<p>In Panch Mahals</p>
+<p>I Bhar</p>
+<p>=16 Dhadis</p>
+<p>= 24 Maunds</p>
+<p>District :---</p>
+<p>I Dhadi</p>
+<p>=60 Seers</p>
+<p>=Ifrac{1}{2} Maunds.</p>
+<p>I Maund</p>
+<p>=40 Seers</p>
+<p>=41 Lbs.</p>
+<p>therefore</p>
+<p>I Bhar</p>
+<p>=984 lbs.</p>
+<p>(In some villages of the Panch Mahals District the weight system is the same as in Baroda, and in some others as in Broach). (b) In the Markets (generally)-</p>
+<p>I Bhar</p>
+<p>=9 Cwts—12 lbs. =1020 lbs.</p>
+<p>I Maund</p>
+<p>=40 lbs.</p>
+<p>Sind.</p>
+<p>I Maund</p>
+<p>=86.4 lbs.</p>
+<p>The Punjab.</p>
+<p>I Maund</p>
+<p>=80 lbs.</p>
+<p>Madras. (a) Villages:-</p>
+<p>IMaund = 4 Dhadiams</p>
+<p>=48 Seers.</p>
+<p>I Naga=12 Mainds of lint=48 mainds of kapas</p>
+<p>I Kantlam=63 Maunds of kapas (generally).</p>
+<p>(At one or two places it is equal to 60 maunds of kapas). A "Kantlam" is usually a cartload. The lb. equivalent of the maundis slightly different in the Westerns and in the Northerns Tract. In the former, a maund is equal to 26 lbs. and in the latter, it equals 26_3^2. The "Kantlam" then comes to 1680 lbs. in the Northerns tract where the term is chiefly used. (b) Markets:---</p>
+<p>I Maund</p>
+<p>=4 Dhadiams.</p>
+<p>I Dhadiam</p>
+<p>=12 Seers.</p>
+<p>I Naga</p>
+<p>=12 Maunds.</p>
+<p>I Kantlam</p>
+<p>=63 Maunds.</p>
+<p>But at Adoni a " Maund " is equal 26 lbs, while at Nandyal it is equal to 26 2/3 lbs.</p>
+<p>APPENDIX G.</p>
+<p>BERAR COTTON AND GRAIN MARKETS LAW.</p>
+<p>GOVERNMENT OF INDIA.</p>
+<p>FOREIGN DEPARTMENT.</p>
+<p>Notification, No. 1727-I.B., dated Simla, the 6th May 1897.</p>
+<p>Whereas it has been customary in the Hyderabad Assigned District for the Government to open markets and bazaars for the sale of agricultural produce, to arrange for the conservancy and management thereof, to levy. fees therein and to provide for the collection and disposal of the fees levied as aforesaid;</p>
+<p>And whereas it is expedient to continue the custom aforesaid</p>
+<p>In exercise of the powers conferred by Sections 4 and 5 of the Foreign Jurisdiction and Extradition Act (XXI of 1879) and of all other powers enabling him in this behalf, the Governor-General in Council is pleased to issue the following orders :--</p>
+<p>I. (1) These orders may be called the Berar Cotton and Grain Markets</p>
+<p>Law, 1897, and are hereinafter referred to as "this Law."</p>
+<p>Title and commencement.</p>
+<p>(2) This Law shall come into force at once.</p>
+<p>2. The Resident may, by notification in the Hyderabad Residency</p>
+<p>Orders, declare that any place, the pro-</p>
+<p>Notification of markets and perty of the Government or of the public bazaars.</p>
+<p>or of a Municipal Committee or District</p>
+<p>Board, is a market or bazaar for the sale of agricultural product generally or for the sale of a particular class or classes of agricultural produce, and may from time to time amend, vary or rescind any such notification.</p>
+<p>*3. (1) Such committee or person as may from time to time be appointed for the purpose of carrying out this Law may, in the case of any officer or servant of the Government employed in connection with a market or bazaar.</p>
+<p>(a) where his services are wholly lent to such committee or person, subscribe for his pension or gratuity and leave allowances in accordance with any regulations of the Government for the time being in force relating to such pension or gratuity and leave allowances;</p>
+<p>and.</p>
+<p>(b) where he devotes only a part of his time to the performance of duties in behalf of such committee or person, contribute to his pension or gratuity and leave allownaces in such proportion as the Resident may determine.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">2</a></sup></p>
+<p>(2) Any such committee or person may, in the case of any officer or servant not being an officer or servant of the Government-</p>
+<p>(a) grant him leave allowances and, where his monthly pay does not exceed ten rupees, a gratuity; and,</p>
+<p>(b) where such committee or person is empowered in this behalf by the Resident,</p>
+<p>(i) subscribe in his behalf for his pension or gratuity and leave allowances in accordance with any regulations of the Government for the time being in force relating to such pension or gratuity and leave allowances; or</p>
+<p>(ii) purchase for him from the Government or otherwise an annuity on his retirement</p>
+<p>Provided that no pension, gratuity, leave allowances or annuity shall exceed the sum to which, in accordance with the regulations of the Government for the time being in force relating to pensions, gratuities, leave allowances or annuities, the officer or servant would be entitled if the service had been under the Government</p>
+<p>Provided also that, with the sanction of the Resident, a gratuity not exceeding one half of the cost of the annuity admissible under this section may be granted in lieu of such annuity.</p>
+<p>4. (1) The Resident may, in respect of any market or bazaar notified under Sec- Power to make rules for markets tion 2, make rules forand bazaars.</p>
+<p>(a) the management of the market or bazaar, the levy of fees therein and, subject to the provisions of Section 4, the collection and disposal of such fees;</p>
+<p>(b) the conditions under which licenses shall be issued to brokers, weighmen, and measurers using the market or bazaar, and the fees to be charged for such licenses;</p>
+<p>the place or places for weighment and measuring, the description of scales, weights, and measures to be used, the periodical inspection, verification, and correction of such scales, weights, and measures, and the seizure and confiscation of such scales, weights and measures if used in violation of such rules; and,</p>
+<p>(d) generally, the guidance of such committees or persons as may from time to time be appointed for the purpose of carrying out of this</p>
+<p>Law.</p>
+<p>(2) All rules urder this Section shall be published in the Hyderabad Residency Orders, and shall thereupon have the force of Law.</p>
+<p>(3) In making any rule under this section, the Resident may direct that a breach of it shall be purishable with fine which may extend to fiftyrupees, and, when the breach is a continuing breach. with fine which, in addition to such fine as aforesaid, may extend to nive rupees for every day after the first during which the breach continues.</p>
+<p>5. (1) All fees under the last foregoing section shall be levied at rates calculated so as to meet, as nearly as may</p>
+<p>Disposal of fees collected.</p>
+<p>be, the expenditure deemed necessary for the purposes hereinafter mentioned, and the collections therefrom shall be applied in the first instance to those purposes under the direction of the Resident, and through such agency as the Resident may appoint in that behalf; that is to say-</p>
+<p>(1) the maintenance and improvement of the market or bazaar in which the fees are levied, its surroundings and approaches;</p>
+<p>(2) the construction and repair of buildings, chabutras, and other erections necessary for the purposes of such market or bazaar;</p>
+<p>(3) the health, convenience, and safety of the persons using such market or bazaar; and</p>
+<p>*(4) the provision of pensions, gratuities, leave allowances and annuities for any officers or servants employed in connection with a market or bazaar.</p>
+<p>(2) The surplus (if any) shall, in the case of a market or bazaar within municipal limits, be paid over to the Municipal Committee concerned for expenditure on the purposes specified in the Berar Municipal Law, 1886, and, in the case of any other market or bazzar, to the District Board concerned for expenditure on the purposes specified in the Berar Rural Boards Law, 1885.</p>
+<p>6. (1) No trade allowances shall be recognized in any market or bazaar notified under Section 2, and no civil court Abolition of trade allowances.</p>
+<p>shall, in any suit arising out of a transaction entered into in any such market or bazaar, have regard to any usage or trade custom or alleged usage or trade custom to the contrary.</p>
+<p>(2) In every cotton market or bazaar notified under Section 2, all samples shall be paid for, and no civil court shall, in any suit arising out of a transaction entered into in such market or bazaar, have regard to any usage or trade custom or alleged usage or trade custom to the contrary.</p>
+<p>(3) In every transaction entered into in any cotton market or bazaar notified under Section 2, it shall be presumed that the parties intend that cotton shall be weighed in the sacking, and that the seller guarantees that the sacking of each package shall not weigh more than ten pounds.</p>
+<p>Explanation.- Every deduction other than deductions on account of deviation from sample when the purchase is made by sample, or of deviation from standard when the purchase is made by reference to a known standard. or on account of a difference between the actual weight, of the sacking and the standard weight, or on account of the admixture of foreign matter, shall be regarded as a trade allowance for the purposes of this Law. *This was added by Foreign Department Notification No. 3101-1 B. dated 25th</p>
+<p>July 1902.</p>
+<p>7. (1) When the Resident has, by notification under Section 2, declared any place to be a market or bazaar Prohibition of unauthorised marfor the sale of agricultural produce gekets and bazaars.</p>
+<p>nerally, or for the sale of any particular of agricultural produce, class or classes no new market or bazaar shall, except with the sanction in writing of the Resident and subject to such conditions as the Resident may think fit to impose, be established for the like purpose within five miles of the market or bazaar notified as aforesaid.</p>
+<p>Whoever establishes a market or bazaar in contravention of this section, or violates the conditions under which he is authorised to establish a market or bazaar under this section, shall be punishable, with fine which may extend to fifty rupees, and, in the case of a continuing breach, with fine which, in addition to such fine as aforesaid, may extend to five rupees for each day after the first during which the breach continues.</p>
+<p>8. Fees leviable in pursuance of any rules under this</p>
+<p>Law may be realized as fines under the orders Recovery of fees.</p>
+<p>of any Magistrate.</p>
+<p>9. The bazaar cess, the levy of which was authorised by the Notification of the Government of India in the Abolition of existing bazaar cess</p>
+<p>Department of Revenue, Agriculture, and in markets or bazaars notified Commerce, No. 11, dated the 27th January under Section 2.</p>
+<p>1875, shall cease to be levied in any market or bazaar notified under Section 2.</p>
+<p>W. J. CUNINGHAM,</p>
+<p>Secretary to the Government of India.</p>
+<p>APPENDIX H.</p>
+<p>RULES UNDER THE BERAR COTTON AND GRAIN MARKETS LAW.</p>
+<p>HYDERABAD RESIDENCY ORDERS. Notification, No. 79-B, dated Hyderabad Residency, the 1st. April 1918.</p>
+<p>(As amended up to the 31st. July 1914.)</p>
+<p>The Resident in exercise of the powers conferred on him by section 4† of the Berar Cotton and Grain Markets' Law, 1897, is pleased to make the following Rules for the purposes specified therein. These Rules shall come into force from the date of this notification :---</p>
+<p>Appointment of the Managing Committee.</p>
+<p>1. Immediately on the publication of these orders, and hereafter on or as soon as possible after the 1st April in each year, the Deputy Commissioner shall prepare a list of persons eligible Preparation of lists of persons eligible for appointment.</p>
+<p>for appointment as members of the Managing Committee of a market or bazaar.</p>
+<p>† Residency Orders Notification No. 258, dated the 7th October 1902.</p>
+<p>2 The following persons shall be eligible Qualification of members.</p>
+<p>for appointment :-- (1) Every member of the Municipal Committee—if the market or bazaar is situate within municipal limits-who is not in any way personally interested in the cotton trade. (2) Every person who on his own account, or on account of the undivided Hindu family of which he is the manager, has in the financial year immediately preceding the financial year in which the appointment is made, purchased or sold in the market, as evidenced by the market registers, not less than 100 bhojas of ginned cotton or 100 khandis of unginned cotton. NOTE.—For the purpose of these rules ginned cotton includes cotton from which the seed has been removed by any process whatever. (3) The principal agent, or, if the principal agent is otherwise disqualified, the next senior agent or servant, of every firm or company which has in the financial year next preceding the financial year in which the appointment is made, purchased or sold in the market, as evidenced by the market registers, not less than 500 bhojas of ginned cotton (200 bhojas for Karinja cotton market) or not less than 500 khandis of unginned cotton</p>
+<p>(200 khandis for Karinja cotton market): Provided that no person shall be eligible for the appointment who- (a) has not resided within the limits, or within five miles from the limits, of the town or municipality, as the case may be, in which the market or bazaar is situate for three months on the date on which the list is prepared; (b) is a female, is not 21 years of age is of unsound mind, or is affected with incurable disease; (c) has been declared an insolvent, or has been convicted of such offence, or has been subjected by a Criminal Court to such order as implies, in the opinion of the Deputy Commissioner, a defect in character which unfits him to serve as a member of the Committee (d) is a clerk or servant of the Committee, or is a licensed broker, or is a licensed weighman; or (e) has directly or indirectly any share or interest in any contract or employment with, or on behalf of, or under, the Committee; (f) being a buyer or seller has not registered his name under rule 50. *(4) An aratya who has in the financial year last preceding the financial year in which the appointment is made, purchased or sold in the market, as evidenced by the market registers, not less than 500 bhojas of ginned cotton or not less than 500 khandis of unginned cotton.<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">3</a></sup></p>
+<p>Explanation.—An aratya means and includes a general commission agent who, in consideration of grat or commission, offers to make or makes purchases or sales of kapas or cotton and offers to do or does all things necessary for completing and carrying out those purchases, or sales for and on account of others, that is, his principals or constituents.</p>
+<p>3. A copy of the list prepared by the Deputy Commissioner shall be exhibited on a board for public inform- Lists prepared by the</p>
+<p>Deputy ation at each of the following places, Commissioner to be published.</p>
+<p>namely :---</p>
+<p>The Deputy Commissioner's office;</p>
+<p>The Tahsildar's office;</p>
+<p>The office of the Municipal Committee; and</p>
+<p>The principal gate of the Cotton Market.</p>
+<p>4. The Deputy Commissioner may, if he thinks fit, at any time, on receipt of an application, enter in the list Correction of lists prepared by the the name of any person who is eligible forDeputy Commissioner. appointment, and may from time to time order the removal from the list of the name of any person who has ceased to be eligible for appointment.</p>
+<p>5. A person shall become ineligible for appointment if he ceases to be a member of the Municipal Committee Disqualification of certain persons or if he ceases to reside within the limits entered in the lists.</p>
+<p>of the town or municipality, as the case may be, in which the market or bazzar is situate, or within five miles from such limits. A person shall be held to have "ceased to reside" if he is concaractusiy append from his residence for four months, and for eight months in case of Karinja Municipality.</p>
+<p>6. On or as soon as possible after the 15th June in every year the Deputy Commissioner shall submit for the Constitution of the Committee.</p>
+<p>Commissioner's approval not less than five persons selected from the list prepared under rule I for appointment to the Committee of Management. Such Committee shall ordinarily consist of five members, but shall not be considered to be improperly constituted by reason only of the number of members being at any time less than that number.</p>
+<p>Selection shall ordinarily be made by the Deputy Commissioner in the following manner :----</p>
+<p>(a) Two of the five members of the Committee shall be elected by the Municipal Committee at a special meeting to be held not later than the 31st May in each year from among such of the members of the Municipal Committee as may be fully qualified under rule 2, and the result shall be communicated to the</p>
+<p>Deputy Commissioner before the 8th June following.</p>
+<p>(b) The remaining three members of the Committee shall be elected by ballot at an election to be held by the Deputy Commissioner or such officer as he may depute for the purpose not later than the 10th June by the persons appearing on the list prepared by the Deputy Commissioner under the foregoing rules.</p>
+<p>(c) In the event of the Municipal Committee failing to elect and report the election of two representatives by the date prescribed above, or electing and reporting the election of only one by that date, or in the event of the market not being situated within municipal limits, the vacancies, one or two, as the case may be, shall be filled by election as provided in clause (b) of this rule or by nomination by the Deputy Commissioner, as that officer may decide.</p>
+<p>(d) The ballot shall be scrutinized by the Deputy Commissioner or by an officer appointed by him for the purpose, and their decision thereon shall be recorded in writing and deemed final.</p>
+<p>the event of the votes being equal in any case, the officer conducting the election shall have a casting vote.</p>
+<p>(e) Should the persons entitled to vote under clause (b) fail to elect the number of members required, the Deputy Commissioner shall nominate them, and should the Commissioner not approve of the names submitted after election or otherwise, the nomination and appointment of other persons in their place shall rest with the Deputy Commissioner and the Commissioner.(f) No second election will be held under any circumstances.</p>
+<p>The names of the persons approved by the Commissioner shall be notified in the Central Provinces Gazette, Dates on which members come and they shall come into office on the first into and vacate office.</p>
+<p>day of the November* next following their appointment. A member appointed to fill a casual vacancy shall come into office on the date on which his appointment shall have been notified in the Central Provinces Gazette. All members shall vacate office on the first day of November* following the date of their entrance into office : provided that between the date on which these rules come into force and the thirty first day of October 1898 a provisional committee shall be nominated by the Deputy Commissioner and appointed by the Commissioner in the manner provided by the first paragraph of rule 6, such provisional committee being composed as far as may be of the members of the committee already in office when these rules are published.</p>
+<p>A casual vacancy occurs when a member having died, resigned, become ineligible for office, whether,</p>
+<p>Casual vacancies.</p>
+<p>before entry into office or during the term of office, the Deputy Commissioner, on the matter being brought to his notice, declares a vacancy. It shall be the duty of the Chairman of the Committee to bring to the notice of the Deputy Commissioner facts which would justify the Deputy Commissioner in making such<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">4</a></sup> a declaration. On the occurrence of a casual vacancy, the Deputy Commissioner shall submit the names of not less than two persons for the Commissioner's approval, and the person selected by the Commissioner shall thereupon succeed to the vacancy.</p>
+<p>9. Nothing in these rules shall be deemed to prevent the Chief Commissioner from at any time superseding a</p>
+<p>Committee or removing any member from Powers of Chief Commissioner as to appointment and removal of the Committee and appointing other members either in lieu of or in addition to members.</p>
+<p>members appointed under these rules, and from selecting such members in such manner as he may consider advisable,</p>
+<p>The powers and duties of the Committee.</p>
+<p>10. The Committee shall so far as the funds at its disposal will permit, but subject to the provisions of these rules and to such exceptions and conditions as</p>
+<p>Duties of the Committee.</p>
+<p>the Deputy Commissioner may, subject to the provisions of these rules, from time to time make and impose, provide (I) for the maintenance and improvement of the market, its surroundings, and approaches : (2) for the construction and repair of buildings, chabutras, and other erections necessary for the purposes of the market; and (3) for the health, convenience, and safety of the persons using the market.</p>
+<p>11. The Committee may, with the previous sanction of the Deputy Power of Committee to make rules. Commissioner from time to time, make rules consistent with these rules as</p>
+<p>(a) the time and place for meetings;</p>
+<p>(b) the manner of convening meetings, and of giving notice therefor;</p>
+<p>(c) the quorum required at meetings;</p>
+<p>(d) the conduct of proceedings at meetings;</p>
+<p>(e) the division of duties among the members;</p>
+<p>(f) the persons by whom receipts may be granted on behalf of the</p>
+<p>Committee for money paid; and</p>
+<p>(g) the guidance of all persons employed or appointed for the purpose of carrying out the law or the rules framed under the law.</p>
+<p>12. The Committee may also appoint one or more of its members to be a sub-committee or to be a joint committee for the conduct of any work Appointment of sub-Committee or or works, or to report on any matter or joint-committee, and delegation of matters, and may delegate to any one duties to members.</p>
+<p>or more of its members such of its own powers as may be necessary.</p>
+<p>The Chairman his powers and duties.</p>
+<p>13. The Committee shall, subject to the confirmation of the Deputy</p>
+<p>Commissioner, appoint one of its member</p>
+<p>The Chairman.</p>
+<p>to be Chairman. He shall conduct all correspondènce. All contracts shall be entered into in his name, and the servants of the Committee shall subject to these rules and to the orders of the Committee, be subject to his control. He shall keep the accounts, shall be responsible for the punctual rendition of all reports and returns, and for the custody of all monies not deposited in the treasury or with a banker, and shall be the chief executive officer of the Committee.</p>
+<p>14. The Chairman shall, subject to the provisions of rule 15, hold office from the date of his appointment until Term of office of, and casual a new Committee has come into office. But vacancies in office of, Chairman.</p>
+<p>in the event of the Chairman's dying, re-signing, or becoming incapable of acting, the Committee shall appoint another Chairman.</p>
+<p>15. A Chairman may be removed by the Chief Commissioner by reason of his having ceased to be eligible for Removal of Chairman by the appointment as member of the Committee</p>
+<p>Chief Commissioner.</p>
+<p>or for any other cause.</p>
+<p>Meetings of the Committee.</p>
+<p>16. The Chairman, or in his absence a member selected for the occasion, shall preside at meetings, and the Chairman</p>
+<p>Chairman to preside.</p>
+<p>or presiding member shall be entitled to speak and vote on all questions, and shall also have a casting vote in every case in which the votes are equally divided.</p>
+<p>17. A minute book shall be kept for permanent record, and a record of the proceedings, at every meeting shall Minute book to be kept.</p>
+<p>be made by, or under the supervision of, the Chairman or other presiding member. and shall be signed by him.</p>
+<p>18. The Deputy Commissioner, or the Chairman of the Municipal Committee, or any member authorized in writ- Officers entitled to attend meetings. ing by such Deputy Commissioner or Chairman, shall be entitled to attend any meeting of the Committee and to address the Committee on any matter.</p>
+<p>19. The meetings of the Committee shall, as a rule, be open to the public, but on a motion carried by two-thirds Meetings open to the public as a of the members present, strangers may be rule.</p>
+<p>required to withdraw.</p>
+<p>20. A copy of the proceedings of every meeting of the Committee shall be forwarded to the Deputy Commissioner Copy of proceedings of meetings. forthwith, and, if the market or bazaar is situate within municipal limits, through the office of the Municipality.</p>
+<p>References from the Committee to any Government officer shall be made through the Deputy</p>
+<p>References.</p>
+<p>Commissioner.</p>
+<p>Servants of the Committee.</p>
+<p>22. The Committee may employ such servants as may be necessary and proper for the efficient execution of its duties, and may assign to such servants</p>
+<p>Employment of servants.</p>
+<p>such pay as it thinks fit.</p>
+<p>23. When any appointment is made by the Committee to an office carrying a salary exceeding Rs.</p>
+<p>10 per</p>
+<p>Appointments of servants.</p>
+<p>mensem, the Committee shall furnish to the Deputy Commissioner full particulars. in writing regarding the age, parentage, caste, residence, and qualification of the person appointed and the salary allotted to him.</p>
+<p>24. No servant of the Committee in pensionable employ drawing a salary exceeding Rs. 10, nor any other servant drawing a salary of Rs. 25 or upwards,</p>
+<p>Dismissal of servants.</p>
+<p>and no Government official employed by the Committee, shall be dismissed or degraded save with the previous sanction of the Deputy Commissioner.</p>
+<p>25. If in the opinion of the Deputy Commissioner-</p>
+<p>(a) the number of servants employed by Control of the Deputy Commissioner the Committee under rule 22 or the over establishments.</p>
+<p>pay assigned by the Committee to these servants or to any particular servant is excessive ; or</p>
+<p>(b) any such servant is unfit for his employment, the Committeeshall, on the requisition of the Deputy Commissioner, reduce the number or the pay, or, as the case may be, dismiss the unfit servant.</p>
+<p>Restrictions on the powers of the Committee.</p>
+<p>26. The Committee shall be guided by those general principles of which, the Government has approved in their Committee to be guided by Governseveral departments of administration.</p>
+<p>ment rules.</p>
+<p>27. The Committee shall take all possible steps to secure an adequate check on the due crediting of receipts and. Check on receipts and expenditure. on payments made by its officers and servants, and it shall furnish to the Deputy- Commissioner all information he may require regarding the action taken in. this respect.</p>
+<p>28. The Committee shall make due arrangements to insure that works. Execution of sanctioned works.</p>
+<p>sanctioned have been duly executed.</p>
+<p>29. All receipts on account of fees recovered under these rules and all other items of income whatsoever shall be daily credited in full into the Government Receipts to be credited daily into the Government Treasury.</p>
+<p>treasury or sub-treasury where there is one, and all balances shall be kept in such treasury, and shall not be drawn out except in accordance with these rules.</p>
+<p>*29.A. The surplus of the Cotton Markets on the 31st October shall be transferred on the 1st November of each year to the Municipal Committee or the District Board concerned under Section 4 (2) of the Berar Cotton and Grain Markets Law, 1897.</p>
+<p>NOTE.-The word "surplus" shall be taken to mean all unexpended balances.</p>
+<p>30. All payments shall be made on cheques drawn on behalf of the Committee. Payments to be made by cheques only.</p>
+<p>31. Every cheque drawn on behalf of the Committee shall be signed by the Chairman, or, in his absence, by two</p>
+<p>Expenditure.</p>
+<p>other members. No such cheque may be drawn except on a bill which has been examined and passed by the Chairman or on the issue or recoupment of an imprest, if any. And the said Chairman shall not pass any bill for payment without the previous sanction of the Committee, except to provide for the following matters :---</p>
+<p>(I) Salary of fixed establishment.</p>
+<p>(2) Payment for works and repairs sanctioned by competent authority.</p>
+<p>(3) Sums for emergent purposes which, in anticipation of the sanction of the Deputy Commissioner, may be met on the authority of the Chairman : and and</p>
+<p>†Provided that, in the absence of the Chairman from the town, bills for payments of the above nature may be passed and signed by any two members.</p>
+<p>32. No payment shall be made from the Government treasury on any cheque purporting to be drawn on Authority to sign cheques.</p>
+<p>behalf of the Committee unless it be signed by the Chairman or by two members as already provided.</p>
+<p>‡32-A. All remittances to the treasury shall be accompanied by challans in duplicate and a pass-book. Upon receipt of the money by the treasury, both sides of the pass-book shall be written up to date by the Treasury Accountant : the entries shall be initialled by the Treasury Officer and the book returned.<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">5</a></sup></p>
+<p>32-B. The pass-book is not an account book of the Committee, but is simply a copy of the account kept in the Treasury of the money paid in and withdrawn on behalf of the Committee and must therefore always be written up by the Treasury Department by whom the original account is kept.</p>
+<p>32-C. At the close of each month, the balance in the pass-book shall be struck and the amount written in words and signed by the Treasury Officer.</p>
+<p>33. Provision for works and repairs may be made in the budget-estimate under the following</p>
+<p>Sanctions required for works.</p>
+<p>sanctions :---</p>
+<p>(I) When the cost of the work is less than Rs. 200, the sanction of the Committee</p>
+<p>(2) When the cost of the works exceeds Rs. 200, the sanction of the</p>
+<p>Deputy Commissioner, and subject to the preparation of plans in the case of all works the cost of which is likely to exceed Rs 50.</p>
+<p>34. Plans and estimates for works estimated to cost less than Rs. 200 shall be signed by the Chairman, and plans</p>
+<p>Evidence of sanction.</p>
+<p>and estimates for works estimated to cost more than Rs. 200 shall be signed by the Chairman and by the Deputy Commissioner, in token of approval of design and cost. In the case of original works estimated to cost more than Rs. 500, the professional approval of the Executive Engineer of the district shall be obtained and evidenced by his counter-signature.</p>
+<p>35. All works shall be carried out under the supervision of the Chairman unless the Deputy Commissioner in any</p>
+<p>Supervision of works.</p>
+<p>particular case directs otherwise.</p>
+<p>36. Contracts entered into by the Committee shall ordinarily be reduced to writing and the provisions of the</p>
+<p>Stamp and Registration Acts shall be com-</p>
+<p>Contracts.</p>
+<p>plied with. Written contracts shall be signed on behalf of the Committee by the Chairman and one member.</p>
+<p>Annual budget and accounts.</p>
+<p>* 37. For the purposes of the rules following the cotton market year shall be held to commence on the 1st November and end on the 31st October.</p>
+<p>The Committee shall annually hold a special meeting in the first week of June and shall prepare a budget of income and expenditure for the ensuing</p>
+<p>The budget shall be submitted to the Deputy Commissioner, who year. shall sanction the same with such alterations as he may consider proper and shall communicate the sanctioned budget to the Committee. The Committee shall regulate their expenditure in accordance with it.</p>
+<p>† 38. Annual accounts for the past year</p>
+<p>Annual accounts and audit.</p>
+<p>shall be submitted to the Deputy Commissioner annually along with the budget.<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">6</a></sup></p>
+<p>‡ 38-A. The accounts of the cotton markets shall be audited locally by the Local Audit Establishment of the Comptroller, Central Provinces. At the time of audit the Chairman, Vice-Chairman or Secretary shall cause to be produced all accounts, registers, documents and subsidiary papers which may be called for by the audit officer for the purposes of his audit. Any explanation called for by that officer for the settlement of any discrepancy shall. also be immediately furnished to him.</p>
+<p>To meet the cost of the Local Audit Establishment, the Cotton Market Funds will, with effect from the 1st April 1904, contribute to the Provincial Revenues one per centum on the total annual expenditure. In calculating the total expenditure on which fees are to be levied, all amounts falling under the heads of "Advances and Deposits," including the amount of expenditure on Public Works audited by the Examiner, Public Works Accounts, and the surplus amount paid, are to be left out of account.</p>
+<p>The collection of fees.</p>
+<p>39. The following fees shall be levied in</p>
+<p>Fees to be levied.</p>
+<p>the market :---</p>
+<p>(I) On every package (docra or akha) of ginned cotton, six pies.</p>
+<p>(2) On every cart laden with unginned cotton, one anna.</p>
+<p>40. The fees shall be payable as soon as the cotton is brought into the market; but unless there is reason to</p>
+<p>Recovery of fees.</p>
+<p>fear that the duty will be evaded, it shall not be recovered till the cotton is after sale removed from the market yard.</p>
+<p>41. A receipt shall be granted to the payer in respect of every fee col- Receipts to be granted and register lected under these rules, and a register of collections to be kept.</p>
+<p>of collection shall be kept.</p>
+<p>42. The fees shall be collected by paid servants of the Committee, and shall not be farmed out.</p>
+<p>Fees to be collected by paid servants.</p>
+<p>43. Every servant employed by the Com- Servants employed on the collecmittee for the collection of fees shall wear tion of fees to wear badges.</p>
+<p>a suitable badge of office provided by the</p>
+<p>Committee.</p>
+<p>44. Any person removing or attempting to remove cotton from the market yard before the fee has been paid Penalty for evasion of payment and the receipt prepared and granted, or practising any device in order to evade or of the fees.</p>
+<p>facilitate the evasion of the payment of the fees, shall be liable to a fine not exceeding Rs. 50.</p>
+<p>‡ Central Provinces Gazette Notification No. 8784, dated the 31st July 1905.</p>
+<p>45. Every person authorized to collect the fees shall be provided with a locked money box, the key of which shall</p>
+<p>Custody of collection.</p>
+<p>remain in the charge of the Chairman.</p>
+<p>The receipts shall be placed in the box by the payee, or in his presence by the person receiving the same and the box shall be opened daily at a fixed hour by the Chairman or such other member of the Committee as may be appointed for the purpose, who will be responsible for comparing the counterfoil receipts and register of receipts with the amount actually received.</p>
+<p>Management of the market.</p>
+<p>46. For the purposes of these rules, the area of every marketarea of the market entrusted to the management of the</p>
+<p>Area of the market.</p>
+<p>Committee shall include—</p>
+<p>(1) The market yard (the enclosure bounded by walls and railings known as the cotton market yard);</p>
+<p>(2) The market proper (including all lands, the property of the Government or of the Municipality, within a radius of 500 yards from the centre of the market yard); and</p>
+<p>(3) The approaches (including all lands, the property of the Government or of the Municipality, within a radius of one mile from the centre of the market vard).</p>
+<p>47. The Committee shall have the absolute control of the market yard, and, subject to these rules and to the orders of the Chief Commissioner and to such Control and conservancy of the</p>
+<p>Market yard.</p>
+<p>control as is by these rules or by any other law vested in the Deputy Commissioner or in the Municipal Committee, shall manage it as if it were the private property of the Committee, having regard always to the convenience of the cotton trade and the purpose for which the control is transferred to the Committee. The gates shall be opened and closed at such hours as the Committee may from time to time direct; the carts shall stand in such place and for such times as may be permitted, and ingress and egress may be permitted, to such persons and at such times, as the Committee may consider proper. The conservancy of the market yard shall be a first charge on the funds at the disposal of the Committee, and the upkeep of roads, wells, water-troughs, and buildings shall be wholly charged to that fund, and the Committee shall be responsible for the perfect conservancy of the yard and for the upkeep of the roads, well, water-troughs, and buildings therein</p>
+<p>Provided that no resgistered buyer or resgistered seller or registered buyer and seller shall be excluded from the yard at any time when the yard is open to the general public.</p>
+<p>48. In the market proper, the Committee shall exercise such rights only as may be necessary for the more con-</p>
+<p>Powers of the Committee.</p>
+<p>venient enjoyment of the control of the market yard and for the convenience and comfort of the persons using the market and for the collection of the fees. The Committee and, if the market or bazaar is situate within municipal limits, the Municipal Committee shall be jointly responsible for the conservancy of this area and for the proper repair and upkeep of all public roads in this area; but the cost of such conservancy and the expenditure required for the upkeep of roads in this area shall be borne wholly by the Committee. unless the Deputy Commissioner, for reason to be recorded by him, after consulting the Committee and Municipal Committee, decides otherwise. Subject to police and municipal orders and rules, the Committee may in this area exercise such control over carts, cartmen, and passengers as may be necessary to prevent traffic to and from the market being impeded. They may also prevent any cart laden with cotton, and specially if duty has not been paid, from standing in any portion of the area or entering the area without express permission. In the approaches the Committee will exercise no control (except that they may regulate places at which carts laden with cotton may stand, and the roads by which and the times within which they may move); but they shall, if the market or bazaar is situate within municipal limits, out of the funds at their disposal, and to the extent of funds at their disposal, make such contributions to the funds of the Municipality as may, in the opinion of the Deputy Commissioner, after consultation with the Committee and with the Municipal Committee, from time to time appear reasonable, having regard to the filth deposited by, and the wear and tear to roads caused by, carts laden with cotton, and the bullocks and attendants appertaining to them.</p>
+<p>49. Any person entering or attempting to enter the market yard when directed not to do so, or disobeying the directions of the Committee in regard to Penalty for disobedience of orders of Committee.</p>
+<p>the places where carts laden with cotton may stand, or in regard to the roads by which, and in regard to the times at which, they may proceed, shall be liable on conviction to a penalty not exceeding Rs. 10 for the first offence and Rs. 50 for any subsequent offence.</p>
+<p>50. Any person shall, on application at the office of the Committee be entitled to have his name immediately Buyers and sellers to register registered as a buyer or as a seller or as their names.</p>
+<p>a buyer and seller on his executing an agreement in such form as the Commissioner may from time to time prescribe, agreeing to conform to the market rules, and on his paying such fee, if any, not exceeding Rs. 50 per annum, as the Committee, with the previous sanction of the Commissioner, may from time to time prescribe</p>
+<p>* Provided that in the case of aratyas or agents acting for or employed by more than one person or by more than one firm, every such aratva or agent shall make an application at the office of the Committee to have his name registered and on his executing an agreement in such form as the Commissioner from time to time prescribes, agreeing to conform to the market rules, and upon his paying such fee, if any, not exceeding Rs. 100 per annum, as the<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">7</a></sup> Committee, with the previous sanction of the Commissioner, may from time to time prescribe, his name shall immediately be registered as a buyer or seller or as a buyer and seller according as he may have requested in the application, and any such aratya or agent who does not conform or refuses to conform to the conditions of this proviso shall not be entitled to buy or sell in the market on account of his principals or constituents.</p>
+<p>51. The Committee may remove from the register the name of any person registered as a buyer or as a seller or as a buyer and seller who violates the Removal of name of buyer or seller from the register.</p>
+<p>conditions of his agreement either permanently or for a fixed period not exceeding three months. In the event of there being a dispute as to whether the conditions of the agreement have been violated or not, the matter shall, after all the evidence on both sides has been recorded by the Chairman, be referred to the Deputy Commissioner for decision. The Deputy Commissioner shall decide the question on a perusal of the papers either after hearing or without hearing the parties, and his decision on that point shall be final. On the application of the Chairman, the Deputy Commissioner may depute any other officer subordinate to him to record the evidence. In the event of the Committee removing the name of any person permanently, the confirmation of the Deputy Commissioner shall be necessary.</p>
+<p>52. No registered buyer or registered seller or registered buyer and seller shall weigh for delivery any cotton Registered buyer and seller to use purchased or sold by him with any scales authorized weights and chains.</p>
+<p>except authorized scales, or with any weights or chains except authorized weights and chains, and every registered buyer and every registered seller and every registered buyer and seller evading or attempting to evade this rule shall be held to have violated the conditions of his agreement.</p>
+<p>The licensing of brokers and weighmen.</p>
+<p>53. The Committee shall license such and so many persons as may from time to time appear proper to be licensed Licensed broker and licensed brokers and to be licensed weighmen, and weighman.</p>
+<p>the Committee may at any time withdraw any license granted by it:</p>
+<p>Provided that no license shall be refused or withdrawn except on grounds which are reasonable and proper, and that the persons who hold licenses at the date when these rules come into force or have already obtained a license (as the case may be) shall have a preferential claim. In case a question arises as to whether the grounds on which a license has been refused or withdrawn are reasonable and proper, an appeal on the question shall lie to the Deputy Commissioner, and his decision thereon shall be final</p>
+<p>Provided also that no private servant shall be licensed as a broker or as a weighman, and that a licensed broker or weighman taking service shall ipso facto cease to be licensed.</p>
+<p>54. Licenses shall remain in force for one year only, but may be renewed, and shall be issued and renewed</p>
+<p>Duration of license.</p>
+<p>on the payment of such fees as the Committee, with the previous sanction of the Commissioner, may from time to time prescribe.</p>
+<p>55. Unless and until another scale of fees is prescribed, the following fees shall be charged :---</p>
+<p>Scale of fees.</p>
+<p>For each broker, Rs. 20 per annum.</p>
+<p>For each weighman, Nil.</p>
+<p>56. No person shall, in the absence of express agreement, be bounded to employ a broker or weighman in any Employment of broker or weightransaction, or be required to pay for a broker or weighman employed by any man not compulsory.</p>
+<p>other party to the transaction or to pay for a broker or weighman when none is employed.</p>
+<p>57. The following fees may be demanded by a licensed broker on account of his services when employed from the person employing him :--- Fees payable to licensed broker.</p>
+<p>(a) In respect of services rendered to a purchaser, a fee not exceeding four annas three pies per bhoja of ginned cotton or khandi or unginned cotton;</p>
+<p>(b) In respect of services rendered to a seller, a fee not exceeding four annas three pies per bhoja of ginned cotton or khandi of unginned cotton</p>
+<p>Provided that in case the same broker is employed by both parties, the licensed broker shall not demand more than four annas three pies per bhoja of ginned cotton or khandi of unginned cotton, as the case may be.</p>
+<p>58. The following fees may be demanded by a licensed weighman on account of his services when employed Fees payable to licensed weighman. from the person employing him :--</p>
+<p>(a) In respect of services rendered to a purchaser, one anna six pies per bhoja of ginned cotton or khandi of unginned cotton;</p>
+<p>(b) In respect of services, rendered to a seller, one anna six pies per bhoja of ginned cotton or khandi of unginned cotton:</p>
+<p>Provided that in case the same licensed weighman is employed by both parties, the licensed weighman shall not demand more than two annas three pies per bhoja of ginned cotton or khandi of unginned cotton, as the case may be.</p>
+<p>59. If both parties employ the licensed broker or weighman, the fees of the broker or weighman shall, in the Fees to be paid in moieties by buyer and seller when both parties absence of express agreement, be payable employ the same licensed broker half by the buyer or half by the seller.</p>
+<p>or weighman.</p>
+<p>60. Every licensed weighman when plying his trade shall wear a distinguishing badge of a suitable pattern to Licensed broker and weighman be provided by the Committee. to wear a distinguishing badge.</p>
+<p>61. Any person practising in the market as a broker or weighman without a license or any weighman plying Penalties for plying trade without his trade without a badge shall be liable on conviction to a fine not exceeding Rs. 50 license or badge.</p>
+<p>62. Servants and agents employed to purchase or sell or to bargain for cotton on account of others, whether Servants and agents employed to remunerated by fees or not, are not bro-purchase or sell not brokers within kers within the meaning of the term as the rules.</p>
+<p>used in these rules, provided that they are employed by one person or by one firm only, and that they do not obtain or demand fees from any other person except the one person or firm that employs them.</p>
+<p>63. Servants and agents employed to weigh cotton by a single firm or individual, howsoever remunerated, are not weighmen within the meaning of the Servants and agents employed by a single firm or individual to term as used in these rules so long as they weigh cotton not weighmen withweigh for and under the orders of that in the rules.</p>
+<p>firm or individual alone and do not receive or demand fees from any person other than the firm or individual by whom they are solely employed.</p>
+<p>64. No license shall be granted to any person who is employed to purchase or to sell for, or to bargain for, or to weigh for, any firm or individual, and any License not to be granted to any person employed either as broker licensee taking or agreeing to take such or weighman by a single firm or employment shall cease to be a licensed broker or weighman, as the case may be.</p>
+<p>individual.</p>
+<p>65. Any licensed broker or any licensed weighman who shall demand, receive, or retain, or shall allow any other person to demand, receive, or retain, on Penalties to licensed broker or account of, or under the colour of, fees weighman for demanding or receiving any sum not authorizdue in respect of his service, any sum not ed by these rules.</p>
+<p>demandable under these rules, or a larger sum than is demandable under these rules or from a person who is not liable to pay under these rules, and any person, who, not being a licensed broker or weighman, shall demand, receive, or retain, or facilitate the demanding, receiving, or retaining of such sums, shall be liable on conviction to a fine not exceeding Rs. 50.</p>
+<p>66. Every broker and every weighman licensed under these rules shall keep such books in such form and render Books to be kept by licensed such daily and monthly returns at such time and in such form as the Deputy Combrokers and weighmen.</p>
+<p>missioner or the Committee shall from time to time prescribe, and shall render such assistance in the collection of duties and in the prevention of the evasion of duty and breach of the rules as may be required by the Committee,</p>
+<p>The regulation of weights and their inspection and confiscation.</p>
+<p>67. The following descriptions of weights shall alone be used for the weighment of cotton in bulk in the Description of weights to be used.</p>
+<p>market :---</p>
+<p>(a) 7 maund weight of 196 lbs.</p>
+<p>(Avoirdupois).</p>
+<p>(Avoirdupois).</p>
+<p>(b) 4 maund weight of 112 lbs.</p>
+<p>(c) 2 maund weight of 56 lbs.</p>
+<p>(Avoirdupois).</p>
+<p>(d) I maund weight of 28 lbs.</p>
+<p>(Avoirduppis).</p>
+<p>14 lbs.</p>
+<p>(Avoirdupois).</p>
+<p>2 dhara weight of</p>
+<p>7 lbs.</p>
+<p>(Avoirdupois).</p>
+<p>I dhara weight of</p>
+<p>4 lbs.</p>
+<p>4 lb.</p>
+<p>weight of</p>
+<p>(Avoirdupois).</p>
+<p>2 lb.</p>
+<p>weight of</p>
+<p>2 lbs.</p>
+<p>(Avoirdupois).</p>
+<p>I lb.</p>
+<p>weight of</p>
+<p>I lb.</p>
+<p>(Avoirdupois).</p>
+<p>Chain weighing</p>
+<p>10 lbs.</p>
+<p>(Avoirdupois).</p>
+<p>* 67-A. A weight equivalent to the weight of the rope which is used to suspend a bundle of cotton (docra) on the weighing side of the scales shall be added to the weight side of the scales, in order to counterbalance the weight of the rope attached to the weighing side of the beam.</p>
+<p>68. Weights of the above description and weight are authorized. All weights intended to be used for, or capable</p>
+<p>Unauthorized weights.</p>
+<p>of being used for, the weighment of cotton in bulk which do not answer one of the above descriptions are unauthorized.</p>
+<p>69. The Chairman, every member of the Committee, and every employee of the Committee authorized by the Inspection of scales and weights.</p>
+<p>Committee in this behalf shall be entitled, at any time and without notice, to inspect, examine, and test any scale or weight used, kept, or possessed in any open place within the limits of the market.</p>
+<p>70. Every registered buyer, every registered seller, every registered buyer and seller, and every trader in cot- Production of scales and weights ton residing or trading within the limits for inspection.</p>
+<p>of the market, shall, on a requisition in writing being made to him by the Chairman or by any two members of the Committee, immediately produce for examination all and every scale and weight used, kept, or possessed by him, or by any person or persons under his authority or control, and shall allow the said Chairman or the said two members to inspect, examine, and test the same.</p>
+<p>71. Every scale found on examination to be untrue and every weight found on examination to be unauthorized Confiscation of incorrect scales or incorrect shall be forthwith forwarded and weights authorized.</p>
+<p>with a report in such form as the Deputy</p>
+<p>Commissioner may from time to time prescribe, to such Magistrate as the Deputy Commissioner may from time to time<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">8</a></sup> appoint, and the Magistrate shall order the confiscation and destruction of such scales or weights, or make such other order in the matter, as may appear proper.</p>
+<p>72. Whoever being bound under the provisions of rule 70 to produce any scale or weight for examination, or Penalties for disobedience of order to allow the examination, inspection, or to produce any weight or scale for testing of any scale or weight, does not examination.</p>
+<p>immediately produce the scale or weight.</p>
+<p>or does not allow the examination, inspection, or testing of the scale or weight, shall be liable on conviction to a fine not exceeding Rs. 50.</p>
+<p>73. Whoever being a licensed broker or a licensed weighman, or a registered buyer or a registered seller, or registered buyer and seller, or a trader in Penalties for possessing or using cotton, shall have in his possession, keep, incorrect scale or weight.</p>
+<p>or use any scale or weight which is false, incorrect, or unauthorized, shall be liable on conviction to a fine not exceeding Rs. 50.</p>
+<p>74. A conviction under rules 72 and 73 shall not bar a prosecution under the Indian Penal Code or under any Conviction not to bar prosecution other law by which the offender may be liable to punishment in respect of the under other laws.</p>
+<p>same.</p>
+<p>General.</p>
+<p>75. The Committee may, subject always to the sanction of the Deputy</p>
+<p>Commissioner, make subsidiary rules not inconsistent with these rules as may ap- Power of Committee to make subsidiary rules and procedure in pear advisable. In the event of their sugcase of suggested amendement of gesting any alteration in these rules, the rules.</p>
+<p>suggestion shall be forwarded to the Deputy Commissioner, and, if the market or bazzar is situate within the municipal limits, through the office of the Municipal Committee, and the Municipal Committee shall be entitled to make such observations in regard to the proposals as may to them appear proper.</p>
+<p>76. No licensed broker, licensed weighman, registered buyer, registered seller, or registered buyer and seller, and</p>
+<p>Trade allowances.</p>
+<p>no trader in cotton, shall be allowed to demand, take, or retain a trade allowance or unpaid-for sample in regard to any cotton transaction entered into in the market, and any person demanding, taking, or retaining such allowance or unpaid-for sample, or assisting or abetting any other person in demanding or abetting any other person in demanding, taking, or retaining such trade allowance or unpaid-for sample, or in any way facilitating or conniving at the demanding, taking, or retaining of such trade allowance or unpaid-for sample, shall be liable on conviction to a fine not exceeding Rs. 50 for each offence,</p>
+<p>100</p>
+<p>77. A sample which it is intended to pay for on weighment is notan unpaid-for sample. The question whe-</p>
+<p>Samples.</p>
+<p>ther it is intended to pay for it on weighment or not is a question of fact to be decided by the Magistrate.</p>
+<p>78. A maund means 28 lbs. of unginned or ginned cotton or cotton seed. A bhoja means 392 lbs. (avoirdupois)</p>
+<p>of ginned cotton, and a khandi means 784 Definition of maund, bhoja and khandi.</p>
+<p>lbs. (avoidupois) of unginned cotton or cotton seed.</p>
+<p>79. The Committee shall keep a set of authorized weights, which shall be at all times available to the public for A set of authorized weights to be comparison with their own weights at all kept by the Committee.</p>
+<p>reasonable hours.</p>
+<p>80. No prosecution shall be instituted for any breach of any of these rules without the previous sanction of theCommittee or of the Chairman or other Prosecution not to be instituted without previous sanction.</p>
+<p>officer authorized by the Committee in this behalf. No prosecution shall be instituted against a registered seller, or against a registered buyer or registered buyer and seller, until he has been given an opportunity of explaining his conduct, and then only under the special orders of the Committee passed at a special meeting of which notice shall be given to all the members.</p>
+<p>81. Notwithstanding anything contained in rule 77, a prosecution for any offence under these rules may at any Powers of Deputy Commissioner time be instituted by the Deputy Comto institute prosecutions.</p>
+<p>missioner.</p>
+<p>(By order),</p>
+<p>सत्यमेव जयत</p>
+<p>C. H. A. HILL,</p>
+<p>Secretary for Berar.</p>
+<p>APPENDIX I. Agreement to be executed by an Adatya under Rule 50 of the Rules under the Berar Cotton and Grain Markets Law. I.....manager or owner of.....inhabitant of Khamgaon, Taluq Khamgaon, District Buldana, do herby agree under the Proviso to Rule 50 of the Rules framed. under Section 4 of the Berar Cotton and Grain Markets Law, 1897, to conform to the Market law and rules which have already been framed or which may hereafter be framed under the said law either by the Government or by the Committee.</p>
+<p>101</p>
+<p>2. I agree to keep regular and accurate accounts of all dealings which will give the following details of each transaction. (1) Name of seller.(2) Name of buyer. (3) Total weight of cotton. (4) Rate at which sold. (5) Total value of cotton sold. (6) Details of expenses and other charges. Such accounts will be liable to inspection in case of any complaint or other demand for good reasons to be recorded in writing made at any reasonable time by the Chairman of the Cotton Market Committee or any other person specially nominated by him in his behalf or by such other person not below the rank of extra Assistant Commissioner as may be appointed for the purpose by the Deputy Commissioner.</p>
+<p>3. I agree to charge adat or commission on the value of ginned or unginned cotton at the rates fixed by the Committee which shall not exceed one per cent. from seller or buyer or from both provided that where both seller and buyer employ my service I agree to charge adat or commission at the prescribed rates not exceeding one per cent. in the aggregate exclusive of other necessary expenses, and of such charges as may be authorized by Committee.</p>
+<p>4. I agree not to engage in my private service any licensed broker or any licensed weighman.</p>
+<p>5. I will engage up to three persons to assist me in the Market Yard after registering their names and I shall be held responsible for them.</p>
+<p>6. I shall furnish to every seller employing me a statement giving the following details.</p>
+<p>I. Name of seller.</p>
+<p>Name of buyer.</p>
+<p>3. Total weight of cotton.</p>
+<p>4. Rate at which sold.</p>
+<p>Total value of cotton sold.</p>
+<p>6. Details of expenses and other charges.</p>
+<p>7. I shall not purchase either in my own name or in the name of another or in name jointly of myself and another or others, entirely on my own account or partially on my own account and that of another or others, any cotton in respect of which I have been employed as an Adatya.</p>
+<p>Provided that when a sale to a purchaser has failed and a resale cannot be effected before 2 p.m. and the seller insists on resale, I may be permitted to purchase the cotton as a special case in which case I will report all the facts in detail to the Chairman of the Committee at the earliest possible opportunity stating the original price offered by the intendent purchaser for the cotton, the reduction in the price of allowance when he claimed and the price at which the purchase was made by me.</p>
+<p>8. I shall be liable under Rule 51 of the Cotton Market Rules if I violate any of the above conditions.</p>
+<p>9. This agreement will be in force till 30th September 192.</p>
+<p>102 Dated Khamgaon</p>
+<p>192</p>
+<p>Witness</p>
+<p>Adatya.</p>
+<p>Signed before me and registration fee Rs.</p>
+<p>paid only. Dated Khamgaon</p>
+<p>192.</p>
+<p>Chairman,</p>
+<p>Cotton Market Committee at</p>
+<p>Khamgaon.</p>
+<p>APPENDIX J.</p>
+<p>BOMBAY COTTON MARKETS ACT.</p>
+<p>BOMBAY ACT NO. XVII OF 1927. AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND THE BETTER REGULATION</p>
+<p>OF COTTON MARKETS IN THE BOMBAY PRESIDENCY.</p>
+<p>WHEREAS it is expedient to provide for the establishment of recognized open markets for the purchase and sale of cotton in the Bombay Presidency, excluding the City of Bombay, Aden and the town of Karachi, and for the better regulation of such markets; And Whereas the previous sanction of the Governor-General required by Section 80-A of the Government of India Act and the previous sanction of the Governor required by Section 80-C of the said Act have been obtained for the passing of this Act ; It is hereby enacted as follows :---</p>
+<p>1. This Act may be called the Bombay Cotton Markets Short title.</p>
+<p>Act, 1927.</p>
+<p>This Act shall apply to the whole of the Presidency of Bombay except the City of Bombay, Aden and the town of Karachi comprising, as from time to time constituted, the municipal Extent.</p>
+<p>district of Karachi, the Port of Karachi and the Cantonments of Karachi and Manora.</p>
+<p>3. In this Act, unless there is anything repugnant in Definitions.</p>
+<p>the subject or context :---</p>
+<p>(i) 'Cotton.'--"Cotton" includes ginned cotton and unginned Cotton.</p>
+<p>'Cotton Market.'--- "Cotton market" means a market established under Section 4.</p>
+<p>103</p>
+<p>(iii) Grower of cotton.'-"'A grower of cotton" shall not include a dealer or broker in cotton, although such a person may grow cotton. If a question arises whether any person is a grower of cotton or not for the purpose of this Act, the decision of the Collector of the district in which the person permanently resides shall be final.</p>
+<p>(iv) 'Prescribed.'--"Prescribed'' means prescribed by rules or bye-laws made under this Act.</p>
+<p>The local Government may, after consulting the District Local</p>
+<p>Board and such other local authorities as they deem neces- Notification of a sary or upon a representation made by the District Local cotton market.</p>
+<p>Board, by notification in the Bombay Government Gazette, declare that any place shall be a cotton market established under this Act.</p>
+<p>Every such notification shall define the limits of the cotton market so established, and may, for the purposes of this Act, include within such limits such local area as the local Government may prescribe.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">9</a></sup></p>
+<p>104</p>
+<p>(v) the management of the cotton market and the prescribing of fees by the market committee, and, subject to the provisions of this</p>
+<p>Act, the collection and disposal of such fees;</p>
+<p>(vi) the issue by the market committee of licenses to brokers, weighmen, measurers, surveyors and warehousemen and other persons using the cotton market, the form in which, and the conditions under which, such licenses shall be issued, and the fees to be charged for such licenses;</p>
+<p>the place or places at which cotton shall be weighed or measured,</p>
+<p>(vii)</p>
+<p>and the kind and description of the scales, weights, and measures to be used at such place or places;</p>
+<p>(viii)</p>
+<p>the periodical inspection, verification and correction of all scales, weights and measures in use in the cotton market;</p>
+<p>(ix) the trade allowances which may be made or received by any person in any transaction in a cotton market;</p>
+<p>(x) the preparation of plans and estimates for works proposed to be constructed partly or wholly at the expense of the market committee and the grant of sanction to such plans and estimates - the form in which the accounts of the market committee shall be kept, the manner in which they shall be audited, and the time or times at which they shall be published;</p>
+<p>(xii)</p>
+<p>the preparation of an annual budget and its submission for sanction, and the reports and returns which shall be furnished by the market committee;</p>
+<p>(xiii) the disposal of any surplus funds of the market committee;</p>
+<p>(xiv) generally for the guidance of the market committee.</p>
+<p>(3) Any such rules may, when necessary, provide that any contravention thereof or of any of the conditions of any license issued thereunder shall on conviction by a magistrate be punishable with fine which may extend to five hundred rupees.</p>
+<p>(4) All rules made under this section shall be subject to previous publication and shall, when made, be laid on the table of the Bombay Legislative Council for one month previous to the next session thereof and shall be liable to be rescinded or modified by a motion of the said Council tabled at the next session.</p>
+<p>7. Subject to any rules made by the local Government under the last preceding section and with the previous sanction of the Com- By-laws.</p>
+<p>missioner, the market committee may, in respect of the cotton market under its management, make by-laws for the regulation of the business and the conditions of trading in such market and may provide that contravention thereof shall on conviction by a magistrate be punishable with fine which may extend to fifty rupees.</p>
+<p>105</p>
+<p>The market committee may appoint one or more of its members to be a sub-committee or to be a joint committee for Sub-committees and joint committees and the conduct of any work or works or to report on any delegation of powers.</p>
+<p>matter or matters, and may delegate to any one or more of its members such of its own powers as may be necessary.</p>
+<p>9. (1) The market committee may employ such officers and servants as may be necessary for the management of the cotton Appointments and market and may pay such officers and servants such salaries of servants salaries as the committee thinks fit. The committee of the market commay, in the case of any officer or servant of Government mittee.</p>
+<p>which it employs, pay such pension contribution, gratuity or leave allowance as may be required by the regulations made by Government in this behalf and for the time being in force.</p>
+<p>(2) The committee may also, in the case of any of its officers and servants, provide for the payment to them of such leave allowances, pensions or gratuities as it deems proper; and may contribute to any provident fund which may be established for the benefit of such officers and servants.</p>
+<p>The powers conferred by this section on the market committee shall be exercised subject to any rules which may be made in this behalf by the local Government.</p>
+<p>10. (1) Every contract entered into by the market committee shall be in writing and shall be signed on behalf of the market Contracts how committee by the chairman and two other members of the executed.</p>
+<p>market committee.</p>
+<p>(2) No contract other than a contract executed as provided in sub-section (1) shall be binding on a market committee.</p>
+<p>All monies received by a market committee shall be paid into a fund to be called the "Market Committee Fund" and all expenditure incurred by the market committee under or for The market the purposes of this Act shall be defrayed out of the said committee fund.</p>
+<p>fund; and any surplus remaining after such expenditure has been met shall be invested as may be prescribed in the rules made in this behalf.</p>
+<p>12. Subject to the provisions of Section 11 the market Purposes for which committee fund shall be expended for the following the market committee fund may be expended.</p>
+<p>purposes only :---</p>
+<p>(i) the maintenance and improvement of the cotton market;</p>
+<p>the construction and repair of buildings which are necessary for the purposes of such market and for the health, convenience and safety of the persons using it;</p>
+<p>the pay, pensions, leave allowances, gratuities and pensions or</p>
+<p>(iii)</p>
+<p>provident fund contributions of the officers and servants employed by the market committee; and</p>
+<p>(iv) the expenses of and incidental to elections.</p>
+<p>106</p>
+<p>13. No trade allowance, other than an allowance prescribed by rules or by-laws made under this Act, shall be made or received No trade allowance by any person in any transaction in a cotton market estanot recognised by custom or rules blished under this Act, and no Civil Court shall, in any allowable.</p>
+<p>suit or proceeding arising out of any transaction in, any such cotton market, have regard to any trade allowance not so prescribed.</p>
+<p>Explanation.-Every deduction other than deductions on account of deviation from sample, when the purchase is made by sample, or of deviation from standard, when the purchase is made by reference to a known standard, or on account of difference between the actual weight of the sacking and the standard weight, or on account of the admixture of foreign matter, shall be regarded as a trade allowance for the purposes of this Act.</p>
+<p>14. Every market committee shall be a body corporate by the name of "The Market Committee of....." and shall have perpetual succession and a common seal, and Market committee to be a body corporate.</p>
+<p>may sue and be sued in its corporate name, and shall be competent to acquire and hold, property both moveable and immoveable, to lease, sell or otherwise transfer any moveable or immoveable property which may have become vested in or been acquired by it, and to contract and to do all other things necessary for the purpose of this Act.</p>
+<p>15. (1) Every market committee may, with the previous sanction of the local Government, raise the money required for carrying out the purposes of this Act on the security of any property Power to borrow.</p>
+<p>vested in and belonging to the market committee, and of any fees leviable by the market committee under this Act.</p>
+<p>(2) The conditions under which such money shall be raised and the time within which the same shall be repayable shall be subject to the previous sanction of the local Government.</p>
+<p>16. (1) If in the opinion of the local Government a market committee is not competent to perform, or persistently makes default. Supersession in the performance of, the duties imposed on it by or under of market this Act, or exceeds or abuses its powers, the local Governcommittee.</p>
+<p>ment may, by an order published in the Bombay Government Gazette, declare such market committee to be incompetent, or in default, or to have exceeded or abused its powers, as the case may be, and may supersede it.</p>
+<p>(2) When a market committee has been superseded, all members of the committee shall, as from the date of the order, vacate their offices as members.</p>
+<p>(3) When a market committee has been superseded, all property and rights vested in it shall, subject to all charges and liabilities affecting the same, vest in Government.</p>
+<p>Provided that if no new market committee is constituted for the cotton market under Section 5, all property that shall remain after the satisfaction of all the debts and liabilities of the superseded market committee shall</p>
+<p>107 vest in the local authority of the area in which the cotton market is situated for the purpose of any object of public utility in the said area.</p>
+<p>17. Wherever the local Government has, by a notification under</p>
+<p>Section 4, declared any place to be a cotton market, no person No private market shall, within the limits of such cotton market or within a to be opened in or near places distance thereof to be notified in the Bombay Government declared to be</p>
+<p>Gazette in this behalf in each case by the local Government, cotton markets.</p>
+<p>except with the sanction in writing of the local Government expressed over the signature of a Secretary to Government and subject to such conditions as may be imposed in such sanction, set up, establish or continue or allow to be continued any market for the purpose of the purchase and sale of cotton.</p>
+<p>Explanation.—A person shall not be deemed to set up, establish or continue or allow to be continued a place as a market for the purpose of the purchase and sale of cotton if he sells his own cotton outside the premises set apart by the market committee for the purpose of purchase and sale of cotton.</p>
+<p>18. Whoever in contravention of this Act sets up, establishes, continues or allows to be continued any market for the purpose of the purchase and sale of cotton, or violates the conditions Penalties.</p>
+<p>under which he has been allowed to set up, establish or continue, any such market, shall on conviction by a magistrate be punished with fine which may extend to Rs. 500, and, in case of a continuing breach of the provisions of Section 17, with fine which may extend to Rs. 100 for each day after the first during which the breach continues.</p>
+<p>19. No offence under this Act or under any rule made under Section Offences to be</p>
+<p>6 or under any by-law made under Section 7 shall be triable only by a triable by a magistrate other than a magistrate of the First Class Magis-</p>
+<p>First Class. trate.</p>
+<p>All fines and damages recovered from an offender shall be paid to the market committee.</p>
+<p>Prosecutions under this Act may be instituted by any person duly authorized in writing by the market committee in this behalf.</p>
+<p><em>Scan pages 80–110 of the <a href="https://www.indianculture.gov.in/rare-books/title=General_Report_on_Eight_Investigations_into_the.../nid=237593">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p81-1">
+<p>ł</p>
+<p>(o) Edlabad</p>
+<p>(p) Bodwad</p>
+<p>(3) Nasik District :---</p>
+<p>98frac{2}{3}</p>
+<p>Malegaon</p>
+<p>491 N.B.-Strictly speaking 2.057 lbs. make a seer, but the seers here have</p>
+<p>been roughly converted into lbs. at the rate of I seer 2 lbs.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>This section was added by Foreign Department Notification No. 3101-I. B., dated</p>
+<p>25th July 1902.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>"Central Provinces Gazette" Notification No. 490, dated the 19th April 1909&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>Residency Orders Notification No. 340, dated the 16th December 1902.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Residency Orders Notification No. 340, dated the 16th December 1902. † Central Provinces Gazette Notification No. 241, dated the 3rd March 1914. ‡ Central Provincies Gazette Notification No. 11591, dated the 3rd October 1934.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Revised by Central Provinces Gazette Notification No. 689, dated the 25th October 1906. † Revised by Central Provinces Gazette Notification No. 8784, dated the i31st July 1905 and No. 689, dated the 25th October 1906.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>Central Provinces Gazette Notification No. 490, dated the 19th April 1909.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Residency Orders Notification No. 47, dated the 13th February, 1900.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>5. For every cotton market there shall be a market committee.</p>
+<p>The</p>
+<p>market committee shall be constituted as prescribed and shall.</p>
+<p>consist of not less than twelve and not more than sixteen The market committee.</p>
+<p>members. Of these not less than half shall be persons elect-</p>
+<p>ed by the growers of cotton of such area as the local Government may prescribe, one shall be a member nominated by the local Government, one shall be elected by the District Local Board of the district in which the cotton market is situated, one by the municipality, if any, of the area in which the market is situated, and the remainder shall be elected by the traders in the cotton market in such manner as may be prescribed. 6. (I) The local Government may, either generally, or specially for</p>
+<p>any cotton market or group of such cotton markets, make Rules.</p>
+<p>rules consistent with this Act for the purpose of the management and regulation of such cotton markets under this Act.</p>
+<p>In particular, and without prejudice to the generality of the foregoing power, such rules may provide for or regulate :-</p>
+<p>the election and nomination of members of the market committee,</p>
+<p>the number of members to be elected by each of the bodies or</p>
+<p>groups of individuals referred to in Section 5, and the manner</p>
+<p>of election, the preparation and revision of lists of voters from</p>
+<p>time to time, the payment of all expenditure in connection with</p>
+<p>or incidental to such election and the term of office of such</p>
+<p>members;</p>
+<p>the powers to be exercised by the cotton market committee; (iii)</p>
+<p>the election of the chairman of such committee and his term of</p>
+<p>office;</p>
+<p>the filling of casual vacancies in the offices of members or in the-</p>
+<p>office of chairman of the market committee;&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-e.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX &#34;E&#34;">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX "E"
+</div>
+</div>
+</a>
+<a href="appendix-k.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX K">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX K
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,969 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-ic-238189-text/annexure-ix.html">
+<link rel="prev" href="annexure-viii.html">
+<link rel="next" href="annexure-x.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ANNEXURE IX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#annexure-ix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ANNEXURE IX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">East India- Medical Services Committee (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="east-india-medical-services-committee-report.html" class="md-nav__link">
+<span class="md-ellipsis">
+EAST INDIA (MEDICAL SERVICES COMMITTEE) REPORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memorandum-dated-february-1918-by-sir-g-h-makins.html" class="md-nav__link">
+<span class="md-ellipsis">
+MEMORANDUM, DATED FEBRUARY, 1918, BY SIR G. H. MAKINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-improvements-in-the-minor-and-provincial-services.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER V.–-IMPROVEMENTS IN THE MINOR AND PROVINCIAL SERVICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexures-to-the-report.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURES TO THE REPORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ANNEXURE IX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="annexure-ix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ANNEXURE IX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#annexure-ix_1" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="annexure-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annexure-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE XI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#annexure-ix_1" class="md-nav__link">
+<span class="md-ellipsis">
+ANNEXURE IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="annexure-ix">ANNEXURE IX<a class="headerlink" href="#annexure-ix" title="Permanent link">&para;</a></h1>
+<h2 id="annexure-ix_1">ANNEXURE IX<a class="headerlink" href="#annexure-ix_1" title="Permanent link">&para;</a></h2>
+<p>the proposed school and depot, the courses of training which these other training. ranks should undergo.</p>
+<p>15. The military side of the Indian Medical Corps, the constitution of Governance. which is outlined above, should be administered by the Commander-in-Chief in India, through the Director of Medical Services, who should in future be selected from the corps. In order to provide for the selection of the fittest officers for promotion, and to fill the various military appointments, we would suggest that a selection board be established. The Director of Medical Services, the head of the Civil Medical Service, and the Sanitary Commissioner with the Government of India should be ex-officio members of this board. With them would be co-opted, as occasion required, the surgeons-general with the major provincial governments and the Deputy Directors of Medical Services.</p>
+<p>16. It is also considered desirable to have a cadre of dental surgeons and Dental assistants, attached to the military side of the Indian Medical Corps.</p>
+<p>They service. should be recruited in the United Kingdom by the Secretary of State, and should be eligible for promotion up to the rank of lieutenant-colonel on a time scale. The terms of service, pay, etc., can only be decided by the Secretary of State in consultation with the British Dental Association.</p>
+<p>ANNEXURE IX. REPORT OF THE SUB-COMMITTEE APPOINTED TO "XAMINE THE QUESTION OF THE RE-ORGANIZATION OF THE GOVERNMENT MEDICAL STORE DEPARTMENT.</p>
+<p>In the year 1894 all government medical store depots in India were first History of the brought under the control of the Government of India in the Military De-Department. partment and directly under the administration of the Surgeon-General with the Government of India (subsequently Director-General, Indian Medical Service), Surgeons-General with the Governments of Bombay and Madras acting under instructions from the Surgeon-General with the Government of India in respect of all matters connected with the management of the medical store depots at Bombay, Madras and Rangoon.</p>
+<p>In Military Department letter no. 3991-D., dated the 14th August, 1896. it was decided that the surgeons-general with the governments of Madras and Bombay should cease to have any connection with the management of the medical store depots at Madras, Rangoon and Bombay subject to the conditions that(a) the surgeons-general, Madras and Bombay, should setting the right to correspond direct with the medical storekeepers at Madras, Bombay and Rangoon, regarding matters connected with the issue of drugs and stores to civil charges under the control of the surgeons-general, and (b) that the present interests and rights enjoyed by the civil department in the supply of stores etc., should be maintained.</p>
+<p>So far as is known no modification of these orders has been made and they are still in force.</p>
+<p>From 1896 to 1910 the work of the Medical Store Department progressively increased and, in the latter year, the Government of India sanctioned a conference of medical storekeepers with a view to drawing up a scheme embodying various proposals for improvement in the working of the department.</p>
+<p>This conference drew up and submitted to Government a report containing various proposals, but certain of these proposals had, for various reasons, not been carried into effect up to August 1914. The strain suddenly thrownon the ill-equipped and understaffed Medical Store Department from the date of the outbreak of war was enormous, and the manner in which demands were met, and the work carried out, without a breakdown, reflects the greatest credit on the departmental staff.</p>
+<p>Following the cessation of hostilities the Director-General, Indian Medical Service, considering that it was not in the best interests of Government that this large and important department should continue to work under difficulties due chiefly to inadequate staff and accommodation, proposed to Government that Lieutenant-Colonel Shairp and Ross should visit each depot in turn, ascertaining the views of medical storekeepers on various administrative questions with a view to framing proposals for the reorganization of the department.</p>
+<p>The Government of India agreed to this proposal, but considered that the enquiry came within the scope of the Medical Services Committee, and that Lieutenant-Colonels Shairp and Ross should be appointed as a sub-committee with a view to their drawing up a scheme of reorganization for the consideration of the Medical Services Committee.</p>
+<p>The sub-committee visited the various depots on the following dates :----</p>
+<p>Lahore.</p>
+<p>6th to 8th February.</p>
+<p>3rd to 7th March.</p>
+<p>Calcutta</p>
+<p>. 10th to 14th March.</p>
+<p>Madras</p>
+<p>. 17th to 22nd March.</p>
+<p>Bombay</p>
+<p>The Medical Services Committee visited the depôt at Calcutta on 3rd March, Madras on 10th March, Bombay on 19th March.</p>
+<p>Time did not permit of a visit to the Rangoon depôt.</p>
+<p>2. The Director-General, Indian Medical Service is, in conjunction with Functions of the Director, Medical Services in India, responsible to the Government of the Medical Store India in the Army Department, for the equipment and supply of all military Department. unedical stores, and with the Quartermaster-General in India for military veterinary stores. In addition he is responsible for the supply of medical stores to Government and Government aided institution's (both medical and veterinary) on the civil side. Since the outbreak of war, the supply of artificial limbs to disabled soldiers, dental equipment to army dentists throughout India, and the equipment of orthopaedic institutions has also devolved on the Medical Store Department.</p>
+<p>He also, at the request of other Government departments, assists in procuring or manufacturing, a great variety of articles urgently required for war purposes, which cannot, strictly speaking, be adjudged as coming under 'medical supplies.'</p>
+<p>The stores required are obtained :----</p>
+<p>(1) By importation through the India Office.</p>
+<p>(2) From other Government departments, such as the Supply and</p>
+<p>Transport Corps, Military Works Department, Revenue and</p>
+<p>Agriculture Department, etc.</p>
+<p>(3) By purchase from business firms and contractors in India.</p>
+<p>(4) By manufacture at Medical Store Depots.</p>
+<p>For storage, manufacture and distribution there are five Government Medical Store Depots, viz., Calcutta, Lahore Cantonment, Madras, Bombayand Rangoon, under the control of the Director-General, Indian Medical Service; of these, the depots at Lahore Cantonment, Madras and Bombay are manufacturing, as well as supply depots, those at Calcutta and Rangoon being mainly supply depots.</p>
+<p>The Medical Store Department also undertakes the repair of surgical instruments, etc., returned by both civil and military institutions.</p>
+<p>Prior to the outbreak of war, it was manufacturing pharmaceutical preparations to a considerable extent, and the fact that it was in a position to do so was of material assistance in meeting the greatly increased demands, not only from military hospitals in India, but from overseas forces.</p>
+<p>Prior to the arrival of a British base depot of medical stores at Bombay in January, 1917, the Medical Store Department was responsible for the supply of all the medical and surgical stores required by the army in Mesopotamia; it still continues largely to supplement the requirements of this depot, in addition to supplying all articles coming under the heading of Indian pattern field medical equipment. It has equipped all general hospitals, field ambulances, clearing and stationary hospitals, advanced depots of medical stores, and sanitary sections to meet the demands both for the army in India and for overseas forces, as from time to time required by the military authorities.</p>
+<p>Owing to freight difficulties and in order to relieve strain on home resources, every endeavour has been made to develop the manufacture of medical requirements from Indian sources. It was recognised that many articles formerly imported could, and should, be manufactured in India.</p>
+<p>3. Lahore.—The depot, situated in the centre of the cantonment, is present accomlocated in a series of old bungalows enclosed by a wall, which have, from modation protime to time, been supplemented by minor additions. The sub-committee are vided forof opinion that the present buildings are most uppuitable and inclusion of opinion that the present buildings are most unsuitable and inadequate. store depots. Owing to lack of accommodation the compound of the depot is, oc necessity, littered with valuable stock thus causing considerable loss, both from breakage and deterioration, as well as increasing enormously the daily work of the depot and rendering impossible a true, or even approximately true, verification of the stock. Owing to the fact that Lahore Cantonment will, in the future, become a large military supply base and that any frontier expedition will largely depend on it for supplies, the Medical Store Depot at Lahore will increase rather than diminish in importance. The location of two base depots of medical stores containing about 4,000 packages at the Lahore depot has lately been decided upon.</p>
+<p>We are of opinion that the erection of a new depot on modern lines on a new site is most necessary as it would undoubtedly result in the work being performed with greater efficiency and expedition, also greatly simplifying verification of stock, reducing losses from deterioration of stores, allowing for future expansion, and minimizing risk from fire.</p>
+<p>Calcutta.-The depot is well housed and ample accommodation is available.</p>
+<p>Madra's.—This depot is accommodated in buildings formerly occupied by the Madras Gun Carriage Factory.</p>
+<p>Ample space for expansion is available and with the exception of altering existing buildings to permit of expansion of the laboratory, and the provision of suitable accommodation for the analytical chemist to carry out research work, little in the way of new buildings will be required.</p>
+<p>The godowns in which bulk dressings are stored are overcrowded. This can, however, be remedied by closing in the verandahs by 'expanded metal.' The medical storekeeper has been asked to submit his proposals.</p>
+<p>Bombay.-It has, for a considerable time, been recognised by Government that complete reconstruction of this depot is necessary, and His Excellency the Commander-in-Chief, in January, 1917, issued instructions that the work was to be expedited in every way possible.</p>
+<p>Since that date only one double-storeyed building has been erected and, at the time of our visit, work on the other buildings had not even been commenced.</p>
+<p>It is most essential that this work should be completed at as early a date as possible, more particularly the construction of the proposed large three-storeyed block.</p>
+<p>The present buildings are overcrowded and most unsuitable and it is with the greatest difficulty that the work of the depot is being carried out.</p>
+<p>When No. 11 Base Depot Medical Stores is closed, presumably in the near future, it is probable that the Medical Store Depot, Bombay, will supply both the civil and military requirements of Mesopotamia.</p>
+<p>4. General.—The establishment now employed has been sanctioned from Establishment. time to time to meet the individual requirements of each depot. There is thus no uniformity, or interchange of staff between the various depots; each has its own promotion list and promotion is usually given by virtue of seniority and not necessarily according to merit.</p>
+<p>The system does not commend itself and we suggest that all depot establishments (with the exception of menial establishment) should be borne on an all-India cadre subject to transfer from one depot to any other.</p>
+<p>Controlling Establishment.—Each depot is in charge of an Indian Medical Service officer who is known as the Medical Storekeeper to Govern-</p>
+<p>These are whole time appointments at the Medical Store Depots at ment. Bombay, Madras, Calcutta and Lahore, the Rangoon depot being a collateral charge usually held by an Indian Medical Service officer on military duty in Rangoon.</p>
+<p>The name Medical Storekeeper appears a misnomer and should, it is thought, be altered to Officer-in-charge, Medical Store Depot.</p>
+<p>It is customary for officers once selected as medical storekeepers to remain in the Department throughout the greater part of their service. The cadre at present consists of four permanent appointments, no provision having apparently been considered necessary to provide either for leave, fur-lough or casualty vacancies. The duties, always extremely arduous, are becoming progressively more so, and these officers have to work continuously in such enervating climates as Madras, Bombay and Calcutta.</p>
+<p>During the war 3 out of the 4 permanent medical storekeepers have been obliged to take sick leave for considerable periods, their places being filled by assistant surgeons owing to no trained reserve being available. It is obviously undesirable false economy to continue working with an undermanned cadre and medical storekeepers should be encouraged to take a reasonable amount of furlough.</p>
+<p>5. Owing to the increase during the war in the work of medical store- Deputy keepers both in complexity and extent, it was found necessary to create temmedical porary appointments as Deputy Medical Storekeepers at Madras and storekeepers.</p>
+<p>The sub-committee consider that these appointments should be Bombay. made permanent, as at these depots it is quite impossible for one man, no matter how energetic and hardworking, to carry out efficiently the manifold duties involved.</p>
+<p>In addition, a junior Indian Medical Service officer should be permanently appointed as deputy medical storekeeper to the Lahore depot which will shortly include the Quetta division in its circle of supply.</p>
+<p>His duty would primarily be the charge of the mobilization reserves including the regular turn-over of stocks in the two base depots of medical stores which will be located there; he would in addition assist in the general work of the depot which has become too great to be efficiently carried out by one man.</p>
+<p>If it is decided to adopt the name Officer-in charge, Medical Store Depot, in place of that of Medical Storekeeper to Government, Deputy Medical Storekeepers will be known as Assistants to Officers-in-charge, Medical Store Depots.</p>
+<p>For the appointment of deputy medical storekeeper young Indian Medical Service officers of from 5 to 8 years service should be selected.</p>
+<p>A deputy medical storekeeper must elect to serve in the Department for a minimum period of 3 years at the end of which time he will, if the Director- General considers him suitable, be asked whether he desires to be appointed permanently to the department. Once permanently appointed he will not be permitted to revert to other duty, except at the discretion of the Director General.</p>
+<p>The cadre of officers would thus consist of :----</p>
+<p>Medical Storekeepers</p>
+<p>Deputy Medical Storekeepers</p>
+<p>TOTAL</p>
+<p>Add for leave and casualty reserve</p>
+<p>TOTAL</p>
+<p>6. The pay drawn by medical storekeepers was fixed in Military Depart- Pay of medical ment notification no. 132, dated the 17th February 1905. Three of the four storekeepers. permanent appointments are now held by senior lieutenant-colonels all of whom have served for many years in this department. Candidates are not forthcoming and, at the moment, there is only one suitable officer on the waiting list.</p>
+<p>The reasons for the present undoubted unpopularity of service in this department are manifold, a few of the most important being that these officers are underpaid and are required to live in expensive presidency towns, they are deprived of all opportunities of private practice, the work is of an extremely arduous and harassing nature and it is impossible for them to keep up their professional knowledge as medical men. It is extremely unlikely and will probably become more so in the future, that medical storekeepers can ever attain to administrative rank. With the increased attractions for senior officers offered by the station hospital system it will be more difficult than ever to get officers for these posts unless the emoluments are made sufficiently large to attract candidates.</p>
+<p>In suggesting revised rates of pay and allowances the best basis to go on will be to take the case of each appointment separately, it being assumed that medical storekeepers will benefit in common with the rest of the service in the increased rate of pay lately sanctioned by the Secretary of State.</p>
+<p>Bombay.-This is a large manufacturing depot which, owing to its geographical situation, will continue to be a most responsible and onerous charge.</p>
+<p>The cost of living at Bombay has, of late years, increased to such an extent that the present pay is inadequate; house rents have gone up enormously and it is at present impossible to obtain even a small flat at a lower rental than Rs. 250 to 300 per mensem. Owing to the location of the depotat Byculla it is necessary for the medical storekeeper to live either on Mala-bar Hill, or in the Fort, and he is forced to maintain a motor car fo efficient performance of his duties. To obviate these disadvantages we suggest that the Medical Storekeeper, Bombay, should continue to draw his present staff pay at the rate of Rs. 500 per mensem and that this staff pay should be drawn irrespective of rank as the responsibilities are similar for all holders of the appointment. He should receive an additional Rs. 100 per mensem, manufacturing depot allowance.</p>
+<p>The Medical Storekeeper, Bombay, does not come within the Bombay House Allowance Scheme vide Appendix XIII Army Regulations, India, volume I, although the appointment is a permanent military one; he should be allotted Government quarters at the usual rates or admitted to the Bombay House Allowance Scheme. To compensate the medical storekeeper for being debarred from private practice a local allowance of Rs. 200 per mensem should be granted.</p>
+<p>Madras.—This is the largest manufacturing depot.</p>
+<p>The cost of living at Madras is not nearly so high as at Bombay but the duties are equally arduous. It is suggested that the pay of this appointment should be fixed at grade pay plus present staff pay of Rs. 500 per mensem plus Rs. 100 manufacturing depot allowance plus Rs. 200 per mens allowance in lieu of private practice.</p>
+<p>Calcutta.— { The pay of these appointments should be grade pay plus Lahore.— { present staff pay of Rs. 500 per mensem plus Rs. 200 per mensem local allowance in lieu of private practice.</p>
+<p>The extra expense of living in Calcutta is to a large extent compensated by the existence of Government quarters for the medical storekeeper.</p>
+<p>7. The pay of deputy medical storekeeper should be the pay of rank for Pay of deputy officers in military employ now under consideration plus Rs. 200 staff pay medical rising to Rs. 400 per mensem after five years service in the department. In storekeepers. the case of Bombay, he should either be allotted Government quarters at the usual rates or admitted to the Bombay House Allowance Scheme.</p>
+<p>8. The cadre at present consists of 9 military assistant surgeons-3 each ubordinate at Madras and Bombay, 1 each at Calcutta, Lahore and Rangoon. stablishment.</p>
+<p>At each depot the senior military assistant surgeon is placed in sub-charge of the depot and at the large manufacturing depots at Madras and</p>
+<p>Bombay an assistant surgeon acts as superintendent of the laboratory and another as superintendent in charge of the surgical instruments and appliances sections.</p>
+<p>The duties carried out by military assistant surgeons attached to medical store depots are of a technical nature and a course of training in these duties is necessary to render them efficient.</p>
+<p>At present owing to their being no leave reserve an inexperienced man is brought in to fill leave vacancies. This does not tend to efficiency and we urge the advisability of adding an additional appointment to permit of one assistant surgeon always being on leave. This would bring the strength of the cadre of military assistant surgeons to 10.</p>
+<p>9. The present rates of allowances as laid down in Army Regulations, ?ay of Mili-</p>
+<p>India, volume I, paragraph 398, are considered inadequate. ary assistant urgeons</p>
+<p>The same arguments as those noted in the case of medical storekeepers ittached to apply, to a minor degree, in the case of these men. Their duties are of a nedical store responsible nature for which men of integrity are necessary. lepots.</p>
+<p>They are debarred from civil employment thus foregoing all chance of private practice.</p>
+<p>Furthermore, on retirement, they are no longer competent to add to their pensions by doing professional work.</p>
+<p>Recruitment should only be made from the ranks of fourth class assistant surgeons as it is most advisable that men should be trained in their early years of service.</p>
+<p>We recommend the abolition of the present allowances laid down in</p>
+<p>Army Regulations, India, volume I, paragraph 398, and the substitution of the following inclusive allowances irrespective of the duties performed.</p>
+<p>Pay.</p>
+<p>Allowances.</p>
+<p>सन्यमन जयत plus 100 per mensem.</p>
+<p>4th class assistant surgeon</p>
+<p>100</p>
+<p>4th class assistant surgeon after 5 years in the Medical plus 125 per mensem.</p>
+<p>100</p>
+<p>Store Department.</p>
+<p>3rd class assistant surgeon after 7 years in the de-</p>
+<p>150 plus 125 per mensem.</p>
+<p>partment.</p>
+<p>plus 150 per mensem.</p>
+<p>3rd class assistant surgeon after 10 years in the de-</p>
+<p>150 partment.</p>
+<p>plus 150 per mensem.</p>
+<p>2nd class assistant surgeon after 12 years in the de-</p>
+<p>200 partment.</p>
+<p>200 plus 175 per mensem.</p>
+<p>2nd class assistant surgeon after 15 years in the department.</p>
+<p>250 plus 175 per mensem.</p>
+<p>1st class assistant surgeon after 19 years in the department.</p>
+<p>any of the above when acting as manager plus 50.</p>
+<p>Permanent manager—pay of rank plus 250.</p>
+<p>In addition they should be entitled, as at present, to free quarters (or house allowance in lieu).</p>
+<p>Assistant surgeons should be on probation for two years after joining the department, at the expiry of which, if considered suitable, they should elect to remain permanently in the Medical Store Department.</p>
+<p>10. Military sub-assistant surgeons are employed as stock holders at the Military sub-smaller depots. In view of the fact that they are employed in stations where assistant the cost of living is high and that they are, from the nature of their duties, surgeons.</p>
+<p>debarred from any opportunity of private practice, we consider that the present allowance, viz., 25 per cent. of grade pay, should be abolished and in its place substituted an allowance of Rs. 40 per mensem for all ranks.</p>
+<p>11. This consists of (a) clerical (b) depot establishment and (c) labora- Superior tory establishment. establishment.</p>
+<p>As regards these establishments, no two depots are alike either in rates - of pay, personnel or designation. In the case of each depot extra establishment has been entertained as required to meet increasing work and many ofthe present appointments are temporary, sanctioned only for the duration of</p>
+<p>There is, in our opinion, no doubt that these establishments are the war. both understaffed and underpaid, and that the administration of the department is considerably handicapped by these conditions. We have already suggested the advisability of having an all-India cadre, and, if this principle is accepted, detailed suggestions regarding the establishments to be enter-tained, including a reserve for purposes of furlough and leave, with proposed rates of pay, will be submitted for the consideration of Government by the Director-General, Indian Medical Service. This however will involve considerable work, necessitating frequent references to the various medical storekeepers, and cannot, owing to lack of time, be embodied in the present report. We would point out, however, that certain proposals which we are submitting aim at effecting a considerable reduction in labour both in the clerical and depot work, and that the question of the strength of the establishment required will largely depend on whether these proposals are accepted or not. If the principle of having the superior establishment brought on to an all- India cadre is accepted, all such establishment will be placed on equal rates of pay according to grade, and prospects will be improved by the grant of local allowances. As regards the designation of the various employees alldepots should be the same. Establishments already engaged will be given the option of accepting service under the all-India cadre scheme.</p>
+<p>12. The adequacy or otherwise of the menial staff need not be brought Menial staff. within the scope of this report. Medical storekeepers will be asked to submit proposals which, when received, will be submitted to Government for sanction.</p>
+<p>The menial staff need not be brought under an all-India cadre. 13. We consider it necessary to draw attention to the class of man Depot assist-employed as depot assistants (compounders). The duties consist in the retail ants (com-issue of drugs, which in many instances are extremely</p>
+<p>The rates of pay range from Rs. 15 to Rs. 40 per mensem. ous.</p>
+<p>The men are recruited from the more intelligent cooly boys, who have acquired a very haphazard smattering of English, in order that they may be able to decipher the printed labels, etc., handed to them. With this very moderate mental equipment these men are expected to be able to issue in retail preparations which are frequently poisonous. It appears quite unnecessary to emphasize the danger of this practice, and we consider that provision should be made for adequately trained men on suitable rates of pay. It is quite possible that the variation from book balances which are discovered at the daily and annual verifications of stock are largely due to the inaccuracy of these untrained men.</p>
+<p>In order to ensure efficiency, all compounders employed should have passed the provincial examination for compounders employed under the civil department, and no promotion should be made until candidates have passed the examination prescribed for their contemporaries in ordinary civil employ.</p>
+<p>We suggest three grades—</p>
+<p>3rd grade compounders on Rs. 30 per mensem.</p>
+<p>2nd grade compounders on Rs. 40 per mensem.</p>
+<p>1st grade compounders on Rs. 50 per mensem.</p>
+<p>In the case of Bombay a local allowance of Rs. 10 per mensem should be -sanctioned in each grade:</p>
+<p>It will not be necessary to include compounders on an all-India cadre and they should in future be classed as "compounders" and not as "depot assistants."</p>
+<p>14. (a) Military.-The Medical Store Department is normally respon- scope of work sible for the supply of all medical stores both to military medical and veterin- undertaken by ary institutions of the army in India, as well as for the equipment of all field depois. medical and veterinary units. Medical stores are also supplied to vessels of the British Navy in Indian waters as well as to the Royal Indian Marine. During the war the work increased enormously owing to the fact that the department had to meet very large unanticipated demands from overseasforces, in addition to undertaking supplies to army dental surgeons throughout India, the manufacture of artificial limbs, orthopædic appliances, etc.Military charges indent annually for their requirements basing theirdemands on the scales authorised in Army Tables, Medical, for non-expendible stores, expendible stores being demanded on an “as required” scale.We found that much unnecessary work is being thrown on the Medical Store Department owing to the great number of emergent indents submitted by military hospitals.</p>
+<p>The fact that many hundreds of emergent indents from military hospitals are submitted annually appears to show, not only that military medical officers do not exercise sufficient care in the preparation of their annual indents, but that Army Tables, Medical, are in urgent need of revision. Certain articles are being continually demanded in excess of authorised scale, and in such cases these scales should be revised so as to obviate the necessity for the submission of so large a number of emergent indents. If the military medical authorities instructed officers commanding military hospitals that this frequent submission of emergent indents means bad hospital administration, much will have been done towards reducing the work now being thrown on the Medical Store Department. M. 1216, Military Annual Indent Form, does not correspond with Army Tables, Medical, and should be made to do so.</p>
+<p>Unauthorised articles are frequently demanded in annual indents for military hospitals and almost invariably passed for supply by the adminis-trative medical officers concerned. This necessitates careful check of allmilitary medical indents at medical store depots to ascertain if unautho demands are included and whether authorised stores are demanded in the authorised quantities as laid down at the end of paragraph 178, Army Regulations, India, volume II. It is considered that such check should be carried out in the office of the military administrative officer who should alone be held responsible for demands made.</p>
+<p>When unauthorized articles are required, their supply should either be authorized by the Director, Medical Services in India, or he should delegate such authority to military administrative officers.</p>
+<p>We suggest that the ruling referred to should be made applicable to officers countersigning such indents, thereby greatly decreasing the work now thrown on medical storekeepers.</p>
+<p>If these suggestions are accepted the medical storekeeper would simply comply with all demands received without being held responsible for check, thus considerably reducing his work, speeding up compliance with indents, and freeing him from criticism as to delay which is now so often made.</p>
+<p>(b) Civil. (1).—Although prior to the war a very large number of Government civil medical institutions indented on the Medical Store Department for articles included in the Depot Equipment List many institutions pre-ferred to indent either on the Director General of Stores, India Office, London, direct, or on private firms in England. In 1917 the Government of India, Indian Munifions Board, drew attention to this fact and asked the Director-General, Indian Medical Service, whether it would not be possible for the Medical Store Department to undertake the supply of such stores as are normally stocked at medical store depots to all Government civil hospitals, medical colleges, Government schools, museums and similar institutions; also whether he would agree to include in the Depot Equipment List articles, not already in the list, for which a continued demand exists.</p>
+<p>Following this reference orders were issued by the Government of India, Indian Munitions Board, vide their letter no. P.-44, dated the 26th February 1918, (enclosure no. 1) in which all the above classes of institutions were instructed to indent on the Medical Store Department with a view to obviating the waste of money and labour involved in piece-meal purchasing by the</p>
+<p>There can be no doubt that the introduction of this very neces- India Office. sary order will effect a considerable saving to Government, as, not only will it permit of wholesale, instead of piece-meal, purchasing by the India Office at correspondingly lower rates, but in many cases civil institutions will, from a monetary point of view, benefit considerably by purchasing drugs which are now being manufactured at medical store depots from indigenous products at prices much lower than those at which firms at home can possibly supply them.</p>
+<p>There are grave indications that local governments are not altogether satisfied with their dealings with medical store depots, the chief complaint made by most of the witnesses summoned before the Medical Services Committee, being of undue delay in compliance with demands. A general speeding up of the depot work is undoubtedly desirable, and this is an administrative question which must be carefully examined by the Director-General, Indian Medical Service. In fairness to the department, however, it is pointed out that this delay is largely due to the chronic condition of overwork at all depots, owing chiefly to inadequately paid and undermanned staffs, also to lack of sufficient suitable storage accommodation, and in addition to the fact that indents are frequently submitted which have been carelessly drawn up necessitating careful check at the depots. • The time taken by the India Office in complying with demands submitted in annual indents appears unduly long, supplies, on occasions, not beingreceived in India within a year after date of submission. Such long delaysshould not occur and the India Office should be asked to endeavour to comp more rapidly with demands. Civil hospitals are supposed to submit indents on due dates but, in prac-tice, they frequently fail to do so. This naturally results in delay in compliance as the depots are, on occasions, unable to deal with all the indents received as rapidly as is desirable. Every civil hospital is notified as to the date on which its annual indent should be sent in and administrative medical officers should be asked to issue strict injunctions to civil surgeons that failure to despatch their indents on due dates will be considered as reflecting on their administration.</p>
+<p>(2) Municipal and District Board Dispensaries.—The Government Medical Store Department supplies the great majority of these institutions throughout the Madras and Bombay presidencies. In these presidencies this concession was continued when, in the year 1894, the administrative control of provincial depots was taken over by the military department, and it is considered by the local governments in question as a vested right, any attempt to do away with which would undoubtedly be strongly opposed. No attempt therefore should be made to discontinue the supply of medical stores to municipal and district board dispensaries in the Madras or Bombay presi-</p>
+<p>These institutions throughout India are, in most cases partly dencies. financed by means of Government grants-in-aid, and it is beyond question that the present practice of purchase, either through travelling agents, or direct from private firms in India, is an extravagant one and frequently involves the purchase of inferior drugs, a most grave danger and one which cannot be obviated until a Drugs Adulteration Act has been introduced into India.</p>
+<p>Owing to war conditions the purchase in India of considerable quantities of medical stores by the Government Medical Store Department proved necessary and it was in many cases found that even firms which were generally considered reputable were not above supplying drugs of inferior quality.</p>
+<p>The experience gained in the last few years goes to prove that municipal and district board dispensaries, which purchase in the market in India in preference to availing themselves of the concession of obtaining supplies from the Government Medical Store Department, not only pay very much higher rates for their requirements but, in many cases, obtain drugs of poor quality. As most of these institutions are assisted by Government grants-in-aid it follows that Government money is being wasted by this practice at the expense of the general public.</p>
+<p>The Medical Store Department has at present as much work as can be carried out without considerable expansion and, all things considered, we do not think it advisable to press for any extension in the direction of supplying these State-aided institutions.</p>
+<p>Apart from the question of overburdening the depots, opposition is to be expected from the trade, and it is desirable that private enterprise should be encouraged and that there should be additional sources of supply available in times of emergency. Until, however, a Drugs Act is brought into force in India the quality of drugs in the bazaar will continue to be below thestandard required. We strongly urge therefore that a Drugs Act should be brought into force as soon as possible.</p>
+<p>It should continue optional for district board and municipal dispensaries as to whether they obtain their supplies from the Medical Store Department or by purchase in the open market.</p>
+<p>(3) Native States.—A few Native States are being supplied and many others would undoubtedly welcome the concession of being permitted toobtain supplies from the Government Medical Store Department, but extension in this direction would interfere with the interests of private firms and tend to retard development of the drug industry in India. It is therefore thought that any extension in this direction is inadvisable.</p>
+<p>(4) Mission Hospitals.—A certain number of these institutions in the Madras and Bombay presidencies are, on the recommendation of the local surgeons-general, supplied by the Government Medical Store Department.</p>
+<p>It should not be forgotten that these institutions relieve Government of a large amount of its responsibility for the medical treatment of people oftenin otherwise inaccessible areas, and it seems reasonable that they be permitted to share the advantage as to economy, etc., which would result from theirbeing permitted to indent regularly upon the Government Medical Store Department.</p>
+<p>Owing to the present high cost of drugs, etc., which makes it difficult for missionaries to obtain their requirements in the open market while working within their budget allotments, and the difficulty of obtaining many drugs at the present time, a number of requests have been received asking for permission to obtain their requirements from the Government Medical Store Department.</p>
+<p>If the concession of being permitted to deal with Government depots was extended to mission hospitals it would be greatly appreciated.</p>
+<p>(5) Supply to medical institutions independent of Government.-With a view to lightening the work of the Government Medical Store Department it was decided in Home Department resolution No. frac{5-Medical}{360-369}, dated the 11th June, 1888, that medical institutions independent of Government should no longer have the privilege of indenting on the Government Medical Store Department. In Government of India, Home Department (Medical) resolution, No. 380-393, dated 26th March 1898, it was considered advisable, owing to the receipt of numerous applications from non-Government medical institutions asking for exemption from this ruling, to reconsider the above order, and it was decided that, subject to certain conditions, local governments and administrations should be empowered to authorise any medical institutions within their respective jurisdictions to obtain their supplies of medicines, etc., from the Government Medical Store Department.</p>
+<p>We are aware that the Government of India (Home Department) in its letter No. 361-369, dated the 4th May 1912, decided on the continuance of the arrangement under which non-Government institutions and private bodies were allowed this privilege, but we consider that the question should be reviewed in the light of the recommendations made in the report of the Indian Industrial Commission, and that in view of the necessity of encouraging private enterprise and manufacture in India, the continuance of this practice is not advisable; we therefore suggest that no medical institution financially independent of Government should be allowed to indent on the Government Medical Store Department for their supplies of drugs, etc.</p>
+<p>15. Although, prior to 1914, the Medical Store Department was manu-Manufacture facturing many pharmaceutical preparations on a considerable scale the in medical strain of war led to a great development in the utilization of Indian resour strain of war led to a great development in the utilization of Indian resources. It was recognised that many articles formerly imported could, andshould, be manufactured in India from indigenous products. Analytical</p>
+<p>Analytical chemists were engaged and are working at the manufacturing depots at Bom. bay and Madras and many preparations are being manufactured at these depots from indigenous raw materials which were, before the war imported from home.</p>
+<p>Every effort has been made to develop the manufacture of surgical dressings at the depots and, at the same time, to encourage reliable private firms to extend their output in this direction.</p>
+<p>The Medical Store Department is a very large purchaser of surgical instruments and appliances, of which an important source of supply for many years has been the workshops at the Medical Store Depot, Bombay.</p>
+<p>Part of these premises has been handed over to a private concern which has established in it a factory that provides a considerable portion of the requirementsof the Department. It employs several hundred workmen who have been trained to manufacture and repair instruments and appliances and the articles turned out are of excellent workmanship and finish, comparing favourably with similar articles manufactured by the best known surgical instrument makers at home, both in quality and price. War demands have led to many new developments including the manufacture of shaped artificial limbs and orthopaedic appliances.</p>
+<p>The question of ascertaining what raw materials are, or can be, made available in India and the best methods of obtaining supplies, both for immediate requirements and with a view to future developments, has been a subject of close investigation for some time. It is an undoubted fact that up to now the indigenous resources of India have not been utilized to anything like the extent possible. The practice, prior to war, was to purchase in England through the medium of the India Office not only manufactured drugs, but also most of the raw materials required for the manufacture of pharmaceutical products, many of which raw materials had actually been exported to England from India.</p>
+<p>The general investigation as to the possibilities of obtaining Indian grown products has for some time been carefully gone into by the Director- General, Indian Medical Service, who in December, 1917, drew up and submitted a note to the Revenue and Agriculture Department pointing out the desirability of actively taking up the question of the organized cultivation of medicinal trees and plants. It has been decided that this question will come within the scope of a Drugs Manufacture Committee with the Director-General, Indian Medical Service, as President.</p>
+<p>So far, the information available merely, as it were, touches the fringe of possibilities, and, owing to the almost complete lack of data in the form of any up-to-date literature or reliable information on the subject, the problem is an extremely difficult one.</p>
+<p>Many of the medicinal plants required grow wild in the Indian forests and owing to the hitherto small demands are classified as minor forest produce, and no special attention appears to have been paid to them nor does there exist, as far as is known, any effective organization for collection. Within the last few years a considerable advance has been made in utilizing resources, and medicinal plants are now being grown in various parts of India for supply to the Medical Store Department. Much remains to be done, as many other valuable medicinal plants are known to grow wild in large quantities in the Indian forests, but until an organized survey is undertaken the problem of collection and utilization of these products cannot be satisfactorily solved. In order to demonstrate the great advance in the manufacture of drugs which has taken place in the laboratories of the Medical Store Department within the last few years we attach a list (enclosure No. 2) shewing the more important drugs, etc., of which the total requirements of Government are now being manufactured.</p>
+<p>The necessity of encouraging, in every way possible, the manufacture of drugs in India so as to render the country as self-supporting as possible, has been fully recognised, but a considerable amount of research investigation will be necessary before private enterprise can be expected to capitalize the drug industry on a commercial scale. The Indian Industrial Commission in their report advocate the estab-lishment by Government of "Pioneer" or "Demonstration" factories with a view to the inception by Government of industries on a small commercial scale in order to ascertain and overcome the initial difficulties, and discover if the industry can be worked at a profit.</p>
+<p>In dealing with drugs the question of quality is so important that it is essential that Government should not discontinue any manufacture until reliable commercial firms have proved that they can manufacture drugs of the necessary quality on a sufficiently large scale as to render it absolutely certain that Government will be able to obtain all its requirements without difficulty and at prices comparing favourably with Government cost production. It has unfortunately, up-to-now, frequently been the experience of the Medical Store Department in dealing with firms in India that the difference between samples submitted and actual supplies subsequently delivered is liable to be considerable and much time must elapse before it will be possible to close down, or limit the scope of, our manufacturing laboratories at Madras and</p>
+<p>These laboratories are already established and in full working Bombay. order with up-to-date machinery. Their output, already large, should be increased by the addition of an extra staff of permanent research chemists.</p>
+<p>Extra machinery is required and proposals for this will, it is understood, shortly be submitted to Government by the Director-General, Indian Medical Service. They can be utilized as "Demonstration Factories" for educationalpurposes serving as schools for training Indian chemists. Commercial firms desirous of taking up drug manufacture would be advised to send men possessing a knowledge of chemistry for training under expert guidance in the processes of manufacture.</p>
+<p>At the present time drugs and pharmaceutical preparations are being manufactured at three medical store depots, viz., Madras, Bombay and Lahore, the laboratories at the two former places are very large that at Lahore being a small one poorly equipped with machinery.</p>
+<p>We are of opinion that the maintenance of this small laboratory at Lahore is both a waste</p>
+<p>One power-driven tablet making machine, which we saw of time and money. is obviously far beyond the necessities of Lahore and would be far more usefully employed in increasing the output of a large depot where it would be regularly, instead of spasmodically, used. The services of the pharmaceutical chemist now employed at Lahore, would be utilized to greater advantage if working with others similarly employed than in carrying out routine details.</p>
+<p>We therefore recommend the closing down of the laboratory at Lahore, the establishment and equipment being transferred to Bombay with the exception of the pharmaceutical chemist who would be transferred to Madras.</p>
+<p>16. In order to carry out the research work required to develop drug esearch manufacture with a view to making India self-supporting, the services of lemists. highly qualified research chemists are necessary.</p>
+<p>In Europe the value of scientists in industrial work is being increasingly recognised with the inevitable result of raising their remuneration. India cannot afford to have second-rate men in her technical services, and in order to obtain the best she must be prepared to offer adequate inducements.</p>
+<p>At the present time Captain MacCulloch, late Royal Field Artillery, who was temporarily attached as analytical chemist to the Madras depot, on 27th April, 1917, as a war measure, is the only chemist employed possessing the necessary higher qualifications. This officer before the war was employed at Edinburgh as a research chemist under the Medical Research Committee to investigate the chemical side of bacteriological problems under Professor Ritchie of Edinburgh University.</p>
+<p>On the outbreak of war his services were utilized for research work on the high explosive, tri-nitro-toluene. He is a M. A., B. Sc. (honours) of Edinburgh University and an associate of the Institute of Chemistry.</p>
+<p>The investigations into the possibilities of drug manufacture from indigenous products carried out by this officer during the past two years have led to the manufacture of many drugs and chemicals not previously manufactured in India.</p>
+<p>We are strongly convinced of the advisability of the services of such analytical chemists being obtained permanently for research work under the Medical Store Department and suggest the following terms as regards the future recruitment and service of research chemists employed under the Government Medical Store Department :-</p>
+<p>Pav on joining the department at the rate of Rs. 600 per mensem rising to Rs. 1.400 by annual increments of Rs. 50, pensionable on the completion of 20 years service. Leave and furlough to be based on the rules laid down in Civil Service Regulations for gazetted officers.</p>
+<p>In view of the great importance of the research work to be udertaken, we would press strongly on Government the advisability of sanctioning thepermanent employment, in addition to Captain MacCulloch (assuming that he will be retained in the department) of a well qualified research chemist</p>
+<p>These officers to come under any house allowance for the Bombay depot. schemes ruling at Madras and Bombay.</p>
+<p>The advisability of these research chemists being eventually absorbed into the Indian Chemical Service suggested by the Indian Industrial Commission, remaining seconded for employment in the Medical Store Department and being eligible for higher appointments in that service can be considered at a later date when the Indian Chemical Service has come into being.</p>
+<p>We have reason to believe that an enquiry into the financial working of the Government medical store depot laboratories would now show a profit to Government of several lakhs of rupees annually after payment of all charges.</p>
+<p>17. In addition to the above superior appointments we suggest that Pharmaceuti- Private J. E. Bowen, now temporarily employed as pharmaceutical chemist. in the laboratory at the Bombay medical store depot, be permanently engaged as pharmaceutical chemist at Bombay. Private Bowen, a member of the Pharmaceutical Society, came out to India in the Royal Army Medical Corps, and has been employed at the Medical Store Depot, Bombay, since May, 1917. The work which he has carried out while so employed has been most valuable and the retention of his services is desirable.</p>
+<p>He has practical experience of the work required, having, before the war, been employed under a well known firm of manufacturing chemists in England.</p>
+<p>We suggest the following terms as regards his engagement :--</p>
+<p>(a) Pay Rs. 450-20-850 per mensem.
+(b) That for purposes of leave, furlough, and pension he should be under the Civil Service Regulations.</p>
+<p>(c) That during the period of his service he be granted two passages to England and back and a free passage on the termination of his contract.</p>
+<p>(d) That contribution by him towards a general provident fund be obligatory.</p>
+<p>(e) Engagement in England.—(1) That upon his discharge from military service he be engaged by the Secretary of State, if found to be physically fit, at as early a date as possible and sent out to</p>
+<p>India on a free passage.</p>
+<p>(2) That his Indian service and Indian rates of pay count from the date of his embarkation for India.</p>
+<p>(f) Termination of service.-(1) That his first appointment be probationary for one year.</p>
+<p>(2) After being confirmed, his services should be liable to termination on six clear calendar months' notice on either side.</p>
+<p>18. In addition to the above we consider the employment of assistant Assistant</p>
+<p>These would be recruited as required from Indians, who chemists.</p>
+<p>chemists desirable.</p>
+<p>have had a scientific training in India.</p>
+<p>We suggest two grades :-</p>
+<p>2nd grade on pay Rs. 75-5-150 per mensem.</p>
+<p>1st grade on pay Rs. 150--10--300 per mensem.</p>
+<p>19. During our visit to the various medical store depots we were im- Organization of depots.</p>
+<p>pressed with the fact that much of the work being carried out could either be simplified or done away with as not necessary, and with this in view we make the following suggestions.</p>
+<p>20. At the present time the annual home indent is priced by the medical Preparation of home instorekeeper who prepares it, the prices being obtained from the home invoices. dents.</p>
+<p>The latter are sent out by the India Office to the Senior Controller of Military</p>
+<p>Supply Accounts who, after noting the prices, proceeds to circulate them to the various depots. As each depot in turn has to copy out each invoice, the process of complete circulation may frequently take as long as two years.</p>
+<p>As there is a constant succession of home invoices with varying prices it follows that, at the time of the submission of the home indent, each depot has different rates available, with the resultant anomaly of an instrument for the Bombay depot being priced at possibly double the cost of an exactly similar instrument required for the Madras depot. This absurdity has, of course, been emphasized by war conditions, but inquiry would doubtless prove that similar instances could be found to have occurred before the war.</p>
+<p>We strongly urge, therefore, that the Director-General, Indian Medical</p>
+<p>Service, who consolidates the home indent, should in future alone be responsible for its pricing, and that duplicate copies of the home invoices when despatched to the Senior Controller should be sent direct by the India Office, to his office. The centralization of this laborious work would relieve medical storekeepers of a large amount of work which, as now carried out, is entirely valueless owing to its inaccuracy.</p>
+<p>The prices entered in the printed copies of the consolidated home indent, circulated to medical storekeepers from the Director-General's office, should form a sufficient guide to them when making local emergent purchases or for any estimate purposes.</p>
+<p>The adoption of this suggestion has been approved of both by all medical storekeepers and the Senior Controller of Military Supply Accounts. Home</p>
+<p>21. If the suggestion that the pricing of home indents will in future estimates.</p>
+<p>be carried out in the office of the Director-General, Indian Medical Service, is adopted, it naturally follows that the home estimates will be drawn up entirely by that office.</p>
+<p>It would also considerably reduce the work at medical store depots if in future, the office of the Director-General carried out the compilation of statements concerning all depots, as well as furnishing information asked for regarding the pricing of field equipment and furnishing estimates as to the cost of equipment required for both military and civil hospitals, and the preparation of estimates for new schemes. Stocks of</p>
+<p>22. As regards stocks to be held at medical store depots, in view of the Europe stores extension indicated in Government of India, Indian Munitions Board, letter to be held at</p>
+<p>No. P.-44, dated the 26th February, 1918 (enclosure No. 1), we consider that medical store no reduction should be made in the present practice of basing demands for depots.</p>
+<p>non-perishable articles on a three years established proportion. We consider that any reduction would be unsafe, as in actual practice, there is rarely, if ever, more than a two years stock actually in the depots, and this three years stock of non-perishable articles is thought to be the irreducible minimum required as the margin of safety in the event of war.</p>
+<p>As regards perishable articles, demands should be based on an 18 months established proportion, but in the case of articles subject to rapid deterioration in India, such as bleaching powder, rubber gloves, rubber tubing, etc., arrangements should be made with the India Office to send out in monthly or quarterly consignments as demanded in the home indent.</p>
+<p>In calculating the established proportion, abnormal expenditure of any articles in any one year should be carefully considered by the medical store-keepers in working out the required quantity, and it should also be taken into account whether such abnormal expenditure represents actual issues to charges or includes transfer to other depots. Such should not be taken into account if unlikely to recur.</p>
+<p>23. When a medical storekeeper indents on another depot to replenish Inter-depot stock the present procedure is to submit monthly a consolidated indent to the indents. office of the Director-General, Indian Medical Service, for countersignature.</p>
+<p>This does not appear to serve any useful purpose, and it is thought that the signature of medical storekeepers is sufficient, a copy of such indents being however submitted quarterly by both indenting and supplying officers to the office of the Director-General for scrutiny.</p>
+<p>The submission of vouchers for the Director-General's countersignature in the case of transfer of articles from quick to dead stock is also considered unnecessary and should be abolished.</p>
+<p>24. There seem to be a large number of local forms in use which have Registers and been adopted to suit the convenience of each separate depot. This system is forms. undesirable and standard forms should be drawn up by the Director-General, Indian Medical Service, in consultation with medical storekeepers for use in all depots.</p>
+<p>25. A list showing stocks of obsolete articles should be submitted annu- Disposal of ally, on June 1st, by medical storekeepers to the office of the Director-General obsolete who will issue instructions as to their disposal.</p>
+<p>stores.</p>
+<p>26. On the receipt of the home indent from medical store depots, the Disposal of office of the Director-General, will arrange for the transference of stocks surplus 'shown to be surplus to other denote a corresponding reduction being made in Europe stores. shown to be surplus to other depots, a corresponding reduction being made inthe home indents of the depots in question. This procedure will lead to a reduction in the work at medical store depots and prevent accumulation of stocks. Any stores remaining surplus after the transfers proposed, shouldbe intimated annually to other medical store depots by medical storekeepers in order that they may be brought into consumption as soon as possible.</p>
+<p>27. The last revision of this list was carried out in 1915 and it is in Revision of the urgent need of a further complete revision throughout. The absence of an equipment listup to date list must increase the work and correspondence of medical store for medical up-to-date list must increase the work and correspondence of medical store- store depots. keepers very considerably. The present list should be scrutinized as regards sections 1 to 8 by acknowledged authorities in medicine, surgery, veterinary science, bacteriology, etc., with the object of obtaining suggestions for the exclusion of articles considered out of date or unnecessary and the inclusion of new articles likely to be useful.</p>
+<p>It will be necessary for the actual work of compilation to be carried out in the office of the Director-General, Indian Medical Service. It will greatly assist in carrying out future revisions if military and civil administrative officers were instructed to submit annually a statement of such additions or deletions as they think desirable.</p>
+<p>28. The present system is not satisfactory. Too great an interval elapses Proposed between calling for tenders and the actual allotment of contracts. Owing to alteration in the limited financial powers which medical storekeepers possess for the pur-the present system of articles of local produce it has b chase of articles of local produce it has been necessary to include in the sche-placing dules a large number of items required in trivial quantities.</p>
+<p>contracts for</p>
+<p>Much of the labour associated with the placing of contracts would dis- local supplies. appear if medical storekeepers were granted moderate powers of purchasing Indian products.</p>
+<p>The following illustrates the unnecessary elaboration of the present system.</p>
+<p>The current year's requirement of cassia pulp for the Lahore depot was</p>
+<p>10 lbs. at a total cost of Re. 1 annas 9.</p>
+<p>To comply with the regulations in force the medical storekeeper had to include this item in his annual contract schedule; otherwise he would have had to obtain the sanction of the Director-General to the purchase.</p>
+<p>A large number of similar trivial orders are invariably included in the contract schedule which is submitted to the office of the Director-General for scrutiny and sanction. From a scrutiny of this year's contract schedule of the</p>
+<p>Lahore depot we found that 142 out of 192 items might be said to be of a trivial nature.</p>
+<p>With a view to the elimination of what appears to be unnecessary work, we suggest the grant to medical storekeepers of contractual powers to purchase any article of local supply required (a) for depot use, (b) for laboratory use, or (c) for stock, up to a limit of Rs. 1,000 per annum in the case of any one article, and that the financial power of the Director-General, Indian</p>
+<p>Medical Service, be increased from Rs. 2,500 to Rs. 5,000 as in the case of divisional commanders, thus obviating unnecessary references to Government.</p>
+<p>Again, the present system of calling for tenders in the month of October for contracts to supply in the ensuing financial year beginning from the 1st</p>
+<p>April means that tenderers have to forecast market prices a very long period ahead, with the result that, if the market price rises to any appreciable extent, contractors are unable to supply at tendered rates except at a loss and applications are received for enhancement of rates.</p>
+<p>This unsatisfactory state of affairs will be largely remedied if our suggestion above is accepted, as the period elapsing between calling for tenders and their acceptance must be greatly reduced, owing to the fact that they have not to be referred to the office of the Director-General.</p>
+<p>An exception should be made in the case of articles, the rates of supply of which are dependent largely on seasonal crops; tenders for the supply of such should be called for at the most suitable time.</p>
+<p>29. The abolition of this depot was recommended in the report of the Abolition of conference of medical storekeepers held in October 1910; medical stores to be the Rangoon medical store supplied to charges direct from the Madras depot. depot.</p>
+<p>We agree that Madras should supply the Rangoon depot but consider that the proposal to abolish the latter is not a well-advised one.</p>
+<p>During the war, sea communication between Madras and Burma was at one time non-existent for months at a time, and, during the whole period of the war, ships sailed only at very irregular intervals.</p>
+<p>Again Burma is a rapidly developing province and the number of medical institutions is increasing.</p>
+<p>It is thought that considerable practical difficulties and delays would arise in supplying medical charges direct from Madras, which would only be partly obviated even if stores were sent through the medium of a local agent for Government consignments at Rangoon.</p>
+<p>30. We would draw attention to the anomaly of the rules laid down in Leave rules for paragraph 122, volume I, Army Regulations, India, with regard to the leave medical-storerules for medical storekeepers. We consider that, as the Medical Store keepers.</p>
+<p>Department is a military department, medical storekeepers should be subject to military leave rules regardless of the rules, military or civil, under which they were serving at the time of their transfer to the Medical Store Department.</p>
+<p>31. With reference to appendix II, volume III, Army' Regulations, Repair of sur-</p>
+<p>India, we do not understand why no charge is made against the civil departgical instrument for the repair of surgical instruments. We are of opinion that a charge ments.</p>
+<p>should be made for such repairs, the percentage of cost being calculated in the same way as for the issue of drugs, etc.</p>
+<p>32. At the present time there are two systems of stock-taking in force in verification of medical store depots, namely, annual and daily. The annual stock-taking re-stocks. quires that the medical store depot shall be closed for all, except emergent, work for one month, namely, March, during the year. We have been told by all medical storekeepers that this closure involves no increase of work, but we are entirely at a loss to understand how such an opinion can be expressed when it obviously means that the work of twelve months has to be compressed into eleven. While we admit that this annual stock-taking may be of value as regards costly or poisonous drugs, we fail to see that the advantage gained by this dislocation of work in a store depot in ascertaining the actual balances of such items as feeding cups, urinals, etc., is commensurate.</p>
+<p>The daily verification is carried out by means of a clerk whose sole duty it is to ascertain balances, or reputed balances, of articles in the store. He works straight through a list and it is thus perfectly easy for any stock-holder by means of simple calculation to arrange that the balances of items whichhe knows will be shortly checked are correct. Were the system carried out by means of a surprise verification we could understand its value, but under the present arrangement it seems entirely unnecessary and a waste of establishment.</p>
+<p>When in Calcutta we discussed this question of stock-taking and verification at some length with the Senior Controller of Military Supply Accounts. The Controller is in favour of discontinuance of the daily verification of non-expendible articles, the stock-holder being held responsible for deficiencies. He considers that a daily verification of expendible articles, i.e., drugs, etc., should be carried out as a surprise verification by an officer, namely, the medical storekeeper or his deputy, this verification being so arranged that each item is checked once in three years. The Controller further considers that the annual stock-taking may be abolished, subject to the condition that any balance may be examined and verified at the time of the inspection of the depot by the local auditor. In addition to the above there is a verification which is carried out annually during two days by a senior Indian Medical Service officer, who is deputed specially for this duty. We fail to see the value of this further verification and recommend its immediate abolition.</p>
+<p>We must admit that the medical store-keepers are, in the main, opposed to any variation of the present system, but it seems to us that the system of accounts at present in force in medical store depots is very largely the cause of the view that the present system must be continued.</p>
+<p>33. The present system of ledger posting in the depots seems to lead to Ledger system. a great waste of time in the preparation of the ledgers for the quarter duringwhich they are to be used. These ledgers are written in duplicate by means of carbon paper, one of which is sent to the Controller for audit the other being retained in the depot for record purposes. As the circulation of the vouchers for stores being issued takes some time it is frequently a week or more before an issue is recorded in the ledger; even then it is recorded without showing the day on which the stores were actually issued. It is obvious, therefore, that this system of ledger posting renders it practically impossible for a correct balance of any item in the depot to be struck at any givenmoment. We therefore fail to see how the system of verification and stock-taking to which we have referred above can be of any value when it is impossible to ascertain actual balances.</p>
+<p>By the courtesy of the Director, Royal Indian Marine, we were permitted to examine the system of storekeeping and ledger posting in force in the Marine Store Dockyard, Bombay. We append a note by Captain Constable,the marine storekeeper, as to the system there employed (enclosure No. 3), and are of opinion that this should be adapted to the Medical Store Depart-ment, retaining its essential features. We understand that this system hasnow been in force in the marine dockyard for the past year or more, and that this would be an opportunity for an experimental trial of the system at the Medical Store Depot in Calcutta, where the storage accommodation available is such as to make it most readily applicable. We admit that the marine system requires special arrangements as regards storage, but with the alterations in the accommodation now in progress at the medical store depots we cannot see that this difficulty is insuperable. We may add that this method of storekeeping and ledger posting was discussed with the Senior Controller of Military Supply Accounts, who expressed himself as being entirely in favour of it.</p>
+<p>34. The system of cost accounting at present in force in medical store ist accounts. depots appears to be unnecessarily elaborate. This has already been recognised by the Senior Controller of Military Supply Accounts, and he has put forward certain proposals for their simplification. We append a copy of Colonel Hudson's note on this subject (Enclosure No. 4), and are entirely in accord with him, as also we understand the medical storekeepers to be, and recommend that the system advocated therein should be adopted as soon as practicable.</p>
+<p>We may add that the medical storekeeper, Madras, has suggested that the only system which would remove the present difficulties in matters of accounts which are experienced by medical storekeepers would be by the introduction of an accounting section detailed by the Senior Controller of Military Supply Accounts, to be attached to manufacturing depots. The inherent difficulties and possibilities of collusion, were such a system to be adopted, are to us so obvious as to make the suggestion not worthy of further consideration.</p>
+<p>35. In our examination of past budget figures relating to medical store rcentages depots we have found that in some years the cost of administration has been ided to cost reduced or entirely wiped out, and possibly even a surplus realised, owing ices in the apparently to large receipts as profit from issues made to civil institutions. se of issues the civil This is apparently the result of the present system of adding percentages on partment. an arbitrary basis to the original cost of the articles. While admitting that this arbitrary percentage is necessary for the simplification of accounts, we consider that in practice they would appear to have been fixed at too high</p>
+<p>We therefore recommend that the whole system of percentages for a level. freight, packing, handling, etc., should be reviewed by the Senior Controller of Military Supply Accounts. 36. The manual, Standing Orders for Medical Store Depots in India,has not been revised since 1911. An entire re-compilation is necessary and inding ders for will best be carried out when decisions have been arrived at regarding the edical Store spots. various proposals formulated in this scheme. Enclosure No. 1. LETTER NO. P.-44, DATED THE 26TH FEBRUARY, 1918, EROM THE SECRETARY,</p>
+<p>INDIAN MUNITIONS BOARD, GOVERNMENT OF INDIA, TO ALL LOCAL GOVERN-</p>
+<p>MENTS AND ADMINISTRATIONS.</p>
+<p>It has been brought to the notice of the Government of India that a large number of indents necessitating many small purchases are sent to the Director-General of Stores, India Office, London, every year from civil hospitals, medical colleges, Government schools and museums, and similar institutions. Although the demands from these departments are small in total value, they usually consist of many items which, under the present system, have to be purchased piecemeal. Practically all of the indents ask for small quantities of various descriptions of medicines, chemicals, surgical and scientific instruments and apparatus and accessories such as operation gloves, bottles, and specimen jars.</p>
+<p>2. With the object of obviating the waste in money and labour involved in such repeated purchases, the Government of India have decided, with the approval of His Majesty's Secretary of State for India, that such medical stores and scientific apparatus as are on the Equipment List required by the institutions in question should, in future, be obtained from the Medical Store Depots at Bombay, Calcutta, Madras, Lahore and Rangoon, at each of which large stocks are maintained which are replenished from the bulk supplies demanded in the consolidated indents of the Medical Department.</p>
+<p>3. There is no objection to indents being sent, as before, on the Director- General of Stores in respect of articles of a character not ordinarily stocked in the Medical Depots, but the Government of India will be glad to consider the question of the inclusion in the Equipment List of articles not already in the List for which a continued demand exists.</p>
+<p>4. With regard to chemicals and scientific instruments which are of minor importance, or of stereotyped pattern, and which it is not considered desirable to include in the list, I am to invite attention to the resolution of the Government of India in the Indian Munitions Board, No. P.-44, dated the 26th February 1918, which authorises the direct purchase of such articles.</p>
+<p>5. I am to request that, with the permission of His Excellency the Governor in His Honour the Lieutenaut- Governor (in Council), necessary instructions on the subject may be issued to the authorities concerned. Copy forwarded to the Home Department, with the request that theDirector-General, Indian Medical Service, may be instructed to issue the necessary instructions on the subject to the Medical Storekeepers. Enclosure No. 2. LIST OF ARTICLES, WHICH WERE PREVIOUS TO THE WAR IMPORTED, NOW BEING</p>
+<p>MANUFACTURED IN THE GOVERNMENT MEDICAL STORE DEPOTS.</p>
+<p>1. Absolute alcohol, from rectified spirit.</p>
+<p>2. Aloes preparations, from Indian grown aloes.</p>
+<p>3. Amylum B. P. (starch), from rice.</p>
+<p>4. Anti-fly spray. 5. Argenti nitras induratus—made from argenti nitras crystals obtained from the Gujrat chemical works.</p>
+<p>6. Bamber oil—an insecticide oil.</p>
+<p>7. Belladonna preparations, from Indian grown belladonna.</p>
+<p>8. Borated tale powder.</p>
+<p>9. Calcium carbonate precipitated, B. P., from calcium chloride and sodium carbonate.</p>
+<p>10. Calcium sulphide solution.</p>
+<p>11. Citric acid and citrates, from Indian limes.</p>
+<p>12. Collodium flexile-made from cotton, nitric acid, sulphuric acid, Canada balsam and oleum ricini, all of which are made in India.</p>
+<p>13. Creta preparata, B. P., from a very pure limestone obtained in the Madras presindency.</p>
+<p>14. Digitalis preparations, formerly manufactured from imported leaves, now manufactured from Indian leaves.</p>
+<p>15. Electuary, cough (veterinary).</p>
+<p>16. Extractum cascaræ sagradæ liquidum, made from pulvis cascaræ sagradæ and alcohol 90 per cent. 17. Extractum glycyrrhizæ liquidum, made from glycyrrhiza radix,Indian grown, and alcohol 90 per cent.</p>
+<p>18. Extractum hyoscyami from hyoscyamus leaves obtained from the Government botanical gardens, Saharanpur, and from alcohol, 90 per cent, obtained from the Ahmedabad distillery.</p>
+<p>19. Ferrous sulphate, from iron filings (foundry waste) and sulphuric acid.</p>
+<p>20. Fly oil (veterinary).</p>
+<p>21. Keating's powder, an insecticide substitute for.</p>
+<p>22. Liquor bismuthi et ammonii citratis-made from bismuth sub-nitrate, potassium citrate, potassium carbonate, nitric acid, and liquor ammoniæ.</p>
+<p>23. Lysol, from cresol.</p>
+<p>24. Magnesii carbonas levis, B. P., from magnesii sulphas made in India from crude magnesite and sulphuric acid.</p>
+<p>25. Mannite, from manna grown in India.</p>
+<p>26. N. C. I. powder (made from naphthaline, creosote, and iodoform).</p>
+<p>27. Nux vomica preparations, from the Indian seeds.</p>
+<p>28. Oleum anethi, from dill seeds.</p>
+<p>29. Oleum crotonis, from croton seeds.</p>
+<p>30. Oleum santali, from sandal wood.</p>
+<p>31. Oleum anisi, from aniseed.</p>
+<p>32. Oleum myristicæ, from nutmegs.</p>
+<p>33. Oleum cedri, from shavings from the Madras Pencil Factory.</p>
+<p>34. Oleum caryophylli, from cloves.</p>
+<p>35. Oleum theobromatis, from cocoa beans.</p>
+<p>36. Oxymel scillæ from acetum scillæ and honey, both obtained locally 'in India.</p>
+<p>37. Paper, litmus, prepared from litmus, alcohol 90 per cent, hydrochloric acid and filtering paper; all except litmus are obtained locally.</p>
+<p>38. Potassium carbonate, B. P., from nitre obtained as a soil efflorescence in India.</p>
+<p>39. Sinclair's glue--a substitute for adhesive plaster.</p>
+<p>40. Sapo mollis, B. P., from ground nut oil and caustic potash. 41. Sodium carbonate, B. P., made from soda ash, and used in the pre-paration of Benedict's solution which now replaces Fehling's solution.</p>
+<p>42. Sodium chloride, chemically pure-the magnesium sulphate present is precipitated by barium chloride made from barytes obtained in abundance and in excellent quality in the Madras presidency.</p>
+<p>43. Sodium nitrate.</p>
+<p>44. Sodium phosphate, calcium phosphate and phosphoric acid, from char dust.</p>
+<p>45. Sodii sulphas exsiccatus made from crude sodium sulphate—a byeproduct from soda water factories.</p>
+<p>46. Syrupus ferri phosphatis co--made from iron wire, concentrated phosphoric acid precipitated calcium carbonate, potassium bicarbonate, sodium phosphate, coccus, sugar and glucose. The iron wire, calcium carbonate and sugar are obtained locally.</p>
+<p>47. Tale, prepared from a suitable steatite obtained in abundance in the Madras presidency.</p>
+<p>48. Talcum_purificatum—a purified form of French chalk.</p>
+<p>49. Tannic acid from divi divi and myrabolams-both Indian grown.</p>
+<p>50. Thymol, B. P., from Indian ajwan seeds. Enclosure No. 3. NOTE ON METHOD OF STOREKEEPING FOLLOWED IN THE STORE DEPARTMENT,</p>
+<p>ROYAL INDIAN MARINE DOCKYARD, BOMBAY.</p>
+<p>The store is divided into sub-heads, i.e. "A" comprises timber, "B" ironmongery, "C" coal, etc. Each sub-head is in charge of a conductor assisted by a sub-conductor, storehousemen, and store lascars.</p>
+<p>2. For every article in the Store there is a bin ledger for recording Bin ledgers. receipts, issues and the balance. Every article has a pattern number allotted to it, and when referring to an article it is usual to quote the pattern number with the full description of the article. The bin ledgers also show the ledger folio number of the main ledger (see remarks against main ledger).</p>
+<p>3. These are maintained in the Marine Store Office according to sub-Main ledgers. heads by a separate staff named the Ledger Section. To each sheet of the ledger is allotted a folio number.</p>
+<p>4. Stores required by ships and outside Government departments are Indents and demanded from the Store Department on indent form in triplicate. Stores demand notes. required by the manufacturing departments of the dockyard are demanded on demand note form. On receipt indents and demand notes are registered in the Marine Store Office and sent to the conductor concerned for compliance. Simultaneously with the issue of stores the relative indents and demand notes are completed by the conductor with details showing actual quantities issued and the ledger folio number is inserted.</p>
+<p>The vouchers are then stamped "Issued" and date of issue shown with conductor's signature. When stores are drawn at Bombay, receipt for them is passed on the indent or demand note by the officer drawing the stores.</p>
+<p>The vouchers are then disposed of as follows:------------------------------------</p>
+<p>(a) For stores issued at Bombay. INDENTS</p>
+<p>Original</p>
+<p>To be sent to office</p>
+<p>Duplicate</p>
+<p>Disposal by conductor.</p>
+<p>Triplicate</p>
+<p>To be made over to party drawing stores.</p>
+<p>(1) Original to be sent to the Chief Accountant for rating and transmission to the Controller of</p>
+<p>Marine Accounts.</p>
+<p>mathbf{b} Disposal by office.</p>
+<p>(2) Duplicate to be sent to ledger section at once.</p>
+<p>(b) For stores despatched to outstations.</p>
+<p>Original</p>
+<p>To be sent to office.</p>
+<p>Original to be enfaced "Ship-</p>
+<p>Duplicate ping."</p>
+<p>Disposal by conductor.</p>
+<p>Triplicate</p>
+<p>To accompany relative package list and sent to shipping section for disposal. (1) Original to be sent to shipping section for entering shipping details. On completion to besent to Chief Accountant.</p>
+<p>Disposal by office.</p>
+<p>(2) Duplicate to be sent to ledger section at once DEMAND NOTES-</p>
+<p>Original</p>
+<p>To be sent to office</p>
+<p>Duplicate</p>
+<p>Disposal by conductor.</p>
+<p>Triplicate</p>
+<p>To be made over to party drawing stores.</p>
+<p>(1) Original to be sent to ledger section at once</p>
+<p>Disposal by office.</p>
+<p>(2) Duplicate to be sent to Chief Accountant.</p>
+<p>The copy for the ledger section is on receipt in that section given a serial number. The register of the ledger section also shows for easy reference the number and date allotted to the vouchers when first received in the</p>
+<p>The copy is then passed by the register clerk to the Marine Store Office.</p>
+<p>He passes it on to the next man and it travels thus through posting clerk. the section till it comes to the man who has charge of the ledger to which it appertains. It is then posted by him and passed on till it has reached the last posting clerk, each posting clerk initialling the voucher whether it concerns him or not. The voucher is then made over again to the register clerk who files it.</p>
+<p>(c) For stores received from England or out stations, made in the Yard for stock, surplus stores returned by manufacturing department or stores returned to store on survey report. A supply note in triplicate is prepared and disposed of as follows :-</p>
+<p>To be sent by receiving conductor to issuing conductor, who will receipt and immediately return the Original duplicate and triplicate to the receiving conductor who will send &gt; Disposal by conductor. Duplicate up to office the duplicate copy and retain the triplicate. The origi- Triplicate nal to be posted by the issuing conductor and sent to office when completed.</p>
+<p>(1) Original to be sent at once to ledger section.</p>
+<p>Disposal by office.</p>
+<p>(2) Duplicate to be filed.</p>
+<p>(d) Local orders for stores. These are made out in quintuplicate and disposed of as follows :- Original</p>
+<p>To be sent to receiving conductor. Duplicate</p>
+<p>Disposal by office. Quintuplicate</p>
+<p>सन्यमव जयत</p>
+<p>To be sent to vendor. Triplicate</p>
+<p>) Retained in office. Quadruplicate</p>
+<p>To be completed by receiving conductor and sent with stores to Original issuing conductor for receipting</p>
+<p>&gt; Disposal by conductor.</p>
+<p>and posting. Original and dup- Duplicate licate to be sent to office. Quin-tuplicate returned to receiving Quintuplicate conductor.</p>
+<p>To be attached to vendor's bill. Original</p>
+<p>Disposal by office.</p>
+<p>) Sent to ledger section at once. Duplicate Note.-In all cases of supply note and local orders for the ledger section, the same procedure as regards registering them and posting them as in the case of indents and demand notes is followed. Enclosure No. 4.</p>
+<p>SIMPLIFICATION OF COST ACCOUNTS OF MEDICAL STORE DEPOTS.</p>
+<p>The following proposals are offered after an examination of the accounts kept at the depots at Madras and Bombay.</p>
+<p>Cutlers' accounts.—There are no cutlers' accounts at Bombay, the repairs being done there by Mr. Eyres. The remarks on the Madras accounts will doubtless apply to Lahore depot also.</p>
+<p>2. The cutlers' accounts are hardly worth the trouble bestowed on them. At Madras a permanent clerk is employed all his time in the laboratory and on cutlers' accounts, the latter taking him about a week to complete each month. He maintains separately for the cutlers' accounts :-</p>
+<p>(1) abstract of material,</p>
+<p>(2) non-production account,</p>
+<p>(3) final abstract of material and percentage charges,</p>
+<p>(4) total output statement,</p>
+<p>(5) cost ledger, and</p>
+<p>(6) work order book.</p>
+<p>He works out the non-production account to show non-production charges correct to annas and pies; yet the allocation to this account of some charges can only be a rule-of-thumb allocation, e.g., one-sixtieth of the medical store-keeper's pay each month is allocated, while amounts are added nuation and leave allowances. The other charges, which are worked out more exactly are: (1) pay of head cutler, (2) extra establishment not charged direct, (3) value of stores drawn for shop use--not spare parts of instruments, and
+(4) depreciation on the value of buildings. These give the non-production charges. The power charges are taken at one-twentieth of the total power charges of the factory.</p>
+<p>3. The charges for direct labour are the basis of the cutlers' accounts. An all-round rate for the pay of the cutlers is struck. It has long been 2 annas per hour in Madras. The number of hours spent on each job is recorded, and the direct charges are obtained by multiplying the all-round rateby the number of hours the cutlers spent on all jobs. Monthly totals arethus available for (a) direct charges, (b) non-production charges, (c) power charges.</p>
+<p>The clerk then works out figures for his final abstract each month under the following heads for each job separately:---</p>
+<p>(a) direct charges,</p>
+<p>(b) non-production charges,</p>
+<p>(c) power charges, and (d) value of materials issued from stock, i.e., spare parts of instruments. Here (a)—2 annas multiplied by the number of hours spent by cutlers on the job and (b) and (c) are obtained fromthe equations frac{b}{a} - frac{B}{A} and frac{c}{a} frac{C}{A}.</p>
+<p>4. The clerk works out (a), (b) and (c) even for military items.</p>
+<p>This is done that he may be able to check the totals of his final abstract, but in many cases for no other purpose; no recoveries being made for the numerous military items except when the repairs are done on payment, which items are few. This refinement of accounting is hardly necessary as the total charges for Madras, including those for which no recoveries are effected are only Rs. 200 or 300 a month.</p>
+<p>5. The following percentages were added to direct charges for the first six months of 1917-18, after which period the cutlers' shop'closed down owing to the move of the depot.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">1</a></sup></p>
+<p>If therefore the clerk had added, on account of non-production and power charges, 100 per cent to his direct charges for each job, he would have arrived at the same grand total for the six months and his results would have been more consistent; for under the present system he added 84 per cent for a job completed in July, but if the same job had been completed in August he would have added 124 per cent., which is not consistent.</p>
+<p>6. Instead therefore of keeping up the present elaborate accounts it would be sufficient to record merely the number of hours spent by each cutler on each job and in the case of Madras to charge 2 annas for each hour so spent. This would give the direct charges; while to charge 4 annas for each hour would cover direct and non-production and power charges. This isprobably what a commercial firm would do, except that it would charge atleast 8 annas in order to make a profit. The cost of materials should beadded items unless recovery has to be effected.</p>
+<p>7. This proposal might be adopted for this year. At the close of 1918- 19, and of each future year, the non-production and power charges might be worked out for the year and the ratio which they bear to direct charges examined. If there should be much variation from the results shown in paragraph 5, the controller would determine the percentage to be added to direct</p>
+<p>The percentage would thus be based on the actual of the previous charges. year. Similarly percentages for 1917-18 and for future years might be worked out for Lahore.</p>
+<p>8. If this proposal is adopted all the accounts now maintained may be dispensed with except the non-production account-to include power charges and total output account. The work cards at present maintained for eachman should be kept up; they will give the figures required for the “total output."</p>
+<p>9. Laboratory Accounts.-These occupy one clerk all his time in Bombay and in Madras one clerk for three weeks each month. The depots maintained the following accounts :--</p>
+<p>(1) abstract of material,</p>
+<p>(2) non-production account,</p>
+<p>(3) power cost for month,</p>
+<p>(4) power account,</p>
+<p>(5) machinery account,</p>
+<p>(6) final abstract of labour and material,</p>
+<p>(7) total output,</p>
+<p>(8) cost ledger, and</p>
+<p>(9) work order book.</p>
+<p>No. (1) may be dispensed with. It merely shows the total value of materials for each work order, these figures are available in the cost ledger.</p>
+<p>10. The non-production account and power account are prepared with the same attention to minutiæ as in the case of cutlers' accounts.</p>
+<p>The former includes: (1) one-third of the pay of the medical storekeeper each month, (2) pay of the superintendent and compounders, (3) value of stores for shop use, e.g., cloth, paper, and not drugs, (4) depreciation on buildings, (5) establishment, and (6) superannuation and leave allowances. The total (A) of the non-production charges for a year is calculated. The total output in pounds (B) for the year is also worked out on the system authorised in 1911-1912. The figure frac{A}{B} to the nearest pie gives the amount to be added on account of non-production charges to the value of one pound of outturn of each medicine, tablet, etc., made up. The total (C) of the power account for the year is also calculated and the figure frac{C}{B} gives the amount to be added on account of power charges to the value of one pound of outturn of each medicine for which power is used.</p>
+<p>11. The prices of medicines made up are entered in the final abstract and other accounts correct to the last pie. The final abstract with typical entries is as follows :--</p>
+<p>Total of</p>
+<p>Non-production</p>
+<p>Amount</p>
+<p>Value</p>
+<p>Power charges</p>
+<p>Work charges atRs. per lb.</p>
+<p>columns Serial number of work orders.</p>
+<p>at Rs. per lb.</p>
+<p>orders</p>
+<p>4, 5 and 6.</p>
+<p>material.</p>
+<p>outturn.</p>
+<p>Rs. A. P.</p>
+<p>Rs. A. P.</p>
+<p>Rs. A. P.</p>
+<p>Rs. A. P.</p>
+<p>lbs oz.</p>
+<p>2,568 3 8</p>
+<p>2.544 12</p>
+<p>500 13. Liniment belladonna</p>
+<p>47 11 0</p>
+<p>324 16. Tinct. scillae</p>
+<p>1 2 0</p>
+<p>51 11 6 23. Unguent hydrarg</p>
+<p>These 3 items are taken from the accounts of the Bombay depot for 1916- 17, in which year the rates in columns 5 and 6 were Re. 0-0-9 and Re. 0-0-3</p>
+<p>The office of the Supply Controller worked out rates of per lb., respectively. laboratory medicines for its triennial price list of 1917 for Bombay depot from these accounts and the accounts of the two previous years. But thatoffice had to ignore the refinement of these accounts. Thus the stock book rate of belladonna liniment if worked out from item 13 only would have been Rs. 5 per lb. for military and Rs. 5-8-0 for civil institutions, the rules for simpli-fication of stock book rates being adhered to. Hence this refinement in the cost accounts is wasted.</p>
+<p>12. Major Marr suggests that power charges should be allocated not only to the work order for which power is used, but over all work orders. He points out that even for work orders for which power is used the present rule acts unfairly; in some jobs very little power is used; for other jobs, the engine may be employed for some days; yet in the accounts these two jobs are treated as if the same amount of power had been used for each. As the total non-production charges for 1916-17 were Rs. 20,327-2-0 and the power charges were only Rs. 3,386-5-1 this proposal will cause only a slight variation of rates, while greatly reducing clerical labour. It would mean for Bombay for that year an all round addition of 0-0-10 per lb. instead of Re. 0-0-9 for those items where power charges are not now borne and instead of Re. 0-1-0 for those items where power charges are now borne (paragraph 11 above).</p>
+<p>13. Thus if Major Marr's proposal were in force the values in column 7 for the 3 typical items given in paragraph 11 would be</p>
+<p>Rs. A. P.</p>
+<p>2,570 13 4 and not 2,568 3</p>
+<p>Liniment belladonna</p>
+<p>Tinct. scillae</p>
+<p>49 6 0</p>
+<p>47 11</p>
+<p>Unguent hydrarg.</p>
+<p>50 15</p>
+<p>51 11</p>
+<p>The materials for the first item are much more expensive than those for the second. This and the "poundage system" explain the greater comparative difference in the values of the second item.</p>
+<p>14. If the proposal to charge power against all laboratory preparations is adopted the credit entry in the power account "Amount charged direct,etc., etc.," should be altered to "Amount charged against non-production in the non-production account."</p>
+<p>The final abstract should be prepared at all depots as it is now prepared at Lahore, viz., columns 5, 6 and 7 should not be filled in monthly; at the end of the year a summary in the final abstract should be made of the cost of each separate preparation for the year, columns 5, 6 and 7 being filled in for the summary. As this procedure has been accepted by the medical storekeeper at Lahore, the Controller, Military Supply Accounts, might request the other two depots to follow it. The remaining accounts given in paragraph 9 should be maintained as at present, No. (1) being abolished, see last clause of paragraph 9.</p>
+<p>15. Major Marr has made the further suggestion that the military accounts department should revise every year or even half year not only for laboratory supplies but for all medicines supplied by the depot, the "Medi-cines" section of the price list, which price list is now revised throughout triennially. There should be no difficulty in doing this with the presentestablishment of the military Accounts Department. But as the production account is only completed yearly for reasons advocated by Mr. Rawcliffe in 1911, the revision of the “Medicines” Section could not well be done oftener than once a year.</p>
+<p>16. These proposals (paragraphs 6, 7, 8, 12, 14 and 15) do not affect the main principle, of cost accounts but only the manner in which these principles have been applied. They will need the sanction of Government.</p>
+<p>17. An alternative proposal of Major Marr's is that all supplies to civil institutions, whether made up in the laboratories, or issued as purchased by</p>
+<p>This would depots, should be priced at 10 per cent below current local rates. admit of a very large profit being made on medicines so large that it would not be necessary to levy departmental charges against civil institutions, which charges often act very unfairly. And it would allow of instruments being sold cheaper by depots than by local dealers, whereas at present instruments are often to be obtained cheaper from the latter. But this proposal is not likely to meet with favour of Government, as it would overthrow the cost accounts system.</p>
+<p>ANNEXURE X. SHORT HISTORY OF THE QUEEN ALEXANDRA'S MILITARY NURSING SERVICE</p>
+<p>FOR INDIA.</p>
+<p>The Queen Alexandra's Military Nursing Service for India was inaugurated in 1888, as the Indian Nursing Servce. Prior to this date trained female nurses were not employed in military hospitals in India.</p>
+<p>The first batch of English trained nurses, ten in number, arrived in India on the 21st March 1888. Of these, six were located at Rawalpindi and four at Bangalore. During 1890-1 the total number of nurses was increased to 28. The employment of these nurses in India was regarded more or less as an experiment for the first few years. In 1892-3 the scheme was considered sufficiently successful to have justified its trial and continuance. From 1893 the nursing service was recognized as an integral part of the military medical service. From 1896 it was known as the Indian Army Nursing Service, and the establishment was increased to 52.</p>
+<p>The nurses were distributed to the principal station hospitals. Four circles were formed, each containing three or four stations where nurses were employed. Four lady superintendents were appointed in independent charge of these circles, with their headquarters at Rawalpindi, Meerut, Bangalore and Poona. Deputy lady superintendents were appointed in charge at stations where lady superintendents were not located. The staff of nursing sisters allotted to a station varied from two to four. Sisters were not in charge of their own wards. Each took her turn on duty to supervise the general nursing in the one or two special wards where the nursing sisters were employed, so that in each station the sisters had to subordinate their work to one another, and this proved difficult and often unsatisfactory. Such a system required mutual tact and good feeling to carry it through successfully, and this was not always possible. It was a trial to many who had held responsible and independent posts in England.</p>
+<p>It was originally intended that the lady nurses should merely superintend the nursing of serious cases concentrated in the special wards. British nursing orderlies, drawn from the local combatant units, were allotted to do</p>
+<p><em>Scan pages 75–100 of the <a href="https://www.indianculture.gov.in/rare-books/title=East_India-_Medical_Services_Committee_%28Report_.../nid=238189">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p97-1">
+<p>Percentages added to direct charges. For non-produc-</p>
+<p>For power 1917. tion charges.</p>
+<p>charges. April May</p>
+<p>mathbf{24} June</p>
+<p>mathbf{24} July August</p>
+<p>104 September Average&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="annexure-viii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ANNEXURE VIII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ANNEXURE VIII
+</div>
+</div>
+</a>
+<a href="annexure-x.html" class="md-footer__link md-footer__link--next" aria-label="Next: ANNEXURE X">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ANNEXURE X
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
