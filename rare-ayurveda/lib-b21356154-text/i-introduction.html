@@ -1,0 +1,512 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21356154-text/i-introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="ii-the-duars-and-malaria.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>I.—INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#iintroduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+I.—INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Malaria in the Duars (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malaria-in-the-duars.html" class="md-nav__link">
+<span class="md-ellipsis">
+MALARIA IN THE DUARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+I.—INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="i-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+I.—INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#iintroduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+I.—INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-duars-and-malaria.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. II .- THE DUARS AND MALARIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-anopheles-in-the-duars.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III.-ANOPHELES IN THE DUARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-immigration.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV.-IMMIGRATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-duars-labour-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V-DUARS' LABOUR SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-economic-influences.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI – ECONOMIC INFLUENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-vital-statistics.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VIII.-VITAL STATISTICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-sanitation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. IX.-SANITATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-malaria-and-black-water-fever-among-euro.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. X .- MALARIA AND BLACK-WATER FEVER AMONG EURO-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-summary-of-chief-causes-at-work-in-bringing.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. XI.-SUMMARY OF CHIEF CAUSES AT WORK IN BRINGING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#iintroduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+I.—INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="iintroduction">I.—INTRODUCTION<a class="headerlink" href="#iintroduction" title="Permanent link">&para;</a></h1>
+<h2 id="iintroduction_1">I.—INTRODUCTION<a class="headerlink" href="#iintroduction_1" title="Permanent link">&para;</a></h2>
+<p>the transmission of the disease, so an intensely malarious area must be so by reason of the existence of special facilities for the breeding of anopheles, or the presence of particularly dangerous species.</p>
+<p>Under such an assumption the prevalence of malaria in the Duars might be put down to the particular physical features of this country especially favouring the breeding of anopheles, or to the existence of a particular species, M. listoni, a species which it was suggested by the Royal Society's Commission might be a factor in bringing about a condition of intense malaria.</p>
+<p>But the facts given in the body of this report suggest that the extraordinary prevalence of malaria in the Duars-for we may state without going into details that we found malaria extraordinarily prevalent and peculiarly intense throughout the whole area-is not solely, or even mainly, the result of special facilities for the breeding of anopheles, or of the existence of a particular species, but on the contrary is bound up in what we shall call the "human factor," an increased or diminished supply of anopheles, so long as there are any at all present. appearing to exert little or no influence upon the prevalence of the disease.</p>
+<p>The Duars, with its 150,000 immigrant coolies aggregated in its numerous labour camps, is an example on a great scale of conditions that in our experience are practically always associated with an extraordinary prevalence of malaria. These conditions, though hitherto they have not been recognised in their bearing upon malaria, are nevertheless very distinct and important. They may, speaking 1 SC briefly, be said to be those associated with the "labour camp" in the tropics.</p>
+<p>Labour camps, such as we refer to, must be familiar to almost everyone. They are seen in a very typical form on railways under construction, on almost all engineering projects-notably great excavation works, on operations involved in the opening up of tropical country such as clearing, road-making, laying-out and working plantations; and they are very characteristic of many tropical industries, notably, in India, coal and tea in Mauritius, sugar, and so on. The Duarsalmost exclusively dependent on the tea industry-contains some thousands of labour camps, the tea coolie lines, and the conditions on a single one of these camps is representative of the whole Duars.</p>
+<p>Without at the present going into details, we may say that in our researches on malaria we have for some time recognised the almost constant association of labour camps with severe malaria ; and, whatever be the cause of this association, we believe that in it lies the explanation of the association of outbreaks of malaria with soil disturbance, opening up of new country and so on. It is not the soil disturbance, we believe, but the occurrence of labour camp conditions, or what we shall call for convenience of description THE TROPICAL AGGREGA- TION OF LABOUR, in association with these enterprises which has given them their evil reputation.</p>
+<p>Anopheles under such conditions are often plentiful, especially as squalor and aggregation of human beings undoubtedly tends to foster anopheles. Not only so but the work in hand often increases facilities for breeding, and may even lead to " importation " of anopheles, a factor we believe which comes into play much more than has been supposed. But a condition of increased anopheles prevalence is not necessary for intense malaria under such conditions, and very frequently anopheles are so few in a malaria-stricken camp that it is difficult to detect their presence. The existence of extensive breeding places is even less necessary; and the common idea that these camps are malarious, because of the formation of borrow-pits and hollows is, when one has seen and studied many of them, found to be quite erroneous. The peculiar prevalence of malaria in labour camps is, we believe, not dependent upon the number of anopheles (a certain number of which are always present), but on the human factor.</p>
+<p>It is desirable before going further to see what is known in regard to this much neglected human factor in malaria ; for it is obvious that, if in such diseases as cholera and typhoid we were to be ignorant of, or neglect, the part played by human disseminators, we should have a very imperfect notion of the mechanism at work in the spread of these diseases, though we might know well enough that they are contracted by the swallowing of particular germs.</p>
+<p>Koch investigating malaria at Stephensort described three types of villages :-</p>
+<p>(1) Villages with little or no malaria.</p>
+<p>(2) Villages with malaria in considerable amount, but confined almost entirely to the young children.</p>
+<p>(3) Villages where malaria was prevalent, not only among young children, but among the general adult population as well.</p>
+<p>Examination showed that the population of the third type of village, instead of being fixed or permanent, as in the case of villages of types 1 and 2, was subject to fluctuation owing to causes which led. to the introduction of non-immune immigrants. At each introduction of such people a sudden burst of increased malarial infection occurred, lessening as this new population became partially immune by longer residence, but showing recrudescences whenever a fresh immigration. took place.</p>
+<p>A condition of continual immigration similar to that described by Koch is conspicuously present in the Duars, Assam and elsewherein India, where the constant introduction of non-immune immigrants may be likened to the continual heaping of fresh fuel upon an already. glowing fire.</p>
+<p>This factor, which when it acts temporarily, is capable of producing epidemic malaria and when long continued must give rise to an» increased endemicity, we shall term for descriptive purposes the FACTOR OF NON-IMMUNE IMMIGRATION.</p>
+<p>But non-immune immigration does not alone constitute the whole of the human factor in malaria.</p>
+<p>Celli in a recent reference to malaria in Italy has corrected the popular notions that the Roman Campagna is an undrained marshy tract, and that malaria there is due to want of drainage. He believes, on the contrary, that the causes at work in producing the intense malaria of the Roman Campagna are in the main bound up with the social and economic condition of the people, and especially with the hardships that the labourers have to undergo while working in the Campagna under a system which leaves them largely in the hands of the headmen and labour contractors, a statement singularly in accordance with what we shall hereafter find it necessary to make in regard to the Duars.</p>
+<p>As regards India, Stephens and Christophers have called attention to a feature of malaria as observed by them in this country, namely that among different classes living in the same locality under very similar conditions as regards exposure to malarial infection there existed a greater prevalence of malaria among those of low social status than among those of a higher level. It is unnecessary to go further into this question beyond stating that among aboriginal tribes and certain poverty-stricken communities in India a very high endemic index of malaria may frequently be found, depending apparently upon the general squalor, the hand-to-mouth existence, and other conditions associated with low social status.</p>
+<p>The way in which such economic conditions influence malaria seems to be in bringing about relapses and a state of continued infection. Ross, in computing the probable time during which infection may remain in the body capable at any time of being stimulated into activity by the action of depressing influences, fixes the period in British troops at about six months. In this case he was dealing with Eur opeans, originally healthy, picked men, well-fed, well-housed, and, under constant medical supervision. But, when we consider natives, often originally possessed of poor physique and little stamina, living under conditions of depression, privation, and hardship pushed to their extreme, it is obvious that these form a soil far more suitable for the continued existence of malaria, and the problem therefore becomes an entirely different one, for the solution of which we at present have no data. But experience seems to show that, in a community composed of malaria-stricken subjects in a state of physiological poverty and exposed to hardship and privation, infection diminishes very slowly, even in the absence of anopheles, and, in these circumstances, the presence of a very few anopheles seems to be quite sufficient to keep up the maximum degree of parasitic infestation. In such circumstances evidence seems to point to the possibility of a few mosquitoes doing as much damage as a large number; and this, we believe, is the explanation of conditions very frequently encountered, where it is impossible to find a direct relation between the amount of malaria present and the number of anopheles. This factor, which we shall term the FACTOR OF RESIDUAL INFECTION, is scarcely less important in the epidemiology of malaria than the factor of non-immune immigration. Under its influence whole communities are converted into reservoirs of infection ever ready to involve their neighbourhood in epidemic disease, and capable on the migration of their members of diffusing infection far and wide.</p>
+<p>We have thus, in addition to the anopheles factor, two great factors concerned with the human host, namely, the factor of non-immune immigration and the factor of residual infection due to physiological misery. These may occur singly or together. A famine or scarcity, it is evident, may bring about the second without the first as seems to have happened lately in the Punjab. On the other hand, we may have non-immune immigration under conditions not particularly associated with hardship. But in labour camps both factors we have described act together in their fullest intensity, and we can recognise a new state of affairs in the appearance of a system of vicious cycles always producing the same result, namely, the extraordinary exaltation of malaria. And whilst the human factor must play a part in many ways and in many circumstances, in tropical aggregation of labour it seems to be paramount and to dominate the situation.</p>
+<p>Before going further it is necessary for us to indicate the various influences at work in such a combination and the way in which they act in relation to malaria.</p>
+<p>Labour, whether in India, Africa, or elsewhere in the tropics, is usually of the kind known as "coolie labour." Coolies are brought together from far and wide and settled down in labour camps somewhere in the immediate neighbourhood of the scene of the operations. These more or less temporary camps may contain hundreds or even thousands of inhabitants. But they resemble neither village nor town ; for the hastily erected huts which form the vast majority of the dwellings are almost invariably the rudest of temporary shelters, while the density of the populations on the camp site becomes as great or even greater than is met with in towns. Such aggregations also lack the sanitary arrangements, the permanent houses, and the material comforts of abundant food supply and a sufficiency of comparatively good water usually enjoyed by urban communities. Such camps, moreover, are just the size and offer just the amount of aggregation favourable for anopheles, which can breed over a wide area around and about them. Their coolie inhabitants are drawn from various localities, often from different provinces or perhaps even from distant countries ; some come from malarious places, others from regions comparatively healthy; some are already infected with malaria, others when they first arrive are free from infection and very susceptible. Thus from the very commencement of operations month by month, even year by year, if the work extends over a long period there is an association of infected and susceptible persons eminently suitable for the great exaltation of malarial infection. Again the more unhealthy a centre becomes the greater is the loss by death, desertion and migration, and this necessitates the introduction of new recruits in increasing numbers and at more frequent intervals adding still more to the extension of the mischief.</p>
+<p>Nor is it the immigration factor alone which becomes of increasing importance; for by the very nature of things large numbers of the destitute and needy and those feeling the pinch of necessity are in the first place gathered together along with the miscellaneous crowd of workers and not only so, but the very conditions associated with aggregation of labour tend to cause hardship and p.ivation. The man with no wife to cook his food, the mother without means to nourish her children the stranger without friends, those poor physique and perhaps low intelligence, all suffer under such circumstances to a far greater extent than they would under ordinary rural or urban conditions. Prices of food are usually high and there is nothing to maintain a proper relation between the amount of pay actually received and the cost of an adequate diet : while the sum that in ordinary conditions would ensure plenty, is under such conditions often insufficient to prevent hardship and privation. Native contractors and sordars too in their endeavour to avoid loss or to increase their gains, and even to retain their coolies by indebtedness, adopt systems of minimum living allowances and give advances at usurious rates of interest.</p>
+<p>Hardship conduces to sickness and this again to further hardship while every case that occu s, by becoming a source of infection, tends to increase its amount and to involve those originally the more healthy and strong, for under these conditions partial immunity to malaria, which would enable many to resist a less degree of infection, is broken down and the partly immune person suffers along with the rest. And so by a whole series of factors and combinations of vicious cycles affecting mainly the human host is brought about in the labour camps a state of exalted malaria and the formation of an epidemic focus.</p>
+<p>The mischief does not end there. It will be gathered from what we have already indicated that along our railway lines throughout our canal zone, or scattered over an area devoted to an important industry requiring labour of this kind, there will exist various foci of malaria in he form of labour camps. In the ordinary course of things small shops and markets spring up near the larger labour camps, and villagers come in with supplies of food, also numerous petty traders and others engaged in carting and carrying operations of all kinds move constantly backwards and forwards between the new scenes of industry and the older local trade centres. As a result many small villages and, if the undertaking is a large one, even towns on the line of approach form recognised halting places, and become swollen and overcrowded by the influx of strangers. To these places come sick coolies from the works, for nothing is so unsettling as sickness, and, as malaria in the labour camps increases, many members of families decimated by the disease endeavour to reach their homes often under conditions of great hardship. These points are very well illustrated in a case referred to in another connection by Major Leonard Rogers, I.M.S., in his report upon Kala-Azar, 1897. (P. xii, Appendix I).</p>
+<p>" A coolie woman, aged 19, from the Assam-Bengal Railway (then under construction) was admitted to the Nowgong dispensary during the rainy season of 1896 suffering from marked ana mia and dropsy of the feet and face. The history of her illness was that she got on all right until her father died, after which she lived with another coolie girl, and according to her story she only received about one rupee a month from the contractor (probably minimum living allowances, tide Chapter VI) and was consequently unable to feed herself properly. She soon became ill and as she did not improve she left the works and begged her way into Nowgong, living on what she could pick up on the way."</p>
+<p>The clauses in brackets are ours.</p>
+<p>Thus it happens that new centres of infection are set up in places even many miles removed from the original source of the mischief, and once these have been established the gangs of fresh labourers travelling to the scene of work contract infection as soon as they have entered the dangerous zone, while they are still perhaps some distance from their destination. And thus by one unending train of vicious cycles once set in motion there may result a wide-spread epidemic, far-reaching and disastrous in proportion as its initial cause is extensive and important.</p>
+<p>And again those who return to their homes or seek new seats of industry carry the infection of malaria wherever they go, and, if their numbers be at all considerable, and they must often be so, serve to assist in the dissemination of malaria throughout remote districts. Involved secondarily in the general troubles are Europeans employed upon the enterprise ; while should the conditions last for sufficiently long a period, as they have done in the Duars and other places, we may hear of the occurrence among such people of cases of Black water Fever. It often happens that the effects upon the actual labour forces and the neighbouring native populations may pass unnoticed and unrecorded, only the outbreak of disease among Europeans attracting attention ; but there can be little doubt that were such cases investigated it would be found that the infection of Europeans, troops, and well-to-do natives was only a concomitant and a result of a vastly greater amount of malaria among the poorer population, and especially among the labour force itself.</p>
+<p>In the case of railway construction we have, then, to deal not alone with the formation of borrow-pits and the interference with surface drainage, but with a peculiar set of conditions mainly associated with the human host which are probably more or less identical throughout the tropics. In canal construction, too, we have other considerations involved beside the mere formation of water channels, which, though they may undoubtedly assist in increasing malaria, are probably not the sole cause of canal epidemics. We have labour communities engaged in the primary excavation of the main channels and subsequently drafted off throughout the district for the purpose of cutting the distributing branches, and in addition the influx of immigrants seeking to find employment and to secure land in the newly irrigated area. All these things point to a complex of factors, which it is impossible to dismiss without serious thought if we wish to understand the natural history of great outbreaks of malaria. It is obvious that in the clearing of jungle, the making of roads, and all such operations as are required in the opening up of new countries, labour is necessary ; and one has only to visit a large road under construction in forest country. or a tea garden being laid out, to realise that the malaria associated with such undertakings is merely the result of the conditions we have termed tropical aggregation of labour.</p>
+<p>Quite recently we have had the opportunity of seeing at Bombay a typical example of the malaria of tropical aggregation of labour. With the inauguration of large harbour works there has recently appeared a serious outbreak of malaria. The epidemic, we are informed, came with the works and has got progressively worse year by year 1 SC during the seven years or so in which the harbour works have been in progress. Captain Glen Liston, I.M.S., who has written on the subject, has referred to this association of the harbour works and malaria. He says :-- " Moreover, it assumes an additional interest in view of the fact that the present epidemic seems to be associated in some way with the construction of the new docks."</p>
+<p>In the few days that we had at our disposal we were able to see, owing to the kindness of Captain McKendrick, I.M.S., who is engaged in anti-malaria work in Bombay, the conditions associated with this epidemic.</p>
+<p>The works in question covered an extensive site; immediately outside this along the Frere Road was the part of Bombay most severely affected, though the condition of epidemic malaria extended for nearly half a mile into the city as ascertained by Captain McKendrick in his preliminary enquiries.</p>
+<p>We satisfied ourselves that here we had, in addition to many interesting points we have not the space to touch upon,-</p>
+<p>(1) The formation of a focus of intense malaria by a large labour aggregation.</p>
+<p>(2) The implication secondarily of the inhabitants of Bombay.</p>
+<p>That there existed indeed an aggregation of labour which was involving not only a few European and others connected with it, as in the Duars, but a large portion of the very heart of a populous city, a portion that should otherwise have been almost free from the disease.</p>
+<p>As Captain McKendrick pointed out many of the houses most affected were of good class and the residents well-to-do people. Enquiry, however, elicited the fact that many coolies with no residence and but few belongings are accustomed to spend the night on the pavements ; and to judge from their accounts many have spent years in this homeless state. In the very streets most affected we saw many coolies living in this way. This state of affairs, which one could scarcely have predicted without direct observation, would in itself be sufficient to account for the secondary infection of the inhabitants of these better class houses.</p>
+<p>It is immaterial from our present point of view what exactly are the conditions in Bombay as regards anopheles ; what we wish to emphasize is the real nature of the present epidemic. It may not be without interest, however, to point out that with the new insight we have indicated such an epidemic could have been foretold and measures could have been taken to prevent the formation of the malarial focus with much less difficulty than will now be found in controlling the conflagration to which it has given rise.</p>
+<p>We are informed that at first labour was housed on the dock site, but that latterly it had almost all been accommodated in distant portions of Bombay. If so, we should expect the epidemic to invadenew areas during the next few years, and quite possibly to extend to large portions of the environs.</p>
+<p>Hong Kong, Wilhelmshaven and many instances of virulent outbreaks of malaria associated with works could easily be given. It is reasonable to believe after what we have said that the reals determining factor in all is that of tropical aggregation of labour.</p>
+<p>But it must not be imagined that the conditions we have been describing and the effects that we have indicated as resulting fromthem are to be seen only on a small scale and confined within narrowarea, or that they occur only occasionally in the course of years and constitute a mere unimportant item in the epidemiology of malaria. We have seen that in the case of the Duars the inauguration. and extension of an industry has produced throughout a whole district, many hundred square miles in area, an extraordinary condition of exalted malarial endemicity, characterised by the occurrence of Blackwater Fever among Europeans and widespread anæmia among thenatives, a condition we shall describe in relation to the malaria of a. population as one of HYPER-ENDEMICITY.</p>
+<p>Under similar circumstances the Darjeeling terai attained somyears ago an unenviable reputation of a like nature ; and Assam, espesially in past years before legislative interference enforced the adoption of certain sanitary precautions, was considered little less deadly both for natives and Europeans. In Mauritius, although there may have been a time when no suitable anopheles were present to transmit malaria, there appears to exist a typical example of tropical aggregation of labour, and Dr. Bolton's description (in Ross' Report upon Malaria in Mauritius) of the agglomerations of Indian huts scattered over the island and the " camps " on the plantations, illustrates very well the points we have alluded to. Nearly 30 years ago Hirsch appears to have connected the occurrence of the great malarial epidemic which decimated Mauritius and Réunion in some way with the laying out of sugar plantations, and although his explanation suggests a different cause to the one which in the light of our present knowledge appears most likely, his observation is significant when we remember that at that time immigration of coolies from Bengal was in full swing.</p>
+<p>A possible example of the working of this factor of tropical aggregation of labour on a colossal scale is the series of vast epidemics of malaria which have ravaged Bengal during the last forty years, which are for the first time adequately explained by our hypothesis.</p>
+<p>In a warm country like India there is perhaps every a priori reason to expect malaria to be both prevalent and intense; but if by such intensity we mean the condition so characteristic of the African coast we shall have to modify our conception. There is indeed a considerable amount of evidence to show that large tracts of India are not particularly malarious in the sense that many tropical countries are. Much of Bengal is deltaic in formation and we might expect that here especially malaria would be particularly intense; but observations upon the endemic index do not support this, and, except in certain parts liable to great epidemics of malaria, this disease does not prevent the prosperity and natural increase of the population.</p>
+<p>Yet for many years, and more especially since the fifties, a tract in Bengal, lying mainly to the north of Calcutta and comprising the districts of Jessore, Nadia, Burdwan, Hooghly and portions of the Birbhum and the 24-Parganas, has been the site of recurring epidemics of fever which every few years have broken out first in one place and then in another. (Vide Map of Bengal. Frontispiece.)</p>
+<p>The first recorded outbreak took place near Muhammadpur amongst a body of six hundred prisoners working on the road from Jessore to Dacca. Other outbreaks occurred in Jessore in 1846 and 1857, and in 1860-63 fever recurred to a much more alarming extent involving Jessore, Nadia, Baraset and the northern portion of the 24- Parganas. In 1867 the great Burdwan epidemic began, sweeping through the district of that name and affecting parts of Bankura, Birbhum and Midnapore. This outbreak, which is calculated to have destroyed two million people, has been attributed to Kala-Azar, but in our opinion there is not sufficient evidence that this disease was concerned, and to us it appears probable that malaria was in the main responsible.</p>
+<p>The census of 1881 records that in 1872 the ravages of malaria at Dinajpur were greater than in any other district in the division, that by 1877 things had become still worse until at least 75 per cent. of the inhabitants were in a bad state of health, and 53 per cent. suffered from enlarged spleen, while the recorded death-rate had reached 43 per mille. In 1878-79 there was some slight remission; but in 1880 the condition returned with increased violence. In Rungpur, during the decade preceding 1880, the district increased progressively in unhealthiness until 80 per cent. of the inhabitants were reported to be anæmic, suffering from enlarged spleen, or laid up with fever, and of the 20 per cent. supposed healthy only half could be considered so in the European sense. In Rajshahi and the neighbouring portions of Pabna immediately north of the Ganges, is another area ravaged by frequent epidemics of fever, which have occurred about the years 1881, 1893 and at other times. More recently Murshidabad has been the site of disastrous outbreaks and as late as 1907 Birbhum has suffered in a similar way, while from time to time many other areas have been affected.</p>
+<p>Over and over again, as the result of numberless enquiries, it has been stated that the factor producing these epidemics has been a change in the natural drainage of the country. But the theory that ascribes to waterlogging of the soil the occurrence of such outbreaks is probably based upon the old notions regarding malaria modified a little to fit in with our present knowledge of the mosquito cycle of the parasite. We have never heard of any investigation having been undertaken with the object of ascertaining in what way malaria has been influenced, and whether or not there has been any increase in anopheles mosquitoes in the specially unhealthy tracts or during the unhealthy years.</p>
+<p>There is, it is true, a way, but an indirect one, in which changes in the great rivers may seriously influence malarial incidence and thishas already been well described by Chatterjee, who points out that by the shifting of the river channels to the east, towns and districtsonce prosperous and flourishing suffer from loss of trade, industriesdecay, and populations become subject to economic conditions favourable to malaria. But though this has no doubt played its part, it appears insufficient to explain why epidemics have specially prevailed during particular years in certain parts of the country.</p>
+<p>Commission after Commission reporting upon the question have invariably dismissed the suggestion that the making of roads and railways was concerned in causing obstruction to the drainage.</p>
+<p>A glance at the map of Bengal will show that the districts that have been from time to time involved in epidemic malarial outbreaks bear a certain relationship to Calcutta; that they are practically identical with the great industrial areas to the north and west of the city and the expanding fan of railways that link the metropolis to the great districts on the north-east and north-west.</p>
+<p>Above all the recurring epidemics have often picked out in a curiousmanner, parts like the great coal districts of Burdwan, the mill districts of Hooghly, and other centres of industrial activity.</p>
+<p>Before hazarding an opinion as to how far this is mere coincidence or real association, let us consider the local history of this part of Bengal. Prior to 1860 there is little evidence of the existence of anything like the movement towards the immense industrial expansion of recent times; but from about this time there commences a period of phenomenal activity in commercial enterprise and an era which saw the inauguration and completion of enormous public works. Within a decade three great canal systems, the great railways, a vast network of roads together with industries like those of coal, jute, cotton and tea sprang into existence and underwent extraordinary development. From 1868 onwards we find the Sone, Orissa and the Midnapore canals undergoing construction, the three schemes being nearly completed in 1881. The year 1871 saw the completion of 2,800 miles of the first general scheme of railways in India linking up most of the important towns and cities, Calcutta among them. Between 1872 and 1881, 525 miles of railway were constructed in Bengal and from 1872 and 1881-91 a further 1,051 miles had been added to this total, which was still further increased by another 1,614 miles of line opened in 1901.</p>
+<p>The coal industry, which in 1860 had an output four times as great as that of ten years previously, exported in 1905 from the Bengal coal-fields alone seven and quarter million tons. The jute and cotton industries, which in 1860 were in their infancy, now possess mills scattered throughout the whole of Hooghly and the neighbouring districts, jute mills alone in 1904 possessing nearly 20,000 spindles and employing an average daily labour force of close upon 140,000 persons.</p>
+<p>Calcutta, the centre of this new movement, rapidly expanded under the stimulation of increasing commercial activity, which necessitated also the establishment of docks and the extension of harbours, together with the erection of vast blocks of buildings throughout the city and its widening suburbs.</p>
+<p>All this expansion has meant LABOUR-labour on the aggregate in vast amount-labour brought together and employed under conditions little different and certainly no better than those that may be met with at the present time whenever and wherever projects of a similar nature to those we have alluded to, require to be carried out. Year after year, now in this district, now in that, innumerable labour camps must have been formed. Along every new railway, every canal. every important road under construction, and around every engineering or building project, or associated with every rapidly developing industry there must have sprung into existence these more or less temporary aggregations of labour with the almost certain consequence of epidemic malaria similar to that which has occurred at Hong Kong, Panama, and many other places in the tropics. And if we follow, as closely as possible, the course of fever epidemics in those years when they have been widespread and intense we find that they correspond in an extraordinary manner with the times and places in which industrial projects or large public works were being most actively pushed forward.</p>
+<p>A special period characterised by the prevalence of epidemic malaria coincident with an expansion in the coal trade and the construction of great public works may be recognised in 1860-74, and another in 1880-81 when, after times of lessened activity, numbers of important and long postponed projects were put in hand. and it is recorded that the expenditure on railways, irrigation works and roads amounted to the sum of 20 crores of rupees within a few years.</p>
+<p>As the Presidency became opened up, its railways extended, its canals completed, and its up-country industries developed, the series of malarial epidemics assumed a new phase and Dinajpur and Rungpur, which a glance at the map will show stand at the portals of the tea districts, and Rajshahi, which lies immediately to the south, begin to be conspicuous as the seat of epidemic malaria. Reference to the Census reports will show that there has, been no more extensive emigration in India than that which has taken place from the south-western portions of Bengal and part of the adjoining provinces to the tea gardens in the north-east. All the main lines of communication pass through the areas we have mentioned, which are covered with a network of roads and railways pushed forward, especially in Dinajpur and Rungpur, to meet the growing exigencies of the tea and jute. industries ; for until comparatively recent times vast numbers of emigrants travelled to their destination on foot or at least traversed considerable tracts of country in this way. We have had an opportunity of seeing some portions of this tract, including Dinajpur, and, though we have not been able for want of time to study the conditions closely, we find everywhere growing in the bazars and outskirts of the smaller towns the characteristic little aggregations of immigrant labour, all concerned indirectly or directly with what we may term expansion.</p>
+<p>Quite recently epidemic malaria has attracted considerable attention in Murshidabad town ; and in connection with this we quote a newspaper cutting, dated August 1908-</p>
+<p>"The mortality from fevers of which statistics are given in the report of the Sanitary Commissioner for Bengal is something almost past belief. Murshidabad among towns was the worst sufferer, the mortality amounting to 46.08 per mille. It is added that this is the third year in succession that this town has been the most feverstricken. We read :- ' The civil surgeon is strongly of opinion that the newly constructed branch of the Eastern Bengal State Railway has affected the public health '. He says that the Railway Engineering authorities have been guilty as elsewhere of taking absolutely no means of draining the pits and hollows by the side of the embankments, that he is convinced that in such a malarious neighbourhood specially as that of Murshidabad town, this has led to increased unhealthiness and should be remedied."</p>
+<p>It is needless to say that more than borrow-pits and hollows are concerned.</p>
+<p>Time and further research must decide whether we have exaggerated the importance of this matter, but if not, it seems to us that this factor in malaria must be recognised and dealt with; for there appears to be every probability that, when allowed to act year after year without attempt at control upon populations whose general health is already in a state of precarious stability, it may so far upset this equilibriumm as to produce widespread outbreaks of disease amongst them.</p>
+<p>Industrial expansion in the tropics is but beginning; every year its requirements become more urgent; every year it is taking fresh strides; and on the threshold of every advance in India, as well as in every other tropical country, we are met with the necessity for this industrial aggregation of labour. 1 SC</p>
+<p>There is nothing to make us believe that deltaic or other physical conditions are necessary for the occurrence of epidemic malaria, for anopheles mosquitoes exist throughout the country and can everywhere find facilities for continuous breeding : and such being the case we have reason to anticipate that, with each fresh impetus and new direction given to industrial expansion, we shall find, in the absence of proper measures of control, an extension in the geographical distribution of intense malaria and hear of new areas subject to the ravages of the disease in epidemic form.</p>
+<p>It may be said that these unfortunate influences, the action and result of which we have indicated in broad outline, are in themselves so vast that they lie beyond the power and scope of human interference and that their recognition will not help us in the war against disease. But although we may not be able to deal with. the malaria of a whole province, with a population numbering many millions, many of whom are probably but little affected by the disease, we can deal with malaria among the labourers on a railway, a canal, a coal mine, or a tea garden, in a way that we cannot do with malaria among the more widely scattered populations of great rural areas; and by this means we can prevent the occurrence of, or reduce the liability to, the otherwise inevitable scourge of intensified epidemic malaria, and attain a result that will prove out of all proportion greater than the mere direct effect upon those immediately concerned for beyond the loss of life and suffering of the actual labourers is the all-important question of the health of large communities which they are liable to infect.</p>
+<p>With the methods to be adopted in malarial prophylaxis we do not here concern ourselves ; but if we are dealing with an exaltation of malaria due to the action of factors affecting the human host, where every influence that tends to increase susceptibility is at its height, there are other measures required besides those of specific prophylaxis, measures which, while they incidentally aim at relieving hardship and misery, are directed at a vulnerable point in the development of the most important of all topical diseases.</p>
+<p>We cannot ignore such assistance, as we have not yet any reason to believe that anti-larval operations are capable in the least degree of controlling malaria in the great districts and provinces of India.</p>
+<p>Not only have all successful anti-larval campaigns been associated with the free use of quinine, but they have in every case dealt with comparatively insignificant populations, in some cases with communities no larger than those to be found upon a single tea garden; and they have involved comparatively enormous expense reaching in some cases several pounds sterling per head of the population.</p>
+<p>It is impossible to argue from such examples the probable effects of large drainage operations or measures directed against the mosquito alone, and we have already shown how small a relation mere numbers of anopheles often bears to the prevalence and intensity of malaria when conditions unfavourable to the human host are present in a marked degree. This being so, it is impossible with our present knowledge to be certain that the inauguration of vast drainage schemes at a cost of crores of rupees will have the slightest appreciable effect in reducing malaria in Bengal ; and it is quite possible, on the other hands, that without the most careful control of the conditions relating to the employment of labour on such undertakings grave danger may be incurred, and this very measure far from reducing malaria may, for a time at least, serve actually to increase and intensify it; while the larger the scheme, the greater would be the risk arising from uncontrolled aggregation of the labour necessary for the performance of the work.</p>
+<p>As to the repeated statement that drainage of a country must necessarily produce a mitigation of malaria by reducing the numbers of anopheles mosquitoes, we may surmise, bearing in mind Celli's definitely-expressed opinion regarding the Roman Campagna as well as our own experience in India, that the improvement that follows such operations may often be largely secondary in nature and bound up to a great extent with the permanent settling of populations and other conditions favourably affecting the human host.</p>
+<p>With the conclusions we have formulated above we see adequate reasons why the Duars should be malarious; and we can see that in attempting to control the malaria it would be a mistake to take too narrow a standpoint in our estimation of the conditions involved. The Duars, as popularly understood, is a portion of terai land stretching for about ninety miles along the foot of the Eastern Himalayas. It extends at most fifteen miles from the foot of the hills and in total area</p>
+<p><em>Scan pages 14–33 of the <a href="https://wellcomecollection.org/works/fs6dv88z">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="ii-the-duars-and-malaria.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. II .- THE DUARS AND MALARIA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. II .- THE DUARS AND MALARIA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
