@@ -1,0 +1,544 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21118061-text/miscellaneous-recipes.html">
+<link rel="prev" href="poisons.html">
+<link rel="next" href="diseases-of-children.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Miscellaneous Recipes - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-miscellaneous-recipes" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Miscellaneous Recipes
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The vegetable family physician (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vegetable-family-physician-containing-a-description-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+The vegetable family physician : containing a description of the roots / herbs common to this country, with their medicinal properties and uses
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-roots-and-herbs.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Description of Roots and Herbs
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="remedies-for-particular-diseases.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Remedies for Particular Diseases
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poisons.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Poisons
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Miscellaneous Recipes
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="miscellaneous-recipes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Miscellaneous Recipes
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-miscellaneous-recipes" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Miscellaneous Recipes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="diseases-of-children.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Diseases of Children
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-england-thomsonian-depot.html" class="md-nav__link">
+<span class="md-ellipsis">
+New England Thomsonian Depot
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-miscellaneous-recipes" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Miscellaneous Recipes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-miscellaneous-recipes">Chapter 4: Miscellaneous Recipes<a class="headerlink" href="#chapter-4-miscellaneous-recipes" title="Permanent link">&para;</a></h1>
+<h2 id="41-miscellaneous-recipes">4.1 Miscellaneous Recipes<a class="headerlink" href="#41-miscellaneous-recipes" title="Permanent link">&para;</a></h2>
+<p>For the Ague. Infuse dogwood blows, blood root, (a little) coltsfoot, and spikenard, in spirits. Take a wine-glassful of this two or three times a day. Or make a continued drink of sage, saffron, and camphor, in tea, with sweet milk and vinegar enough to turn it. Peach meats and the inner bark of black alder, infused in spirits, is likewise effectual. To prevent the ague, take ten or twelve grains of black pepper daily. Persons in exposed situations would profit by attention to this.</p>
+<p>Bleeding at the Nose. A spontaneous discharge of blood from the nose, may arise from a variety of causes; sometimes from an unequal balance of the blood, from its being in a very thin state, or from obstructions of the system. It is usually preceded by headache and coldness of the extremities. It most afflicts young people of delicate health, chiefly in warm weather.</p>
+<p>A snuff of red beth root may be used, or cold water sprinkled on the back of the patient, which often gives relief. Catnip, bruised, and moistened with spirits or vinegar, and applied across the centre of the nose, gives relief.</p>
+<p>Cordial for the Dysentery.</p>
+<p>Take half an ounce of rhubarb, the same of cinnamon, bruised, and one pint of aniseed cordial; steep the whole down to a half a pint, then strain for use. Drink as often as occasion may require. It is excellent to warm and strengthen the bowels.</p>
+<p>Carrot Poultice.</p>
+<p>Take of boiled carrots bruised about one pound, flour one ounce, butter half an ounce, mix them with as much warm water as will form a pulp. This is an excellent application to bad sores, swellings, and every species of ulcers of an irritable kind.</p>
+<p>To remove Freckles. Put juice of lemons in a glass phial, mix it with sugar and borax finely powdered; let it stand and digest eight days, when it is fit for use.</p>
+<p>Lip Salve. Take spermaciti, half an ounce, white wax two ounces, olive oil four ounces, color it with a little anchusa, and scent it with bergamot.</p>
+<p>Eye Water for Weak Eyes. Take a lump of copperas as large as a pea, put it into a two ounce phial of water.</p>
+<p>Carry this in the pocket, and occasionally taking out the cork, turn the phial upon the fingers' ends, and thus bathe the eyes.</p>
+<p>Volatile Salts. One ounce of crude sal ammonia, two ounces of pearlash, shake them well together, in a bottle corked tight.</p>
+<p>Honey Syrup for Coughs. Take a handful each, of hoarhound, spikenard roots, elecampane roots, and garden beets, boil in a sufficient quantity of water to extract the virtues of the articles; then strain, and when cool, add honey enough to make a syrup. This is very useful in coughs, and consumptions, taken in small doses several times a day.</p>
+<p>For Influenza. Take equal parts of vinegar and water, and to a tea-cupful add one tea-spoonful of best African Cayenne; sweeten with honey or</p>
+<p>One table-spoonful will allay the sugar. cough almost instantaneously. A dose taken at bed time will generally enable the patient to rest well all night; if, however, the cough becomes troublesome at any time before morning, another spoonful will allay it.</p>
+<p>For a Discharge of Joint Water.</p>
+<p>Injured joints sometimes discharge a fluid called joint water, which essentially weakens the part. It is said to be stopped and the joint cured, by applying a poultice made of sarsaparilla roots, boiled in water until the strength is extracted, and both water and root mixed with wheat bran, or Indian meal, to the proper consistence.</p>
+<p>For the Piles.</p>
+<p>Take one gill of sugar-house molassesone ounce of fresh butter, mix them well over a slow fire, and drink just before lying down, or going to bed at night. In addition to this, the following external application should be used. Burn two common sized new corks to ashes, mix the same with a sufficient quantity of lard to make it of the proper consistence-rub the anus with this ointment twice a day, and a cure will soon be effected.</p>
+<p>Conserve for a Cough. Take three parts of fresh comfrey root, and one part of green Indian turnip; bruise together into a fine paste, and add two ounces of refined sugar. Mix. For coughs, a table spoonful may be eaten three or four times a day.</p>
+<p>Strengthening Syrup. Take equal parts of balm of gilead buds, black cherry bark, black alder bark, or berries, colombo root, dogwood bark, unicorn root, and whitewood bark, boil all together to a syrup, strain and sweeten, and add spirits enough to preserve it from fermentation .-- Dose, a wine-glassful two or three times a day. It is an excellent stomachic, and strengthens the system generally.</p>
+<p>Cleansing Syrup.</p>
+<p>Take equal parts of bittersweet bark, burdock roots, dandelion top and roots, sumach, bark of the root, tag alder, the bark and tags, sassafras, the bark. Prepare and take the same as the above. It cleanses and purifies the blood from humors, and causes a free circulation.</p>
+<p>Cathartic Powders.</p>
+<p>Take mandrake root, and blue violet, each two parts, blood root, one part; all to be mixed. Dose, half a tea-spoonful two or three times a day. They remove indigestion, and costiveness, and correct the stomach and bowels.</p>
+<p>Restorative Bitters. Take unicorn root one ounce, blood root one fourth of an ounce, ginseng half an ounce, tamarisk bark one ounce, nanny bush bark one ounce, devil's bit half an ounce, rue one fourth of an ounce, seneca snakeroot, sassafras bark, and golden seal, each, one fourth of an ounce. Digest in one quart of Jamaica spirits, in a warm place for twenty four hours, then strain. Take a tea-spoonful three times a day, in water. This bitter is celebrated for its fine restorative and strengthening qualities, in indigestion, rheumatism, dropsy, pain in the breast, &amp;c.</p>
+<p>Catarrh Snuff.</p>
+<p>Take colt's foot, Canada snakeroot, and bayberry bark, each two parts, and blood root, one half part; pulverize fine and mix. If wandering milkweed be added to it, it cures the headache.</p>
+<p>Jaundice Bitters.</p>
+<p>Take the bark of the root of white wood, boxwood, or dogwood, black cherry, and prickly ash, each one handful, horseradish root and mustard seed, each two ounces, and a handful of hops, all to be infused in one gallon of cider, or equal parts of wine and water. Dose, a wine-glassful, three times a day.</p>
+<p>Ague B tters. In one quart of while, infuse one table-spoonful of blood root, two of wild turnip, and two tea-spoonsful of mandrake, all pulverized fine. Take a table-spoonful as often as the stomach will bear it.</p>
+<p>Rheumatic Drops. Take one table-spoonful of pulverized mandrake root, one table-spoonful of black cohush, and a large handful of pipsissiwa, or princes pine. Infuse in a quart of wine, and take from one to four tea-spoonsful three or four times a day.</p>
+<p>Gargle for Sore Throat.</p>
+<p>Take the flowers of life everlasting, or Indian posey, sage, golden seal, or goldthread; make a tea and sweeten with honey. Or, chew the blossoms of Indian posey, and swallow the juice, which will be found of great benefit in the quinsy and sore throat.</p>
+<p>For the Asthma.</p>
+<p>Take one pint of brandy, a small handful of blue flag root and skunk cabbage, and one ounce of spirits of turpentine. Mix all together, and when digested, take three or four table-spoonsful a day.</p>
+<p>For a weak Stomach.</p>
+<p>Take a handful each of wild cherry bark, and peach tree bark, and half an ounce of cinnamon. Boil to a pint, and add a pint of brandy. Take a table-spoonful two or three times a day. For Epileptic Fits, Cramps, Convulsions, &amp;c. To break a fit, put a tea-spoonful of salt into the patient's mouth. This will give quick relief in most cases. Procure a black snake's skin, and tie it round the patient's waist, the flesh side next to the skin, and wear it continually. At the same time, drink constantly a tea of dogwood chips, tinctured in brandy. Or, purslain tea for a common drink.</p>
+<p>For a Stone Cancer. Take the powder of yellow dock root, wet with port wine, and apply it to the cancer, renewing it three times a day. Make a daily drink of dock root, with black elder bark, a handful of each, boiled in four quarts of water to two.</p>
+<p>For a common Cancer. Take the leaves of the common poke weed, bruise and press out the juice, and dry on a pewter dish in the sun to a proper consistence for a plaster or salve. Spread this on cloth or leather about one eighth of an inch thick, and apply to the cancerous ulcer. If the sore be very large, a thin piece of muslin may be first laid on it to prevent too much pain, and the plaster over the muslin. After twenty four hours the plaster must be renewed, when it will be found that the cancer is covered with matter, which must be cleansed by the use of soap suds, and a fresh plaster</p>
+<p>When the cancerous tumor is comapplied. pletely eradicated by the repeated application of these plasters the ulcer may be healed with a salve made of equal parts of beeswax, mutton suet, and Venice turpentine, melted together. A case of cancer inside the mouth, was cured by raising a sore outside on the cheek, and then applying the plaster. It is said that one individual has cured nine cases with this remedy in one year. If this be correct, it certainly deserves a trial.</p>
+<p>Cure for Sprains.</p>
+<p>Take a table-spoonful of honey, the same of common salt, and the white of one egg .-- Beat the whole together until thoroughly mixed. Let it stand an hour, then rub the sprain with the oil which is produced by the mixture, afterwards binding it up with a flannel bandage. This simple remedy generally enables a person to walk free from pain in one day.</p>
+<p>To keep out the Measles.</p>
+<p>Take saffron and snakeroot, equal parts of each; make into a strong tea and drink of it as occasion may require. It is good to keep out the measles, or to drive out humors, and keep any disorder from striking to the stomach.</p>
+<p>For a Sudden Cold. For cold chills, pain in the breast, head or back, bathe the feet in warm water, before retiring to bed, and after getting into bed, drink a bowlful of warm snakeroot tea, which will generally drive off a cold of the worst kind. Boneset tea, will be equally as effectual, and if it should vomit a person, as it sometimes does, when the stomach is very foul, it will do so much the more good .-- After the operation is over, and the perspiration has ceased, a draught of the tea taken cold, will have a good effect, without exciting vomiting afterwards.</p>
+<p>Plaster for Weak Back.</p>
+<p>One ounce of burgundy pitch, camphor, and black pitch, and half an ounce of white turpentine, melt together for a plaster.</p>
+<p>Strengthening Plaster.</p>
+<p>Take one beef's gall, castile soap, two ounces, burgundy pitch, or hemlock gum, six ounces, brandy, half a pint, camphor and opium, each one fourth of an ounce, spirit of turpentine, one spoonful; all to be simmered down to a plaster, and spread on leather and applied.</p>
+<p>Relaxing Ointment. Take equal parts of plantain leaves and root, bittersweet bark, and spikenard root, boil out the strength, strain, and make into an ointment with lard. This is very valuable for a caked and inflamed breast, which it softens and relieves in a remarkable manner.</p>
+<p>Ointment for Scalds and Burns. Take of spirits of turpentine, one ounce, olive oil or lard, two ounces, mix. Apply this to a scald or burn, and it takes out the fire or removes the inflammation speedily.</p>
+<p>Healing Salve.</p>
+<p>Take of turpentine, beeswax, salt butter, balsam of fir, each one pound, tincture of myrrh, one gill, melt and simmer all together in an iron vessel, then strain and cool.</p>
+<p>Green Salve.</p>
+<p>Take of turpentine half a pound, bayberry tallow the same, dissolve together, so as to form a salve, adding sweet oil if necessary. This salve is excellent for scrofulous ulcers.</p>
+<p>Roger's Anti-Scrofulous Plaster.</p>
+<p>Take of tar, one gill, two yolks of roasted eggs, and the inside of a puff ball, simmer over a slow fire, ten or fifteen minutes.</p>
+<p>The yolks should be added warm, then strain off for use.</p>
+<p>It should be spread upon thin leather, for open scrofulous tumors. It is a safe and sure remedy for scrofulous sores.</p>
+<p>Ready Made Mustard. Flour of black mustard seed well sifted from the bran, three pounds, salt, one pound, make it up with currant wine and add three or four spoonsful of sugar to each pint.</p>
+<p>Steer's Opodeldoc. Take best windsor soap, two and a half pounds; oil of rosemary, five drachms; oil of thyme, five drachms; camphor, seven and a half ounces; water of ammonia, one and a half pounds; water, a pound and a quarter;alcohol, eleven pints. Dissolve the soap and camphor in the alcohol, with a gentle heat, and when dissolved, add the water of ammonia, and water; and while cooling, the oils. The bottles must be filled while lukewarm, and not sealed up until the opodeldoc is perfectly congealed.</p>
+<p>Bard's Opodeldoc.</p>
+<p>Take Venetian soap, two ounces; camphor gum one ounce; brandy, one pint. The soap is to be dissolved in the brandy by a gentle heat, and after its solution the camphor is to be added.</p>
+<p>Cajeput Opodeldoc.</p>
+<p>Take of almond soap, two ounces; alcohol, one pint; camphor, one ounce; cajeput oil, two ounces. First dissolve the soap and the camphor in the alcohol, and when the solution is about to congeal, add the oil of cajeput. Shake them well together, and put into bottles to congeal. This composition is a great improvement on the Opodeldocs in general use; and in cases of rheumatism, paralytic numbness, chilblains, enlargements of the joints, and indolent tumors, where the object is to rouse the action of the absorbent vessels, and to stimulate the nerves, it is a very valuable external remedy.</p>
+<p>Sneezing Powders. Take of dried leaves of asarabaca, or Canada snakeroot, one ounce; lavender flowers and marjoram leaves, dried, each two drachms. Rub them to a powder, which keep in a well stopped phial. A few grains of this powder snuffed up the nose, excites sneezing, and a copious discharge of mucus.</p>
+<p>British Substitute for Foreign Tea. Betony, if gathered when just going to flower, has the taste of tea, and all the good qualities of it without the bad ones, and it moreover cures inveterate headaches.</p>
+<p>Another. Make an infusion of ground ivy, which is very agreeable in flavor, especially if you add to it a drop or two of lemon juice. It is reported by many, that the habitual use of this herb will cure the most obstinate consumption. It is certainly a good pectoral, and when green is fragrant; if mixed with a few flowers of lavender, it makes a most agreeable liquor for summer use; and if gathered at a proper time, has an agreeable taste to many, but wholesome to all, even when dry.</p>
+<p>Another. Balm, or lemon balm alone, or with sage, is much recommended, with flowers of lavender. It has a most delicious flavor and taste, but is most agreeable when green. Anti-Bilious Powder, Common Purgative, or</p>
+<p>Physic. Take of Jalap, one pound, Alexandria senna, two pounds, peppermint plant, one pound. Let these articles be separately pulverized, then mix them together, and pass through a fine seive. Dose, a tea-spoonful. It should be put into a tea-cup, with a lump of loaf sugar, and a gill of boiling water added, and given to the patient when cool, fasting, or upon an empty stomach.</p>
+<p>Use.-This forms one of the best general purgatives that is now known. - It combines power with mildness of action, and acts throughout the whole alimentary canal, cleansing it and producing a healthy action. It may be given to every age and sex. It removes offensive accumulations in the bowels, without bringing on subsequent constipation. It stimulates every contiguous organ to a healthy state. It is useful in all diseases where physic is required. In bilious and febrile diseases it is invaluable.</p>
+<p>Acorn Coffee. Take sound and ripe acorns, peal off the shell or husk, divide the kernels, dry them gradually and then roast them in a close vessel, keeping them continually stirring, taking care that they be not roasted or burnt too much which would be hurtful. Take of these roasted acorns (ground like other coffee) half an ounce every other morning and evening, mixed with a drachm of other coffee, and sweetened with sugar, with or without milk. This receipt is recommended by a famous German physician, as a much esteemed, wholesome, nourishing, strengthening nutriment for mankind; which, by its medicinal qualities, has been found to cure the slimy obstructions in the viscera, and to remove nerand the second vous complaints when other medicines have failed. The flower of rye and potatoes, are also a good substitute for coffee. The articles are first boiled, then made into a cake, which is to be dried in an oven, and afterwards reduced to a powder, which will make a beverage very similar to coffee in taste, as well as in other properties, and is not in the least detrimental to health.</p>
+<p>Dr. Hull's Genuine Bilious Physic. Take eight ounces of aloes, one ounce each of mace, myrrh, cinnamon, cloves, saffron, and ginger; four ounces of the dried leaves of the garden sunflower, or of the wild sunflower. Pulverize the articles separately and mix them thoroughly. Dose, a tea-spoonful. The efficacy of this celebrated physic in the cure of bilious colic, is well known. Several spurious recipes of it have been published, in which the two most active articles, saffron and sunflower, were omitted.</p>
+<p>Stoughton's Bitters. Take orange peel, one pound ; gentian root, three pounds; camwood, two pounds; pulverize and infuse them in six gallons of spirits; and after shaking it well for five or six days, decant, and bottle it up for use.</p>
+<p>Bathing Drops.</p>
+<p>To one quart of alcohol, add one ounce of hemlock oil; one ounce of gum myrrh; two table-spoonsful of Cayenne or red pepper. Shake them well together, and bottle for use.</p>
+<p>For rheumatic pains, or pain in the head, stomach, or elsewhere, bathe the parts every night and morning. They may be taken internally at the same time, in water or on sugar, in doses from ten to sixty drops.</p>
+<p>Tar Syrup.</p>
+<p>Take one gill of tar, one pint of wheat bran, half a pound of loaf sugar, and two quarts of water; stir them well together, and then let it stand thirty-six hours; strain off, and add one quart of lime water. Dose, a wine-gassful, three times a day. This is an excellent remedy for coughs, consumptions,</p>
+<p>To promote the growth of Hair.</p>
+<p>Mix equal parts of olive oil and spirits of rosemary, and add a few drops of oil of nutmeg. If the hair be rubbed every night with a</p>
+<p>129 little of this liniment, and the proportion be very gradually augmented, it will answer every purpose of increasing the growth of the hair, much more effectually than can be attained by any of the boasting empirical preparations which are imposed on the credulous purchaser.</p>
+<p>To remove Tartar from the Teeth.</p>
+<p>Raspberries or strawberries, (particularly the latter) frequently eaten, have been found, by experience, to dissolve the tartarous concretions of the teeth. German method of preventing Hysterics.</p>
+<p>Caraway seeds, finely powdered, with a small proportion of ginger and salt, spread upon bread and butter, and eaten every day, especially early in the morning, and at night, before going to bed, are successfully used in Germany, as a domestic remedy against hysterics.</p>
+<p>To make British Herb Tea. Take of hawthorn leaves, dried, two parts, sage and balm one part; mix these well together, and they will make an excellent and pleasant sanative tea, particularly wholesome to nervous people.</p>
+<p>Laxative Clyster. Take a tea-spoonful of the powders of blood root, one of lobelia, one of mandrake, and half a tea-spoonful of cayenne, add half a pint of boiling water and one ounce of fresh butter or sweet oil. To be used in cases of colic and costiveness.</p>
+<p>Emetic Solution. Take of lobelia, the green herb when in blow, one pound, bruised; and one quart of proof spirits, put them into a bottle corked tight for use. From one to four tea-spoonsful may be taken at once. This preparation is used in cases of asthma, lockjaw, spasms, hysterical complaints, &amp;c.</p>
+<p>Emetic Powder. Take the leaves, pods and seeds of lobelia, make them into a fine powder, add a small quantity of cayenne and the oil of wintergreen, and keep them in a tight vessel for use. From one half to a tea-spoonful may be taken at once in half a gill of warm water sweetened. Repeat the dose every fifteen or twenty minutes till it operates. It should be recollected that boiling water destroys, in a great measure, the emetic quality. This powder may be employed in all cases and stages of disease, at any age, and in any situation, with safety.</p>
+<p>Restorative Bitters. Take of unicorn, the leaves and roots, golden seal, the roots, bayberry, the bark of the roots, and white poplar, the bark, equal</p>
+<p>131 quantities-pulverize and mix. Steep half an ounce of this mixture in a pint and a half of spirits, two or three hours, then add half a pint of pure water. Half a glass may be taken three or four times a day. They strengthen and correct the digestive powers and increase the appetite. A tea-spoonful of cayenne added to it converts it into hot bitters, and makes it more stimulating. A small quantity of sweet cicely, angelica, coltsfoot, seeds of caraway, pennyroyal, or spearmint, forms them into aromatic bitters, which renders them more agreeable to the taste.</p>
+<p>Rheumatic Bitters.</p>
+<p>Take of princes' pine, the tops and roots, cocash, the roots, and black cohush, the roots, equal quantities-pulverize and mix. An ounce of this is to be infused in a quart of spirits, and half a glass, or a glass may be taken three or four times a day.</p>
+<p>Vegetable Tooth Powder. Take the bark of bayberry, yellow oak, and black alder, equal quantities, pulverize and mix, to which may be added one part of ginger. It should be applied in the powder or decoction, with a brush, or the end of the finger. It cleanses the teeth and gums from scurvy, or scorbutic humors, gives the enamel a smooth polish, and a white appearance, strengthens the gums and loose teeth, and if regularly used, prevents them from rotting, or decaying.</p>
+<p>Gout Cordial. Take cardamon seeds, and caraway seeds, bruised, each two ounces; the best meadow saffron, half an ounce; turkey rhubarb, an ounce and a half; gentian root, three fourths an ounce. Mix and infuse in a quart of white brandy for a fortnight. Dose a table-spoonful, with an equal quantity of water, to be taken every third day.</p>
+<p>Cleansing Beer. Take burdock, sarsaparilla, and spikenard roots, put to six quarts of water, boil to two quarts, strain, and when a little cool, add a pint of molasses, or a half a pound of sugar, with yeast sufficient to work it. As soon as the fermentation commences, it may be drank, and continued as a drink, until health is restored. It is a good article for cleansing and purifying the blood, and may be used in all cases of vitiated humors.</p>
+<p>Erysipelas Tea. Take of cuckold, the leaves, seeds, and roots; elecampane, the roots; green ozier, red rod, or red willow, the bark; equal partspulverize into coarse powder and mix. One ounce to be steeped in one pint of boiling water and a gill taken several times a day.</p>
+<p>Rupture Plaster. Take of fresh buckthorn, bruised, one part; fresh cranesbill, bruised, two parts; blend them well together-spread the composition on a thin piece of leather, large enough to cover the affected part, and renew it once or twice a week-to be worn under a truss, and continued sometime after the breach is healed.</p>
+<p>Cancer Tea.</p>
+<p>Take of green ozier, red rod, or red willow, the bark; skunk cabbage, the roots; yellow dock, the roots; primhage, the bark; princes' pine, the tops and roots; pulverize and mix. One ounce of this is to be steeped in a quart of water, and a gill or more to be taken several times a day. It cleanses the system from all cancerous and scrofulous affections.</p>
+<p>Composition Powders. One pound of fine bayberry, and eight ounces of the inner bark of hemlock, eight of ginger, four of cayenne, four of witch hazel leaves, two of cloves, all mixed together. Good for sudden colds, relax, rheumatism, &amp;c., taking a tea-spoonful in hot water, sweetened, on going to bed, repeating the dose several nights and two or three times a day, being careful about taking cold, while in perspiration.</p>
+<p>Vegetable Elixir or Hot Drops. To a gallon of brandy or common spirits, add one pound of gum myrrh pounded fine, and one ounce of cayenne. Let it stand in a jug five or six days, closely stopped, and frequently shaking it, when it will be fit for use. If the jug be put into a kettle of boiling water, unstopped, and boiled a few minutes, it will prevent the alcohol from fuming up into the brain. These drops, taken inwardly, are good for all kinds of pain. From a tea-spoonful to a half a wine-glassful may be taken at a time. It is an excellent article to bathe with for rheumatism, bruises, sprains, and old sores. It should be used without being diluted.</p>
+<p>Roger's Remedy for the Croup. Take one handful of fresh camomile, one handful of saffron blows, either fresh or dry, and three ounces of fresh butter; simmer them together over a moderate fire till the camomile and saffron flowers become crisped. Give a tea-spoonful of this oil every twenty minutes till it affords relief. This is a dose for a child one or two years old.</p>
+<p>Bed Bug Liquid. Dissolve half a drachm of corrosive sublimate in a quarter of an ounce of muriatic acid, mix it with one quart of spirits of turpentine, and apply it to the infected places. It will infallibly kill the bugs and their nits, although they swarm ever so much. Let it be done in the day time, lest the inflammability of the mixture should come in contact with the lamp or candle while using it, and thereby occasion serious damage.</p>
+<p>For Contracted Sinews.</p>
+<p>Take a pint bottle, fill it half full of sweet oil, then fill it up with camomile flowers. Let it hang in the sun three days, taking it in every evening. It should be rubbed in twice a day by the fire. Or, anoint with neat's foot oil, and bind on flannels dipt in it while hot.</p>
+<p>Tincture of Capsicum.</p>
+<p>Take a drachm of this liquid, which can be purchased at the apothecary shops, add to it one ounce of rain water, apply it two or three times a day for weak and inflamed eyes. How to destroy Ants in Gardens, or Houses.</p>
+<p>Ants that frequent houses or gardens may be destroyed by taking flour of brimstone, half a pound, and potash, four ounces; set them in an iron or earthern pan over the fire till dissolved, and united; afterwards beat them to a powder, and infuse a little of this powder in water, and wherever you sprinkle it the ants will die, or flee the place.</p>
+<p>Another.</p>
+<p>Corrosive sublimate, mixed well with sugar, has proved a mortal poison to them, and is the most effectual way of destroying these insects.</p>
+<p>How to make Essences The essence of Hemlock, Peppermint, Pennyroyal, Cinnamon, Wormwood, or Tansy, is made by taking one ounce of the essential oil of either of those articles, and pour it to 136 one pint of alcohol or rectified spirits of wine, and shaking them well together. An Essence of any other article may be made by following these directions.</p>
+<p>To join Paper together.</p>
+<p>Rice flour mixed with cold water and then gently boiled over the fire, makes the best paste for joining together all kinds of paper articles.</p>
+<p>Cataplasms or Poultices.</p>
+<p>The intention of poultices is to soothe the parts that are irritated, to allay pain and inflammation, and to reduce swellings. They never should be applied more than blood warm. Cold swellings require dry stimulating poultices, and inflammations require them to be cold and moist. They should not be allowed to remain on more than six or eight hours, and when applied to hot tumors or swellings, they should be changed as often as they become dry, warm, or painful.</p>
+<p>Clay Poultice. Take blue or potter's clay, and cold water enough to form a poultice; spread it about an inch thick, and large enough to cover the affected part. To be applied where there is great inflammation. A botanic friend informs us that he has seen Plaster of Paris applied to inflammations with decided excellent effects, the affected part being completely encased with it, in the form of cataplasm.</p>
+<p>Rheumatic or Gout Poultice. The following poultice for the rheumatism was recommended to us by a gentleman of Lowell, and has been repeatedly tried with the most satisfactory success. Take the bark of butternut root, two parts; root of crowfoot or yellow weed, one part; root of ground toy or gill go by the ground, one part. Pulverize the whole as fine as possible; add to each application the size of a filbert of borax, pounded fine, moisten the whole with water to the consistence of a thick poultice, and apply it on going to bed.</p>
+<p>Dry Stimulating Poultice.</p>
+<p>Take bayberry bark and white lily root, one part each; mustard seed and ginger, one part; all made fine, with water enough to form a poultice. After simmering it a few minutes over a slow fire, add a large table-spoonful or two of flour. This is to be applied to cold swellings and tumors, or to ulcers.- It should be kept wet with a strong tea of of bayberry.</p>
+<p>A poultice of wheat or rye bran, and vinegar, very soon takes down the inflammation caused by a sprain.</p>
+<p>A soft poultice of stewed white beans, put on in a thin muslin bag, and renewed every hour or two, is likewise very good.</p>
+<p>Discutient Poultice. Take barley meal, six ounces, fresh hemlock leaves, bruised, two ounces, vinegar, a sufficient quantity. Boil the meal and hemlock a little in the vinegar, and apply it as often as occasion may require.</p>
+<p>Gum Ammoniacum in the form of a Plaster, operates as a discutient in white swellings and indolent tumors.</p>
+<p>Spruce Beer.</p>
+<p>Take four gallons of water, boil half of it, let the other half be put cold into a barrel, and upon this pour the boiling water-then add three quarts of molasses, and a little of the essence of spruce, stir them together, add a gill of yeast, and keep the whole in a moderate heat, with the bung out, for two days, till the fementation has subsided; then bottle it, and it will be fit for use in a week or ten days.</p>
+<p>Ginger Beer.</p>
+<p>Take two quarts of molasses, one gill of yeast, a teaspoonful of powdered ginger and one gallon of hot water. Shake these all well together till they ferment, then put the whole to six and a half gallons of cold water, and let it stand twelve hours to work, when it will be fit to bottle for use.</p>
+<p>Another. Take two spoonsful of ginger, one ounceof cream of tartar, three pints of molasses,one gill of yeast, and a little allspice, to beadded to one gallon of water and set in thesun until it ferments, then bottle for use.</p>
+<p>A Real Sugar</p>
+<p>Luisnouge owl ash'l'.</p>
+<p>· create of thirting, thread plant. and a gillion read on Hulling and an entry had been an and and the set of the state of the set of the set of the set the said the second and the second second and the</p>
+<p>Charles and the second states and the</p>
+<p>The set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of the set of th</p>
+<p>States and States of</p>
+<p>The A State of the set and the second second second second second second second second second second second second second second second All the the second second</p>
+<p>Concerns and the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second se the way is a second the second of the second second second second second second second second second second second second second second second second second second second second second second second second second second se are but trang this the at he was a state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of the second state of t were at which has been that was not as were the of the</p>
+<p>We want and the second second half and had and the second second to be been and the Property of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of the second of</p>
+<p>141</p>
+<p>DISEASES OF CHILDREN.</p>
+<p>It is almost universally the case that those complaints to which children are subject, and which hurries vast numbers of them to an</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0144.jpg" alt="Page 144 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 144.</strong> Page 144 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 118–145 of the <a href="https://wellcomecollection.org/works/jjm7dq8j">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="poisons.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Poisons">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Poisons
+</div>
+</div>
+</a>
+<a href="diseases-of-children.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Diseases of Children">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Diseases of Children
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
