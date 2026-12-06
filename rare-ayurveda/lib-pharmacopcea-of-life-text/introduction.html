@@ -1,0 +1,527 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-pharmacopcea-of-life-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="individual-life.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Pharmacopoea of life (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pharmacopa-of-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHARMACOPŒA OF LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="individual-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INDIVIDUAL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-social-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SOCIAL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-life-of-peace.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE LIFE OF PEACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-of-a-few-opinions-from-the-public-about-the-author.html" class="md-nav__link">
+<span class="md-ellipsis">
+Extracts of a few opinions from the public about the author's previous works-'Peace,' 'Journey of Life,'
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>adopting a peaceful course in the individual life, and by introducing a reform to the society by the adoption that they are removed of themselves in the due course of suitable procedures for the establishment of peace.</p>
+<p>when coming in connection with fuller treatment of The processes of treatment are stated to be firstly, the subjects dealt with subsequently. -the primary method which aims at the non-appear-</p>
+<p>We shall try our best to remove all doubts arising ance of a disease; and secondly,-the secondary in the fnind of an inquisitive reader, only if he be kind mode, dealing with the cure of a disease. The improveto approach us with an inquiry. ment in society lies with the improvement in individual life, and so it has been explained. The head of • the society should attain individual superiority by being</p>
+<p>Calcutta, a practical man himself, as he is to guide the society</p>
+<p>5-1, Kasi Bose Lane, in which he moves. An improvement in mind secures</p>
+<p>December, 1925.</p>
+<p>HARIMOHAN BANERJEE. the life of peace, and the gaining of peace is the object with which the world moves. We have treated the subject with the greatest effort possible, to make it convincing to the minds of men; and we hope, it will go to the common good of mankind. We do not move with sectarian views, and our principles are based on the principles of religion, supported by quotations from books known as Scriptural writings. And Scriptures we know to be the best authorities to illustrate the facts laid down in in the book. Facts are facts, and they cannot be denied, if a realization is gained. Scriptures are Scripturesall going to state the same fact, but a view through sectarian principles, murders the spirit of fact and renders the sight of a thing otherwise. The same thing has been explained in different ways on different occasions, though the unthinking reader may take it in a different light on every occasion. They are however, no incongruous statements, but it is an attempt to impress in the mind of the practical worker, the inner meanings contained in the same, which he is to appreciate gradually as he progresses on in his way. Occasional doubts may however, arise in the mind of the reader, in the course of his study, but he should go on with the study, and wait to see</p>
+<p>CHAPTER I</p>
+<p>THE INDIVIDUAL LIFE.</p>
+<p>A diseased man.</p>
+<p>A man working under the influence of a disease, feels for the needs which his constitution requireshe suffers from thirst, and so is eager to have a supply of water ; he has a burning sensation all over his body, and he appreciates much the use of cold water; and all other similar symptoms' expressive in him, lead him to seek for a remedy, and for the remedy he finds out his own way, just to have a supply of the requisites which he thinks his constitution demands for its protection. But lo ! he has missed to make out a positive trace, and in his attempt to make out his own constitution, he has been mistaken to think the constitution of the disease as his own, he suffers from false appetites which go but to feed the constitution of the disease and not his own ; and so in lieu of a cure, he is subjected the more to the charge of the disease, which now exercises in him an uppermost influence. He realizes in himself just the reverse of what actually occurs under natural law. Heat for cold and coldfor heat are preventives he has experienced in actual life, and his is perturbed nature now, presenting the opposite phenomena-a production of heat from cold'</p>
+<p>has an uppermost influence on him. Under the circumstances it is useless, rather it is deteriorating to his And what has been the case with him that tells a own constitution, to exercise any choice of his own, and different tale, different from what is clear to natural.</p>
+<p>he is wholly to rely on his physician, and implicitly view? The answer is obvious and obvious to a rightto follow his dictates, for a sure cure of the disease thinking man-the man has deviated from the right</p>
+<p>• under which he is ailing. Very few however, are course and has adopted a wrong course-the course submissive to implicit obedience, and mostly men are of the disease now prominent in him. It is the spirit obstinate on account of their perturbed nature. So of the disease that speaks for him and he now acts.</p>
+<p>does the world go- a diseased world with a diseased subservient to its dictates. The spirit of the disease creation. Luckily a patient is meek in his conduct, always speaks in a different way, apart from what is and he sticks to the guidance of his physician closely, ordained by natural law. And what is the remedy and the result finally gained is that he has mastery then to bring the man to his natural elements, his.</p>
+<p>over his own self (the body) which resembles in miniaidentity being lost under the influence of the disease ?</p>
+<p>ture the character of the outside world. So does the The remedy lies in outside help, and the help of a com-</p>
+<p>Holy Bible say-'Be meek and the world is yours.'* petent physician is therefore required. By a compe-</p>
+<p>And you know of the law of inheritance. It is apart petent physician we mean, a man who is himself free from that of a deed of gift. An acquisition of somefrom all charges of disease and in whom nature exhithing foreign, comes to you through a deed of gift, bits in its true light. And a man in whom naturebut if the parts are made inherent in you, you are shows in its true colour, can only be expected to impart then said to gain the character of a particular person or inherit his parts. The spirit rules the world, and the same colour to another, in whom the colour is if you gain the character of the spirit, you are necesrendered dim by an actuating disease.</p>
+<p>sarily then to inherit the property of the spirit-the world which it controls.</p>
+<p>The conduct of the patient. The patient is now wholly under the influence of</p>
+<p>Idea of peace in the ordinary man. the disease. He works under false appetites which are</p>
+<p>The physician must be hale himself, in order to not created by real nature to fill in needs for the supply bring his patient to the conditon of haleness. , Yet of his own constitution, but they are needs to be sup-<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup> that is the point we often miss to determine-what is tactful way. But the situation is strange, strange haleness, whether it is the haleness of the mind or of the body, or of the mind and body combined. To enough to attract the curiosity of the thinking mind</p>
+<p>-that the mind is not satisfied and is full to its conthe plain-thinking man it would at once strike, that a tent, even after ready supplies from outside conneccomfortable state of existence is haleness or health. And in what does comfort consist, will be the next &amp; tions. question to solve. Is it in a convenient state of living</p>
+<p>Attitude of the mind. -a condition in which a man has all sorts of conve-</p>
+<p>The demands of the mind are many to meet with, niences for food and clothing, honour and reputation and it is of an ever-grudging nature, never to rest in society and the like? In all cases however we content with any position whatsoever. You meet the realize, that if the mind appreciates all such conveniensupply for which it has a craving, and it seems to rest ces, it brings on comfort then. So we may infer thereby content for a while, but at a second start, it is either that comfort comes from outside supplies, if the mind to reject the same and crave for another, or to wish from inside is ready to accept them. So we may for the same supply again and again, with cravings infer, that an agreeable combination of external and which increase the more, the readier is the supply. internal circumstances must bring in comfort. So</p>
+<p>The man is eager to have a view of sceneries and a it is that mind and body combined will lead to a peaceview he has and he is satisfied with the sight thereof. ful living. Living existence, we all know, consists in</p>
+<p>The view however, gives him but a temporary relief, and a combined situation of the mind and the body tohe is again eager for another, and he is in pursuit of the gether, and the situation must be agreeable to some same. And so ever in pursuit, and ever in, gaining, extent at least, else how could the connection continue he passes his life in perpetual strife, in finding out peace which he thinks lies hidden among the things without some sort of a friendly relationship. So we do infer, that a friendly relationship between the mind of his pursuit.</p>
+<p>A man suffers from a greediness of riches, he amaand the body is necessary for comfort and a peaceful sses some, and he is not satisfied still. His greediness state of living.</p>
+<p>increases the more, the more he is able to amass. The To the plain-thinking man the solution of the quesgreediness acts chronic on his constitution, and he tion is now rendered easy, and he is eager to find out suffers from a continued fever. The fever brings on means to satisfy the cravings of his mind to establish pthysis and in due course he dies. the relationship between the mind and the body in a of an electric light. And the light continues so long as suffers under a distorted condition of the mind.</p>
+<p>the combination is held-it gives way, when the two are separated ; or the one has lost the power of its own</p>
+<p>Attitude of the body.</p>
+<p>to hold on and is made liable to be superseded by that The relationship between the mind and the body of the other. very friendly and sympathetic-body ailing,</p>
+<p>The expression of light is just the same, as the the mind ails, and the body free, the mind is pleasant.</p>
+<p>expression of life in a living body, and the expression Yet body is of a tender make, liable to get diseased at continues so long as the constituents whose actions any moment, and subservient to the charges from outcontributed to the keeping up of life, are strong in side, and those from inside, caused by the attitude of their respective power. So in a living body the two the mind under its different phases. The body is an constituents that hold the expression of life, are the inanimate body of a gross make, having no will of mind and the body ; and life passes away when the two its own, and it is only the will-force of the mind that are separated, or when the mind is reduced to matter prevails, and guides the movement of the body..</p>
+<p>(the body), or matter is reduced to mind. Mind It is this close relationship of the mind and the represents the character of the spirit, the dominant force ruling over the body of a living being ; and body body, that keeps the life existent in the body, and the the character of the devil, or the subordinate force, relationship grows closer and closer, till the combinaacting under the will-force of the mind. The body tion of the two is not easily appreciable, and so the comhowever, has no existence of its own, and no power to bined structure passes off in the name of one living hold its own status, unless it is acted upon by the willbody. Still it is a compound of two, and liable to be force of the mind. In fact, the body itself is a formasplit up in two, unless and until the reduction of the tion of the mind, and the subject will be dealt with in one to the form of the other is complete, and it is no full details in the gradual course. more two but one simple body.</p>
+<p>The mind holds the supreme power, and its supre-</p>
+<p>Character of the two opposite forces.</p>
+<p>macy continues, so long as it keeps in closer connection with the dominating power-the spirit, yet the So it is that the two different things, the mind body, though a creation of the mind, has its influence to and the body, keep up the existence of a man in living exercise over the mind, by its other power-that of form, just in the same way as a combination of the allurement which causes, the will-power of the mind positive and the negative, brings in the expression. a man is said to be in his spirits, or in possession of his and the mind also, both being bound by a common manlike power, so long as he continues in closer concause to suffer or enjoy in mutual company. Hold nection with the dominating power-the spirit ; and he the mind in check-the body is safe and the mind gives way and loses his will-power, if he submits to the also. influence of the womanish character-that of allure-</p>
+<p>Character of the disease.</p>
+<p>Man by birth is a sinful man-such is the saying ment of the devil.</p>
+<p>of the Holy Bible. He is come to this world as a so- The spirit is the Lord of the body, and he stands journer, to have a view of the Satanic region, and on high as the dominant power, exerting his influence then get back home, safe and hale. But Satan beto hold up man, from his liability to material reducguiles him and drags him back, to make him a pertion, or to be damned in spirit and suffer eternal damnmanent resident of his dominion. Yet his Great ation in the hands of Satan. Satan rules over the</p>
+<p>Father will not leave him, thus to pine in distress in the body from below, and he has caused man to remain region of sins. So he gave his only begotten son for in perpetual service of the body, preventing his way his deliverance.-This is said to be the Grace of God. to spiritual reduction or salvation. Man was known</p>
+<p>The man comes from heaven situated on high, to be an intelligent man before, but company has affecto the lower regions of Satan. Jesus points out to him ted his character. He is in close company of the the firmament above, where he will find his home; body, an inanimate thing of a blunt character, and but Satan drags him down to the enjoyment of the in its company he has become foolish and blunt in materialistic world, of which he is the king. O! the intellect. He serves the body and his cravings are enjoyment is sc alluring, and pleasant to conceive, intense, more than what the fiail body can sustain.</p>
+<p>that the foolish man cannot do otherwise, than to And his case has been just the same as that of a foofollow his dictates. The alluring phantasms of plealish father who ruins the character of his child by sures are before him, still they are phantasms and excessive indulgences given. The child suffers and nothing more, and never to be appreciated as real consequently the father also, who is fond of him. Still things. He works up in hopes but hopes are fantastic, the father complains of the conduct of fate, which has now apparent as if in certain realization, and in the done no justice to him, in spite of all the attention next moment receding. This is the disease he has he has paid for the child. Such is the cause of the rise got, and for a remedy and cure, the help of the phyof a disease, on account of which the body suffers, sician is necessary. Primary and secondary treatments defined.</p>
+<p>the spirit within, that makes the body look, as if it The devil has infused in the man the idea, that it sees. The relationship between the mind and the body is the body that is all in all, that the identity of the has been by close connection rendered very close, man is concerned in the body only ; and body passing, the more so, the greater is the attachment of the mind the man loses all existence. So the man exerts to keep for the body. And the attachment is such, that the up the body. The body is liable to exhaustion; it combination of mind and body looks like one indivicometh out of dust ;* and the man seeks for supplies sible compound ; nay, not even a compound, but one from the dust of the earth, to replenish the wastage original body having properties of its own, and the man created in the body. This is however, a secondary thinks that the spirit is but a fiction of imagination mode of treatment, the primary mode lies in prevent-</p>
+<p>-nothing more than a force emanating out of the ing a wastage. The one aims at the cure of the diproperties of the body. So do scientists move about sease, and the other at the non-appearance of the all through the world, observing facts and figures, and trying to find out the life of a thing, or impart disease.</p>
+<p>life to it by the process of analysis and synthesis. The The impurities of the mind and the effect gained argument is this :- one material thing comes in conby securing the purity.</p>
+<p>nection with another forming a combination, and the result of the combination gives out a will-force, on Before dealing with the subject of treatment, we would proceed to determine the character of the diaccount of which the compound body so formed, passes sease,-whether the disease is concerned with the as a living body. mind or with the body, and what will be the effect,</p>
+<p>A man meets a woman possessing beauty which if the purity of the mind is secured.</p>
+<p>creates lust in him and he thinks, that there is some- The Scriptures say, that the body is the raiment thing particular, in the feature of the woman, which that covers the spirit, and the spirit from within speaks has affinity with the character of the man, which gives for the body-it is this condition of the spirit that is rise to the feeling of lust. The fact is true of course, known by the name of mind. . So the mind sees through still there is a fallacy in the argument, and on a close observation it will be evident, that the character of the the cover of its raiment, and the presentation of views man must be an acquired character, in which the ,? 'appear to us in the shape of ideas of the mind. 'So feeling of lust keeps itself latent. Devoid of this feelproperly speaking, it is not the body that sees-it is<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">2</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">3</a></sup> beauty of the woman that lust was contained, but that as if it is health to the mind, if kept in constant the man appreciated it on account of a relative feeling, engagement in connection with the body or the world (that of lust), latent in himself. Consider the case of outside. Yet close observation tells a different tale, a child, not yet inured to worldly life, no trace of lust and the world's decision proves false. The man labouris visible in his character, and so no creation of the same ing under a heavy burden of ideas, is nothing more than feeling is possible in him from outside connection.</p>
+<p>✤ a drudge, working under the influence of Satan, unless It is therefore, obvious that nothing from outside and until the burden is made light, and the burden can affect the mind of a man, if it is not already affected felt as no b rden to himself. By that we do not mean, with a relative concern from before. Feelings are, that the burden is to be thrown off, or its effects borne so to speak, like shadows attendant on a thing, and not patiently by a continued passive suffering, but the identifying the thing itself. Devoid of feelings what •</p>
+<p>•heaviness of the burden should be won over by a remains-that is the thing spoken of as life. It is also strength from within, and that is to be secured by a help absurd to think of lust in the expression of a woman, from the Lord who would carry the weight of the burwhich is void of life, and it is life only that peeps from den apace and relieve him of all troubles. This is within to create the rise of lust in another. This is the the disease of the man when he labours under the disease that the mind imbibes in worldly connection, suffering from the burden, and he undergoes a cure and to shake it off is to make the mind pure and free when he is relieved of it. of feelings, when it is pronounced hale and sound.</p>
+<p>The actions of heat and cold.</p>
+<p>The feelings.</p>
+<p>But reader, can you fully realize the theory of suffering and relief that is depicted to you just before? We All feelings have origin in sensation and perception, think you cannot, unless you are in a position to have and gradually as the man comes in worldly concerns a cognizance of the characters who stand before you the mind also gets developed in feelings, and the world as guides to your actions-the one trying to put you would then appreciate his parts much, for he is then down and bring you to the positon of eternal damnaknown as a cultured man with a developed brain.</p>
+<p>tion, and the other to hold you up and save you from He is also known as a happy man, for he has experienced the distressed condition in which you are placed. much, thought of much, and is content with a large</p>
+<p>Heat and cold have mutual affinity, yet they move stock of ideas in his brain, which is a solace to him with opposite characters of their own. Heat has its in his times of disengagement. And the world thinks motion upwards, as if to evade the force of gravity they are placed by the influence of Satan. Heat downwards ; whereas cold has a movement downwards, comes from the sun and is the life of the world below pointing to the very heart of the earth below at the to is the spirit of the Lord helping creatures at all centre. Yet both have an affinity to meet each other.</p>
+<p>times, as a support to hold on against the charges of So heat rises up and cold follows it, along with aqueous</p>
+<p>Satan from below vapours on which cold acts. Up and up it rises along</p>
+<p>Could you imagine what would have been the case with its consort-the cold accompanied by vapour.</p>
+<p>had the sun ceased to shed light and heat to the earth The upward progress is however rendered slower and below? O! the earth is doomed then, doomed to slower by the heaviness of weighty materials which utter darkness and cold, and this is eternal damnacold carries with it, till at last it cannot go further, tion to it. The light of the Lord in the same way, and vapours along with latent heat, remain suspended * comes forth to enlighten the mind of a man. He is in the atmosphere above, in the shape of clouds. Vaknown as an intelligent being, and his intelligence pour is an earthly material, it cannot go further, and shines well, if his mind rises high, high above the enit must return to earth, and so it turns back in the grossment of matter. Intelligence failing, the engrossment is complete and the man then dies.* Mind shape of rain.</p>
+<p>and body go together, and in a living body the mind</p>
+<p>Life and Death.</p>
+<p>acts on the body; but when the body is supreme, the The same rule holds for the body also. It is known mind cannot act cleverly through and through, and as the earth in its miniature form. The firmament whereever its action fails, that part becomes paralysed. above contains the region of bliss, known to us as</p>
+<p>Symptoms of paralysis gradually become general heaven, wherein is the place of our Lord the God, to over the other parts also, till the mind is-completely whom the downcast race of the sinful world approach overcome, and its exit is rendered impossible to allow with folded hands praying for deliverance. The prayer it a fair play over the body as it did before. This is is heard in all cases, and God out of His Grace, giveth death. His only begotten son, who comes forth as the Messiah or the Messenger from Heaven, bearing the glad-tidings</p>
+<p>The cause of disease. of salvation. He keeps his position as the sun has to the earth below, wherefrom his spirit shoots forth</p>
+<p>'The character of the spirit is however, always light, to light the heart of all living beings who have hale, and it is indestructible. Its connection with mattheir solace in him, in the diseased condition in which<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">4</a></sup> ter gives it the apparent show of a change of character, is the nature of the disease? It is to think for right and it thinks itself diseased and liable to destruction.</p>
+<p>what is wrong, and wrong for what is right. But Man after his creation was placed in the garden of his eyes are opened* and his is a diseased eye that Eden, to dress it and keep it* but he proved ungrategives him a diseased sight. His personality lies in his ful and he was turned out of Eden to toil on earth.† naked form †--- a form without the gross body---but who The body which was given to him was intended to serve is to convince him that mind abstracted from the body would serve him a perfect cure? The decision however the purpose of a raiment but he has eaten the poisonis now vivid to his sight, that mind abstracted from ous fruit ; which has its effect on his constitution;</p>
+<p>the body cannot have a separate existence of its own, and in the body he now thinks his own identity, and moreover he sees it distinctly, that the mind is nothing without a separate covering for the body, he now</p>
+<p>• more than a force emanating from the body itself. thinks himself naked §. This is the cause which made</p>
+<p>So primarily it is the mind that has got diseased, that the man a diseased man, though he was at first made makes the man move with the movement of the body. in the image of God-in spiritual form without the</p>
+<p>And if you can minister to the mind diseased, then body. The disease is of the body, in which he thinks you be sure to cure your patient successfully. of his own identity, and so with the disease of the body, he thinks to be diseased himself.</p>
+<p>The method of treatment.</p>
+<p>The disease being chronic, the mind has become</p>
+<p>The physician and his treatment.</p>
+<p>obstinate in its nature, and so treatment becomes a Still the disease is to be got over, whether it apperfailure, if it is conducted against the convictions of the tains to his body or any separate self, and in any case, patient; and his convictions are, that a relief will be he realizes his own self' to be affected and he feels effected by the immediate supply of the needs which for it. So he must have recourse to treatment. And his diseased constitution requires. The physician who is to conduct the treatment? Surely not he manages it tactfully, and treats his patient with a show, himself, for, he is a patient now, suffering from the as if to pacify him with a supply of needs which his charge of the disease ; or, if he could know the treatdisease requires, but practically he does the reverse of ment, why should he get diseased at all? And what it, having his main object to put down the symptomsof the disease altogether. The mind works according<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">5</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">6</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">7</a></sup> to convictions, and no body can cause a man to work against his convictions, and thus the physcian goes only, that it retires to its own place, treated of as its on with his diplomatic course, to put down the rise home-the place from where it first emanated. This is the place where it makes a storage of things, conof the symptoms of the disease, by helping the patient veyed by ideas or images of the same, and they are in other ways, as if to support him in his motive to solace to it in times of disengagement. The mind is hold his diseased nature in tact.</p>
+<p>• always an active worker, active in utilizing things to develop the constitution of the body, active in storing</p>
+<p>Feelings and their orign.</p>
+<p>things in its store-house, for its enjoyment in the pre- The disease is caused in the mind by feelingssent, or in the future. It has also a retiring attitude, feelings agreeable or disagreeable-and these feelings when it engages in sleep, being lulled to rest in conhave their origin through the medium of the body nection with the agreeable ideas or images, it has which has its connection with the outside world. The kept in store at home. The home is however, not body is provided with various outlets for the passage its home-it is in exile to this place being proved a of the mind, to come in connection with outside things, sinner. and these connections give rise to feelings that are</p>
+<p>The real home of the mind is, no doubt a peaceful felt, either agreeable or disagreeable. The eye, the residence, but man has sinned, and he has been driven nose, the ear etc. are the outlets mentioned above.</p>
+<p>out of the place to lurk in the east,* moving up and down</p>
+<p>-down to the Satanic region below, to gather materials The eye has the view of a thing-if it is appreciated from there and to carry them home upwards. To this well by the mind, it is a sight agreable to it, and if it is ugly-looking and repulsive in character, it is then continual working he is engaged, and in this he finds his living existence-in toiling and in the act of drudgtreated as a disagreeable sight.</p>
+<p>ery given to him by Satan. Along with these Satanic The home of the mind and its character.</p>
+<p>materials, he seeks an entrance to his real home, to keep a peaceful living, under the shadow of the tree The mind views things through those outlets, and if found agreeable, it tries to hold them in the constiof life. But cherubim are guarding the place, and tution of the body over which the mind acts; and if he is kept back and left toiling up and down, yet this disagreeable, it rejects them and has then a tendency he considers a happy living, though ever in fear and to retire. But where to retire ? The site of the place anguish of losing life. we do not exactly know, and so much we understand<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">8</a></sup> The particular parts of the body meant for the being again actuated by feeling; and so it continues play of the feelings.</p>
+<p>in birth and death, again and again, till its power of Every feeling with which the mind is actuated,</p>
+<p>• feeling succumbs totally under the influence of matter, has its particular place in the body to act on. A feelwhen the man meets eternal damnation. The Lord ing of bravery has its play on the breast and the hands;</p>
+<p>now stands for his saviour, as the only physician a feeling of lust has its action on the private part;</p>
+<p>preventing the course to damnation, and the patient a feeling of fear and anguish the rectum ; a feeling from is cured as soon as he has a touch of his body. But uplifting thoughts-the head; an appetite for food</p>
+<p>Satan intervenes, and he will not allow him to touch, has its action on the palate and the like.</p>
+<p>and he proposes other modes of treatment and other The physician and the primary mode of physicians for his cure. Yet earnest and inquisitive if you are, you will not hearken to the whispers of treatment.</p>
+<p>Satan, you will at once start on practice and observa- Diseases of their multifarious kinds are, however, tion, and determine which mode of treatment would due to the one cause-the concern of the mind with suit you the best, and who is to be your best physician. matter. Every concern of the mind in connection</p>
+<p>The Lord occupies his position quite close to your with matter causes in it a rise of feeling, as a result sight at the front, he draws you up and protects you of which an excitement prevails. This excitement from materialization-this is his bounty. You procauses the mind to proceed upwards in its way home ceed upwards, yet with downcast look, and it is the along with the object of its concern carried in idea.</p>
+<p>nature of the disease that has made you so. Have But there it cannot have an entry, accompanied by the you the courage to proceed with forward look kept shadowy figure of the earth ; for the place is pure in steady on him? Mark your position then. O! how character, containing the tree of life, ensuring eternal you do look bright and beautiful now, bright with the life and bliss to its occupant. Necessarily, the mind light of the Lord falling on you, bright with the purity falls back, and sustaining a rebuff, it attempts to seek of character now revealing, the dark and shadowy for life and has its play on the particular part of the figures encircling you having passed away at the. body, charged with the feelings with which it is actuaappearance of the Sun. Still keep yourself steady. 'ted.' This is the disease of the mind to seek for life in your position, till you have reached the place where. among things which cannot stand for its true life, and the Lord stands, and in his company there, look to the so it meets death in the long run. It has birth again, condition of the earth below. And how does it look ? * O! the images there look like dark clouds moving towards you, as if to encircle you all round and hold</p>
+<p>The light of the Lord was a distinctive light, as you within their devouring bosom, but you are in posopposed to darkness of the world. All light gone, a universal light prevails now. It is neither darkness session of a light, brilliant enough to dispel the nor light as you experience in life; yet it is expressive darkness however dense. Would you now proceed of the one Omnipresent Being that pervades the system to regain your home of Paradise that you have lost?</p>
+<p>• of the whole universe. Just proceed then to the west through the narrower</p>
+<p>The wife of the man, who was in the world below path-the Lord your lead, and you a traveller in the his consort, and intended to be his helpmeet,* proved way. Proceed on and on in the light of the Lord, obstinate at first, for the man had sinned ; and instead now felt soft and sweet. The dazzling character of.</p>
+<p>of taking her to be his helpmeet, he wanted to be her the light is no more to be experienced, for the rays helpmate. But now that the man has been meek, and has not the motive to seek for his own comfort and of the light are no more in vigour to put down the intenhappiness through her bounty and grace, the woman sity of darkness of the gross world below. You are proves meek also, and she accompanies him all through now on your way to the region of bliss, and your attendthe journey, aspiring for deliverance in his hands, ing light should also be so, soft and sweet. Gradually for she was produced out of the man.+ And thus the you come to the region of bliss, it is no long and distant woman enters the body of the man and becomes one way to get over, for it is conducted at the instance flesh with him. ‡ Man owes his origin from the earth,§ of the Lord himself. It is unlike the character of the and so he thinks it to be his father; and he broader way of the world, conducted at the instance of is being nursed also by outside nature, and so he Satan-a zigzag course and lengthy, having apparentthinks it to be his mother. The Bible fells him to ly no chance of finishing. Now finish the journey and close all such relationships and treat it as his wife, his enter the region of bliss. And what do you see there?</p>
+<p>helpmeet in life, occupying her position encircling him all round, and lying in wait for his help; and You find the tree of life in the midst, and your Omniby cleaving his way through and through, let him potent Father at the root, keeping up the tree. You proceed on his way to the place of the Spirit from . can no more make a distinction of your own self, from that of the Lord, for the Lord has taken you to be his which he came. . own. Now behold the Lord, your guide, is getting<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">9</a></sup> both male and female.* In other forms as he is seen, ment's sake and she is sure to prove treacherous. Treat he is no man, but he has turned to be woman. The her as your wife and she is all right then. distinctive features which he has as man and woman,</p>
+<p>The narrow path* is the straight path that passes through the middle, and there are side-paths on the are features which he has himself adopted, to mark a right and left. Do you know the law of a balance, and distinguishing character of his own race. And in fact, have you ever the experience of a bicycle-riding? And the whole race has imbibed the womanish character,</p>
+<p>- you will realize then easily, how you would manage and they should therefore be treated as women. The in your way freely, if you could keep yourself in the woman was enticed first, † to eat of the tree of knowledge, middle and without the chance of getting inclined to and the woman made the man to taste the fruit next.</p>
+<p>the right or left. An inclination to the right or to the So both of them take the same feature, that of the wo-- left, is accompanied with the liability of a fall, of which man-the feature with which the world moves. And the world is moving with fear. Have you marked the the characteristics that mark the feature are-beauty, case of an infant in its early stage? It falls on its lust, etc. She is sweet to taste and nothing more is legs and it cannot walk, for it is not till then practised tasteful to a man charged with lust, than the lovely in the art of balancing, and when it is able to hold its kiss experienced in connection with a woman ; nothing body erect, without leaning to the one or the other is more sweet to his ear than the sweet voice of a woside, it is then able to move freely. Have you ever man; nothing looks more beautiful to him than the the occasion to sit as a judge? And you would act as sight of a fine-looking woman ; no sensation from touch a judge ably, only if you move on the right path, and not is felt more soothing than the touch gained in the conbeing biassed on the one or the other side. So to be nection of a woman; none else is looked upon as the able to move freely in this world, adopt the spiritual deadliest foe, as a woman guilty of treachery. So course, without keeping to the side-going paths, and that all the traits with which the world moves, are thus endangering yourself to be brought to the level depicted in the features of a woman. Thus she is known of the world." as the identity of outside nature; and in the garb of</p>
+<p>This is the treatment prescribed by the Lord, pleasure and pain, she is sure to take you to hold and follow it, and it will prove to be a cure to all sorts of devour you. Do not rely on her therefore, for enjoydiseases.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">10</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">11</a></sup></p>
+<p><em>Scan pages 10–23 of the <a href="https://archive.org/details/pharmacopcea-of-life">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>See St. Matthew-Chap. v. verse 5. plied for the nursing and growth of the disease which&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>ing, there is no rise of lust, and it is not in the external&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>See Genesis II-verse 7.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>See Bhagavatgita canto II-Verse 63. See Genesis II verse 15. † See Genesis III verse 23. See Genesis III verse 6.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>[Skt.] See Genesis III verse 10.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>See Genesis I verse 27.&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>See Genesis III verse 7.</p>
+<p>See Genesis I verse 27.&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>See Genesis III verses-23 and 24&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>See Genesis II. verse 18. † See Genesis II. verses 21 and 22. merged into the body of the Almighty Father-the Holy</p>
+<p>‡ See Genesis II. verse 24: [Skt.] See Genesis II. verse 7. Ghost retiring to the body of the Spirit whence he came.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>See Genesis I. verse 27. Sce Genesis III. verse 6.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>See St. Mathew Chap. VII. verse 14.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="individual-life.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. INDIVIDUAL LIFE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. INDIVIDUAL LIFE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
