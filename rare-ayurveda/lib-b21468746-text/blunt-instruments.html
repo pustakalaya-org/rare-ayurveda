@@ -1,0 +1,473 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21468746-text/blunt-instruments.html">
+<link rel="prev" href="preliminaries-for-surgery.html">
+<link rel="next" href="preparation-of-caustics.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. BLUNT INSTRUMENTS. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-blunt-instruments" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. BLUNT INSTRUMENTS.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Suc̲ruta-samhita ̄ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-sucruta-first-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATION OF THE SUCRUTA. / FIRST SECTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-medical-science.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN OF MEDICAL SCIENCE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-initiation-of-a-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE INITIATION OF A PUPIL.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-contents-of-this-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CONTENTS OF THIS WORK.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminaries-for-surgery.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PRELIMINARIES FOR SURGERY.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. BLUNT INSTRUMENTS.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="blunt-instruments.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. BLUNT INSTRUMENTS.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-blunt-instruments" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 BLUNT INSTRUMENTS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="preparation-of-caustics.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PREPARATION OF CAUSTICS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-blood.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DESCRIPTION OF BLOOD.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-blunt-instruments" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 BLUNT INSTRUMENTS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-blunt-instruments">Chapter 5: BLUNT INSTRUMENTS.<a class="headerlink" href="#chapter-5-blunt-instruments" title="Permanent link">&para;</a></h1>
+<h2 id="51-blunt-instruments">5.1 BLUNT INSTRUMENTS.<a class="headerlink" href="#51-blunt-instruments" title="Permanent link">&para;</a></h2>
+<p>them have their ends shaped like carthworms, or the feathered part of an arrow, or the hood of a snake, or a fish hook, there being two varieties of each shape. These are intended respectively for the purpose of exploring, raising, transferring, andextracting.104 Two of them have their ends made of the shape and size of the half of a pea and slightly bent, and are used for the purpose of extracting foreign bodies from the outer canals. Six have their ends covered with cotton and are used for the purpose of wiping out (abscesses). Three have their ends shaped likespoons with a conical cavity, and are used for the purpose of applying caustic solutions, etc. Three others have their ends shaped like the fruit of the Jambu tree (Eugenia Jambolana), and again three, like an elephant driver's goad. These six (varieties) are used for the purpose of applying the actual cautery. One variety, which is used for the purpose of removing a tumour from the (interior of the) nose, has its end made of the size of half the stone of the fruit of the jujube tree (Ziziphus Jujuba), of a conical shape, and with sharp edges. One variety, whichis used for the purpose of applying collyria (to the eyes), is madeof the thickness of a Kalāya pea (or small Masūra or Ervum Lens) with both ends shaped like buds.105 One variety, which is used for the purpose of clearing the urethra, is made of the thickness of the upper part of the stalk of the flower of the Malati (Jasminum grandiflorum). [10]</p>
+<p>The accessory instruments are (the following :---) thread, twine, 106 bandages, straps (or belts) of leather, bark (of trees), 107</p>
+<p>104 Thus, those shaped like earthworms are used for probing abscesses; those like feathered arrows, for raising a spot in order, after incision, to remove a thorn from it (see infra, note 111); the hood-shaped ones, for transferring any material from one part to another within the flesh. So BHA. and NI.</p>
+<p>105 NI. adds that in length it is of eight fingers' breadth. 106 The text has vbar{v}nikbar{a}, which commonly means 'a braid of hair,' but the commentaries explain it to mean here guna-traya or 'twine made of three threads,' while rajju is said to mean 'thread.' Hair is mentioned further on.</p>
+<p>.07 The root-bark or the inner bark (bast) is apparently intended. NI. says, it is used for bandaging fractures, and adds that it is</p>
+<p>SEC. 1. (tendrils of) creepers, (pieces of) cloth, large round stones, a hammer,108 the palms of the hands, the soles of the feet, the fingers, tongue, teeth, nails, and mouth, hair, the ring of a horse's bridle, a branch (of a tree),109 spittle, fluxing110 (the patient), making (him) happy, a loadstone; also caustics, fire, and medicines. [11] (9) With these instruments the whole body may be operated on, that is to say, any one of its limbs as well as its joints, viscera, veins and nerves, according as the case may require. [12] The operations (that may be performed) with them are of twenty (different) kinds :- Wrenching out, filling (the eyes or bladder etc. with oil), bandaging, raising (or smoothing),111 curling up, transferring, turning round, exposing (or opening out), pressing, clearing canals, pulling to and fro (or loosening a foreign body), pulling out, pulling up (into its right place), setting upright, bending down, contusing,112 stirring (with taken from such trees as the Palāça (Butea frondosa) and Udumbara (Ficus glomerata), both of which belong to the so-called pañcavalkala set of five trees. See ante, note 70. 108 Used for the purpose of moving or loosening foreign bodies impacted in a bone. It may be made of wood or other material. So NL 109 NI. explains that a bridle-ring and a branch are required for the extraction of foreign bodies. The branch apparently is put through the ring to afford a stronger pull. 110 I.e., causing discharges from the bowels, the stomach, or the eye in order to remove foreign bodies or impurities. 111 The text has vyūhana, i.e., 'arranging,' 'placing in proper position.' Both commentaries explain that it means urdhvi-karanam, chittvā uttunditasya uddharan-ārtham, i.e., 'raising up for the purpose of removing a thorn after incising (the raised-up part).' They add, however, that others explain it by vārangena anusaranam, i.e., 'smoothing (lit. following up) with the handle (of the instrument, which has been used for the operation)'; that is, after an incision (e.g., after an abscess has been opened and emptied), the handle of the instrument is to be passed over the incised part in order to bring together the lips of the wound. 112 The text has bhañjana, lit. ' breaking' (the continuity of the</p>
+<p>BLUNT INSTRUMENTS. a probe), sucking (with a horn or gourd), exploring, splitting, straightening, washing, blowing (powders into the nose), rubbing out (from the eves, etc.). [13]</p>
+<p>So much is certain that, considering the innumerable variety (in the circumstances of) foreign bodies, a sensible physician must be guided by his own intelligence in the choice of the precise mode of application of his instruments</p>
+<p>(in any given case). [14]</p>
+<p>(10) Now there are twelve (kinds of) defects (that may occur) in an instrument. It may be too thick, or it may be made of impure metal, or it may be too long, or too short, or incapable of grasping, or grasping unevenly, or bent, or (of too) soft (material). Their ends may be too straight, or their pin or ends or edges may be too weak. [15]</p>
+<p>An instrument which is free from (all) these defects and which is eighteen inches long,-such an one a physician should consider the best and with it he should perform his operations. [16]</p>
+<p>(11) A foreign body which is visible, should be extracted with an instrument having the head of a lion or other (wild beast). If it is invisible, it should be extracted with an instrument having the head of a heron or other (wild bird). Moreover it should be extracted slowly and in accordance with (the dictates of) medical science or of one's reason. [17] Because it enters and turns with ease, and also grasps and extracts a foreign body with ease:</p>
+<p>for these reasons the heron-headed forceps is the best, and for the same reasons it can be applied, without any harm, to any part (of the body). [18] tissues). BHA. explains that it refers to calya-karm-ādēr=mardana or 'the contusing of a part before it is surgically operated on,' or, as N1. puts it, samantato mardana, i.e., 'contusing (a part) all round or all over.' But NI. prefers its own alternative explanation that the term means cirah-karn-ādēr=āmardana or ' well rubbing the head, ears, etc.'</p>
+<p>THE EIGHTH CHAPTER.</p>
+<p>ON THE APPLICATION OF CUTTING INSTRUMENTS. [1] (1) There are twenty (varieties of cutting) instruments. They are as follows: 113</p>
+<p>1, Mandal-agra or 'circular-headed,' [with a length of six angula or fingers' breadth. There are two sub-varieties, one with a circular edge, the other shaped like a razor].</p>
+<p>2, Kara-patra114 or 'a saw,' [with a length of twelve fingers' breadth].</p>
+<p>3, Vrddhi-patra or 'a razor.' [The handle should have a length of five and a half fingers' breadth, and the blade, one and a half, the total instrument being seven fingers' breadth long. It has two subvarieties, one with a curved, the other with a resected point. The former is what is called a ksura or 'razor.']</p>
+<p>4, Nakha-çastra or 'nail-parer,' [with a blade two fingers' breadth long and one finger's breadth broad, the total length of the instrument being eight fingers' breadth.]</p>
+<p>5, Mudrikā, a cutting instrument of the size of the last phalanx of the index finger.</p>
+<p>6, Utpala-patra, a cutting instrument resembling the petal of the blue lotus.</p>
+<p>7, Ardha-dhāra, or 'a single-edged' knife. [Its total length is eight fingers' breadth, and its blade measures two fingers' breadth in length, and at its broadest, one finger's breadth.]</p>
+<p>8, Sbar{u}cbar{i}, or 'needle,' [of a length of two to three fingers' breadth.] 113 The information, enclosed within angular brackets in the following list, is extracted from the two commentaries and has been inserted in the text for the sake of convenience. See also below, § 5. 114 Literally: 'having a blade in the form of a hand,' the fingers representing the teeth of the saw.</p>
+<p>CUTTING INSTRUMENTS.</p>
+<p>9, Kuça-patra, an instrument shaped like the leaf of Kuça grass (Eragrostis cynosuroides). [Its handle is three fingers' breadth long.]</p>
+<p>10, Ati-mukha, an instrument shaped like the beak of the Atī bird (Turdus Ginginianus). [Its blade is one, and its handle, seven fingers' breadth long.]</p>
+<p>11, Carārī-mukha, a kind of scissors resembling the face of the Carārī bird.115</p>
+<p>12, Antar-mukha,116 a kind of scissors with semi-circular claws, the insides of which are filled up with straight, cutting blades. [Its length is eight fingers' breadth.]</p>
+<p>13, Trikūrcaka or 'a three-edged' instrument, a trocar. [The whole is eight, and the handle five fingers' breadth long; the distance between the edges is that of a grain of rice.]</p>
+<p>14, Kuthārikā (lit., axe-shaped), an instrument like a gum-lancet. [Its handle has a length of seven and one-half, and its blade, of one-half fingers' breadth; the latter has the shape of a cow's tooth.]</p>
+<p>15, Vrihi-mukha, or a trocar shaped like a grain of rice. Its full size is six fingers' breadth, the handle being of two, and the blade of three fingers' breadth. Its head is shaped like a grain of rice with a very fine point.]</p>
+<p>16, bar{A}rbar{a} or 'awl' [resembling a shoemaker's awl; sixteen fingers' breadth in total length, with a sharp end of the size of sesamum seed.]</p>
+<p>17, Vētasa-patraka, an instrument shaped like the leaf of the rattan. [The blade is four fingers' breadth in length, one finger's breadth thick, and very sharp; the handle is also four fingers' breadth long.]</p>
+<p>18, Vadiça, an instrument shaped like a fish-hook. [Its total length is six fingers' breadth, its hook being one-half and its handle five and a half fingers' breadth.] 115 NI. says that this is a bird with a long beak. There are two varieties of it : one with white shoulders, the other with a red head; it is the former kind which is called Qarārī or Qarālī. 116 Literally : 'having (blades) in the interior of the mouth.'</p>
+<p>19, Danta-çayku or ' tooth-pick.' [It may be used for cleaning the teeth from tartar and broken bits. Its head is one-half finger's breadth long. It is quadrangular, and with a sharp edge; and in the upper part of its handle it is like the vrihimukha.]</p>
+<p>20, Esanī or 'probe.' [2]</p>
+<p>The mandalāgra and karapatra are principally117 used for cutting through and scarifying; the vyddhipatra, nakhacastra, mudrikā, utpalapatraka, and ardhadhāra, for cutting through and cutting into; 118 the sūcī, kuçapatra, ātīmukha, çarārīmukha, antarmukha, and trikūrcaka, for evacuating (abscesses, etc.); the kuthārikā, vrīhimukha, ārā, and vētasapatra, for puncturing, also the sūcī; the vadiça 119 and dantaçanku for extracting; the esani, for probing and evacuating; 120 and the different kinds of sūcī, for sewing. This enumerates the eight kinds of surgical operations for which gastra or 'cutting instruments' are used. [3] 117 I.e., they may be used also for other suitable purposes, as indicated by the particle ca 'also.' So N1. and BHA. 118 The text has chēdana and bhēdana: the difference indicated is that of deep and superficial incision. The former means 'cutting through,' 'section,' and includes also the operations of dividing and excising. The latter means 'cutting into' and includes both opening and incising. Vyadhana means 'puncturing' and 'perforating.' 119 A vadica or 'fish-hook-shaped instrument' is also mentioned among the yantra or 'blunt instruments' (see Chapter VII, § 7). The reason is obvious: it must be made either blunt or sharp according to the purpose for which it is intended. But both BHA, and NI. explain that as a yantra or 'blunt instrument' it may be of any suitable size, while as a castra or 'cutting instrument' it must be of the fixed size of six fingers' breadth, and have a sharp point. They add that for a similar reason also the esani or 'probe' is mentioned among both kinds of instruments. 120 The text has anulomya by which, as the commentaries explain visrāraņa or 'evacuating' is intended, not 'serving as a guide' (as Dr. U. C. Dutt translated), which is not any 'surgical operation.'</p>
+<p>CUTTING INSTRUMENTS. (3) We shall now briefly explain the mode of holding these instruments (when they are used) in any operation. The viddhipatra should be held at the junction of the blade and handle; in fact, all instruments used for an incision (should be held in this way). The viddhipatra and mandalagra, when used for scarifying, should be held with the hand a little raised : when used for evacuating (abscesses) they, and in fact all instruments, should be held by the forepart of the handle. In the case, however, of children, of old or delicate or timid men, of women, and of kings and princes, an evacuation should be made with the trikūrcaka. The vrīhimukha should be held with the thumb and forefinger, and with its handle covered within the palm. The kathārikā should be held in position with the left hand, and struck with the middle finger and thumb of the other hand held firmly together. The ara, karapatra and esani should be held at their extremities. The remaining instruments should be held according to the requirements of each case. [4] (4) As to the shapes of the instruments they are, in a general way, indicated by their names.</p>
+<p>(5) As to their dimensions, the length of the nakha-çastra or 'nailparer' and the bar{e}sanbar{i} or 'probe' is eight fingers' breadth,that of the sbar{u}cbar{i} or 'needles' will be given (hereafter).121 The rest of the instruments are six fingers' breadth in length.122 [5] (6) The good points in an instrument are the following: it should have a well-made handle, it should be made of good iron, and it should have a fine edge, a pleasing shape, and a well finished end, and it should not be fearful to look at. The edge 121 I.e., in Chapter XXV, on the various kinds of surgical operations. According to NI. some insert here the following direction "the mudrikā is of the size of the last phalanx of the index finger; the carārī-mukha has a length of eight fingers' breadth and is also called karttarī or 'scissor.'"</p>
+<p>122 The text of this paragragh [5], as given in Jīvānanda's edition, is quite out of order. The true text, as shown by the commentaries and by the logical order of the subjects of the paragraphs, is given in the edition of Kavirāj Gangāprasād Sēn, and is adopted in my translation. of instruments, used in incising, should be of the fineness of a Masura (Ervum Lens); of those used in scarifying, of half a Masura; of those used in puncturing and evacuating, of a hair; and of those used in dividing, of half a hair.123 As to the vadica or 'hook' and the danta-canku or 'toothpick,' the former should have a curved end and a fine point, while the latter should have an end shaped like the first leaf of barley. An esani or 'probe' should, with regard to its end, be shaped either like an earthworm, or like the previously mentioned instruments (i.e., the hook and toothpick).124 On the other hand, the defects in an instrument are the following eight : if it is bent, or blunt, or jagged, or too thick or too thin, or too long, or too short. Hence instruments which are free from these defects should be used. The kara-patra or 'saw' is the only exception; for, being used for the purpose of cutting through bones, it must have a jagged edge. [6] (7) The tempering of these instruments may be done in three ways: by means of an alkaline solution, or of water, or of oil. Those tempered in an alkaline solution are used in excising arrows and foreign bodies, and in dividing bones: those tempered in water are used in excising or incising118 or cleaving muscles : those tempered in oil, are used in puncturing veins and dividing nerves or tendons. For sharpening these instruments a smooth bone of the colour of Māsa (Phaseolus Roxburghii) should be used, and for preserving their edge, a case made of the wood of Çālmalī (Bombax malabaricum). [7] Here comes in (the following verse) :---</p>
+<p>When an instrument (has been selected) of a good make and with an edge so keen as to divide the hairs on the skin, and when it has been grasped at the proper place</p>
+<p>[see ante, § 3], only then it may be employed in any surgical operation. [8] 123 NI. here points out, that the fineness of the edge will vary, according as the same instrument (e.g., a vrddhi-patra or 'knife') is used for an incision or an excision. 124 This variety in shape of the probe is, as the commentaries explain, expressed in the text by the particle ca 'and,' which is omitted in Jivānanda's edition.</p>
+<p>PRACTICAL TRAINING IN SURGERY. (8) Substitutes for cutting instruments are the following bamboo, crystal, glass, ruby, leeches, fire, caustic, the nails, leaves of Goji (Elephantobus scaber) or Çephalika (Nyctanthes Arbortristis) or Çāka (Tectona grandis), 125 young shoots, hairs, and the fingers. [9]</p>
+<p>These substitutes may be used in the case of infants or of persons who are afraid of surgical instruments, or when such instruments are not available. The (first-named) four objects, bamboo, crystal, glass, and ruby, should be used for cutting through or cutting into118 some part. [10] The nails should be used, if those two operations as well as that of extraction can be done with</p>
+<p>The mode of using caustics, fire, and leeches them.</p>
+<p>will be explained subsequently. [11] If there is any formation of pus in the mouth or the eyelids, it may be evacuated with the leaves of Goji or night-jasmin or teak.</p>
+<p>In default of probes hairs or the fingers or a young shoot will be found useful for exploring. [12] A wise physician will get all these instruments made of pure iron and with sharp edges, by a blacksmith who is skillful and experienced in his craft. [13] A physician who knows the use of cutting instruments always attains success;</p>
+<p>hence one should not fail to acquire experience in their handling. [14]</p>
+<p>THE NINTH CHAPTER.</p>
+<p>ON PRACTICAL TRAINING IN SURGICAL OPERATIONS. [1] (1) Even when a pupil has learned the whole of the medical text books, he must still be made to acquire practical proficiency. He must be instructed practically how to perform surgical opera- 125 According to both commentaries Gōjī is either the same as Gōjihvā (Elephantobus scaber) or Çākhōţaka (Streblus asper).Çēphalikā is the 'night jasmine,' and Çāka is the Teak tree. The leaves of all these are used as vulneraries in the form of an epithem. tions and how to apply oils and other (medicaments). However great his theoretical knowledge may be, unless he acquires also practical skill, he will never be a proficient in his surgical practice. [2] (2) Now every kind of deep incision as well as the operations of excising and dividing may be shown (to the pupil) on pumpkingourds, bottle-gourds, water-melons, and various kinds of cucumbers.126 The operation of superficial incision (or opening) may be shown on leather-bags, bladders and pouches, filled with slush scarification, on stretched pieces of leather covered with hair: puncturing, on the veins of dead animals or on stalks of the water-lily : probing, on the apertures of worm-eaten wood, bamboo, reed, any tubular object, or dried bottle-gourds : extracting, on the pulp of the jack-fruit, the bel-fruit, or the Vimbi-fruit (Cephalandra indica), or on the teeth of dead animals : evacuating (abscesses), on a lump of wax applied to a board of Çālmalī wood (Bombax malabaricum): sewing, on the ends of two thick pieces of cloth or of two pieces of soft leather : bandaging, on the various large and small limbs of a human figure made of cloth or clay, etc.: bandaging the root of the ear, on a piece of soft flesh or the stalk of a water-lily: applying the actual and virtual cautery, on pieces of soft flesh : introducing catheters, and compressing abscesses (formed) within the abdominal cavity, on the spout of an earthen vessel filled with water, or on the mouth of a bottle-gourd or similar objects. [3] Here come in (the following verses) :---</p>
+<p>An intelligent physician who acquires a practical knowledge of surgery by operating on these and similar suitable objects, in the manner above explained, will never go wrong in any of his operations. [4] Hence, if he wishes to attain proficiency in the use of cutting instruments, and of the virtual or actual cautery, he should acquire a practical knowledge of the several operations by practising them on those objects which have been above shown to be respectively suitable for them. [5] 126 The text mentions three kinds: Trapusa or Cucumis sativus, Ērvāru or Cucumis utilissimus, and Karkāru or Cucumis Melo.</p>
+<p>VISITING THE SICKROOM.</p>
+<p>THE TENTH CHAPTER.</p>
+<p>DIRECTIONS FOR VISITING A SICKROOM.</p>
+<p>(1) After having learned his text-book and understood its meaning, and after having seen operations performed and acquired practical skill in them himself, in short after having mastered the whole subject of medical science, (the candidate) should obtain the king's permission (to practise). Then, after having cut his nails and hair, bathed and dressed in clean clothes, taken an umbrella and a stick in his hand, and put on shoes, simple in attire and good at heart, with polite address and without ostentation, friendly inclined towards all creatures, and accompanied by a trusty attendant, he may now undertake to visit a sickroom. [2]</p>
+<p>(2) At a time when the messenger, the weather, the (behaviour of the) kites and other auguries 127 are favourable, he should go to visit the patient's house, and having entered it, he should view the patient, touch him, and question him. By these three modes of examination some say that most diseases can be diagnosed. But this is not correct. There are six modes of diagnosing diseases; namely by the five senses, i.e., hearing, etc., and by questioning. [3] As symptoms discernible by the sense of hearing such as these may be mentioned : in diseases, characterised by a discharge from an abscess, air escapes with a noise. bringing out with it frothy blood. Symptoms discernible by the sense of touch are coolness or heat, smoothness or roughness. softness or hardness, and other tangible qualities (of the skin) in fever, consumption, and other (diseases). Symptoms discernible by the sense of sight are corpulence or emaciation, vitality. characteristic remarks, energy, change of colour, and so forth (of 127 The text has nimitta and mangala, two words of a very general character for 'omen' or 'good omen.' The commentaries<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">1</a></sup> the patient). Symptoms discernible by the sense of taste 123 are the various tastes noticcable in morbid secretions of urine and other diseases. Symptoms discernible by the sense of smell are the odours emanating from inflammatory or non-inflammatory states (appearing) on the approach of death or similar conditions. By questioning, (the physician) may ascertain the (patient's) country,129 time,130 caste, habits and diet,131 the cause of his disease, the nature of his pain, his strength and appetite, the regularity or irregularity in his passing of wind, urine and fæces, the duration of his disease, and similar particulars. Seeing that there is a similarity between the (six) modes of examination and the (dcrangements of the three) humours, the physician is in a position to diagnose a disease from its symptoms corresponding (severally with the six modes of examination).132 [4] Here come in (the following verses):</p>
+<p>Diseases which are wrongly observed, and badly des- 128 NI. explains that this does not refer to the sense of taste of the physician, but of bees, ants, and similar insects who are attracted by urine. (See note 133). 129 The country may be either jbar{a}eta gala 'wild,' or an bar{u}pa 'marshy, or of the ordinary kind. So NI. 130 Time may be considered either from the permanent (nityaga) or accidental (āvasthika) point of view. The former refers to the climatic conditions of the patient's country. The latter refers to the patient's age, or the circumstances of his disease, such as when his fever comes and goes, etc. So NI. and BHĀ. 131 The text has sātmya, lit. 'what is conducive to health' or 'hygiene.' Under this head the commentaries explain that the physician should enquire into both the patient's habits and his diet. 132 This is a rather difficult clause. BHA. does not explain it at all, and it evidently did not exist in its recension of the text (see below, note 133). In my translation I have followed NI.'s explanation. NI. takes ātman to mean dosa or 'the (three) humours,' which is an unusual meaning, but I know nothing better : ātman often means carīra 'body,' and this might be made, though not so well, to fit in with NI.'s explanation. The argument</p>
+<p>VISITING THE SICKROOM.</p>
+<p>cribed, and badly examined by touch, will confound the physician.133 [5] toms of the deranged humours, namely five sensible (audible, visible, tangible, tasteable and smellable symptoms), and one ascertainable by questioning. Morever these six kinds of symptoms vary according as the derangement is of bile or phlegm or air. Seeing that there exists this similarity between the two sets, the physician is thereby enabled to identify the symptoms of derangement of any of the three humours, and thus to identify the disease itself which is caused by the deranged humours. Thus, in the case of derangement of the bile, the sores due to it are known by touch, the yellowish colour due to it, by the eye, the sourish taste due to it, by taste, the pungent smell due to it, by the nose, the biting and burning sensations due to it, by questioning. And so forth, in the case of other deranged humours. 133 There is here a distinct trace of an older recension.</p>
+<p>This verse clearly refers to the same threefold means of diagnosis (sight, touch, questioning) which are mentioned above in §[3], and there declared to be incorrect. The latter part of §[3], and the whole of §[4], are an interpolation of a later revisor. The original recension evidently still existed in the time of the commentator Cakrapāņidatta whose commentary, the Bhānumatī, shows that he read the text as follows: §[3].....prāyaçō vēditavyāh # §[5] bhavati c=ātra mithyā-drstā vikārā hi dur-ākhyātās=tath=aiva ca tathā duḥ-parimṛṣṭāç=ca möhayēyuç=cikitsakam 🛚 🗎 tasmāt=parīkṣyāḥ satatam bhişajā siddhim=icchatā yukty=aiva vyādhayah sarvē pramānair=darçan-ādibhih #2 # His recension omitted the last two clauses of §[3] and the whole of §[4]. It added, on the other hand, one verse to §[5]. On this text, as he read it, Cakrapānidatta remarks that the word prāyaço as well as the particle ca 'and,' appended to prcchet in the preceding clause, indicate that, besides the senses of sight and touch, also the senses of smelling and hearing as well as anumana or 'inference' are admissible as means of diagnosis. He explains that 'inference' is necessary, because the sense of taste cannot be exercised by the physician on the patient directly; he must do it through the intermediacy of ants from whose attraction by the urine he infers the presence of sugar in urinary diseases (see note 128). He then quotes Caraka as saying both that "there are three modes of examination, by sight, touch, and (3) Having thus fully examined a disease, the physician should undertake the cure of curable diseases, and the relief of the relievable ones, but the incurable ones he should not attend to; also diseases which have existed for more than one year, he should avoid to treat. [6] But even curable diseases of the following persons are, as a rule, most difficult to treat; namely: Brahmans learned in the Vedas, kings, women, children, old and timid persons, royal servants, gamblers, physically weak people, contemners of physicians, concealers of their diseases, poor, stingy, and irascible people, also people incapable of self-control, and such as have no natural protectors.134 The treatment of these a questioning," as well as that "there are two modes of examination, by observation (pratyaksa) and inference (anumāna)." The latter, he explains, means that observation refers to sight and touch, while inference refers to the other senses. Dallana Micra, in his commentary, the Nibandha Sangraha, further states that the Pañjikāra (i.e., Gayādāsa) read the text exactly as Cakrapānidatta did. and declared that those who held "a sixfold mode of examination did not properly understand the text-book." The additional verse, which is above quoted from the original recension, may be thus translated : 'hence a physician who is desirous of success must always examine every disease in the light of the evidence afforded by sight, touch, and questioning, and not omit to use his reasoning powers.' The phrase yuktyā ēva lit., 'even together with reasoning or inference' may be noted. It leaves sufficient room for any evidence afforded by smell, sound, and taste. The older recension appears to me to have for itself the preponderance of authority; but as the newer recension only is now found in the printed texts, I have followed it in my translation.</p>
+<p>133 The reasons why these persons are difficult to treat are thus given by NI.: the Brahmans on account of their predisposition to illness through the frequency of their ceremonial ablutions; kings on account of their intolerance of a prescribed regimen, or their delicate constitution; women, on account of their reluctance to disclose their diseases or to submit to enemas, etc.; the young and aged, on account of their delicate constitution and cousequent inability to bear surgical or medical applications; the timid, on account of their reluctance to submit to medical treatment; royal servants, on account of their not being master of</p>
+<p>PREPARATION OF CAUSTICS. physician should only undertake with great care : then he will secure for himself merit, wealth, pleasure, and fame. [7] Here comes in (the following verse)</p>
+<p>A good physician will avoid to be alone, or sit close to, or to jest with women; nor will he accept any present from them excepting only articles of food. [8]</p>
+<p>THE ELEVENTH CHAPTER.</p>
+<p>ON THE PREPARATION AND USE OF CAUSTICS. [1] (1) Of all cutting instruments and their substitutes [see chap. 8, § 8] caustics (or vegetable alkalis) are the most important, because by means of them deep and superficial incisions [see note 118] and scarifications may be made, derangements of the three humours (air, bile, and phlegm) may be rectified, and some diseases can be treated with special advantage.135 [2] Ksāra or 'caustics,' are so called because they are a means of attenuating (kşaranā) or destroying (kşanana) (deceased skin, muscles, etc.). On account of various kinds of medicinal plants entering into their composition they serve to rectify the three humours when deranged.186 On account of their white colour, their nature is lunar (i.e., cooling); but this fact, is by no means inconsistent their time; gamblers, on account of their absorbing attachment; the weak, for the same reason as the young and aged; contemners of physicians, because they are too conceited to abide by the prescribed regimen; concealers of their diseases, because they will not speak out; the poor, on account of their inablity to purchase medicines; the stingy, because they grudge the cost of medicines; the irascible, because their ebullitions of anger intensify their diseases; the incapable of self-control, because of their indulgence in unwholesome things; those who have no natural protectors (i.e., widows and orphans), because they have no one to attend to them. 135 NI. explains that this refers to the case of hæmorrhage (rakta-pitta) and piles (arças). 136 NI. adds that for the same reason they are also useful in the treatment of hæmorrhage and piles. See preceding note. with their power of burning, maturing and tearing : 137 indeed, on account of the large number of heating medicaments (which enter into their composition) they are acrid, hot and pungent. Their (external) use promotes suppuration, corrosion, depuration, granulation,138 desiccation, hæmostasis, and scarification. Their (internal) use cures worms, acidity, deranged phlegm, skin-diseases, poisonings, and obesity. An excessive use of them induces impotence. [3]</p>
+<p>Potashes are of two sorts: for external application, and for internal administration. Their external use is indicated in the case of skin-diseases, keloid, ringworm, leucoderma, lepra, fistula-in-ano, tumours, unhealthy sores, sinuses, condyloma, black moles, chloasma, brown spots on the face, and warts; also in the case of abscesses, worms and poisoning (both on the surface); also of the (following) seven diseases of the mouth: tumour under the tongue (or ranula), tumour on the tongue, inflammation of the gums, inflammation due to external injury, and three kinds of rohini or inflammation of the throat; in these (seven) cases only, caustics should be applied as a substitute of cutting instruments.139 Their internal use is applicable in the case of chronic or slow poisoning, abdominal tumours, abdominal enlargements, cessation of digestion, indigestion, want of appetite, constipation, urinary deposits, calculus, deep-seated abscesses, (intestinal) worms, (internal) poisoning, and piles. [4] Their (internal administration) is unsuitable in the case of persons who have a tendency to (internal) hæmorrhage and bilious fever, of children, and old or weak people; also in the case of persons suffering from giddiness, frenzy,140 fainting, amaurosis, or other 137 NI. points out that intense cold (himbar{a}nbar{i}) has the same effect as great heat. 133 The commentaries say that some omit ropana or 'granulation,' because (they say) a healthy sore granulates by itself, and does not require any caustic to promote it; a caustic may rather prove noxious. 139 The commentaries explain that there are five kinds of rohini, but two of them are incurable. 140 Caused by poisoning, intoxication, derangement of the blood, or cating of (fresh) betel nuts: so N1. On the poisonous proper-</p>
+<p>PREPARATION OF CAUSTICS. similar diseases. Caustics for internal use are prepared in the same way as those for external use, by burning and straining. The details (of the method of their administration) will be given elsewhere.141 [5] Caustics may be made of three strengths:</p>
+<p><em>Scan pages 57–72 of the <a href="https://archive.org/details/b21468746">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p67-1">
+<p>refer the former to metereological conditions, such as an agreeable breeze, and the latter to such objects, as the svastika or 'cross.' a vessel full of water, etc. of the clause is as follows. There are six means of diagnosis : the five senses and questioning. Similarly there are six kinds of symp-&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preliminaries-for-surgery.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. PRELIMINARIES FOR SURGERY.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. PRELIMINARIES FOR SURGERY.
+</div>
+</div>
+</a>
+<a href="preparation-of-caustics.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. PREPARATION OF CAUSTICS.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. PREPARATION OF CAUSTICS.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

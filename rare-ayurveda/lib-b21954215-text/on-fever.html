@@ -1,0 +1,410 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21954215-text/on-fever.html">
+<link rel="prev" href="on-tetanus.html">
+<link rel="next" href="on-delirium-tremens.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. On Fever - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-on-fever" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. On Fever
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">On the epidemic cholera (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-epidemic-cholera-and-other-prevalent-diseases-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+On the epidemic cholera, and other prevalent diseases of India / by Samuel Dickson
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-epidemic-cholera.html" class="md-nav__link">
+<span class="md-ellipsis">
+On the epidemic cholera
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-sir-james-m-grigor-bart-f-r-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+To Sir James M'Grigor, Bart. F.R.S.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-cholera.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. On Cholera
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-tetanus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. On Tetanus
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. On Fever
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-fever.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. On Fever
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-on-fever" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 On Fever
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-delirium-tremens.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. On Delirium Tremens
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-dysentery.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. On Dysentery
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-hepatic-diseases.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. On Hepatic Diseases
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-miscellaneous-disease.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. On Miscellaneous Disease
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-on-fever" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 On Fever
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-on-fever">Chapter 3: On Fever<a class="headerlink" href="#chapter-3-on-fever" title="Permanent link">&para;</a></h1>
+<h2 id="31-on-fever">3.1 On Fever<a class="headerlink" href="#31-on-fever" title="Permanent link">&para;</a></h2>
+<p>According to the number of nerves affected, will the symptoms of the patient vary. The most painful and occasionally fatal form is that in which. the respiratory nerves are implicated. In India, however, it is for the most part as mild and easily treated as cholera is intense and intractable. With bark, its preparations, and the arseniate of potass, the practitioner will seldom fail in effecting a cure. Where the disease is of long standing, and refuses to yield to these remedies, it will be generally found to be complicated with disease of the liver, spleen, &amp;c.; and calomel will cure it after every other remedy has failed. Sometimes, however, the disorder will not yield until the former medicines have been resumed, after ptyalism has been induced. I have had no experience of the modern practice of bleeding in the cold stage. A mode of treatment somewhat analogous was occasionally followed by success in the agues of Walcheren. Ligatures were put round the arms and thighs, and the nervous system received a similar shock from this temporary abstraction of blood from the brain. This had an advantage over bleeding at the arm; for in such cases the blood previously retained in the extremities could be returned to the constitution on the removal of the ligatures. " I cannot," says Dr Denmark, " explain why " what are usually called the two great remote " causes of fever, namely, marsh miasma and " contagion, should produce a disease identically "the same; or why a fever, in every respect " similar, should be produced without the inter- " vention of either. It comes daily under our "observation in the navy; and I may aver, " without much fear of contradiction, because it " is notorious to every surgeon who has served in "the Mediterranean fleet, that the bilious re- " mittent is much more frequently contracted " from the more palpable sources of fatigue and " intemperance, especially in drinking, and vicis- " situdes of heat or cold, than from either miasma " or contagion."* To this proposition I most cordially subscribe; and to explain it I would simply suggest, that the cause, whatever it be, affects the same parts of the constitution, or,</p>
+<p>* Medico-Chirurgical Transactions. in other words, is an irritant to the same class of nerves. I have already, I hope, proved, that according to the degree of diminution of nervous influence over any organ, will the function of that organ be increased, grow languid, or cease altogether. All these phenomena may be often witnessed in different organs at the same time, in a single case of fever. The symptoms of fever are, headach, pain of the eyeballs, back, loins, and limbs, mental and muscular lassitude, or delirium or spasm, hot skin, bounding pulse, thirst, furred tongue, vomiting, with vitiation and variation of the senses and secretions. But if we consider, that not one of the above symptoms is constantly to be found in any individual case, some of them indeed being incompatible, we must admit that the number of nerves affected varies with every case. I have often been at a loss whether to call a particular set of symptoms cholera or fever. Thus, an individual may have hot skin, quick bounding pulse, and bilious vomiting. Is this fever or cholera? If he has purging also, which I have already shewn is not a constant symptom of cholera, we do not hesitate a moment to place the case under the latter denomination. Without disputing about the name, it is plain that the gastric portion of the eighth pair of nerves, and those of the alimentary canal, are in a similar state as in that disorder; but from the state of the skin and pulse, which are the real important symptoms of the disease, we might with more justice call the case fever. Were the pulmonic portion of the eighth pair of nerves affected in the same manner, the symptoms of heat of skin and bounding pulse could not exist; for the state of the lungs, in consequence, would be a bar to the transmission of the same quantity of blood to the arterial circle, but the pulse nevertheless might be equally rapid. We should name the disease in this case cholera asphyxia: and this very disease has been observed to be caused by the same local influence to which fevers generally owe their origin. Mr Geddes, in his report on the Seringapatam endemic fever, says, " Other "appearances occasionally manifesting them- " selves have been, a sudden failure of the vis "vitæ, putting on the appearance of a case of " cholera." Fever is a disease simply of irritation, of direct or indirect debility ;--- direct, if produced by loss of nerves are primarily affected without any relation to the quantity or state of the fluids of the body. The latter, when it is of long continuance, passes however into the state of direct debility, because assimilation is prevented in consequence.</p>
+<p>The fur on the tongue, so generally supposed to indicate foulness of stomach, is merely a symptom of a variation of the secretion of the tongue itself, which is proved by its often becoming clean during the operation of blood-letting, or while the patient undergoes the cold affusion. The morbid secretions, by many believed to be the cause, are merely coincident symptoms, depending upon the same general constitutional irritation. The quick pulse shews that the nervous system has lost its controlling influence over the heart. The slow languid pulse, on the contrary, marks a diminished state of the acting power of the heart itself. The heat of skin partly depends upon the condition of the blood and its transmission through the lungs, and partly (I should say in a greater degree) on the change in the condition of the nerves; for it is sometimes present, though not to the same extent, when the circulation seems to be undisturbed. It is greater, too, in the palms and soles of the feet, parts most distant from the circulating centre. The headach admits of a similar explanation; for, like heat, it is frequently present when the pulse has no unusual frequency. When the respiration is disturbed in fever, this takes place partly from the unusual frequency with which the blood is propelled through the lungs, and partly from the languor of the respiratory muscles. To this difficulty of respiration the thirst may be in some measure ascribed, though it also depends on the condition of the nerves. We can easily understand how fever may terminate in visceral and structural disease. Every man has, in a physical as well as moral view, his weak points. This may either be the effect of his first organization, or be acquired from particular habits or climate. The rapid transmission of blood through the brain or liver, supposing either of these organs to be from such causes physically weak, may excite there a local irritation, which, again, may induce inflammation; and we shall in consequence have a new set of symptoms, varying according to the meningeal or parenchymatous situation of the new derangement. Inflammation may also be an original feature of the disorder. The well known effect of heat on the liver, and of cold on the lungs and alimentary canal, explains the frequency of the termination of fever in abscess of the liver in tropical climates, and in pneumonia or gastro-enterite in the cold and humid countries of the west. The post mortem appearances found in the bodies of fever patients, are simply the occasional evidence of the inflammatory effects of the disease on different organs of the body, various and uncertain; and in many instances there is not a trace of these. Upon such appearances, however, have been built the exclusive theories of Clutterbuck and Broussais; both of whom look upon inflammation as the cause, however widely they differ as to its seat. The sizy state of the blood drawn during fever, is merely an evidence of a change of this fluid, from the prevention of assimilation and secretion by general irritation. The same state of the blood occurs in pregnancy, during which there is a general irritative action in the female constitution. When blood drawn for relief of inflammation has this sizy appearance, this only proves that the inflammation has set up a constitutional irritation. In some inflammations and fevers this state of the blood is not found; assimilation and secretion will in these fevers be found to be little disturbed. Like every constitutional disease, fever may be produced by the irritation of an inflammatory local disease; but in the majority of fevers of an endemic or epidemic nature, inflammation, if it ever exist, is a feature or consequence of the general irritation. Every intelligent practitioner knows, that blood-letting in a healthy subject can produce fever. Here few would maintain, that inflammation was the first link in the chain of causation. Inflammation, however, may become a feature or symptom even of this disease. It may be called into action by the same constitutional cause of irritation. The single fact, that blood-letting sometimes at once cuts short a fever, is adduced by some as a sufficient proof of its inflammatory nature; but this salutary influence may be better ascribed to its operating, partly on the affected nerves, and partly on another class of nerves, which, when disordered, give rise to a disease incompatible with fever, at least so far as fulness of pulse and heat of skin belong to it. The smallest quantity of blood that can be drawn, if it produce syncope, has this effect. It acts not only on the nerves of the heart, but upon every branch of the par vagum. The state of the lungs is in consequence so altered, that the blood cannot pass with the same rapidity to any portion of the body. Any medicine that can influence the par vagum, will diminish fever. We may instance tartar emetic, and arsenic : they can, as we have already shewn, influence these nerves in a manner so as to produce all the symptoms of loss of blood. When a practitioner tells you he always bleeds in fever, he only tells you, that he is a man of routine, in other words, that he is a bad practitioner. The records of physic sufficiently attest, that in many fevers blood-letting is absolutely hurtful. Would any man in his senses bleed in fever which he knew to be caused by loss of blood or defective nutrition? That is, a fever from direct debility. Fever from indirect debility may, according to the constitution of the patient, admit, and, when complicated with inflammation, even call for the use of the lancet, being a fever which has no relation to the state or quantity of the fluids. Where, however, such a fever has been of long duration, the patient is much in the state of one suffering from fever of direct debility; and the treatment ought to be similar, or the same. Wine, opium, and cordials, which, at the commencement of a fever from indirect debility, no practitioner of experience would employ, may in this stage be administered with a watchful attention to their effects.</p>
+<p>Though fever in some instances may be at once cut short by blood-letting, we have other remedial means which will do the same, without producing the same debility, and with as great certainty; for this effect of blood-letting is far from invariable. Much more frequently have I witnessed this desirable result from continued doses of tartar emetic. In my own practice, therefore, I prefer at once to commence with this substance, which I generally combine in the first instance with sulphate of magnesia; and I have every reason to be satisfied with my success. Where these means do not at once entirely check the fever, they, for the most part, materially lessen the patient's suffering, and they equally, if not better than blood-letting, prepare the system for the operation of mercurials. The extent to which mercury is prescribed in India, is to be deplored. Instead of administering it constitutionally to relief of the symptoms, it is constantly pushed to ptyalism-a state which is the effect, not the cause, of such abatement of the original disease. I candidly confess, that I am not friendly to the use of scruple doses of calomel. Such a quantity may be, and sometimes is given with advantage; but more commonly, particularly in advanced stages of disease, I consider its effects as more than dubious. I have seen much good from the frequent administration of two or three grains. In combination with from three to five grains of sulphate of quinine, such doses of calomel will be found very successful in checking fever, particularly where remissions, however slight, can be traced. When delirium is an early symptom of fever, it is a common but fatal error to ascribe it to cerebral determination; and the patient is accordingly subjected to repeated leechings, which frequently leave him in such a state of real debility as to render recovery impossible. Delirium is more often one of the coincident symptoms of constitutional irritation, having but little if any reference to the state of the cerebral circulation. The affusion of cold water, and the employment of cold lotions, I have found infinitely more advantageous than the local abstraction of blood, however obtained. The cold affusion, indeed, when practicable, is one of the best, if not the very best means of putting an end to fever. It has a merit which no other remedy possesses,-viz. that should the fever return after its employment, the patient is not worse than before: he is not weakened as he most undoubtedly is by other medicines; and it can be again had recourse to, when every other method of treatment would be of doubtful advantage. The best method of putting it in practice, is to place the patient naked on a wicker cot, and direct an attendant to throw water upon him from above, until the skin becomes cool, and the tongue clean and moist. Purgatives, to which some practitioners trust exclusively for the cure of fever, are, in the commencement, advantageous, but often do injury in advanced stages; and are infinitely inferior to emetics as a mode of counter-irritation. In combination with these, as already stated, I consider them invaluable in the early stage. With regard to blisters in fever, they are sometimes advantageous; but where the patient is weakly, they are troublesome to dress, especially when applied to the nape of the neck, or betwixt the shoulders. one of the die distination were best roughs of putting oin and to fators alt has a merit which an ethow immedicoosessiend visathat should the fever reitamost croits employing the the matient, is, not more whither betom inches where weakebed and he room under bielly is by other medicines; and it ward he again hash measures (on when every other he hitter to ad hive mentant for had tan enisonel will be found very successfing and he bestomellod of putting it in practice, is to place the patient banked on a wicker cot, and directl' in attendent to throw water, upon in then above until the skin herecours good ince the tenerne siehtigene moht ben : meteningenet b in Parentive to which tome prochitioners trust Desclosively for the cure of fever, and in the contrainconcort, advintageouts, but often do insinty in advanced stands scand are tailaitely infewhot to cometical as a model of comptent initiation. In combination with thesis as already stated, I consider them myahable in the early stage, by na With regulation butters in freed they are shatetruics advantageous; but where the patient is an entry and the contraction of the party of the second second in the cold stage of the intermitte</p>
+<p>DELIRIUM TREMENS. THE name given by nosologists to the disease of which we are now about to treat, is an example of the unfortunate choice of a single occasional symptom to express a particular disorder. It might with more propriety be named the Ague of the Drunkard. The term "horrors," by which it is familiarly known to the soldier, is not inappropriate. The abuse of ardent spirits gives rise to an infinity of diseases, each having its name according to its particular symptoms. These depend upon the nerves affected. One of the most common effects of continued potation is an universal or partial tremor of the muscles. This, as in ague, may be accompanied with vitiation and variation of one or more secretions. Vomiting is often present; and the patient usually complains of a sinking at the epigastrium, similar to what we remark in the cold stage of the intermittent. The character of the pulse is various. Delirium, though</p>
+<p><em>Scan pages 99–112 of the <a href="https://wellcomecollection.org/works/yrwk4543">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-tetanus.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. On Tetanus">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. On Tetanus
+</div>
+</div>
+</a>
+<a href="on-delirium-tremens.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. On Delirium Tremens">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. On Delirium Tremens
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,805 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21366032-text/text.html">
+<link rel="prev" href="memorandum-on-the-system-of-carrying-out-disinfection.html">
+<link rel="next" href="../lib-b21954215-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#medical-report-on-the-plague-in-poona-december-1896-to-june-1897-by-w-w-o-beveridge-mb-army-medical" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Supplement to the Account of plague administration in the Bombay Presidency (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supplement-to-the-account-of-plague-administration-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+Supplement to the Account of plague administration in the Bombay Presidency from September 1896 till May 1897.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-2105-of-1897-from.html" class="md-nav__link">
+<span class="md-ellipsis">
+No. 2105 OF 1897. FROM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="draft-of-report-to-government-by-the-late-mr-w-c-rand-i-c-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAFT OF REPORT TO GOVERNMENT BY THE LATE MR. W. C. RAND, I.C.S., CHAIRMAN, POONA PLAGUE COMMITTEE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-2-directions-for-searchers.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX 2. DIRECTIONS FOR SEARCHERS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memorandum-on-the-system-of-carrying-out-disinfection.html" class="md-nav__link">
+<span class="md-ellipsis">
+Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#medical-report-on-the-plague-in-poona-december-1896-to-june-1897-by-w-w-o-beveridge-mb-army-medical" class="md-nav__link">
+<span class="md-ellipsis">
+MEDICAL REPORT ON THE PLAGUE IN POONA. December 1896 to June 1897, by W. W. O. Beveridge, M.B., Army Medical
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#medical-report-on-the-plague-in-poona-december-1896-to-june-1897-by-w-w-o-beveridge-mb-army-medical" class="md-nav__link">
+<span class="md-ellipsis">
+MEDICAL REPORT ON THE PLAGUE IN POONA. December 1896 to June 1897, by W. W. O. Beveridge, M.B., Army Medical
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="medical-report-on-the-plague-in-poona-december-1896-to-june-1897-by-w-w-o-beveridge-mb-army-medical">MEDICAL REPORT ON THE PLAGUE IN POONA. December 1896 to June 1897, by W. W. O. Beveridge, M.B., Army Medical<a class="headerlink" href="#medical-report-on-the-plague-in-poona-december-1896-to-june-1897-by-w-w-o-beveridge-mb-army-medical" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 136–136 of the <a href="https://wellcomecollection.org/works/dqbjy5ud">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>December 1896 to June 1897, by W. W. O. Beveridge, M.B., Army Medical Staff, Member, Poona Plague Committee, re Segregation and Disinfecting.</p>
+<p>With the short time at disposal, it is only possible to allude to some of the more important points connected with the epidemic of Plague in Poona.</p>
+<p>According to the Municipal Returns for the City of Poona, the plague first made itself known on December 19th, 1896, a case being discovered in Nihal Peth. Whether previous to this it had been lurking among the hordes of the population is more or less uncertain ; but it is certain that cases had been imported into Poona from Bombay as early as the beginning of October ; and, as the reports issued by the temporary Plague Hospital under the management of the Civil Hospital, show, a case occurred on October 9th, 1896. A large proportion of the cases, up to the opening of the GovernmentPlague Hospital on February 5th, 1897, were imported, in all probability introduced along the lines of traffic from Bombay, where the disease for some monthshad been prevalent ; at that time out of 170 cases 113 died, so that it may be supposed, as is generally the case at the commencement of the epidemic form of plague, it was of a virulent type.</p>
+<p>Entering as it did into a city containing all those elements necessary for the propagation and spread of a typical filth-borne disease, it is not to be wondered at that it speedily and surely secured a firm hold, steadily increasing up to March 10th, 1897, when it reached a maximum, which in all probability would have been higher, but for the energetic measures so ably carried out by the Military Search Parties.</p>
+<p>The summary of the work done, and the result gained by the system of Military Search Parties in Poona, as advocated in my report of February the 25th, are embodied in the Report of the Chairman of the Poona Plague Committee.</p>
+<p>Allowing for average mortality from other causes, the death roll from plague probably reached 3,000 persons, and the worst week of the epidemic showed a mortality of 189 per thousand of the population.</p>
+<p>Total Mortality Curve.</p>
+<p>The accompanying chart* shows the curve assumed by the total mortality in the City of Poona, arranged for convenience in the means of five-day periods, from December the 20th, 1896, to May the 30th, 1897, when the disease had practically declined.</p>
+<p>It will be seen that there is a steady rise, with slight fluctuation (January 31st, February 4th), up to the first week in March, and by March the 10th the maximum of 82 was reached. From now there follows a marked fall which may be accounted for by the energetic measures adopted on the 12th and carried out with such praiseworthy zeal by the military workers, the careful and thorough segregation and the disinfection of infected houses.</p>
+<p>It was necessary to take the total mortality from all causes, as " Deaths from Plague" were unreliable ; but as about one-third of the population had left and had also removed all their sick, the excess over normal (about 7 per day), shows fairly accurately the plague mortality,</p>
+<p>Nomenclature.</p>
+<p>The plague has from earliest times been disguised under various alias, in spite of the identity of the pathological appearances. в 1215-1</p>
+<p>It is the plague of the Biblical and Justinian periods, the "Black Death " of 1348 and 1485, the London " Plague " of 1592 and of 1603, also the " Great Plague" of London and the Provinces in 1665, the Bubonic Plague of the present century, the Volga in Russia in 1871, the Epidemic in Hongkong of 1894, and the present epidemic in India,</p>
+<p>Density Table, City of Poona.</p>
+<p>Number of</p>
+<p>Area in squareyards.</p>
+<p>Total</p>
+<p>Total</p>
+<p>Percentage</p>
+<p>Peth.</p>
+<p>Remarks.</p>
+<p>square yardsper head.</p>
+<p>population.</p>
+<p>mortality.</p>
+<p>mortality</p>
+<p>7,6617,356</p>
+<p>292</p>
+<p>1,235,000</p>
+<p>3.08</p>
+<p>161.20</p>
+<p>Bhavani</p>
+<p>381</p>
+<p>5.01</p>
+<p>525,000</p>
+<p>Nana *</p>
+<p>71-37</p>
+<p>4,828</p>
+<p>114</p>
+<p>2.01</p>
+<p>365,000</p>
+<p>Raste</p>
+<p>75.60</p>
+<p>1,268</p>
+<p>5.01</p>
+<p>76.76</p>
+<p>Nihal</p>
+<p>105,000</p>
+<p>129</p>
+<p>Somwar</p>
+<p>4,516</p>
+<p>2.08</p>
+<p>545,000</p>
+<p>120.68</p>
+<p>2,55813,534</p>
+<p>Mangalwar</p>
+<p>2.08</p>
+<p>485,000</p>
+<p>189.60</p>
+<p>8.03</p>
+<p>450</p>
+<p>575,000</p>
+<p>Kasba</p>
+<p>42.48</p>
+<p>10,674</p>
+<p>574</p>
+<p>5.04</p>
+<p>325,000</p>
+<p>30-44</p>
+<p>Rawiwar</p>
+<p>4,0785,237</p>
+<p>271</p>
+<p>6.06</p>
+<p>Ganesh</p>
+<p>155,000</p>
+<p>38.00</p>
+<p>172</p>
+<p>3.03</p>
+<p>195,000</p>
+<p>Vetal</p>
+<p>37.23</p>
+<p>3.01</p>
+<p>1,153</p>
+<p>568.08</p>
+<p>Ghorpade</p>
+<p>655,000</p>
+<p>2.09</p>
+<p>428,000</p>
+<p>5.425</p>
+<p>155</p>
+<p>75.34</p>
+<p>Ganj ....</p>
+<p>3.08</p>
+<p>Shukrawar ...</p>
+<p>16,359</p>
+<p>618</p>
+<p>955,000</p>
+<p>58.38</p>
+<p>&#36;6,720</p>
+<p>3.08</p>
+<p>253</p>
+<p>Budhwar</p>
+<p>185,000</p>
+<p>27.52</p>
+<p>2.01</p>
+<p>194</p>
+<p>9.132</p>
+<p>445,000</p>
+<p>Shanwar</p>
+<p>48.72</p>
+<p>2.05</p>
+<p>4,257</p>
+<p>105</p>
+<p>375,000</p>
+<p>Narayen</p>
+<p>88.09</p>
+<p>2.08</p>
+<p>225.40</p>
+<p>15,093</p>
+<p>284</p>
+<p>2,275,000</p>
+<p>Sadashiv</p>
+<p>3,334235</p>
+<p>1.06</p>
+<p>Bhamburde ...</p>
+<p>2,206,220</p>
+<p>661.73</p>
+<p>2,447,300</p>
+<p>2.06</p>
+<p>Gultekri</p>
+<p>10,414.04</p>
+<p>256</p>
+<p>3.01</p>
+<p>Included in Gang No.12</p>
+<p>Musafargang * The mortality from plague in Nana's Peth w3s large, and the parts where it occurred were densely populatedThe 71.37 square yards per head includes much land consisting of open fields. +Although the mortality is shown as small for no apparent reason, there was much plague here. # Consisted of better class native population.</p>
+<p>The term " bubonic fever " is misleading and unnecessary, and the nomenclature should be confined to the term "Plague." The name of "Bubonic Plague" has been taken from the appearances of the local symptoms, as the enlargement of the lymphatic glands are an objective feature; but many cases, especially amongst those of a septic type, show no visible glandular enlargement.</p>
+<p>Nature of the Disease.</p>
+<p>It is a disease essentially propagated by filth and insanitary surroundings depending on the presence of the pathogenic bacillus, which here finds the necessary pabulum for its increase, all the factors favourable for the growth of this species of micro-organism being present. From experience, it seems to me impossible that plague can exist, except under insanitary conditions, most especially overcrowding and ground-filth ; imported cases may occur anywhere, but with all the elements of cleanliness, light and ample individual cubic space, there is little or no chance of its ever becoming endemic. It is probable that recurrence of the disease may take place in India, but when plague firstreaches new areas it is unlikely to become endemic for more than two or three years.</p>
+<p>Fortunately for the human race, the plague bacillus is an organism of small virile power, that is, it is killed in comparatively weak antiseptic solutions, such as 1-1000 corrosive sublimate or a 5 per cent. carbolic acid solution, and it also probably readily succumbs to the attacks of other non-pathogenic bacilli, which are always present where the pabulum is abundant. Its mode of increase is, also, not one of spore formation, spores being even more tenacious of life than the parent cell, but by fission. Plague may be looked upon as essentially a house disease and in Asia more particularly a floor one, owing to the filthy mode of living of the ordinary Asiatic. Once having reached a favourable ground, the increase and multiplication is only limited by the extent and nature of the pabulum. Moist organic matter is favourable to its existence, but it is unable to withstand desiccation, and this with a moderate amount of heat up to 58-65° C. causes its complete annihilation in the course of a few hours.</p>
+<p>The causes that are favourable to the disease are conditions which invariably prevail in the quarters of the poor, viz., dirt, overcrowding with want of ventilation and light. Dirt seems most essential, for without it the bacillus dies of inanition.</p>
+<p>Want of ventilation and light are considerable factors in impeding that desiccation so inimical to the life of the germ. Inoculation seems undoubtedly the means by which infection takes place, whether through mucous membrane or by skin abrasion. There seems little doubt that the naked feet of the native predisposes to the risk of contracting the disease.</p>
+<p>This is too long a subject to fully discuss at present in all its clinical and pathological bearing.</p>
+<p>The effect of Density of Population on the Progress of the</p>
+<p>Disease in Poona.</p>
+<p>As might be supposed, the density of the population had considerable effect on the spread and progress of the disease in Poona. In the three districts of Nána, Ganesh and Rawiwár, which contain the greatest number of inhabitants per square yard, the incidence of the epidemic was most striking; in fact, the table of density and mortality of the various peths makes almost a sliding scale, which brings this point out very clearly</p>
+<p>Percentage mor-</p>
+<p>Square yardsper head.</p>
+<p>Total</p>
+<p>Peth.</p>
+<p>tality, December1896 to May 1897.</p>
+<p>population.</p>
+<p>10,674</p>
+<p>5.04 Rawiwár</p>
+<p>30.44</p>
+<p>38.00</p>
+<p>6.06 Ganesh</p>
+<p>4.078</p>
+<p>37.23</p>
+<p>8.03</p>
+<p>5,237 Nána</p>
+<p>The first case of plague occurred in Nihal Peth, which is also one of the dirtiest and which was also responsible for the last case up to the time of writing.</p>
+<p>Among the outskirts of the various Peths there was little plague, the houses here being far apart, among gardens and showing no overcrowding, whereas among the densely populated parts it was always noticeable how many houses showed the "plague mark." In the suburban limits there was very little plague, and it was seen that on the people fleeing the city and betaking themselves to the surrounding country encamping out in the fields, there was no increase of the plague among them; nor did the adjacent villages suffer much from the disease. The cases which they removed died there ; but the people themselves remained practically free from plague : neither did they seem to again introduce it on their return to the city. The effect of density on mortality may be accounted for by various influences which are the usual concomitants of overcrowding, viz., dirt and the want of ventilation.</p>
+<p>These three factors :--</p>
+<p>(a) Overcrowding,</p>
+<p>(b) Dirt,</p>
+<p>(c) Want of ventilation, have all direct bearing on the disease, and it is their combined influence which so much effects the malady.</p>
+<p>By overcrowding and want of sufficient ventilation, the vitality of the people occupying such insanitary houses, is considerably diminished and they fall easy victims on the attack of the disease.</p>
+<p>With diminished cubic space the contract and association of the occupants is greater than in dwellings of more liberal dimensions.</p>
+<p>Dirt, especially " floor filth " generally of the moist organic variety so largely found in the surroundings and interiors of eastern houses, offers the most favourable pabulum for the nourishment of the microbes.</p>
+<p>The cowdung floor, so commonly seen in Poona, should be abolished, were it possible, and all floors raised above the ground, allowing thus a free current of air beneath.</p>
+<p>Influence of Temperature.</p>
+<p>The climatic influence for its development and continuance are various.</p>
+<p>Although a hot moist climate, with a temperature from 75° F. to 90° F. is favourable for the development of the bacillus, as shown by experience and experiment, yet the domestic conditions under which the people live has probably much more influence. The domestic condition which influences the spread of plague is the herding together of large masses of people in badly ventilated houses, the want of light and sunshine, and the preparation of food in these confined spaces. An increase of the death-rate in an epidemic usually follows wet or cold weather, and the explanation is purely physical and not meteorological. These alterations in climate usually drive the people to seek the shelter of their houses where there is a far greater probability of their being infected with the disease.</p>
+<p>The accompanying chart * shows the relation of the temperature to the total mortality during the epidemic of plague in the City of Poona from December 27th, 1896, to May 20th, 1897.</p>
+<p>I am indebted to the Director of the Yerrowda Observatory for kindly supplying the daily maximum and minimum temperatures for that period.</p>
+<p>For convenience the means of five-day periods are adopted, and allowing for a probable five-days' incubation period the temperature curve starts one period previous to the mortality chart, to allow for five days effect of temperature.</p>
+<p>The mortality curve is traced in yellow, the temperature in blue.</p>
+<p>Up to the 2nd week in March, there is with rise in temperature a corresponding rise in the total mortality. From the 22nd to 26th March, with markedfall in temperature, there was a rise in the mortality. With the rise in tempera-ture after period (18) there is a steady fall which might, wi in temperature, have carried some weight as to the influence of a rise in heat, but for the fact that the operations conducted against the plague by aid of the military were started on March 13th, a few days after which their influence began to be felt, when a steady marked and permanent fall in the mortality curve set in. Up to now, June the 13th with fall in temperature, seven days of damp and rain, there has been no recrudescence.</p>
+<p>Temperature then, as far as fluctuation in a district shows, evidently has no relation to the disease.</p>
+<p>Conveyance of Infection by Animals.</p>
+<p>Certain species of animals are liable to infection by plague, the Rodentia more especially. Dead rats are undoubtedly a frequent concomitant of plague, and many look upon them as precursors of the disease ; this is, however, probably not so; but rats would naturally fall early victims, as they are inhabitants of the ground and also ground feeders. The presence of dead rats is a valuable indicator pointing to the infection of a locality. To what extent rats, mice, &amp;c., may act as conveyors of the disease is a moot question.</p>
+<p>The bacillus is found in all the organs of the rat's body, in which it is found in the human subject. It is possible that the infection is more acute in animals, as in rats and mice the characteristic bacillus is found a few days after infection on post mortem examination; whereas in the human subject you find rather more an involution form of the bacillus than the characteristic one.</p>
+<p>The excreta of infected rats have been found to contain the bacillus which would infect a dwelling-house and so convey the contagion to the inhabitants. The rats in Poona were not in excessive numbers, but many were found dead of plague as is mentioned in my Memorandum on Disinfection.<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">1</a></sup> May1897 YoM189711-15 May18976-10 May1897 April April April1897 1897 189716-20 21-25 26-30 April189711-15 April 118976-10 March March April A1897 1897 1897 1</p>
+<p>Drawn &amp; Lither Gov? Photozince Office, Pania 1998 Febry Febry Febry March March March March March 11897 1897 1897 1897 1897 1897 1897 1897 FebCY189710-14 Decr Janf? Janf? Janf? Janf? Janf? Janf? Janf? Janf? sit-</p>
+<p>1897</p>
+<p>POONA JUNE Periods faximum Minimum Temperature5 Day PeriodsMeans</p>
+<p>64.7</p>
+<p>60.09</p>
+<p>54.2</p>
+<p>60.09</p>
+<p>58.6</p>
+<p>62.0</p>
+<p>69.7</p>
+<p>72.3</p>
+<p>72.8</p>
+<p>28.7</p>
+<p>6.85</p>
+<p>62.2</p>
+<p>58.9</p>
+<p>61.0</p>
+<p>57.8</p>
+<p>21.2</p>
+<p>71.4</p>
+<p>69.2</p>
+<p>71-1</p>
+<p>65.2</p>
+<p>60.2</p>
+<p>1.85</p>
+<p>6.19</p>
+<p>57.8</p>
+<p>9.11</p>
+<p>1.01</p>
+<p>87.1</p>
+<p>8.801</p>
+<p>105.8</p>
+<p>105.2</p>
+<p>104.5</p>
+<p>103.9</p>
+<p>5 601</p>
+<p>1.201</p>
+<p>102.0</p>
+<p>101-4</p>
+<p>8.001</p>
+<p>100.3</p>
+<p>2.96</p>
+<p>5.86</p>
+<p>97.2</p>
+<p>33.5</p>
+<p>93-492-1</p>
+<p>91.6</p>
+<p>90.3</p>
+<p>104.8</p>
+<p>103-1</p>
+<p>9-101</p>
+<p>97.9</p>
+<p>91.3</p>
+<p>89.5</p>
+<p>&#36; 1215.<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">2</a></sup></p>
+<p>As a rule the rats on being attacked come out of their holes and, after running around with staggering gait and roughened coat, die rapidly; they also die in their underground retreats, below floors or in drains, their rotting carcases being thus a fresh nucleus for infection.</p>
+<p>Flies have been credited with carrying the disease, and one observer has stated that the bacilli have been found on their wings and also in the intestines of mosquitos; yet it is a notorious fact that although nurses and attendants on plague cases have been freely bitten by mosquitos or approached by flies which have been feeding on plague patients, the percentage of plague amongst them has been very small.</p>
+<p>I believe that dogs and cats are exempt from the disease, and it is improbable that birds are ever attacked.</p>
+<p>Influence of Clothing and Other Fomites.</p>
+<p>The evidence of infection by clothes is conclusive. It is well known how an Asiatic will treasure up any old rags; and in Poona nearly every house contained a large collection of a most filthy kind, and in many cases mats and clothing, soiled by excreta from a plague patient, were found also to be treasured up, eventually to prove a source of further contagion. In every case all rags and also all clothes and bedding used by the sick were at once burnt. It is a well-recognised fact that infected old clothes and old rags are an important means of spreading the disease from town to town, as here the bacillus finds a suitable breeding ground. One of the essential points in combating the spread of the disease is the absolute disinfecting or better still the burning of the clothes worn by the affected person, and the prohibition of exportation of rags, hides and other articles in which the bacilli can find a favourable nidus from the infected areas.</p>
+<p>No pronounced opinion can be given as to the effect of clothing on the susceptibility to the disease, but the immunity enjoyed by Europeans is remarkable; in this case other influences, such as better attention to hygiene, environment, food, &amp;c., may affect the result. There can be little question that a naked state of the feet and limbs must largely increase the danger of infection by inoculation.</p>
+<p>The Period of Incubation.</p>
+<p>To determine the period of incubation in any disease is always one of extreme difficulty, as there are so many points in any case open to question, and it is rarely that the time can be decided upon to a certainty. There is, however, no reason from experience in the recent epidemic of plague in Poona to alter what has already been decided upon as the period of incubation in plague, namely, from 2 to 10 days.</p>
+<p>From the 3rd to the 5th day is probably the period in which the greatest number of cases show the typical signs of the disease. The limit has usually been put down at 10 days, and for all practical purposes, such as quarantine and segregation, this is a reasonable and safe limit. An unmistakable case of incubation, however, is quoted by Wilm, the disease showing itself 15 days after the patient had been committed to a prison, which was free of the disease and without likelihood of any outside infection. Such a lengthened period of incubation must, however, be looked upon as extremely rare.</p>
+<p>From experience gained in the Government Segregation Camp, where over 3,400 people passed through, who had been exposed to infection, the period of 10 days segregation was found to be sufficient. One case occurred on the 11th day on discharge and two on the 10th. These cases cannot be looked upon as forming a period of incubation, as there still remains the possibility of infection having taken place in the camp, although every possible precaution, such as the immediate disinfection of all clothing, bedding, &amp;c., vacation and disinfection of the infected hut, and isolation of the cases and members of their families as they occurred, was always strictly observed; the following case, as having some bearing on the period of incubation, may be quoted :-- в 1215-2</p>
+<p>A shop, where rats presumably dead of plague were found, was closed for a day or so as being infected by plague. It was then opened, the floors dug up and the interior whitewashed. One of the workmen, a youth of 15 years, who had assisted in scrubbing walls and removing the floor, became ill, exactly four days after leaving the shop, and on the fifth was admitted to the plague hospital with a well-marked axillary bubo and other symptoms of plague. After this the shop was again closed and again was limewashed and scrubbed down; another workman, who previously had been quite well, became ill with plague four days after finishing his share of the work,developed a femoral bubo, and died in 36 hours. Here, then, was alsoevidence of direct inoculation from an infected house—in one case an axillary bubo, where the lad had been engaged in "scrubbing tables " as he said, a possible direct inoculation through the hand, and in the other case a femoral bubo, a possible inoculation through the bare feet.</p>
+<p>Cases of plague occurring during segregation cannot be taken to show the period of inoculation individually, but from them only a general idea can be gained. In the Government Segregation Camp of Poona, most cases were found on thefourth day of detention, 9 out of 41, the third and sixth came next with 6 each, and five occurred on the second day. There are possibilities of incurring the disease in the best conducted camp ; and again in cases occurring in the earlier days, it is impossible to say how long they had been incubating previous to their admission to camp. It does not follow that other members of a family are attacked from the occurrence of the case nor that the disease was taken from it. Those segregated were as far as possible taken to camp at once, but frequently for potent reasons this was delayed, and although one can say that so many days have elapsed from admission into camp or from the date of a case occurring in their homes, yet one can only with difficulty reach an accurate period of incubation, not being able to follow the movements of the people previously.</p>
+<p>The Medical Inspection of the Dead.</p>
+<p>The value of this system cannot be over-estimated, as by this means the carliest intimation is conveyed as to :--</p>
+<p>(a) The infection of a town.</p>
+<p>(b) The re-infection of a previously infected town.</p>
+<p>(c) The actual number of plague cases in an infected district.</p>
+<p>It also enables the immediate disinfection of the house where the case occurred and the segregation of the inmates.</p>
+<p>This system was commenced in Poona immediately the Search Parties ceased their work, when the disease had almost been stamped out, and it is at this period that the system is so specially valuable, as the information which theSearch Parties conveyed would be no longer forthcoming. The system hasworked most admirably in Poona and with no opposition from the people. Wh from any cause an objection to the examination was made, the death was considered as due to plague and the house disinfected and occupants segregated.</p>
+<p>With regard to the recognition of a plague corpse, anyone who has had much experience among plague would have little difficulty from the general appearance combined with a diagnosis by exclusion.</p>
+<p>Those having a bubo developed externally present no difficulty at the present time in Pcona; those reported as having died from pneumonia must be treated with suspicion and carefully inquired into, as these cases are frequently plague. Abortion and premature labour must also be looked upon with misgiving, and while dealing with this an exemplification may be instanced.</p>
+<p>A child was certified by a Native medical man as having died from natural causes at birth and that the mother was ill but free from plague; regarding this with suspicion, I vi-ited the case and found the mother, a girl of about 17 or 18 years, with all the signs of a septic disease with high temperature; the child born was one of about six months. As she was too ill to move she was left in the house, where previously a plague case had occurred, and died in the evening. On examining the corpse later, I found a femoral bubo had developed and all the symptoms of the septic form of plague.</p>
+<p>The signs of death from plague which may be looked for, are :---</p>
+<p>1stly-The presence of a bubo which after death remains; a favourite trick of relatives was to place the body on the side of the bubo, or to leave the head over in the case of a cervical bubo, or to place the arm tightly to the side in an axillary one and allow the body thus to stiffen in order to hide them.</p>
+<p>2ndly-Hæmorrhages from the stomach, intestine or nose; the presence of petechiæ and extravasations of blood beneath the skin.</p>
+<p>3rdly-Sordes on the lips and teeth; and the state of the tongue, which after rigor mortis has set in cannot be examined.</p>
+<p>4thly-A rise or continuance of temperature above the normal after death. In one marked case, of a woman who had been dead for 23 hours and who had a well-developed bubo, the temperature in the axilla registered</p>
+<p>104'2° F.</p>
+<p>5thly-The surroundings of the body should be carefully observed for evidences of hæmorrhages, pneumonic sputa and other discharges.</p>
+<p>6thly-Hypostasis or post mortem staining starts early and is generally excessive ; also swelling of the features is of frequent occurrence.</p>
+<p>To carry out this inspection efficiently, it is necessary to have a segregation party ready to segregate, where it is necessary, in order to avoid the further spread of the disease.</p>
+<p>Type of the Disease in Poona.</p>
+<p>I am inclined to believe that the type of the epidemic in Poona was not of so virulent a nature as in Hongkong in 1894, although it was responsible for a large number of deaths. According to my own observations the chief type of the disease in Poona was the bubonic, that is, those showing glandular enlargement. The glands most affected being either the oblique or vertical chain in the groin; perhaps the inguinal were more affected in women and the femoral in men. Enlargement of other sets of glands, such as the axillary and cervical, were frequent also in the parotid.</p>
+<p>Three cases of double sets of glands being affected came under my notice, two where the poplitial gland below the knee was affected and suppurated with cusumy lymphangitis of the thigh extending to the femoral glands. The third case where the gland at the elbow was primarily affected by a typical bubo with rapid extension to the axillary glands of the same side.</p>
+<p>It seems probable that these bubonic cases are much less dangerous in point of contagion and can be approached with more or less safety, whereas the septic type of the disease, namely, cases in which the bacillus is freely found in the blood, is highly dangerous to those in the immediate vicinity.</p>
+<p>At the commencement of the Poona epidemic, there was a fair proportion of these septic cases, characterised by hæmorrhages from the stomach, lungsand intestines, and a peculiar form of pneumonia, accompanied by diarrhœa, meningitis, delirium and other nervous symptoms.</p>
+<p>The petechial form of the disease, the one which led in former times to the name of the "Black Death," was extremely rare. One case in the Mahomedan hospital with what was termed "necrotic disease or ulceration" bore, I think, no relation to the disease, as this condition must have existed a long time previous to the attack of plague. The septic form of the disease is very fatal, death coming about by the sheer virulence of the bacillary poison or by consequent heart failure, pneumonic hæmorrhage, exhausting diarrhœa or meningitis.</p>
+<p>Most of the cases I examined with inguinal or femoral bubo had no enlarged glands caused by old standing diseases, such as syphilis. It is a point worthy of inquiry whether old standing inflammation of the lymphatic glands such as syphilis would lead to the bubonic or septic type of plague.</p>
+<p>Syphilis and plague may be concomitant, that is, a man with syphilis may also be attacked by plague; also it seems possible that small-pox and plague may co-exist.</p>
+<p>Nervous complaints very commonly followed cases convalescent from plague. Insanity, general paralysis, also local paralysis, were observed.</p>
+<p>Local paralysis was chiefly confined to a certain group of muscles such as the laryngeal causing aphonia or else attacked the palatial, sometimes also the lingual. One interesting case occurred in the Mahomedan hospital, which showed well-marked aphasia. A girl aged 25 was admitted with high fever 104° F. to 105° F., femoral bubo and much frontal headache. Four days after the fever had abated and seven days after admission to hospital, she suddenly lost speech, being unable at first to form any words. Her intellect remained fairly clear, but her memory was defective, but she indicated she understood what was said to her. On careful examination there seemed to be no paralysis of any muscles of phonation, palatial or laryngeal; ultimately her speech returned, but remained of a hesitating type. In another case, hamiplegic in type, a man, whose attack of plague was accompanied by much vomiting and high fever, on fall of temperature suddenly lost power of speech. Here the tongue and uvula were deviated to the right and the reflexes were exaggerated. He gradually regained powerof speech, but his words were husky, indistinct, hesitating, with difficulty in phonation. He was constantly frowning and remained for various periods in an apathetic state, but understood fairly well what was said to him.</p>
+<p>Spastic paralysis was observed, but the former history was doubtful.</p>
+<p>Hysteria certainly was developed, but this was probably consequent upon the great weakness and depression, which is felt during convalescence and in many cases was due to the want of judicious administration of stimulants.</p>
+<p>A large proportion of cases die of heart failure, and it is of importance to note that this heart failure is not one of cardiac degeneration ; on post mortem examination we find little or no fatty degeneration or infiltration of the cardiac muscular fibre, and there is rarely any marked increase in size. In one case of a child who ultimately died, there was marked dilation of the right side of the heart, but there was also pleurisy present.</p>
+<p>The heart failure seems to be one of central origin, and indeed this is quite compatible with the marked nervous symptoms which accompany the disease; and which point to plague being a disease of septic intoxication with poisoning of all the cerebral centres, the result of the bacillary action.</p>
+<p>Luckily in Poona the European population was singularly exempt from the disease; but it is possible that the conditions under which Europeans live in Poona is accountable to a large extent for their freedom.</p>
+<p>There is comparatively little or no contact with native surroundings, with the exception of servants' quarters attached to bungalows where, indeed, some cases did occur. Where every attention is paid to cleanliness and sanitation, there is little risk to Europeans, when not brought into actual contact with the disease. Of the three Europeans attacked, one was a medical man employed on plague duty, the other a reporter of a newspaper, whose duty required his attendance inthe city when the plague was raging. Both were bubonic and both luckily having mild attacks recovered. The third was a visitor from Bombay.</p>
+<p>Pregnant women invariably aborted with death of the foctus which was followed in all cases by death of the mother.</p>
+<p>Segregation. The value of this measure in all epidemics of infectious disease is very evi-dent, but in the outbreak of plague in Poona these measures were probably more rigorously and efficiently carried out than in any other epidemic of which</p>
+<p>The measures were carried out with military exactness and under medical supervision.</p>
+<p>On the absolute necessity of the isolation of the sick in this disease, as in a l other infectious diseases, it is unnecessary to dilate, but the segregation of the probably infected, as carried out in Poona, is to a large extent a novelty ; it may be interesting to describe more fully the measures adopted and the effects of this procedure on the epidemic.</p>
+<p>The persons segregated were those occupying the house from which the infected patient was removed ; they were in fact treated as " suspects."</p>
+<p>A very essential feature of the segregation was the thorough disinfection of all clothing of those segregated, and to this process is undoubtedly due the smallness of the number who were subsequently removed to hospital, suffering from the disease.</p>
+<p>The daily inspection of those segregated is also most valuable as insuring the prompt removal of the infected to hospital and so preventing them from becoming fresh plague centres.</p>
+<p>The word segregation means to separate, and as applied to Epidemiology is taken to be the separation of those who have become liable to infection by being in contact either with :--</p>
+<p>(A) Those who have the disease developed.</p>
+<p>(B) Those who have the disease incubating.</p>
+<p>(C) Infected houses and environments of the disease.</p>
+<p>As applied to a disease, with such rapid tendency to propagate, as plague, the importance of segregation cannot be over-estimated. Not only has infection from the proximity of those suffering from the disease to be guarded against, but more especially infection from the infected houses.</p>
+<p>The advantages obtained by segregating those thus exposed to the risk of plague are :--</p>
+<p>1stly-That those, in whom the disease may be incubating, are, on the appearance of the disease, immediately transferred to hospital, saving further risk of infection.</p>
+<p>2ndly-The removal of the inhabitants of an infected house gives time for thorough disinfection, and the germs in such infected houses have time to die under desiccation.</p>
+<p>Srdly-Even though the people segregated may not be liable to plague themselves, yet they may be the means of disseminating the disease through their clothes. These latter are disinfected on arrival in camp.</p>
+<p>Active operations for the suppression of the epidemic in Poona may be said to have commenced on the 12th of March 1897. The disease first appeared in the city about the middle of December 1896 and previous to the military operations the task of coping with it was entrusted to the Local Native Municipality. Towards the beginning of February, Surgeon-Captain Lloyd Jones, I.M.S., was sent to Poona, and he instituted a limited system of disinfection and a personal search for plague-stricken people; segregation of course he found impossible to enforce and none was attempted. His individual efforts, though marked with the greatest personal energy, were useless in face of the strong native prejudice against official interference, and the passive indifference of the Native Municipality, and the epidemic continued to spread with increasing rapidity.</p>
+<p>On February 5th, a Plague Hospital was opened at Sangum and a few patients were persuaded to voluntarily trust themselves to treatment, whilst a certain number more were forcibly removed there.</p>
+<p>The majority of people, however, attacked at this stage of the epidemic were secreted by their relations and died in their own houses. In the first week B 1215-3 in March the mortality in the city, which was then half deserted, had risen to 431 against 70, the normal for that time of year, with a full population. These figures would show that the rate of mortality in Poona at this period was twice as great in proportion to the normal population as it was in Bombay, at the height of the epidemic in this latter city.</p>
+<p>At this stage the Government of Bombay decided to entrust the suppression of the disease to an European Committee consisting of three members-one Civilian, one Military and one Medical, and at the same time they placed at their disposal 900 Volunteers from the troops of the Poona Garrison. These troops marched out of the Cantonment on the 12th of March and commenced operations the following day.</p>
+<p>During the first week of the operations segregation was only attempted on a limited scale, as it was at first thought impossible to deal with every infected house in this manner and only the occupants of houses in which cases were found by the Military were removed whilst the remainder of the cases, viz., those found by Municipal Agency and those found by the Police were not so treated.</p>
+<p>The work of removing the inmates was entrusted to the Native Infantry, and after the first week a scheme was propounded and approved of by the Committee whereby the sepoys were divided up and the inhabitants of every infected house removed.</p>
+<p>Eight sepoys were allotted to each search party whilst the remainder were employed in the removal of inhabitants from other parts of the town.</p>
+<p>This scheme was found to work satisfactorily, and by the end of March the average daily population of the Government Segregation Camp was close on 600.</p>
+<p>The duties of the men employed with the search parties were simply to remove the inmates of any house in which a case was found. The method adopted for the remainder of the city was briefly this: (a) daily list was furnished to the Officer in charge of the Native troops, Lieutenant Owen Lewis, who wasaccompanied by a Native guide. The various houses marked were visited; on arrival at a house, it was surrounded by the soldiers and every one on the premises removed to the Segregation Camp.</p>
+<p>The occupants were allowed half an hour to collect their bedding, cooking utensils, and a change of clothing, and one was left in charge to look after the house. The employment of the hard-and-fast rule that every one actually on the premises should be removed was found to be the only way of avoiding the numerous complaints and excuses that would otherwise have invariably been offered.</p>
+<p>As soon as the people understood this, but very few complaints were made, and as a proof of the excellence of this system during the whole course of the epidemic, only one man was found to have been removed without apparent justification and this man was set free.</p>
+<p>After the troops had been engaged in the city about a month the work of segregation became more difficult, as it was found that the inhabitants cleared out of the infected houses during the hours it was known the troops were out, and it became necessary to adopt new methods.</p>
+<p>Two or three times a week a party of sepoys, under Lieutenant Owen Lewis, visited the city about 10 o'clock at night and those infected houses in which traces of occupation but no occupants had previously been found were searched, and any one found there removed.</p>
+<p>A large majority of the people sent to the Segregation Camp were found in this manner, who otherwise would never have been discovered.</p>
+<p>The arrangements for the housing of the people in the camp during the period of segregation was as follows :-</p>
+<p>An area of ground, nine acres in extent, was rented at a convenient distance from the city, and 60 grass huts separate from one another were erected in lines in order that, on a case of plague occurring in any of them during occupation, it could be easily vacated and disinfected without greatly disturbing the regime of the camp. Each line and every hut was numbered for convenience and the newest arrivals in camp were, for obvious reasons, placed in those huts which had been longest vacant.</p>
+<p>The entrance and all exits were guarded by sentries, composed of Native</p>
+<p>Infantry, who were encamped in the Segregation Camp itself under the charge of a Native Officer.</p>
+<p>No one, except those having direct business in the camp, was allowed to enter without a pass, granted by the Medical Officer in charge. In order that those segregated might make their wants known to their friends, a barrier was erected at the entrance where they could hold converse with those outside and arrange any matters of domestic importance.</p>
+<p>A party of six European soldiers, under a Non-Commissioned Officer.</p>
+<p>attended daily to carry out the disinfection of all clothing and bedding on arrival; and to accomplish this a disinfecting shed, containing the necessary cauldrons and disinfectants, was erected in the camp near the entrance, with a drying ground in its vicinity.</p>
+<p>The method of disinfecting was as follows :--</p>
+<p>On arrival of the people their changes of clothing, bedding, &amp;c., were taken and at once disinfected by boiling for 15 minutes and then dried in the sun; those articles which could not be boiled were disinfected with perchloride of mercury solution 1-1,000 or 5% solution of carbolic acid.</p>
+<p>On return of the changes of clothing, the clothing worn by them was also similarly disinfected and they were also required to take a carbolic bath.Any hut in which a case of plague occurred was at once vacated, disinfected with corrosive sublimate, the floor removed, and allowed to remain vacant</p>
+<p>10 days if possible. The people were in no way ever put to any inconvenience by this.</p>
+<p>The water-supply was obtained from a well adjacent, and the latrine accommodation was ample and was inspected daily, the excreta being treated with chloride of lime.</p>
+<p>Three Banyas' shops were set up in the camp, where the people could buy good food at bazár prices ; there was also a milkman and vegetable seller.</p>
+<p>Every person below the class of clerk was allowed 2 annas a day, and money and blankets, &amp;c., were given from Mrs. Duncan's fund to the sick and needy.</p>
+<p>The people in camp never made any complaints to me, and many were loath to leave and frequent applications for entrance were submitted. It was interesting to note the great improvement in health and cleanliness of the people after their 10 days' sojourn in the camp.</p>
+<p>The Hospital Assistant at the camp inspected the people every morning and night.</p>
+<p>The Medical Officer in charge also saw daily every person in camp, numbering sometimes 700, and carefully inspected those for discharge. Any doubtful cases were detained under observation in a hospital in the camp. In this way many of the cases were found.</p>
+<p>Statistics.</p>
+<p>From March 12th to June 12th, 3,461 people were admitted to the camp. Among these, occurred 41 cases and 7 deaths from plague.</p>
+<p>The subjoined tables will be of interest as throwing some light on the muchdebated question of the period of incubation, but must be for this object received with reserve :-</p>
+<p>CASES OF PLAGUE IN THE SEGREGATION CAMP. *</p>
+<p>Day of Segregation on which the disease appeared.</p>
+<p>11th, 12th.</p>
+<p>Day.</p>
+<p>10th.</p>
+<p>Total.</p>
+<p>2nd.</p>
+<p>3rd.</p>
+<p>9th.</p>
+<p>Sth.</p>
+<p>4th.</p>
+<p>5th.</p>
+<p>6th.</p>
+<p>7th. Number of cases<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">3</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">4</a></sup></p>
+<p>Day of Segregation on which the death occurred.</p>
+<p>Day.</p>
+<p>1st.</p>
+<p>2nd.</p>
+<p>3rd.</p>
+<p>4th.</p>
+<p>5th.</p>
+<p>6th.</p>
+<p>Total. Number of deaths ....</p>
+<p>It will be seen that 50 per cent, of the cases occurred on the 3rd, 4th and 5th day of segregation.</p>
+<p>Lieutenant F. Owen Lewis, in whose hands under my supervision the work of segregating the probably infected inmates of houses fell, carried out this duty with the utmost zeal and discretion. Without him, and the assistance rendered by the sepoys under his command, the work in connection with my inspection of. the dead would have been difficult indeed.</p>
+<p>In conclusion, it may be allowed that the measures adopted in Poona to suppress the plague have been eminently successful; for although more than a month has elapsed since the withdrawal of the troops, there has been practically little or no plague, and since the 16th of June, when an imported case was discovered, no further cases have occurred in spite of a varied condition of climate.</p>
+<p>It is impossible to over-estimate the value of the work performed by the troops and without their aid, aid that could only be rendered by a disciplined body of men, with a keen sense of their duty, unapproachable by bribes anduntiring in their efforts, no success could have been attained. Every officer andman engaged in the operations performed his duties with unceasing circumstances. Mr. M. K. Kumthekar, the Municipal Secretary, was always of the greatest assistance and rendered valuable aid in matters relating to the Segregation Camp and the work now in progress, viz., the examination of the dead in Poona.</p>
+<p>Dr. Benjamin Soloman, who worked with me before the search parties were introduced, has given the greatest assistance both then and while working under the Plague Committee. A large proportion of the cases of plague discovered were due to his unceasing efforts and vigilance. Dr. Anant Bhawanishankar has also shown considerable zeal and given able assistance in assisting to carry out the work of inspecting the dead on the withdrawal of the search parties.</p>
+<p>W. W. O. BEVERIDGE, M.B.,</p>
+<p>Surgeon-Captain, A. M. S.</p>
+<p>1963<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">5</a></sup><sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">6</a></sup></p>
+<p>200</p>
+<p>. Set 1</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0141.jpg" alt="Page 141 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 141.</strong> Page 141 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0150.jpg" alt="Page 150 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 150.</strong> Page 150 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0151.jpg" alt="Page 151 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 151.</strong> Page 151 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0152.jpg" alt="Page 152 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 152.</strong> Page 152 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0153.jpg" alt="Page 153 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 153.</strong> Page 153 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 136–153 of the <a href="https://wellcomecollection.org/works/dqbjy5ud">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p139-1">
+<p>However slight the probability of the spread of the disease by this mode of infection, it is certainly desirable to kill all rats possible and to burn the bodies of the dead ones.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>A - Statement Statement er et il begins fikar en etke dir kin ef instanden sign&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>Including Mahomedan Segregation Camp.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>Mentioned under incubation.&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>1 1 K</p>
+<p>1.00&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>100 B</p>
+<p>181&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="memorandum-on-the-system-of-carrying-out-disinfection.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Memorandum on the System of carrying out Disinfection during the recent Poona Plague Committee.
+</div>
+</div>
+</a>
+<a href="../lib-b21954215-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
