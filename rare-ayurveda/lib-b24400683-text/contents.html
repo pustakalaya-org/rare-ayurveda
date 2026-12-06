@@ -1,0 +1,790 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b24400683-text/contents.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="appendix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>CONTENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#chapter-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Banting in India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="banting-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. 'BANTING' IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="contents.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#chapter-i" class="md-nav__link">
+<span class="md-ellipsis">
+CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#chapter-i" class="md-nav__link">
+<span class="md-ellipsis">
+CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h1>
+<h2 id="chapter-i">CHAPTER I<a class="headerlink" href="#chapter-i" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 12–12 of the <a href="https://wellcomecollection.org/works/tu7aad5q">original scan</a>.</em></p>
+<h2 id="contents_1">CONTENTS<a class="headerlink" href="#contents_1" title="Permanent link">&para;</a></h2>
+<p>Nature's food - Things in general in the nineteenth century -</p>
+<p>Effeminacy - The esthete creature - Artificial foods -</p>
+<p>Have they caused any race degeneration ? - Some arguments against the use of Swiss milk - Manhood - Amount of food required - Training - Training diet at Oxford - At Cambridge - King the prize-fighter's diet - Dr. Fordyce's diet -</p>
+<p>Some remarks on prison-diets in England and India ...</p>
+<p>CHAPTER II. Weight in health - Obesity - Symptoms - Potbelly - Dyspnœa</p>
+<p>- Fat men - Lambert, Bright, Palmer - Summary of symptoms - Mr. Banting tells his story - Professor Ebstein's views on the use of fat - The colorific power of fat - Carbo-hydrates - Paté de foie gras - Amyloid degeneration of liver — Principles of diet for cure of obesity — Shown in tables - Professor Ebstein's diet - Mr. Banting's diet -</p>
+<p>The author's modified diet - Advice to the corpulent when adopting any diet - Cuca</p>
+<p>CHAPTER III. Old age - Its approach - Diet of - Diets adopted by individual old men - Married men live longer than bachelors - Diet for the diabetic - Diet advised at siege of Paris - The cheapest foods<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup> 1. 16 Contraction of the second second and the second of the local states of the and the second second second second</p>
+<p>A CARL SHALL SHALL SHALL</p>
+<p>CHAPTER L NATURE has ordained, that, from birth to the age of seven or ten months, a child should be nursed by its mother. Our forefathers, and most Englishmen up to the end of the eighteenth or first half of the nineteenth century, were, probably, nurtured in this natural way. In the latter half of the present century, the rapid strides of civilization and forced education have altered a great deal of the former simplicity of English men and women. The school-master is abroad in every corner of the land, and the beautiful rusticity of country-life is being materially altered. Books of every kind and description, whether good or bad, can be purchased for a small sum. New religious sects are springing up every day, while atheism, and as a necessary result, immorality, have, hand in hand, made rapid strides. The steam-engine has supplanted the coach. Our steamers carry us with swiftness to every corner of the globe. Our intercourse with foreign nations and our adoption of foreign ideas is much greater than before. Our soldiers must be set up, our army reformed, according to the ethics of a foreign nation, whose country is not equal to a twentieth part of the dominions where the British flag flies. So gentle and good have we become, under such influences, that, as many think, the result of moral cowardice, flogging is considered now unnecessary in our army and navy. Effeminacy, unmanliness, and perhaps unwomanliness are represented by the Esthete and Estheticism.</p>
+<p>Surely, every honest Briton must feel shamed at the following description given by Max O'Rell of certain Englishmen :---</p>
+<p>"The female esthete wore her hair cropped, and her dress was of sombre tint, and fifteenth century design. The male esthete, on the contrary, let his locks grow long, and looked at a glimpse as if he wore a chignon. The manners of the sexes were similar; the same limpness, the same gait, the same play of features. The upper part of the face had to be raised, so as to round the eyes and make the eyebrows disappear under the hair, while the lower jaw was allowed to droop. The ideal to aim at was the expression of a gasping carp. A long sigh was drawn between each syllable; consonants were pronounced as indistinctly as possible, and vowels were lengthened into long diphthongs. Stare as hard as you can, stick an eyeglass in your eye, put an ounce of treacle in your mouth, now look at yourself in the looking-glass, and try to speak. You will see an esthete." Effeminacy may be laughed at, but it should be looked upon as a deadly crime; for, if ancient history is written for our learning, we find in it that effeminacy is associated with those crimes which have caused the everlasting downfall of nations. The masher has followed after the esthete. One is inclined to ask oneself: Is it possible that the Englishman has altered, or that the sturdiness and doggedness of a race has in any degree been influenced by external and foreign influences? Can the mothers of Englishmen have degenerated? It would, indeed, be terrible to think so, for, surely, England's supremacy is due, in a great degree, to the influence, training, example, and lastly, but not leastly, to the very food our own mothers have given us.</p>
+<p>But to return to our starting point, that an infant should be fed by its own mother. Statistics have proved that nothing can adequately replace this natural food. The infant, says Dr. West, whose mother refuses to perform towards it a mother's part, or who, by accident, disease, or death, is deprived of the food that nature destined for it, too often languishes and dies. If as a result of choice or necessity, either because she will not, or cannot, the mother's part fails to be fulfilled, then the milk of another woman should be supplied. Failing this, up to a certain limit, ass' milk is the best substitute. Then comes cow's milk, which is most commonly used. It, however, requires free dilution, as much as three to four of water to one of milk, for a new born infant to commence with, gradually increasing the strength with the age. The milk of the ewe and the goat contain more solid constituents than either that of the cow or the ass .- Vide Appendix, Table I.</p>
+<p>If then the infant, deprived of its natural food, thrives, as it may, provided that the milk is properly mixed, diluted, sweetened, and warmed, it should entirely continue this food up to the end of the seventh month, taking two to three pints daily. After seven months, five teeth or more having been now developed, and more saliva secreted, and up to twenty, farinaceous matters may be mixed, in gradually increasing quantities, in the milk, but they should be well cooked by first baking them, and then thoroughly dissolving them by boiling. After this age, and up to the third year, the quantity of well cooked farinaceous matter may be still further increased and given as puddings with a little egg. Bread and butter may also be eaten ; and towards the end of the time, the child will digest well-boiled potato with a little gravy of meat. From the third to the fifth year, a little meat may also be given; and at the end of the ninth year, it may partake of the usual food of the family; but ALL ALONG, it should make use of a large proportion of milk in the various forms of bread and milk, or milk-puddings with eggs. About the tenth year, a child will require about half as much food as a woman, and at the fourteenth year it will eat quite as much as a woman ; in fact, the proportion of food required by the child is much greater per pound weight of the body than by adults, because it has to form its tissues and build up its structures. So that, for its weight, the infant requires three times as much carbonaceous food and six times as much nitrogenous food as adult.</p>
+<p>Such is the diet which nature and science have constructed to rear a healthy man or woman, and such, as before stated, was the course pursued by our forefathers. Within the last few years, however, artificial foods, or substitutes for mother's milk, have been largely introduced; especially condensed milk, now made in immense quantities on the Continent, as well as in England and America. None of these preparations can, possibly, have exactly the same effect as the food provided by nature. How far the use of artificial food in infancy can affect, or perhaps has affected, the physique, or the physical qualities of a race, is a matter of grave consideration.*<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">2</a></sup></p>
+<p>Their introduction and use is largerly taken advantage of by many lazy and indifferent mothers, and there is little doubt that fewer mothers nourish their offspring than formerly. In London and many large towns, condensed milk is often to be preferred to poor and adulof an infant. I think the present system of rearing dry-nursed children the curse of this generation, and posterity will have to pay a bitter price for the indolence-if nothing worse-of the mothers of the present day, who, obeying the dictates of fashion, delegate to the nurse the duty that nature assigned to themselves. 'Can a woman forget her sucking child ?' asks the prophet. Alas! the answer is not far to seek, and the infant mortality of the present day supplies a melancholy answer. . . . .. Our duty as medical advisers is to teach mothers that dry-nursing is only another name for either killing their offspring, or being blessed, or rather cursed, with weakly rickety children; that develop, as they grow older, if they live long enough, tubercular disease and the other ills that follow in the train of early malnutrition. ..... Who was that Queen of France, I wonder, of whom it is said that so careful was she that her child should be suckled by herself alone, that, when in her absence a strange nurse had done so, she was not quiet till she had made the infant vomit it up? What an example to the present race of mothers ! . . .. If there is anything in these opinions of the ancients, and the children imbibe with the mother's milk a great love for the parent, it may be an inducement in many mothers, if it were known, to suckle their own offspring; and, if feeding, as is done in the present day, and has been done for the last twenty years to many of the rising generation, on cow's milk, gives to the infant the attribute of its foster mother, we need not go very far to seek for the origin of the 'Masher,' though we may deplore the fact that so many calves have been robbed of their due quantum of nourishment to aid in bringing him to his present state of perfection." terated cow's milk, as well as in those cases where the poor mother is herself unable to obtain sufficient nourishment to enrich her own supply. But it does not absolve the mother who can nurse her offspring, but who refuses to do so because her worldly pleasures and amusements must necessarily be curtailed.</p>
+<p>"This condensed milk contains about one-third of its weight of sugar.* It is on this account that, as a rule, it is so liked by children; yet it is an error to suppose that a given quantity, when dissolved in water, will yield new milk, or be as useful as new milk in feeding infants, and it should never be used as a substitute in such cases whenever new milk can be obtained." Dr. Edward Smith makes the following practical remarks on the fattening principle of this food :-- " If the object were to feed an animal for the market, it would be obtained by Swiss milk. But if to make infants into strong muscular men and women, the proportion of the ingredients of the milk which nature has provided must be supplied. As a food, the addition of nearly two ounces of sugar to a pint of cow's milk greatly lessens its nutritive value, and induces a starvation of muscleforming element. Thus, while in natural cow's milk,<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">3</a></sup> the proportion of flesh-forming to fat-forming component parts is one to twelve, in preserved milk it is not much more than one-half or about one to twenty.</p>
+<p>Dr. Daly, in 1872, in a paper to the "Lancet," asserts, that such milk causes an undue development of fat, leads infants to refuse food of a more simple flavour, and renders them less liable to resist disease. Its general effect, he considers, is, that infants thrive remarkably, and get much fatter, as a rule, upon it than even on the breast. To look at children thus nourished are extremely healthy; but that while they apparently thrive upon it, their vitality is below par to a very dangerous degree. Dr. Daly's extended experience of eighteen months' careful watching showed that the prostration of children fed on this milk, suffering from measles, whooping cough, bronchitis, and especially diarrhœa, was out of all proportion to the severity of the disease. He has seen many children sink of slight diarrhœa in a few hours, who were being brought up on condensed milk, the children being healthy to look at, and the diarrhœa such as usually gets well. He has invariably found children thus nourished most backward in walking, no doubt due to inferior nutrition. Thus, even in infancy, we may have an unhealthy and abnormal state of obesity produced by a too great consumption of the carbo-hydrates. These remarks should be borne in mind by anxious and observing mothers. I must now continue our story from infancy to manhood. The human frame has been built, and therefore, to maintain health, a more limited supply of food than formerly is required to support it. Were this curtailment more generally carried out, not only would obesity be less generally observed, but dyspepsia and its sequelæ would not claim half their victims. Dr. Abernethy used to say, that no person could be persuaded to pay due attention to his digestive organs until death, or the dread of death, was staring him on the face. Those persons who read this book, do so, probably, in the hope of relieving the sufferings induced on them by ignorance and gourmandising. It is to be hoped that its perusal may be of benefit to such, but how much more efficacious might its contents be to those who have not as yet become fat, or dyspeptic, but who are going on fast in this direction. One prevention is far better than twenty cures.</p>
+<p>Let me, first of all, point out the amount of food considered necessary to maintain health in men and women. After a vast number of experiments on diet, the minute composition of each article of food being well known, experts have drawn up tables of diet suited to varied degrees of bodily activity with the following results :-- (Letheby.)</p>
+<p>Daily diet</p>
+<p>Nitrogenous.</p>
+<p>Carbonaceous required for</p>
+<p>Flesh-forming.</p>
+<p>Straches. Fats.</p>
+<p>Idleness</p>
+<p>2.67</p>
+<p>19.61</p>
+<p>Ordinary labour</p>
+<p>29'24</p>
+<p>Active labour</p>
+<p>34'97</p>
+<p>Mean average</p>
+<p>4'34</p>
+<p>27'94</p>
+<p>Or a total of 32 ounces of food in a day.</p>
+<p>During the cotton famine in Lancashire and Cheshire, the daily amount of food barely sufficient to maintain life contained 23/4 ounces of nitrogenous and 191/4 ounces of carbonaceous matter. This is contained in 2 lbs. 4 oz. of bread. In military prisons, where short term prisoners are allowed an average diet of 24 ounces, they lose weight, and often show signs of decay. The average diet of farm labourers in the different parts of the United Kingdom is as follows :--</p>
+<p>Dry Nitrogenous Carbonacous, (Letheby).</p>
+<p>matter.</p>
+<p>Starch, Fats, etc.</p>
+<p>England</p>
+<p>3'18</p>
+<p>29'32</p>
+<p>32'40</p>
+<p>Wales</p>
+<p>4'12</p>
+<p>35'51</p>
+<p>39.63</p>
+<p>Scotland</p>
+<p>4.76</p>
+<p>36.30</p>
+<p>41.06</p>
+<p>Ireland</p>
+<p>4'94</p>
+<p>34'26</p>
+<p>39'20<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">4</a></sup></p>
+<p>Dr. Pavy, a great authority on such matters, however, considers that 42 ounces of mixed food is none too much for people engaged in physical laborious exercise.</p>
+<p>Dr. Parkes, another great authority, allows from 42 to 46 ounces for hard laborious work. He would, however, draw no hard and fast rule. A man soon learns to know how much is good for him ; where he fails, is, on not acting up to what he knows. He considers that, as a rule, all literary and sedentary men should be spare eaters; for though mental work requires food, it does not seem to require so much as strong muscular exertion.</p>
+<p>Having now shown the average amount which science considers to be necessary to maintain health, let us pass on to the special dietaries : 1st, of Training ; 2ndly, to the Banting diet and other diets necessary to reduce corpulence; 3rdly, diet to be adopted in old age; 4thly, the diet necessary for the diabetic. In doing so, the reader will observe that all bear a close relation to each other in points of composition, quantity, and regularity. Long before the special diet prescribed for Mr. Banting by his physician Harvey was brought to public notice, prize-fighters, jockeys, and athletes of every kind were in the habit of training by adopting a particular diet. Their food very much resembled that of Mr. Banting, flesh and flesh-forming products largely predominating; while the starchy products and hydro-carbons were allowed only in a moderate degree, with the exception of beer.</p>
+<p>"It may first be generally stated, that the object of training is to form muscular tissue, and at the same time to reduce the weight of the body. The object of the diet is, that muscular tissue may take the place of fat and water; while, by constant exercise, the endurance and strength of the muscular tissue be increased in quantity and quality. The skin becomes clear, smooth, fresh-coloured, and elastic. So much so, that no part of the body shows more effectually the result of training." Like everything else, training must not be overdone, for a man may so completely deprive his body of fat as to be unable to maintain prolonged exertion. In training, as in Banting, or in fact any change of life, moderation must be shown at first. The beginning and the ending of training must be gradual, lest, by a sudden retreat from a customary diet and a fixed mode of life, the seeds of disease may be sown. "Lean meat is the chief component of the training diet, and experience has shown, that it contributes, in a higher degree than other food, to the development of strength and energy. Carnivorous animals are, for example, not only stronger than herbivorous, but they are fiercer in their disposition, as if force were super-abundant. According to Liebeg, the German physiologist, it is the rich nitrogenous diet of Englishmen which is the source of their indomitable energy; for it is only necessary, says he, to compare the performances of German workmen, who consume bread and potatoes chiefly, with those of English and American workmen, who eat meat, in order to acquire a clear perception of the degree in which the magnitude, energy, and duration of the work done by the latter are augmented by the kind of food they live on. To this diet the same philosopher, on the same account, affirms that the English statesman at sixty is far superior to his German colleague in debate and in field sports."</p>
+<p>"The physiological effect of training is to cause an increased absorption of oxygen by the lungs, together with a more rapid oxidation or combustion of fat. This oxidation is further increased by the diminution of the starchy products of the diet. In training, as in Banting, the amount of fluid is limited. But this limit must not be excessive, for violent exercise necessarily involves a great loss of fluid."</p>
+<p>The following are the training diet adopted by the under-graduates of the Universities of Oxford and Cambridge when training for rowing. They are quoted from Dr. Pavy's work on food :--</p>
+<p>I. THE OXFORD SYSTEM:</p>
+<p>A day's training for the Summer Races.</p>
+<p>Rise about 7 A.M. A short walk or run.</p>
+<p>Breakfast, 8-30 A.M., of beef or mutton underdone. Bread, the crust only recommended, or dry toast, and tea as little as possible. Dinner, 2 P.M. Meat, much the same as at breakfast. Bread, and no vegetables (a rule, however, not always adhered to), with one pint of beer. About 5 P.M., a row twice over the course on the river, the speed being increased with the strength of the crew.</p>
+<p>Supper, 8-30 to 9 P.M. Cold meat and bread, with perhaps a jelly or watercresses, and one pint of beer. Bed at 10 P.M.</p>
+<p>A day's training for the Winter Races. Rise about 7-30 A.M. A short walk or run. Breakfast, 9 A.M. As at summer races. Luncheon, I P.M., of bread or a sandwich, and half a pint of beer. About 2 P.M., a row twice over the course. Dinner, 5 P.M., of meat, as for the summer races; bread, vegetables; rice-pudding or jelly, and half a pint of beer. It is particularly impressed on men in training, that as little liquid as possible is to be drunk, water being strictly forbidden. 2. THE CAMBRIDGE SYSTEM:</p>
+<p>A day's training for the Summer Races. Rise at 7 A.M. A run of 100 or 200 yards as fast as possible. Breakfast, 8-30 A.M. Beef and mutton underdone; dry toast; tea, two cups; or towards the end of training, a cup and a half only; and watercresses occasionally. Dinner, 2 P.M. Beef or mutton; bread; vegetables: potatoes, greens; and one pint of beer. Some Colleges allow baked apples, or jellies, or ricepuddings. Dessert : oranges, biscuits, or figs, with two glasses of wine.</p>
+<p>5-30 P.M. A row to the starting post and back.</p>
+<p>Supper, 8-30 or 9 P.M. Cold meat; bread; vegetables : lettuce or watercresses ; and one pint of beer. Bed at IO P.M.</p>
+<p>A day's training for the Winter Races.</p>
+<p>Rise at 7 A.M. Exercise as for the summer races.</p>
+<p>Breakfast, 8-30 A.M. Ditto ditto.</p>
+<p>Luncheon, I P.M. A little cold meat, bread, and half a pint of beer; or biscuit with a glass of sherry, perhaps the yolk of an egg in the sherry. 2 P.M. A row over the course and back. Dinner, 5 or 6 P.M. As for the summer races. Bed at IO P.M. The Cambridge training diet is certainly more liberal than that adopted at Oxford, and it is less likely to cause injury to the system. Theoretically, the amount of wine allowed for the light blues is not required, the amount of alchohol contained in the quart of beer being quite sufficient.* In both diets, according to the experience of Dr. Ebstein, alluded to fully further on, butter might be allowed, while a certain quantity of fat ought to be daily consumed with material advantage.</p>
+<p>The training is assisted by the equable and regular life adopted by the athlete, who retires early and rises early, and has to be moderate in all things.</p>
+<p>The diet of King, the celebrated prize-fighter, consisted of</p>
+<p>Breakfast.-Two lean mutton chops, dry toast or stale bread, one cup of tea without sugar.</p>
+<p>Dinner.-One pound to one pound and a half of beef<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup> or mutton, with toast or stale bread ; very little potato or other vegetables ; half a pint to a pint of old ale and a glass or two of sherry.</p>
+<p>Tea.-A single cup of tea without sugar, one egg, and dry toast. Supper.-Half a pint of oatmeal porridge, or half a pint of old ale. Dr. Letheby remarks :-- "The action of this diet is to produce only a short-lived state of effectiveness, for, carried a little beyond the appointed time, it leads to disease ; and even after such training, there is often, as in the case of Heenan the prize-fighter, terrible prostration of the system." Such are the chief diets adopted in close training. While on this subject, it may be interesting to hear the dietary (quoted by Letheby) adopted by Dr. Fordyce, the celebrated professor of chemistry in the last century, not with the view of advising its adoption by the reader, but rather as showing an example of the wonderful accommodating power of the stomach under disadvantageous circumstances. Dr. Fordyce, by studying the habits of carnivorous animals, and reflecting on the principles of chemistry and physiology, came to the conclusion, which many will consider most illogical, that a man requires but one meal in a day; and for more than twenty years his daily mode of dining was as follows :--</p>
+<p>At four o'clock in the afternoon he would present himself at "Dolly's" chophouse in London, and take his seat at the table reserved for him. Immediately on his arrival, the cook would place a pound and a half of rumpsteak upon the gridiron; and while it was cooking, the doctor would amuse himself with some such trifle, as half a boiled capon, or a plate of fish, and a glass or two of brandy; his regular allowance being a quarter of a pint. Then came the steak, with a full accompaniment of bread and potato, and it was always served with a tankard of ale. This was followed by a bottle of old port; and when dinner was finished, as it invariably was, in an hour and a half, he walked leisurely to his rooms in Essex street, where he delivered his lecture on chemistry. Whether this lecture was always lucidly expounded we are not informed, nor is the age given when this unique professor died, most probably from gout. With regard to the training diet, composed so largely of nitrogenous food, it should be carefully borne in mind, that health is maintained only so long as free exercise is taken. "This exercise is necessary for the absorption of the greater amount of oxygen required to help nature to throw off and eliminate the extra amount of special food. Without free exercise, the system, instead of improving, becomes clogged with injurious products, leading to the development of gout and gouty deposits in the different joints, together with an increase of solid matters in the wince and the deposit of sand and gravel." The subject of fixed diet gives me the opportunity of quoting Dr. Letheby's remarks on the effects of prison-diets in England, Scotland, and Ireland. He says, so much do those diets vary in extent, that they furnish an inducement for the commission of crime in certain districts rather than others, owing to the richness of the rations. In all cases the dietaries of prisons are so greatly in excess of the union, that in times of distress, they often offer encouragement to misdemeanour in order that the prison-diet may be reached in preference to the workhouse. Whereas the daily ration of the workhouse contains only 17 ounces of dry nutritious matter, that of the convict equals 22 ounces. These remarks apply in a degree to India, where prisoners who have been discharged constantly commit small crimes simply to obtain re-admission into an institution where they are well fed, well housed, and well clothed. With the exception of solitary confinement, to the ignorant masses of India, prison-life is made hardly objectionable enough. It is more than probable, that were the majority of small jails done away with, and short-term prisoners entirely employed in gangs on the public works of India, its railways, roads, and canals, that crime would be more successfully opposed, and that the State would be the gainer.</p>
+<p>CHAPTER II. Let us now pass towards the subject of obesity, commencing with a few remarks by Dr. Parkes on age and weight</p>
+<p>"At the age of 22 or 23, the body is almost as heavy as is natural to it, the average of young Englishman being from 9 to 12 stone, though many persons become a little heavier up to thirty years of age. "After thirty, a perfectly healthy man will change little in weight up to sixty. If in middle life he becomes fat, it shows one of three things : either he is eating or drinking too much, or he is less active in body and mind, or that some of his organs, especially his lungs, are beginning to act less perfectly. This everyone must have observed in the anæmic form of obesity.</p>
+<p>"A perfectly healthy man will, in the course of a year, often vary in weight from two to four pounds ; this is nothing, and is compensated for by corresponding changes afterwards. A man who weighs 101/2 to 11 stone at twenty-three, and increases 10 to 12lbs. by the time he is thirty, will often weigh 13 to 14 stone by the time he is forty or forty-five." Dr. Parkes does not consider this increase in weight a profoundly serious matter; that it depends upon fat being stored away, chiefly in the loose parts, where it most easily finds room, leaving the great vital organs untouched. The height of such an individual is, however, not given ; whereas Mr. Banting found this increase fatal to his existence. Vide Table IV, Appendix. "This increase shows that the outgoings and ingoings of the body are not in equilibrium; and that the constructive and destructive processes do not balance. The health is really not perfect, and sometimes the fat is deposited on organs, and, it may be in organs, the liver, or the heart, leading first to imperfect function, and then to graver changes. Besides, the mere accumulation of fat is sure to lessen bodily activity, and the change in the body caused by such activity." Dr. Parkes, in conclusion, advises every one to try and keep their weight fairly constant, and to lessen food, or increase work, if the body is getting heavier. Let me now pass on to the obese man whose obesity is associated with serious symptoms and derangements. These derangements depend partly on the injury to some vital organ, especially the heart and liver ; partly on the complications of other grave constitutional ailments. Dr. Ebstein shows that anæmia is always present in high degrees of obesity, and that gout and diabetes are the unpleasant, yet frequent, associates of corpulency. Hippocrates has already shown, and the popular voice still awards but a short life to the corpulent, who are, in truth, threatened with dangers on all sides. Dr. Ebstein considers them less capable of resisting the baneful influences around them, and when attacked by acute infectious diseases, that they rally less easily than those well nourished and equipped with a normal supply of fat. The earlier in life corpulency becomes highly developed, the fewer are the prospects of a prolonged existence; for once it gains a footing, the disease usually proceeds apace. The disease depends, to a certain extent, upon a weakness which lacks the strength to bear the privations imposed upon it by its constitution. If this lack of resolution to forego the so-called attractions of life exists, then the prognosis of a prolonged life cannot be held out.</p>
+<p>The disease obesity may be partial, or more or less complete. It may be chiefly confined to the omentum, causing enormous enlargement and the condition called Potbelly. The omentum has been known to weigh as much as thirty pounds. In complete obesity, fat is accumulated under the skin, especially the abdominal wall, causing the increase of those inches which are so annoying to the measurer. This is the first fat that disappears under diet. Fat is also deposited between the muscles, upon the heart, beneath the pericardium or bag holding the heart, in the mesentery and omentum, around the kidneys, under the breasts, as well as the nates. Beyond a certain point, the abnormal pressure of this fat impairs, to a greater or less extent, the action of the important organs it envelopes. The omental fat, potbelly, impedes the action of the diaphragm, the chief muscle used in breathing ; while any large quantity over the heart may materially impede its action. Both are exemplified by difficulty of breathing and palpitation ofthe heart. Experience shows that enormously fat people do not attain to old age. Daniel Lambert, who at one time weighed 52 stone, died suddenly in his 40th year Bright, an excise grocer, whose waistcoat was said to be big enough to enclose seven ordinary slim men, died at 29. Palmer, the Brompton landlord, who only weighed 25 stone, died at an early age. He came to London to see the huge Lambert, and the envy excited by his witnessing the greater size of his fellow countryman, is said to have hastened his death. Many people think that corpulency diminishes mental, as well as bodily, activity. Shakespeare has it</p>
+<p>"Fat paunches have lean pates, and dainty bits</p>
+<p>Make rich the ribs, but bankrupt quite the wits."</p>
+<p>To sum up then: There are necessarily disturbances in the organs of respiration, circulation, and digestion; the virile power is diminished, the blood is deficient in red corpuscles, and the resulting anæmia seems to rapidly increase the disease. By this decrease of red corpuscles, the number of oxygen conveyors is diminished, thereby rendering oxidation defective and deficient. All the results and miseries of obesity are practically and graphically described by one great sufferer, Mr. Banting. Few men had a more active life, mentally and bodily. Hereditary influence had nothing to do with his complaint. At the age of thirty, Mr. Banting began to grow fat. In spite of violent exercise, walking, riding, rowing, and the administration of lowering medicines, his weight increased. At the age of sixty he was 14 st. 6 lbs. Compared to his height, which was only 5 feet 3 inches, this weight was excessive. Making allowance for age, his proper weight should have been from 10 to 11 stone. In other words, he was three stone too heavy. Let Mr. Banting go on with his resulting sufferings. On account of his size, he could not stoop to tie his shoes, nor attend to the affairs humanity requires, without considerable pain, and suffering. His breathing became difficult after any exertion, and he suffered from pain in his knee and ankle joints. When coming downstairs he was obliged to go backwards. His sight began to fail, and he began to grow deaf. In fact, his excessive fat made life a daily burden. His deafness now led him to consult 'Dr. Harvey, who attributed his symptoms to fat; and ordered him to adopt the diet which will be referred to further on. In his individual case, humanly speaking, not only did the adoption of this diet save his life, but it enabled him to live happy and contented. Many sufferers like himself have also been equally benefited, though many apparently have injured themselves by adopting it too suddenly, rashly, and without taking heed to the depressing symptoms that have arisen. Although a third edition of this compilation is called for, I have only met one officer who had apparently derived the same benefit that Mr. Banting did. We happened to be passengers by a homeward mail steamer, and sat next each other at dinner. Colonel W ---- was then a man of considerable presence. He told me that, having by diet reduced himself more than a stone in weight, he could hardly now realize the amount of suffering he had, for years, gone through on account of the size of his waist and neck. The recent and scientific researches of Professor Ebstein have shown some faults in this apparently otherwise useful diet.</p>
+<p>After the adoption of his diet for one year, let Mr. Banting now reduced 46 lbs. in weight, 3 st. 6 lbs., and we presume once more an active slim looking man, again speak for himself:</p>
+<p>I. I have not felt better in health than now for the last twenty-six years. 2. Have suffered no inconvenience whatever in the probational remedy or since.</p>
+<p>3. Am reduced 13 inches in bulk, and 50 lbs. in weight.</p>
+<p>Can perform every necessary office for myself.</p>
+<p>My umbilical rupture is cured.</p>
+<p>My sight and hearing are surprising at my age.</p>
+<p>My other bodily ailments have become mere matter of history. At seventy-two years of age, Mr. Banting had little to complain of. His muscular vigor increased, his appetite was good, and he slept well. His symptoms of acidity, heartburn, and occasional faintness were all cured.</p>
+<p>It is now time to review the means necessary to remove obesity. Dr. Ebstein observes : "The restriction of the quantity of food is absolutely the first postulate for any one wishing to get rid of superfluous fat superinduced by too plentiful nourishment. But to return from an excessive to a duly proportioned diet is not a restrictive case, as ordinarily understood. From the above statement it follows, that this limitation should not apply merely to one or other article of food, but that all must be properly adjusted one to the other. How far the limitation should be carried on is a question depending too intimately on the actual individual circumstances, to allow of any law to be laid down. How to hit off the happy medium is the all-important element in securing longevity."</p>
+<p>Since the publication of Ebstein's views, the popular theory that fat produces fat has been upset; and as this subject appears to be a matter of considerable importance, it will be gone into somewhat freely.</p>
+<p>Dr. Ebstein maintains that-</p>
+<p>1st. The corpulent may daily take a suitable quantity of fat without thereby growing fatter. 2nd. Fat, combined with the albuminous,-i.e., nitrogenous,-materials, and the carbo-hydrates, each in due proportion, is able to co-operate effectually to operate against obesity. 3rd. As the result of numerous experiments in the treatment of corpulency, fat agrees perfectly well, even with those who had previously regarded it with nausea. When taking it, his patients preserve a good appetite, which they have to learn to moderate by yielding only to the actual feeling of hunger. The alleviation of hunger in a diet with a proper allowance of fat is due to the fact, that fat checks the decomposition of albumen; and that, consequently, the craving to make good the waste makes itself felt more slowly and less urgently. Precisely because fewer albumates have been decomposed, fewer require to be replaced. As, also, by the addition of fat to the diet, in the same proportion as the decomposition of albumen is diminished, the quantity of nitrogenous refuse from the assimilated substances is also limited, so a smaller amount of drink is needed for its removal. Hence, in this way, thirst, as well as hunger, becomes appeased.</p>
+<p>Other observers bear out these observations on the functions of fat. After its consumption in hot climates " Loew " noticed always a diminished demand for water. Thirst became decidedly less irksome. "Lehmann" considers fat to be one of the most active agents in the metamorphosis of animal matter, by its solution of nitrogenous articles of food during digestion, and also by converting nutrient plastic substances into cells and masses of fibre. Elsasser, in carrying on artificial digestion, found that fat considerably accelerated the digestion of nitrogenous food. Lehmann's later experiments have shown that albuminous,-i.e., nitrogenous,-substances, deprived of fat, remain longer in the stomach, and take longer todigest than the same substances impregnated by fat. It is also generally considered that the digestive power of pancreatic juice is due to the presence of fat; while there is good reason for believing, that it is largely concerned in the formation of bile, and that the biliary acids are congregated fatty compounds. This may account for the well known action of fat bacon and other such foods, in promoting the secretion of bile.</p>
+<p>The digestive power of fat is certainly considerable, and it is no less active in the subsequent conversion of nitrogenous matter into cells and tissues, and perhaps also in effecting this retrogade decay. Its action on the blood, again, is most important. Colourless blood corpuscles receive, perhaps, the first impulse of their formation from the metamorphosis of fat; and thus it may be an important aid in the genesis of blood. Dr. Letheby sums up his remarks as follows :-- " The conclusion, therefore, is, that fat takes an active part in the process by which the nutrient constituents of food are converted into the solid substrata of organs; and so energetic are its powers in this respect, that when the nitrogenous matters of the fluids are not in sufficient quantity to form cells with the fat, it borrows the material from muscular and other tissues, and thus produces (or leaves) a fatty degeneration of the part." This is observed in the muscular structures of overfed animals, in the tissues of drunkards who take a large amount of fat-forming food, in the livers of geese that are crammed with a farinaceous diet, and perhaps I may add in the livers of overfed and underworked Europeans in the Georgeous East. Fat must, therefore, enter largely into the composition of our food, for other hydro-carbons, though capable of transformation into fat, cannot entirely take its place. Compared with the carbo-hydrates the preponderating energy and use of fat is shewn in the table (overleaf) copied from Letheby. Colorific and motive powers of 10 grains of the substance in its natural state :--</p>
+<p>Pounds of water</p>
+<p>Pounds lifted one raised 1° F.</p>
+<p>foot high.</p>
+<p>Grape Sugar</p>
+<p>8.42</p>
+<p>6,500</p>
+<p>Lump Sugar</p>
+<p>8.61</p>
+<p>6,647</p>
+<p>Arrowroot</p>
+<p>10.06</p>
+<p>7,766</p>
+<p>Butter</p>
+<p>18.60</p>
+<p>14,421</p>
+<p>Beef Fat</p>
+<p>20'91</p>
+<p>16,142 This table proves that the colorific power of fat is twice as great as that of starch or sugar. Dr. Ebstein holds that the property of fat to diminish both thirst and hunger facilitates, in an extraordinary degree, the introduction of a modified diet; while it permits always in moderation of the use of salmon, paté de foie gras, and such like delicacies, thereby helping to reconcile the reformed gourmet to his other sacrifices.</p>
+<p>These somewhat lengthy remarks, on what may be called a greasy subject, are necessary considering that this substance has been hitherto wrongly excluded from the Banting diet, and therefore equally as wrongly from the dietaries of all athletes.</p>
+<p>Having shown that meat, as well as fat, must be partaken of by the corpulent man, let me now state what he must avoid. These substances resemble fat in that it contains no nitrogen. They are called the carbo-hydrates, and comprise the starches and sugars. In the stomach the carbo-hydrates, after becoming changed into glucose by digestion, take the form of various acid compounds, as lactic acid, which occurs in the stomach and in the juice of flesh ; butyric, formic, and acetic acids, which are found in the perspiration. Dr. Letheby shows that the presence of lactic acid in the stomach is essential to the digestion of nitrogenous matters. The experiments of all leading Physiologists have proved beyond question that fat may be derived from the carbo-hydrates, though, according to Dr. Pavy, to produce this result there must be a due accompaniment of other alimentary substances. It would not be suitable in this book to give all the experiments in animals that have shown, beyond all doubt, the action of the starches and sugar in producing fat. The most simple instance is that of paté de foie gras, or the enlarged liver of the goose. This bird is shut up in a narrow wooden coop and stuffed, morning and evening, with maize or Indian corn. In a month's time the result required is obtained. The bird is almost suffocated by its own fat. Its liver weighs from one to two pounds; while, on being roasted, three to five pounds of fat are said to escape from it. Experiments on animals and other birds have shown the same result.</p>
+<p>100 parts of Indian meal contain II'I of nitrogen 64.7 of starch, 8.1 of fat, and water 14. In England, fowls are said to be fattened completely in a fortnight by cramming them in a dark place with a paste made of barley meal, mutton suet, and some treacle or coarse sugar, mixed with milk. Here there is a perfect combination of the carbo-hydrates, assisted by a certain amount of fat. One of the results of Dr. Pavy's experiments shows that the ingestion of sugar and starch produces an augmentation of the size of the liver due to an increase of the amyloid substance contained in it. This is a fact worthy of careful observation by Civil Surgeons in large stations in India, who are weekly, and often daily, called to make post mortem examinations on cases of sudden death by murder or suicide, in people whose diet is chiefly composed of the carbo-hydrates. In these cases, the liver is very frequently found enlarged, and amyloid in people otherwise with healthy organs. This is perhaps a bold statement to make, but such is the general result of my own observation ; and until my attention had been more particularly drawn to it in connection with this subject, I could give no explanation of it. To continue. The grand principle of the Banting diet, then, really lies in the avoidance of those articles of food which contain a large proportion of either sugar starch; or failing this to partake only of them in such quantity as is absolutely necessary for health.</p>
+<p>These articles of food are embodied in the following table Nutritive values of food. Letheby :--</p>
+<p>Carbo-Hydrates.</p>
+<p>Water. Nitrogen.</p>
+<p>Starch. Sugar.</p>
+<p>Fat.</p>
+<p>Bread</p>
+<p>47.4</p>
+<p>Wheat Flour</p>
+<p>10.8</p>
+<p>66'3</p>
+<p>69'4</p>
+<p>Barley Meal</p>
+<p>58.4</p>
+<p>Oat Meal</p>
+<p>12.6</p>
+<p>69.5</p>
+<p>Rye Meal</p>
+<p>Indian Meal</p>
+<p>64.7</p>
+<p>II'I</p>
+<p>Rice</p>
+<p>79'I</p>
+<p>Peas*</p>
+<p>55'4</p>
+<p>23'0</p>
+<p>Arrowroot<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">6</a></sup> gen. It is this composition that makes the class they belong to very nutritious. New milk contains nearly as much nitrogen as sugar, and the small quantity necessary to flavour the cup of tea allowed in the diets might at all events be tried and watched.</p>
+<p>If it holds true that relative fattening powers of food depends only upon the amount of starch and sugar contained in them, then the following articles of food may be consumed in the Banting diet, of course in moderation. Nutritive values of food. Letheby :--</p>
+<p>Articles of food allowed to the Corpulent.</p>
+<p>Starch.</p>
+<p>Fat.</p>
+<p>Sugar.</p>
+<p>Water.</p>
+<p>Nitrogen. Cheddar Cheese...</p>
+<p>28.4</p>
+<p>31'1 Skim Cheese</p>
+<p>44.8 Lean Beef</p>
+<p>19'3 Fat Beef</p>
+<p>14.8</p>
+<p>29.8</p>
+<p>18.3 Lean Mutton</p>
+<p>31'1 Fat Mutton</p>
+<p>12.4</p>
+<p>16.2</p>
+<p>15.8 Veal</p>
+<p>48.9 Fat Pork</p>
+<p>56.8 Green Bacon</p>
+<p>73'3 Dried Bacon</p>
+<p>18.0 Ox Liver</p>
+<p>16.4</p>
+<p>13.5 Tripe Poultry</p>
+<p>18.1 · White Fish</p>
+<p>13.8</p>
+<p>19.0 Eels</p>
+<p>16.1</p>
+<p>Salmon</p>
+<p>10'5</p>
+<p>Entire Egg</p>
+<p>20'4 White of Egg</p>
+<p>30.7</p>
+<p>Yolk of Egg In these two tables lie the key to the dietary of the corpulent. If he is not satisfied, let him refer to the dietary for the diabetic, which is framed so as to secure, as far as possible, an exclusion of starchy and saccharine principles of food. This latter diet gives a greater variety than can be obtained from these tables. Practically speaking, this pamphlet might end here and the patient be allowed to choose his own diet.</p>
+<p>Perhaps, however, most readers will agree with Professor Ebstein "that it is not only desirable, but absolutely necessary, to give our patients as precise directions as possible on the quality and quantity of their food. In the former respect it is be observed that it seems very beneficial to restrict them at first to a definite number of ailments. The treatment is, therefore, kept more under control, and it becomes easier to avoid the mistakes liable to be committed respecting the quantity to be taken of the several articles of diet. Now (let the reader carefully recollect) that this quantity is not the same for all. That it varies not only with the bodily stature and weight, but also with the various pursuits and powers of endurance on each individual. A more rigorous course may be adopted with the corpulent who are young, than with 'feeble folk' needing every indulgence. We can do no more than lay down the general principles (as I hope has been done) and give a few special rules. But neither this nor any other method of treatment should or can be reduced to a stereotyped system. In our medical practice we all of us operate with the same means, some with good, and some with bad, results." The foods then to be avoided are, broadly speaking</p>
+<p>I. Sugar in any form. Mr. Banting, in experimenting on himself, found sugar the most active of all fat-forming foods. He repeatedly observed that five ounces of sugar, distributed over seven days, augmented his weight by nearly one pound at the end of this time.</p>
+<p>2. Potatoes.</p>
+<p>3. Beer.</p>
+<p>4. Milk, except in moderation.</p>
+<p>5. Bread, except in small quantity. (Ebstein limits the amount to 3frac{1}{2} ozs. a day.) 6 Rice. The following is the diet recommended by Profr. Ebstein :-</p>
+<p>Breakfast.-In summer, 6 to 6-30; winter, 7-30 A.M. One large cup of black tea without milk and sugar. Two ounces of white or brown bread, toasted with plenty of butter.</p>
+<p>Dinner .- 2 to 2-30 P.M. Soup, often with marrow,<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">7</a></sup> moderation, leguminous,-i.e. peas, broad beans, etc., preferentially, but also cabbages. Turnips occasionally. After dinner, a little fresh fruit. For second course, a salad, or occasionally stewed fruit with sugar. Beverage .- Two or three glasses of light white wine immediately after dinner; a large cup of black tea, without sugar or milk. Supper.-7-30 to 8 P.M. An egg, or a little roast meat or both, or some ham with its fat. Bologna sausage, smoked or fresh fish, about one ounce of white bread well buttered : occasionally, a small quantity of cheese and some fresh fruit. Beverage.-One large cup of black tea, without milk and sugar. Under this diet no dyspeptic disorders ever occurred, the appetite was always unexceptionable, while dinner was looked forward to with a decided feeling of hunger. In the evening, the craving for food was slight, and soon satisfied.</p>
+<p>The habit of life was, on the whole, very quiet, and uniformly active, with moderate bodily exercise, and varied with regularly long walks.</p>
+<p>Dr. Ebstein's patient, who adopted the diet, was forty-four years old, and had, until his twenty-fifth year, been lean and thin. In nine months his girth was reduced six inches, and his weight proportionately slowly and steadily. His bodily and mental faculties considerably increased, and his general health greatly improved.</p>
+<p>This diet also yielded the best results in a lady who, towards her thirtieth year, suffered from corpulence, combined with a high degree of anæmia, debility, and extremely rare and defective menstruation. Iron had quite failed to remove the anæmia. After adopting this diet for six months, her figure was reduced four inches, the anæmia disappeared, and the menstruation became quite regular.</p>
+<p>Dr. Ebstein's experience proves that his diet has proved beneficial, especially as preventative in complicated cases of corpulency and gout, and when the symptoms point at the participation of the heart in the affection. In severe cases of diabetes, he has introduced his diet with the best results in clinical practice. And he agrees on the whole with Cantanini, who counsels an exclusive flesh and fat diet for diabetes. Dr. Ebstein considers that the corpulent may be described as on the high road to diabetes. The following is The Banting diet :-- Breakfast, 9 a.m.-Five ounces of beef, mutton, kidneys, boiled fish, or cold meat (except pork); one ounce of dry toast, or a little biscuit. One cup of tea without milk or sugar.</p>
+<p>= 6 text{ oz. solid}_{10 text{ oz. liquid}} food.</p>
+<p>Dinner, 2 p.m.-Six ounces of any fish except salmon; any meat except pork; any vegetable except potato, parsnip, beetroot, turnip, carrot.</p>
+<p>One ounce of dry toast; fruit out of a pudding. The six ounces of meat might include any kind of poultry or game. Beverage.-Two to three glasses of Claret, Sherry or Madeira.</p>
+<p>&lt;math display="block"&gt;= 10 text{ to } 12 text{ oz. solid} food.</p>
+<p>Tea.-Two to three ounces of cooked food ; a rusk or two; one cup of tea without milk or sugar.</p>
+<p>&lt;math display="block"&gt;= 2 text{ to 4 oz. solid}_{text{10 oz. of liquid}} food. Supper, 9 p.m.-Four ounces of meat or fish, with a glass or two of Claret or Sherry and water.</p>
+<p>Total amount in 24 hours.</p>
+<p>Solid</p>
+<p>... 26 ozs.</p>
+<p>Liquid</p>
+<p>... 35 ozs. On rising in the morning, in order to correct acidity, Mr. Banting took daily the following medicine :--</p>
+<p>Magnes. Carbonatis ...</p>
+<p>Sp. Ammon. Co.</p>
+<p>... 311</p>
+<p>Tinct. Cardam. Co. ...</p>
+<p>... 311</p>
+<p>Water</p>
+<p>... 3111 Dose.-One tablespoonful in water. Dr. Tanner attaches much importance to this medicine as helping to ward off the uric acid, diathesis, and gout. The experience of Mr. Harvey, who prescribed this diet for Mr. Banting, was, that no indication of gout followed his treatment. The reader will observe from the perusal of the former pages that the total restriction of the fats and butter is the weak point of this diet, and that their exclusion may, probably, account for the inanition and debility produced in some cases, which may be said to hold good more in those whose constitutions have been weakened by a long residence in India, or who are adopting this diet under the terrible and enervating heat of an Indian climate.</p>
+<p>Such people should more particularly carry out general principles, and stick to no stereotyped rules, their guiding star being then varying weight and bulk, and above all their OWN FEELINGS, for no safe conclusion can be drawn from the improvement in weight and volume alone.</p>
+<p>The following diet I would recommend the corpulent in India to give a fair trial to :-</p>
+<p>Chota Hazaree. (Early breakfast.)</p>
+<p>A small slice of buttered toast or hard biscuit.</p>
+<p>A cup of tea or coffee, without sugar, and milk. A slice of lemon in the tea is a good substitute for flavouring. When commencing the diet, I would allow a little milk with the tea; and theoretically cream in moderation is always admissible. Cocoa, made from ribs, may also theoretically be taken. In 100 parts there are 36 of cocoa butter, only '55 of starch, no sugar; a trial might be made. For those who have to get through much physical exercise before breakfast, Chota Hazaree is one of the most important meals in India. I would advise, in addition, either one or two raw eggs or half-boiled or poached. The yolk of the raw egg is very quickly and easily digested, and when dusted over with a little pepper and salt, and a little vinegar or Worcester sauce, may be mistaken in the dark for an oyster. Fresh fruit of course may be taken. Breakfast, 9 or 10 a.m. Five ounces of any kind of meat, with the fat attached to it, or fish ; fresh vegetables, of course avoiding potatoes and those forbidden; all grown above ground are allowable. A tablespoonful of well cooked dhal, or vegetables of this class. A slice of buttered toast, or hard biscuit, or the trial, of only one slice of bread and butter at the commencement. One cup of tea or coffee, with a trial of cream. A glass or two of claret or the wines in the diabetic table. Lunch, 2 p. m .- This should be the dinner, and the dinner treated as a light supper. Five ounces of any kind of meat, game, or fish, or ham; vegetables as for breakfast; salad; tomato salad ; stewed fruit. One ounce of white bread, buttered.</p>
+<p>Wines as at breakfast, or tea or coffee, a moderate quantity, half a pint of Burton Bitter Ale may be tried. Dinner.-As early as possible, called supper. Soup, a small quantity of meat or fish and vegetables. One ounce of buttered bread, toast, or hard biscuit. Claret, a light wine, or perhaps a peg. Cheese in small quantity may be tried daily. I see no harm in one or even two eggs* for breakfast, and one for supper, if this diet is found debilitating. The principle is, that the yolk of the egg, though it<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">8</a></sup> holds a large proportion of fat and a smaller proportion of nitrogen, contains no starch or sugar.</p>
+<p>During the hot season, in the plains, probably twice as much fluid will be required as in the cold. This extra amount is rapidly carried off by the skin.</p>
+<p>Such is the broad outline of a diet which I think may safely be adopted in India. It should be recollected that it is only an outline. Some people will find it too much, some too little. My chief fear is, that it will be found too liberal, and may fail in accomplishing its object. The principles are given, the patient must carry out his own line of practice so long as it is consistent with health and the reduction of his disease, bearing in mind that his decrease in weight and bulk must be gradual. Obesity is a disease that cannot be cured in a week or in a month. It is a question of months or a year—while it has, probably, been endured for years. The loss of half a pound a week is perfectly safe, provided that it be continuous, the extreme limit should, I think, be from three quarter to a pound, provided that there be no symptoms of debility or depression of spirits. The patience and determination of the patient will be severely taxed. But the result of the battle may mean return of vigor, bodily and mental activity, and prolongation of life and relief from suffering. Before closing this subject I would add one more instance of reduction diet, which Dr. Parkes quotes in in his Manual of Health. At the age of forty-four, Thomas Wood, an Essex miller, had become enormously stout from intemperance in beer and excessive eating. He then completely altered his diet, and adopted the following for nearly eighteen years :--- One pound of flour was made into a pudding with three pints of milk and two eggs. When boiled, this pudding weighed three pounds, of which he took half for breakfast and half at dinner, and no other food. He also took violent exercise. He is said to have partaken of no fluid except that in the pudding, which seems incredible. He would never allow himself to be weighed, but he is believed to have lost 10 stone in weight. His health became perfect, and he had no gravel, which before had much troubled him. A few days before his death he had ridden sixty miles on horseback without any sense of fatigue. He, however, died at sixty-four from inflammation arising from exposure to cold.</p>
+<p>His diet was not deficient in quantity, for it equalled nearly 21 ounces of water-free food, or about 40 ounces of ordinary food ; so that he was really eating nearly as much as his neighbours. For a daily cost of 11d. he obtained his food, doing very hard work and enjoying perfect health. The obese sufferer has now many diets placed before him. If the Ebstein, or Modified Banting, or the Diabetic diet suit him individually, let him continue to adopt it. But whichever plan he choose for himself, let him remember, at the same time, the importance of the general principles laid down in these pages. Let his own feelings, consistent with his loss in weight and bulk, decide what is best suited to his particular case. If more latitude were given, if the corpulent would make more use of their common sense, sticking too rigidly neither to this or that, there would be fewer opponents to these dietary systems, and many thousands of pounds which are annually spent on drugs to relieve the distressing symptoms due solely to corpulency would be saved. By way of assisting the obese sufferer, who is commencing the Banting diet, I would recommend the trial of a comparatively new drug 'Cuca.'* It is obtained from Peru, and is chewed by the Indians when going on long and exhausting journeys. The corpulent like the Indian has a long journey before him. The effects of<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">9</a></sup> Cuca are said to be the relief of pain, fatigue, hunger, and thirst, and its habitual use is said to conduce to mental clearness, activity, and sleep.</p>
+<p>There are two chief preparations of this drug. The Fluid Extract, the dose of which is one to four teaspoonful several times daily; and the Vinum Cuca, wine of Cuca, the dose of which is from one to eight teaspoonfuls. This remedy might be tried not only in obesity, but also in diabetes and many exhausting diseases. I would recommend it also to Mahomedans as a preventative of thirst during the Fast of Ramzan.</p>
+<p>CHAPTER III. The third heading is the diet of old age. "Old age may be said to commence at sixty. Healthy old age is a gradual process; it begins with a slow lessening of the various internal changes in the body; the senses and the several organs gradually get feebler; the lungs are less permeable; their air-cells enlarge, and the breathing power slowly lessens; the heart is less strong, and beats slower; the stomach is less capable of digestion, and the liver and eliminating organs are not so effective. The only part which may not suffer is the mind, for, curiously enough, when properly used, this often remains active when the rest of the body is decrepid."* Gradually as these changes occur, the man feels he is getting old ; he eats less ; gets thinner, which is natural and healthy; and when age has fairly advanced upon him, his very height lessens, and he becomes shorter than in youth.</p>
+<p>The old man has neither the appetite nor the power of digestion of his manhood, and the attempt to make him eat largely in order to keep up his strength is a dangerous plan. The dictates of appetite should, however, not be neglected. If an old man has a good appetite, and can digest well, and is in good health, he may continue to eat as his appetite counsels. But, as a rule,<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">10</a></sup> the healthiest old people are the sparest eaters. It is, in fact, certain that some of the evils of old age are owing to more food and liquid passing in than the excreting organs can get rid of. Hence arise indigestion, bowel troubles, gouty affections, some skin diseases, and general discomfort of feeling,-all of which can be removed at once by lessening the diet. The instance of Cornaro, the Venetian gentleman of the 17th century, who, after a wild turbulent youth, which destroyed his health, restored himself after the age of forty to perfect health by a most rigid diet. His food, regularly weighed and measured for sixty years, equalled 12 ounces of solid food and 14 ounces of wine. This diet consisted of bread, meat, yolk of egg and wine. He lived till he was nearly 100 years old, and enjoyed excellent health. The facts and hints given in this and following diets should be remembered. They at least show the extent to which some old men have reduced their food with great and remarkable individual benefit. They, of course, must be taken, cum grano, on the ancient principle that "what is sauce to the goose is not sauce to the gander." For instance, the translator of Cornaro's books into Latin, the Jesuit Lepsins, who followed his rule, laboured under many disorders, and lived only to seventy-nine. The advocates of matrimony may say that it was because he was not married, for married men have a longer life than unmarried on the average. The diet of "John Wesley," the celebrated preacher, is another instance of individuality of diet. After reading Dr. Cheyne's work on health, Mr. Wesley became a spare eater, and (although not a member of the blueribbon army) drank nothing but water. His constant travelling in order to preach the gospel also added to his health, and though weakly in youth, he travelled, when he was seventy-three years of age, about 4,000 miles every year, which, in his day of bad roads and horse travelling, was good, and felt himself better able to preach than at twenty-three. At eighty-two, he tells us he felt as fit for exercise of mind and body as he had been forty years before. He died at eighty-eight, retaining his health until within a few days of his death.</p>
+<p>Sir John Sinclair, in his Code of Health, says, a respectable Magistrate, who at the age of seventy-three was free from every bodily complaint, informed the author that he had never paid five shillings a year to the faculty in the course of his life, which he attributed to his having restricted himself to fourteen ounces a day of solid food. The case of old Parr may also be cited as an instance of long life, not with very small, but very simple, diet. He was supposed to be 152 years old, and was brought up to London to see Charles the Ist, where he died. Harvey, the great discoverer of the circulation, says that Parr's diet consisted of ordinary sub-rancid cheese and milk in every form, coarse and hard bread, and small drink, generally sour whey. This somewhat unpleasant diet is not likely to be followed by many, but it suited the individual.</p>
+<p>Dr. Parkes, who quotes all these instances, does not, however, commend any old man of seventy to weigh out twelve ounces of solid food every day; but, on the contrary, to consult his appetite and digestion. These two latter should decide the amount of food which seems best to secure individual perfect health.</p>
+<p>If he suffers from gout, gravel, or indigestion, he should lessen the amount of food, and make it chiefly farinaceous and milky. All food must be well cooked and made as digestible as possible. A very limited supply of meat is advisable for old age; while some old men seem better without it, or is it that the real second childhood is commencing? Rice is one of the best of vegetable food for an old man. Its starch grains are very digestible, and it supplies nitrogen in moderate amount, well fitted to the worn and slowly repaired tissues of the aged. Rice, milk, bread, and fruits, fresh and dry, are appropriate foods for the very old. Codliver oil in small doses, one to two teaspoonfuls daily, is an excellent remedy for the very old. If there is any tendency to gravel, meat should be given up altogether.</p>
+<p>An old man's meal should be not too far apart, but he should take little each time. It is better to limit the amount of liquid drink, on account of the action of the skin and kidneys being lessened. But if there is a wish for it, this limitation must be cautiously carried out. These few remarks on the diet for advancing years are from the pen of one of the wisest men in our profession, who has himself passed over to the great majority. The following is Dr. Pavy's diet for the Diabetic, which, as before mentioned, is framed with a view of excluding, as far as possible, the starchy and saccharine articles of food. It is practically a Banting diet if the theories of the causation of obesity are correct. It also gives, what seems to be especially necessary to relieve the irksomness of the cure, plenty of latitude to the patient, and does not tie him down to hard and fast rules.</p>
+<p>DIETARY FOR THE DIABETIC AND FOR THE</p>
+<p>CORPULENT.</p>
+<p>May Eat.</p>
+<p>Butcher's meat of all kinds, except liver. Ham, Bacon, or other smoked, salted, dried, or cured meats.</p>
+<p>Poultry.</p>
+<p>Game. Shell-fish and fish of all kinds-fresh, salted, or cured. Animal soup, not thickened ; beef tea and broths. The almond, bran, or gluten substitute for ordinary bread.</p>
+<p>Eggs, dressed in any way.</p>
+<p>Cheese</p>
+<p>Cream cheese</p>
+<p>Butter</p>
+<p>Cream.</p>
+<p>Greens. Spinach. Turnip tops. Turnips.</p>
+<p>French beans.</p>
+<p>Brussels sprouts.</p>
+<p>Cauliflower, Broccoli, Cabbage. Asparagus, Seakale, Vegetable Marrow, Mushrooms. Watercress, Mustard and Cress, Cucumber Lettuce.</p>
+<p>Endive. Radishes. Celery.</p>
+<p>Vinegar. Oil. Pickles.</p>
+<p>Jelly, flavoured, but not sweetened.</p>
+<p>Savoury Jelly.</p>
+<p>Blanc-mange made with cream, but not milk.</p>
+<p>Custard made without sugar. · Nuts of any description, except chesnuts. Olives.</p>
+<p>May drink.</p>
+<p>Tea. Coffee. Cocoa from nibs. Dry Sherry, Claret, Dry Sauterne, Burgundy, Chablis. Hock Brandy, and Spirits that have not been sweetened,</p>
+<p>Soda-Water.</p>
+<p>Burton Bitter, Ale in moderate quantity. Let the corpulent who is very fond of beer, when commencing the diet, keep to one glass of beer at dinner, and try its effect.*</p>
+<p>Must avoid eating.</p>
+<p>Sugar in any form.</p>
+<p>Wheaten bread and ordinary biscuits of all kinds. Rice, Arrowroot, Sago, Tapioca, Macaroni. Vermicelli.</p>
+<p>Potatoes, Carrots, Parsnip, Beetroot,</p>
+<p>Peas, Spanish Onions.</p>
+<p>Pastry and Puddings of all kinds</p>
+<p>Fruits of all kinds, fresh' or preserved.</p>
+<p>I think that peas and Spanish onions might be taken in moderation, and fruit is allowed by both Dr. Ebstein and Mr. Harvey.<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">11</a></sup></p>
+<p>Must avoid drinking.</p>
+<p>Milk, except sparingly.</p>
+<p>Sweet Ales,-mild and old.</p>
+<p>Porter, Stout, Cider; all sweet wines, sparkling wines, Port wine, unless sparingly ; Liqueurs.*</p>
+<p>I here insert a diet that, with an eye to future events, might possibly be of use. During the early part of the siege of Paris, the French Government, anxious about the food-supply, consulted the leading physicians of the metropolis in so important a subject, and Dr. Sée was instructed to lecture on it at the School of Medicine. He said the daily diet of an adult might be made up<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">12</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">13</a></sup> parts of Scotland, the farm labourers, who work very hard and are fine strong men, still live on oatmeal and milk; and a ploughman's allowance is daily 21/2 lbs. of oatmeal and one pint of milk. Taking the daily cost of oatmeal at 3d. per pound, and of milk at 2d. a pint, the daily cost would be only 9frac{1}{2}d. In one of Dr. Parkes's experiment on diet, he kept a soldier, thirty years of age, and weighing 101/2 stone, and doing hard work, on oatmeal and milk alone; and found that he was kept in perfect health and at a constant weight by 134 lbs of oatmeal and two pints of milk. The cost was 5d. for the oatmeal and 4d. for the milk, viz., 9d. a day, or 5s. 3d. a week. The man himself was very sorry to return to his soldier's rations of bread, butter, meat, and potatoes. "One and a quarter pounds of oatmeal will supply as much nitrogen and almost as much fat to the body as one pound of uncooked meat of ordinary quality; and while the meat (in England) costs 10d. per pound, the oatmeal costs only 3d. or 4d. For the same money, therefore, a man will get nearly three times as much nourishment in oatmeal as in meat, and the oatmeal is more cheaply cooked." Dried peas and beans have nutritive value, as far as nitrogen is concerned, much superior to meat, while their cost is only one-sixth or one-seventh. They are, however, deficient in fat; and, therefore, require to be eaten with butter, lard, oil, or bacon, which assists in their digestion. Maize, or Indian corn, appears to be almost the cheapest article of food. One pound and a half of maize equals one pound of uncooked meat in nitrogen, and surpasses it in fat; and this quantity can be purchased for 2d. These remarks are quoted to show the nourishing value of food other than meat, when this cannot be procured. They might, with advantage, be borne in mind by those who are engaged in storing food in our fortresses for Europeans.</p>
+<p>CHAPTER IV. The Banting diet for Musalmans, and the Banting diet for Hindoos, yet remain to be described.</p>
+<p>The ordinary diet of Musalmans may be divided into three classes.</p>
+<p>I.-Nawb's or Raise's.</p>
+<p>Meat, minced meat, eggs, and meat with vegetables cooked together.</p>
+<p>Ghi (clarified butter).</p>
+<p>Pulao (rice and meat cooked together).</p>
+<p>Zarda (rice, ghi, and sugar cooked together).</p>
+<p>Chapati (wheaten flour).</p>
+<p>Milk, daily ; fruits of every sorts.</p>
+<p>II.-Middle Class.</p>
+<p>Chapati.</p>
+<p>Meat or minced meat, once a day.</p>
+<p>Dal, or vegetables, once a day.</p>
+<p>Fruits, occasionally.</p>
+<p>Meat and vegetables cooked together.</p>
+<p>Milk, generally every day.</p>
+<p>Ghi, in moderate quantity.</p>
+<p>III.-Poor.</p>
+<p>Chapati (wheat or bajra).</p>
+<p>Vegetables and dal, every day.</p>
+<p>Meat, occasionally.</p>
+<p>Buttermilk.</p>
+<p>Articles now to be especially avoided.</p>
+<p>Zarda, sugar, sweetmeats.</p>
+<p>Rice.</p>
+<p>Milk.</p>
+<p>Chapatis, only in moderation.</p>
+<p>Potatoes. Before adopting a strict plan, let trial be first made of lessening the food, taking one-third of the quantity before eaten, without altering the character of the food. Failing this, adopt a diet on this plan.</p>
+<p>Morning Meal. One chapati made of chunna (gram) and 'jau,' (barley), about two chhataks; or attah, if the first is not digested; or one slice of buttered toast or hard biscuit. One egg. Fresh fruit. A cup of water, or tea, or coffee without sugar. The tea can be flavoured with a slice of lemon or a small quantity of cream.</p>
+<p>Midday Meal. Fish, two chhataks. Goat, sheep, beef, fowl or game, with the fat, two chhataks, cooked with a small quantity of ghi.</p>
+<p>If meat alone is eaten, as much as four chhataks, with the fat, or ghi, can be taken.</p>
+<p>Dal, one chhatak to one and half.</p>
+<p>One chapati about two chhataks, or toast or hard biscuit.</p>
+<p>Vegetables.</p>
+<p>Condiments, salt, pepper.</p>
+<p>Half a seer or more of water, tea, or coffee.</p>
+<p>Evening Meal.</p>
+<p>One chapati.</p>
+<p>Fish or meat, two chhataks.</p>
+<p>Dal half to one chhatak.</p>
+<p>Vegetables. Buttered toast may be substituted for the chapati or hard biscuits. Cheese may be partaken if in moderation. If spirits are drunk, one chhatak may be added to a pint of water for a meal, but their use is not recommended In the hot weather, probably half as much again fluid or twice as much will be required as in the cold weather. But small quantities of fluids are opposed to fat. The light wines allowed in the previous diets may, of course, be taken. The cordial alkaline draught, before quoted, may be taken once or twice a day, provided that it does not induce diarrhœa.</p>
+<p>Ordinary diet of Hindoos, Brahmins.</p>
+<p>Chapatis. Dal and vegetables (excepting onions and a few others).</p>
+<p>Rice-"Khirni" (rice boiled in milk). "Halwa" (flour, ghi, or sugar cooked together).</p>
+<p>Fruits.</p>
+<p>Ghi. The flesh of the sheep and goat is eaten by some Hindoos, notably the Sikhs and Goorkhas. But very few eat it daily. Once a week or fortnight by the middle class. Government servants partake of it more freely. Fish is eaten by a fewer number. The more expensive articles are rarely eaten by the poor.</p>
+<p>Articles of food to be especially avoided.</p>
+<p>Khirni.</p>
+<p>Halwa; sugar and sweetmeats of all sorts.</p>
+<p>Milk.</p>
+<p>Rice. Let the Hindoo, like the Mahomedan, first try simply lessening his food by one-third or one-half. There is little doubt that the rich in both classes indulge somewhat too freely at the table to their own cost. Bunniahs, who are generally rich men, as a rule have large paunches. It is exceedingly difficult to form a diet from which flesh and fish must be excluded. In this edition I have not given one. The amount of food should be limited to from 13 to 16 chhataks a day. Ghi must be taken with the food in moderation. Dhal must be partaken of somewhat freely. The cordial draught should be taken once or twice a day. Of course tea and coffee may be taken, if permitted.</p>
+<p>Coffee is made as follows :--- Ist .- Roast it, during which process the seed swells considerably.</p>
+<p>2nd.-Grind it very fine.</p>
+<p>3rd.-Pour one quart of water on one and a quarter chhatáks (1/2 oz.) of the ground coffee.</p>
+<p>Stir the mixture for three or four minutes, cover up closely, and let it stand for a quarter of an hour. Pour off clear and warm for use. Coffee should not be boiled, as by so doing the aroma is in part dissolved. In order to get its full benefit, after the clear portion has been poured off, boil the grounds (the residue) in water, and then this hot decoction, after being strained, should be added to the fresh coffee to increase the aroma. Dr. Letheby considers coffee a valuable food. During exercise, its use is found to diminish the demand for food; in fact, with a maximum of work to perform and a minimum of food to accomplish it, he will best sustain his vital power who resorts now and then to a cup of tea or coffee.</p>
+<p>It is well to recollect that coffee is supposed to increase the action of the bowels more than tea.</p>
+<p>Having at last concluded these brief remarks on diet, and having reduced on paper the paunches of my corpulent readers, let me be allowed to close this compilation with a discourse on the Therapeutical drinking of hot water, which I have copied from the "Lancet" of September 15th, 1883.</p>
+<p>Hot water is a remedy within the reach of us all; but its value as a medicine (beyond an ordinary emetic) is probably known or realized by few.<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">14</a></sup> the water was increased to hot-110° to 150°. This was well borne, and afforded a feeling of agreeable relief, which thousands since testify to. The hot water excites normal downward peristalsis of the alimentary canal, washes down the slime, yeast, and bile through its normal channels, washes out the liver and kidneys, and the bile is eliminated through the or one pint and a half at one drinking. The urine to be tested should be the urina sanguinis, or that voided just after rising from bed in the morning, before any meals or drinks are taken. The quantity of urine voided in twenty-four hours should measure from forty-eight to sixty-four ounces. The amount will, of course, vary somewhat with the temperature of the throughout life, and the benefits of cleanliness inside be enjoyed. The drag and friction on human existence from the effects of fermentation, foulness, and indigestible food, when removed, give life a wonderful elasticity and buoyancy, like that of the babe above alluded to. 6. Additions to Hot Water.-In case it is desired to make it palatable<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">15</a></sup> hot weather is not craved ; and those who have drunk ice-water freely are cured of the propensity. Inebriety has a deadly foe in this use of hot water. 9. Summary of General Considerations on the Therapeutical Drinking of Hot Water. - (a) Foundation for all treatment of chronic diseases. (b) Excites downwards peristalsis. (c) Relieves spasm or colic of the</p>
+<p>In my own practice I have found water drunk as hot as it can possibly be borne, a cure for sea-sickness, when other remedies have completely failed. And now, kind reader, farewell. If any of my remarks in the first chapter of this pamphlet seem strong, they appear to me justified by existing circumstances; and, they are, after all, but the utterances of one Englishman who is loyal to his fellow-countrymen, and whose only object is to aid in maintaining the vigour, hardihood, and manliness of the British nation.</p>
+<p><em>Scan pages 12–82 of the <a href="https://wellcomecollection.org/works/tu7aad5q">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>CHAPTER IV. Banting diet for Musulmans - Banting diet for Hindoos - Use</p>
+<p>of hot water - Reader, farewell&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Since writing the above, a letter has appeared in the "Lancet," of August 30, 1884, from the pen of Dr. N. E. Davies, which is so much to the point that I quote a large portion of it :--</p>
+<p>"In my letter in the 'Lancet' of August 9th, I think I pointed out more likely reasons why artificial feeding is so disastrous to infant life, and I believe, that if those who have the care of dry-nursed children could be induced to feed them for the first few months of existence on new cow's milk, with an equal, or rather more than an equal, part of water, and sweetened with sugar of milk instead of common sugar,-which induces lactic fermentation, and therefore increases the tendency to infantile diarrhœa, we should not hear so much of the awful mortality of young infants. I have never found this turn curdy, or disagree where I have recommended it, because, when any complaint has been made to me of the infant rejecting it, and, before permanent mischief was done, I have advised the addition of a little lime water and a slight curtailment of the supply. We all know that cow's milk is acid in reaction, and human milk is all alkaline, and knowing this, it is always advisable to tell the nurse or mother how to correct this state of affairs. Under any system of artificial feeding, an infant takes in a much larger quantity of food than when it is suckled, but it is not digested, and herein lies the cause, combined with irregular feeding and dirty bottles, of the mischief. It must not be supposed for one moment that I advocate the cow as the proper mother&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Vide Table II, Appendix.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Mean average</p>
+<p>4'25</p>
+<p>33.85</p>
+<p>34'10&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Vide Table V, Appendix.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>18.81</p>
+<p>Potatoes</p>
+<p>Carrots*</p>
+<p>Parsnips*</p>
+<p>Turnips*</p>
+<p>Sugar</p>
+<p>Treacle</p>
+<p>77'0</p>
+<p>New Milk</p>
+<p>Cream</p>
+<p>26.7</p>
+<p>Skim Milk</p>
+<p>Butter Milk</p>
+<p>Beer and Porter</p>
+<p>Out of the different articles of this table, a few may be eliminated for partial use, separately, or in small quantities together.</p>
+<p>Thus, while peas contain a large amount of starch they contain a proportionately large amount of nitro- Butter and Fats ..&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>to 6frac{1}{2} ounces of roast or boiled meat, vegetables in&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>In my own case I found my waist reduced, by drinking only water at dinner and avoiding sugar and potatoes. Otherwise, my diet was of the usual kind, including plenty of butter with toast and also eggs. This diet suited the individual in a bracing climate.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>For further information about this drug, vide Appendix.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>"A rule may be laid down that a man should keep at his business, whatever that may be, as the best means of preserving his mind in good activity, until he receives a decided notice from either mind or body that a change is necessary. No doubt, a man is not always a good judge of his own condition. Every one has heard the story of the Professor who at sixty wanted to retire from teaching, as he thought his powers were failing, but his friends thought otherwise, and persuaded him to continue. When he reached seventy years, the position was reversed; his friends wanted him to retire, but now, unfortunately for himself, he saw no failure, and desired to remain." There is a moral in this story which holds true to more than one statesman of the present century.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>I know of one officer who reduced himself a stone in weight by adopting the Banting diet, while he at the same time drank daily one bottle of beer. He was taking strong exercise at the time. This again suited the individual. as follows 1,543 grains of beef. 308 grains of salt fish. 11,574 grains of bread. grains of bacon.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>I</p>
+<p>771 grains of vegetables.</p>
+<p>This contains 3.14 ounces of dry nitrogenous matter and 181/2 ounces of carbonaceous matter. These proportions, Dr. Letheby remarks, are barely sufficient to maintain life.</p>
+<p>One of the cheapest foods, which maintains at the same time robust health, is found in oatmeal. In some&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>Dr. Pavy's gluten biscuits and bread are procurable in London at Mr. Bletchley's, 362 Oxford Street; Mr. Van Abbots, 5 Princes Street, Cavendish Square ; and Mr. Bonthrons, 106 Regent Street.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>"The practice dates back to 1858, when Dr. James H. Salisbury, of this city, concluded a series of experiments on feeding animals to ascertain the relations of food as a cause and cure of disease. Besides swine, he experimented on men. These he took in companies of six healthy labourers, placed under military discipline, which he enforced himself. He also ate and drank as they did. The men were kept on single articles of food, coffee, and water. Among these articles were beans, beef, bread, chicken, crackers, fish, lobster, mutton, potatoes, rice, turkey, oatmeal. The blood, urine, and fæces of the animals were carefully examined microscopically and chemically, daily, without any preconceived idea to develop, but simply to ascertain facts and develop ideas from those facts. In this manner he went through the whole range of food to show the permanent value when lived on exclusively and singly. Among other things, he found that the fermentations of food, and the products of these fermentations, were the chief primary factors in producing the diseases which arise from unhealthy alimentation. With the idea of removing these diseases by removing their causes, he employed hot water in order to wash out the saccharic, acetic, butyric, hydrosulphuric, and lactic acids, and sulphide-ofammonium fermentation-vegetations (yeasts), from the stomach and intestines. At first he tried cold water on his men to remove these products of fermentation, but the cold water caused distress, pain, and colic, so he increased the temperature of the water. Lukewarm water made them sick at the stomach, and excited peristalsis upward. The temperature of bowels, and not through the blood, via the kidneys. It was some time before the proper times of administration, and proper number of ounces of hot water, and the proper number of ounces to be drunk at meals could be settled in order to obtain the best results. These directions may be found published in connexion with the Salisbury plans for the treatment of consumption, Bright's disease, diabetes, fibroids, sclerosis, and colloid diseases. At the risk of repetition, and for the sake of a more thorough understanding of the subject, these details will be plainly and simply given. I. Directions for using Hot Water according to the Salisbury Plans.- The water must be hot, not cold or lukewarm. By hot water is meant a temperature of 110° to 150° F., such as is commonly liked in the use of tea and coffee. This is to excite downward peristalsis of the alimentary canal. Cold water depresses, as it requires animal heat to bring it up to the temperature of the economy, and there is also a loss of nerve force in this proceeding. Lukewarm water excites upward peristalsis or vomiting, as is well known. In cases of diarrhœa, the hotter the better. In cases of hæmorrhages, the temperature should be at a blood heat. Ice water is disallowed in all cases, sick or well. 2. Quantity of Hot Water at a Draught .- Dr. Salisbury first began with one half pint of hot water, but he found it was not enough to wash out, nor to bear another test founded on the physiological fact that the urine of a healthy babe sucking at the breasts of a healthy mother, the best standard of health, stands at a specific gravity varying from 1015 to 1020. The urine of the patient should be made to conform to this standard, and the daily use of the urinometer tells whether the patient drinks enough or too much hot water. For example, if the specific gravity of the urine stands at 1030, more hot water should be drunk, unless there is a loss by sweating. On the other hand, should the specific gravity fall to 1010, less hot water should be drunk. The quantity of hot water varies usually from half to one pint, atmosphere, exercise, sweating, &amp;c., but the hot water must be given so as to keep the specific gravity to the infant's standard-to wit, 1015-1020. The urinometer will detect at once whether the proper amount of hot water has been drunk, no matter whether the patient is present or absent. Another test is that of odour. The urine should be devoid of the rank urinous smell so well known but indescribable. It should be like the babe's urine, free from odour and deposit on cooling, and the colour like that of champagne. The Salisbury plans aim for this in all cases, and when the patients are true and faithful the aim is realised. 3. Times of taking Hot Water .- One hour to two hours before each meal, and half an hour before retiring to bed. At first Dr. Salisbury tried the time of half an hour before meals, but this was apt to be followed by vomiting. One hour to two hours allows the hot water time enough to get out of the stomach before the food enters or sleep comes, and thus avoids vomiting. Four times a day gives an amount of hot water sufficient to bring the urine to the right specific gravity, quantity, colour, odour, and freedom from deposit on cooling. If the patient leaves out one dose of hot water during an astronomical day, the omission will show in the increased specific gravity, as indicated by the urinometer, in the colour, &amp;c. Should the patient be thirsty between meals, hot-water can be taken any time between two hours after a meal and one hour before the next meal. This is to avoid diluting the food in the stomach with water. 4. Mode of taking the Hot Water.-In drinking the hot water it should be sipped, and not drunk so fast as to distend the stomach and make it feel uncomfortable. From fifteen to thirty minutes may be consumed during the drinking of the hot water. 5. Length of time to continue the use of Hot Water. - A period of six months is generally required to wash out the liver and intestines thoroughly. As it promotes health, the procedure can be practised by people in health and medicate the hot water, aromatic spirits of ammonia, clover blossoms, ginger, lemon juice, sage, salt, or sulphate of magnesia are sometimes added. Where there are intense thirst and dryness, a pinch of chloride of calcium or nitrate of potash may be added to allay the thirst and leave a moistened film over the parched and dry mucous membrance surfaces. Where there is diarrhœa, cinnamon, ginger, and pepper may be boiled in the hot water, and the quantity lessened. For constipation, a teaspoonful of sulphate of magnesia, or half a teaspoonful of taraxacum, may be used in the hot water. 7. Amount of Liquid to be drunk at a meal .- Not more than eight ounces.* This is in order not to unduly dilute the gastric juice or wash it out prematurely, and thus interfere with the digestive processes. 8. The Effects of Drinking of Hot Water as indicated are :- The improved feelings of the patient. The fæces become black with bile washed down its normal channel. This blackness of fæces lasts for more than six months, but the intolerable fetid odour of ordinary fæces is abated, and the smell approximates the odour of the fæces of healthy infants sucking at healthy breasts; and this shows that the ordinary nuisance of fetid fæces is due to a want of a proper washing out and cleansing of the alimentary canal from its fermenting contents. The urine is as clear as champagne, free from deposit on cooling or odour, 1015 to 1020 specific gravity like an infant's urine. The sweat starts freely after drinking, giving a true bath from the centre of the body to the periphery. The skin becomes healthy in feel and appearance. The digestion is correspondingly improved, and with this improvement comes a better working of the machine. All thirst and dry mucous membrane disappear in a few days, and a moist condition of the mucous membrance and skin takes place. Ice water in&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>Equals 14 tablespoonfuls. bowels by applying the relaxing influence of heat inside the alimentary canal, just as heat applied outside the abdomen relieves. (d) Dilutes the ropy secretions of the whole body, and renders them less adhesive, sticky, and tenacious. (e) Inside bath. (f) Dissolves the abnormal crystalline substances that may be in the blood and urine. (g) Necessary to have the hot water out of the stomach before meals. (h) Its use is to wash down the bile, slime, yeast, and waste, and have the stomach fresh and clean for eating. (i) Promotes elimination everywhere. (i) If objection is made, it must be remembered that we are 73 per cent. water. (k) The gas that some times eructates after drinking hot water is not formed by the hot water, but was present before, and the contractions of peristalsis eject it, or sometimes it is the air that is swallowed in sipping, as horses suck air. The amount of gas contained in the alimentary canal is larger than most are aware of, and yet it is not excessive as it takes some time to eruct a gallon of gas from the stomach. This time can be tested by submerging a gallon jug filled with air under water and observing how long it will be in filling with water. (1) Some physicians have advised against hot water, on the ground that it would burn the covering off the stomach. If this is so, then a denudation of the lining of the stomach for twenty-five years is compatible with a state of otherwise perfect health with no sign of illness for that period of time, and is also compatible with the numerous cures that have occurred under the use of hot water as a foundation during the past twenty-five years. Again, the same physicians drink tea and coffee at the same temperatures, and this act belies their warning and shows their inconsistence and want of consideration before speaking. (m) These dicta about the therapeutical drinking of hot water were founded on physiological experiments at the outset, verified in pathology and based on the experience derived from the treatment of thousands of cases since 1858."&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="appendix.html" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Appendix
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
