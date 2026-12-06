@@ -1,0 +1,770 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-developmentofind031932mbp-text/chapter-v-the-human-factor.html">
+<link rel="prev" href="chapter-iv.html">
+<link rel="next" href="chapter-vi-some-community-problems.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. CHAPTER V THE HUMAN FACTOR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-chapter-v-the-human-factor" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. CHAPTER V THE HUMAN FACTOR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Development Of Indian Agriculture (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-development-of-indian-agriculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE DEVELOPMENT OF INDIAN AGRICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. CHAPTER V THE HUMAN FACTOR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-v-the-human-factor.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. CHAPTER V THE HUMAN FACTOR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-v-the-human-factor" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CHAPTER V THE HUMAN FACTOR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-some-community-problems.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI SOME COMMUNITY PROBLEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-short-directory-of-the-official.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A SHORT DIRECTORY OF THE OFFICIAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-v-the-human-factor" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CHAPTER V THE HUMAN FACTOR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-chapter-v-the-human-factor">Chapter 5: CHAPTER V THE HUMAN FACTOR<a class="headerlink" href="#chapter-5-chapter-v-the-human-factor" title="Permanent link">&para;</a></h1>
+<h2 id="51-chapter-v-the-human-factor">5.1 CHAPTER V THE HUMAN FACTOR<a class="headerlink" href="#51-chapter-v-the-human-factor" title="Permanent link">&para;</a></h2>
+<p>development of Indian agriculture has firmly established two first application principles.</p>
+<p>place, shown ancient has science this that industry considerable progress can be made and that with better organization still greater developments are possible.</p>
+<p>most second formidable obstacle place, encountered making use results practical obtained at the experiment stations is the unfavourable economic and educational condition of the Indian village. These chief causes of the poverty, indifference are and</p>
+<p>They have helped to cultivator.</p>
+<p>illiteracy and chronic indebtedness condition establish</p>
+<p>When enslaved mentality superstition.</p>
+<p>on whom the men and women, remembered that all must depend, can</p>
+<p>Indian developments agriculture neither read nor write and therefore cannot be reached little wonder by any form of there that literature,</p>
+<p>Such have taken is so slow.</p>
+<p>developments as progress and have been demonstration result place carried on by men in the persuasion touring</p>
+<p>Districts. At the moment, this is done mostly by two independent the Department of Co-operative Credit and the agencies</p>
+<p>The former provides funds; Department of Agriculture. the latter useful ideas, improved seed, better implements cases where two and so these forth.</p>
+<p>groups directed by men have been energy and activities initiative, the results obtained have been most gratifying. The most enthusiastic of officers, however, would these be the first to admit that up only present merest beginnings in rural uplift have been accomplished.</p>
+<p>One been brought fact disquieting ha*s light. Hitherto no yidespread desire for a better life has shown itself in the villages although there were some indications, that this might be awakening immediately after the war, among the more</p>
+<p>Nowhere races virile</p>
+<p>Punjab. have the people come forward, either directly or through with their elected</p>
+<p>Councils, representatives practical proposals for raising local funds for such objects roads, improved marketing better efficient facilities, rural education and similar amenities.</p>
+<p>Everywhere it is the human in the way factor which stands of progress. It requires no argument therefore to prove that till the villages of India can be awakened and inhabitants of the uplift can be till a general desire rural for implanted in the people themselves, it must take centuries to effect any and rural</p>
+<p>India such real development lasting means as are now being employed.</p>
+<p>The question therefore it possible to deal arises this human more effectively with answer factor would appear to depend on the way in which this matter is tackled.</p>
+<p>subject studied, first carefully devoted and attention adequate recognition which enunciation future action principles should be based, and if this reconnaissance is followed by a determined and long-continued educate both effort the present and future generations, there is every reason</p>
+<p>It must to believe that the undertaking will succeed. always be remembered that improvements agricultural care and that something more intelligence and require than the conversion of the individual is needed. The new must methods welded into permanently rural educational not economy.</p>
+<p>level raised, impossible to achieve lasting results by mere demonstration</p>
+<p>Without ruinous expense.</p>
+<p>general except enlightenment which follows education, a fresh beginning to be made with each will have succeeding generation, and foundation progress will be secure for future laid.</p>
+<p>The problem of rural development in India reduces</p>
+<p>It is not sufficient to apply science to Indian itself to this. agriculture and bring the results to the notice of</p>
+<p>This only half battle.</p>
+<p>people people.</p>
+<p>to make must themselves desire use effective results and to improve their general condition.</p>
+<p>In other words, they must be educated and must be taught how to themselves, how think for themselves and to read for how to act as an intelligent and progressive community. There are other very apart from weighty reasons, development, why this should be need for general rural</p>
+<p>The new which has attempted.</p>
+<p>recently constitution, been given to India, is based on an rural and electorate rural community is urban.</p>
+<p>Practically the whole of the boyond the influence of the newspaper and of any form</p>
+<p>The village is, therefore, unable to take literature.</p>
+<p>and cannot any current events interest intelligent future exercise influence proper possibly its progress of the country. Ninety per cent of the population and intents disenfranchised.</p>
+<p>purposes all Nevertheless, this same as recent events have population, too only shown, peculiarly susceptible clearly has made agitation, which the work late years Government this movement has</p>
+<p>Everywhere difficult. been most effiective in the backward and provinces backward have come time seems tracts, when mass education of the Indian of the subject country-side must be undertaken.</p>
+<p>The problem can be two of the adult and divided into education parts this chapter an attempt education of the child. will be made to review the present position and to offer Some suggestions for the future.</p>
+<p>THE EDUCATION OF THE ADULT</p>
+<p>The problem of improving rural education in tracts where general a low poverty (combined with standard of production) is the rule, is not a new one.</p>
+<p>In the early days of the present century, the industrial and educational</p>
+<p>America had southern development states very much behind fallen that north.</p>
+<p>that conditions in the southern resembled rural states time, those which obtain to-day in the more prosperous areas was and</p>
+<p>India.</p>
+<p>poverty stricken population</p>
+<p>There was great backwardness both mainly agricultural.</p>
+<p>the economic in education</p>
+<p>?fnd in conditions industries; were generally unfavourable.</p>
+<p>average earnings agriculturist of the south were only about fifteen per cent of those of the farmer of the northern states. problem was how best to help the backward south.</p>
+<p>American with matter dealt this people fashion.</p>
+<p>unofficial thoroughly body, practical known first made an</p>
+<p>General</p>
+<p>Education as the</p>
+<p>Board, educational by state.</p>
+<p>survey south, state were then and were discussed monographs results the various educational prepared aspects</p>
+<p>In other was there problem.</p>
+<p>words, very thorough battle and before any actual reconnaissance before money was</p>
+<p>Board found fund voted.</p>
+<p>that however large could, by direct gifts, establish effectively it were of rural schools, that even if system possible it would such to develop such a system means, must rural school dis- service positive represent community education, community incentive and support, even community the point sacrifice." was, therefore, decided that it would be better to co-operate them how and with teach educate people foist upon them themselves than programme from outside.</p>
+<p>In carrying out this policy, the education had be overcome. following initial difficulties not did money.</p>
+<p>Adequate people sufficient possess developments could not take until available place resources of the population were greatly enlarged. School to them systems could not be given were not they prosperous enough to support them.</p>
+<p>Salaries were too low</p>
+<p>Competent support teaching profession. professional training could not exist; satisfactory equipment</p>
+<p>All this was the result of could not be provided."</p>
+<p>rural</p>
+<p>The great bulk of the people were not earning poverty.</p>
+<p>The prime need was enough provide good schools.</p>
+<p>The Board came to the conclusion money.</p>
+<p>could that render no useful educational service till the farmers could provide themselves with larger incomes.</p>
+<p>They then went to the root of the matter and resolved that the first step in rural development in the southern states was to improve agriculture and to make tne soil yield a higher dividend.</p>
+<p>carrying out this policy the Board was at first advised to address itself to the rising generation and to support the teaching of agriculture in the primary schools.</p>
+<p>After full consideration this plan was rejected.</p>
+<p>absence trained teachers and of funds to pay them, such a scheme was impracticable.</p>
+<p>Further, it was considered unwise force instruction in better agricultural methods on schools if the parents themselves did not realize defects their own methods. Until the public was convinced of the more feasibility of superior and productive agriculture, schools could not be reconstructed: once the rural public was convinced and better able to stand the increased schools would cost, the re-adjust themselves.</p>
+<p>naturally "It was decided to undertake the therefore deliberately agricultural education not of the future farmer but of the farmer, on could be theory present that, helped, he would better gladly support substantially schools in more and mor6 liberal fashion."</p>
+<p>The Board then set on foot an extensive enquiry to the best method of showing the southern farmer how to</p>
+<p>The man and the method were increase his production.</p>
+<p>The late Dr.</p>
+<p>Knapp simultaneously discovered. United States Department of Agriculture was engaged direct a system of Co-operative Farm Demonstration which</p>
+<p>The method employed and proved singularly successful.</p>
+<p>studied by obtained should results closely all</p>
+<p>Indian</p>
+<p>Production interested country-side. was farmers was equipment doubled, were erected, and there was houses better improved, a marked change in the general surroundings of the home.</p>
+<p>the principle of co-operation coupled application with well thought-out demonstration work produced other results besides an increase in production and improvements</p>
+<p>The social and educational awakening of the in housing.</p>
+<p>was one of the bye-products of the demonstration South</p>
+<p>The provision for schools steadily movement.</p>
+<p>increased. In North Carolina and Arkansas for example, expenditure was more than doubled and from twelve rose years 2,461,055 dollars in 1901 to 8,579,478 dollars in 1913.</p>
+<p>There can that question principles underlying the policy of the General Education Board of</p>
+<p>Indian with force the United</p>
+<p>States apply great</p>
+<p>India southern conditions.</p>
+<p>states, essential rural problem is to future help generation.</p>
+<p>done cannot unless however, This, effectively enlisted and support of the present adult population until they are made willing partners in the enterprise. An attempt to force education on an unwilling and hostile population would only court failure and lead to the waste of money on more than colossal</p>
+<p>Something scale.</p>
+<p>The people must be taught to desire consent is essential. better education for their children and better for villages themselves and they must also contribute a portion of the</p>
+<p>Unless all this is accomplished, there can be no real cost. progress and the tree will not take firm root in village life.</p>
+<p>To a certain extent the problems rural uplift dealt with on lines which at first India have been sight closely resemble those adopted in the United States. demonstration of agricultural improvements in the villages has been for twenty</p>
+<p>Civil progress years. Veterinary Department has been engaged in protecting the work</p>
+<p>More and from diseases like cattle rinderpest. more money has been to the development devoted rural education and rural sanitation.</p>
+<p>Since its introduction in 1904, the Co-operative Credit Movement has increased in volume and impetus, particularly in the Punjab and Bombay. In the former province, villages are in existence to-day in which the evils attending fragmentation have been removed with consent of the holdings which twenty result ago people co-operative years would been have considered</p>
+<p>There impossible. however, one vital difference between methods used and southern</p>
+<p>India.</p>
+<p>states</p>
+<p>America, rural development was surveyed as a whole, studied as a whole, and dealt with as a whole.</p>
+<p>India there has which been a lamentable has fragmentation effort resulted not only in a great waste of public funds but has also deprived the movement of its effectiveness. Moreover, of minor officials who now horde deal piecemeal the problems is more with villager likely exasperate than to awaken him from his present attitude</p>
+<p>One all forms of progress.</p>
+<p>indifference of these deals with a, second with visitors co-operative credit, new and improved seed comes third implements, to inoculate the work cattle against fourth rinderpest, inspects the village school, benefits fifth preaches and the advantages of better sanitation dispensaries and</p>
+<p>All those are attached independent departments between which there often little these various often liaison.</p>
+<p>Moreover, departments</p>
+<p>How much more have no working in common.</p>
+<p>plan of money if the the same amount be done with could country-side could be looked at as a development whole and if the work could be conducted by single efficiently staffed department working on a well considered plan with an eye to the future as well immediate progress.</p>
+<p>It is pleasant to record that in one</p>
+<p>District</p>
+<p>India, the Punjab, a beginning has been namely Gurgaon made to awaken the villager on the lines adopted</p>
+<p>Thanks to the southern energy and of America.</p>
+<p>states late Deputy Com-</p>
+<p>L. Brayne, initiative a scheme of rural development suitable for the missioner, been drawn up and put into force. adult cultivator has The defects of the average village, of its roads, homes and and out fields are set vigorous compelling phrase. This is followed by concrete suggestions for improvement which the means are well within people.</p>
+<p>years, and of say twenty for persisted period there financial adequate support provided, little doubt that active propaganda on these lines, carried out by efficient department dealing with rural problems, a single two would, as in the United</p>
+<p>States, have consequences. Crop-production would at least be doubled; the villages would be improved and the ground would be prepared for a system of compulsory rural education to which the people themselves would be ready and contriwilling</p>
+<p>As in the southern bute.</p>
+<p>spear-point states, new movement should vigorous policy</p>
+<p>The activities operative agricultural demonstration work.</p>
+<p>departments, which now deal of the present independent out by with the cultivator, should in future be carried</p>
+<p>In this way the people could be taught how one agency. to help themselves and how make and appreciate for the funds contributed</p>
+<p>State use proper of a support of local movements.</p>
+<p>gradual growth of intelligent co-operation with rural electorate, capable Government in the future development of India, would follow.</p>
+<p>THE EDUCATION OF THE CHILD</p>
+<p>There a remarkable unanimity among those all who have studied primary education in the villages of</p>
+<p>Everyone is in agreement that the present India.</p>
+<p>state that we are is most unsatisfactory and of this question confronted with a problem on which little progress has more been can hitherto</p>
+<p>Nothing accomplished.</p>
+<p>than review mass education in this depressing in Mayhew's recent work</p>
+<p>Education country</p>
+<p>This appeared in 1926 and its findings are amply India. confirmed by the writings of Calvert, Darling, Olcott and enquiry on commission report village education which was published in 1920.</p>
+<p>In the followfull use has been made of these various ing paragraphs works and particularly of</p>
+<p>Mayhew's account present condition of rural education.</p>
+<p>much been done has</p>
+<p>Although for elementary since Gokhale drew attention in India education to this decade Subject first present century, nevertheless battle great progress against illiteracy has been achieved.</p>
+<p>Many schemes have been launched and much money has been spent.</p>
+<p>The Government review education</p>
+<p>India's quinquennial of people who that the number can (1917-22)</p>
+<p>suggests letter in the vernacular and write a reply thereto read a has not increased pari passu with the growth in expendi-</p>
+<p>Mayhew is due to the ture.</p>
+<p>considers result this fact that only the children of the castes are taking literary real advantage of the facilities now offered and that the attitude of aloofness and hostility of the villager towards education has not</p>
+<p>This general result sensibly changed. is confirmed by the Census report of 1921 in which it is Suggested that in the population above the age of twenty there has been no advance in effective literacy during the</p>
+<p>An examination of the preceding ton years.</p>
+<p>statistics of such rural schools as exist at the present time does little shake</p>
+<p>Census.</p>
+<p>685,665 findings villages in India about three-quarters have no schools at cent</p>
+<p>Ninety-two per all.</p>
+<p>population still the members of the police force cannot half illiterate of enrolment in the village read write.</p>
+<p>figures schools are of no real significance.</p>
+<p>The lower classes are crowded and there off in numbers in is a rapid falling</p>
+<p>This is due higher divisions.</p>
+<p>fact that place where village school not parents regard their children can be taught how to read and write but a creche in which the infants can be deposited with</p>
+<p>As soon as the boys are big enough to tend cattle Safety. and do other light tasks they are removed.</p>
+<p>They never their own language.</p>
+<p>to read and learn still less to write village school there are no regular school In the average collect the children from their hours</p>
+<p>; the teacher has to homes and there are no regular dates of admission.</p>
+<p>Such records of attendance as often exist are unreliable.</p>
+<p>in one day in the United Provinces, 100 schools checked was enrolment claimed total</p>
+<p>8,303 average attendance was attendance was actual</p>
+<p>5,516 day's only</p>
+<p>(Quinquennial</p>
+<p>Review,</p>
+<p>1917-22).</p>
+<p>4,903 divided by these schools total expenditure of boys who number read and write, a surprisingly can</p>
+<p>The present cost of producing is obtained. high figure great, much more than the literated far too country can possibly afford.</p>
+<p>Irregular attendance and the high cost of the results obtained are not of the village only faults school. The buildings are poor, badly lighted and ill-ventilated.</p>
+<p>however, gravest defect, unsatisfactory is more character of that factor which than important the teacher himself.</p>
+<p>Miserably paid, often anything else holding aloof from the people among whom his life spent and without a well-defined in the status village, the lot of the average rural teacher leaves a great deal to</p>
+<p>When added these factors are desired.</p>
+<p>adverse the manifold defects inherent present voluntary little wonder there system that schools village are totally inadequate instruments for conquest</p>
+<p>The money spent on such the illiteracy of rural India. a system can only result in inefficiency and waste.</p>
+<p>What is now required is a resolute and well-sustained effort on the part of the State to assist local bodies in the practical and</p>
+<p>Indian rural education solution now</p>
+<p>Many are favourable.</p>
+<p>fashion.</p>
+<p>factors efficient Education charge of Indian transferred subject in</p>
+<p>In such Ministers responsible to the Provincial Councils. matters as the conduct of rural schools, the people govern themselves and there from interference above.</p>
+<p>little The Universities are pouring out every year vast numbers of graduates, for the great majority of whom is no there work.</p>
+<p>making education for rural necessity compulsory is becoming generally recognized;</p>
+<p>a statutory has been provided by for basis compulsion legislation have been almost</p>
+<p>Local bodies every province.</p>
+<p>schemes within authorized their prepare areas, introduce them if approved by the provincial government and to levy special additional rates for purpose.</p>
+<p>for example, the United Provinces to be assistance given by the State has been fixed on a very generous scale, the remainder being namely, two-thirds of the total cost; raised by the local the Punjab, serious authority. effort in the introduction of compulsory primary education</p>
+<p>Many of the is being made.</p>
+<p>conditions necessary for forward movement already</p>
+<p>What needed obtain. firm and wise guidance on the part</p>
+<p>State that assistance from public funds is only granted to supplement and not to replace local effort.</p>
+<p>The general aims of vernacular rural education have</p>
+<p>There been discussed.</p>
+<p>throughly very general agreement that this should confined training boys to think for themselves, to read for themselves and</p>
+<p>As regards the curriculum to act for themselves. village primary schools, the Director of Public Instruction recently summed up in the United Provinces has thia<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">1</a></sup> law, co-operative banking, the silk industry and even would market.</p>
+<p>yarn other confine state instruction to the three R's, not even drawing admitting or clay modelling, observation lessons or geography." the United Provinces, a middle course has been selected. This is designed to make a knowledge of the three R's the chief object of the primary school, at the same time aiming to develop the minds and to widen interest</p>
+<p>Too much cannot children.</p>
+<p>emphasis laid wise limitation of the curriculum of school primary by insisting that the boys are taught to read, to write and exercises arithmetic before perform simple</p>
+<p>Any attempt to use the embarking on anything further.</p>
+<p>schools for teaching agriculture village industries would discredit them for all time in the eyes of and cultivator village artisan.</p>
+<p>Teaching in these matters can be more effectively carried out by has been parents themselves after school-going age</p>
+<p>There is nothing more tragic in</p>
+<p>India than passed.</p>
+<p>school failure for young general agricultural children and of the many attempts which have been made to begin vocational training at too early a period.</p>
+<p>The most factor rural school important the future must always be the man or woman who has to</p>
+<p>The success of the movement will therefore do the work.</p>
+<p>shown the wisdom and depend courage investment of money in suitable human material and in</p>
+<p>As the influence of the teacher in the village its training. will largely depend on his standing with the cultivators, it is essential that the future schoolmaster should be drawn from the village itself and that he should dress and live, speak like the people among whom he will his pass life.</p>
+<p>adequate and must be His pay his position must one honour. community school and the playground should stand out buildings and model neatness order.</p>
+<p>selection the man, in the status that should be his due and in in which he has work, building controlling should from the very.beginning set its seal in authority no uncertain fashion on the importance attaches to the education of the generations to come.</p>
+<p>Too much attention has been paid in recent years financial compulsory education.</p>
+<p>Calcuaspects based on the number lations have been boys educated,</p>
+<p>685,665</p>
+<p>India, villages number required and teachers cost</p>
+<p>Such figures have no value for the reason buildings. that even if funds were voted to-morrow for compulsory village education in all the provinces in India, the only of money result would be the waste and misuse</p>
+<p>A well considered and critical survey appalling extent. of the whole problem must</p>
+<p>The general first be made.</p>
+<p>action must then future principles underlying laid down schemes concrete form.</p>
+<p>each</p>
+<p>Detailed for district must be drawn up which factors all bearing on rural development races, languages, religions, prevailing castes, communications, markets and so forth</p>
+<p>The selection and training of teachers are considered.</p>
+<p>next followed suitable designing step, buildings and equipment and by the grouping of schools and for</p>
+<p>All these supervision essential inspection. matters must education take time.</p>
+<p>Compulsory comparatively new</p>
+<p>India and will have to be idea</p>
+<p>A programme extending over some applied gradually.</p>
+<p>is the condition future twenty for years first progress.</p>
+<p>strong endowment This must then be backed up by a fund from which schemes can and local assisted developed.</p>
+<p>will great saving possible establishing compulsory mass education in rural India use full</p>
+<p>In New England, made of American experience.</p>
+<p>it was formerly the custom to maintain in the country districts large number of small, unsightly, dilapidated and ill-ventilated single-room schools in which a young, underpaid woman with deal attempted single-handed impossibly large number of</p>
+<p>The attendance was classes.</p>
+<p>was interest Spasmodic;</p>
+<p>pupils poorly sustained; after a time many ceased</p>
+<p>The only to attend.</p>
+<p>were such waste and results system possible</p>
+<p>12,000,000 boys and girls were inefficiency.</p>
+<p>nearly well marked involved and disintegration with rural exodus to the cities began to set in during the latter half a remedy had to be found and of the nineteenth century, effort had to be made to provide the country child with an education comparable with that obtainable in the larger towns.</p>
+<p>In 1865, the State of Massachusetts passed a law consolidation country schools authorizing by which a number of small, ineffective institutions could be abolished and replaced by one central, well-equipped</p>
+<p>Four years later this was followed by a second school. law providing for the conveyance of the children to the central school successful public expense, first in consolidation took place in the township experiment</p>
+<p>Twelve were</p>
+<p>Concord.</p>
+<p>united one schools into course central school strong yqara become 1870-1880.</p>
+<p>Since has consolidation then, greater or less extent in thirty-two States operative list we may add Hawaii,</p>
+<p>To this of the Union.</p>
+<p>the five</p>
+<p>Dominion</p>
+<p>Canada under provinces Macdonald and movement,</p>
+<p>Australian parts Commonwealth.</p>
+<p>Consolidation in the also spreading of the Union in southern spite of the fact that in states schools for the two races have to be this region separate maintained and the rural population is very scattered and generally impoverished.</p>
+<p>practically all states, are transported from the outlying areas children to the four-wheeled consolidated school waggons provided and</p>
+<p>These waggons With side ventilation roof.</p>
+<p>are authority and operated by are local supplied have been very successful. contract.</p>
+<p>results schools it has been consolidated provide possible to employ a buildings and efficient equipment, suitable number to maintain classes proper teachers, and extend curriculum.</p>
+<p>gap size great has in this way been between urban and rural education reduced.</p>
+<p>reason why is no</p>
+<p>There consolidation policy</p>
+<p>Two be followed in the rural areas should not of India.</p>
+<p>four-wheeled are design things required from each waggons rural holding suit conditions, twenty to thirty children, and</p>
+<p>(2} the provision of funds.</p>
+<p>studied and then first be should vsrrious districts each with its future areas divided into central suitable from the children small school;</p>
+<p>outlying villages and could fro day transported every waggons which could be operated at contract rates. this way a vast sum of money, otherwise devoted to the a multitude of small one each erection schools, could be saved and would be available for village, purchase of waggons and for the payment of transport. In place of one poor little school in each of the 685,665 would from there</p>
+<p>100,000 villages</p>
+<p>India, with well-constructed each 200,000 central schools, equipment, a number of well-trained suitable teachers, and</p>
+<p>Moreover, sufficient classes.</p>
+<p>pupils all iill under such school system cost keeping and buildings supervision inspection repair, would reduced.</p>
+<p>Great care will considerably needed selection these central sites</p>
+<p>In determining important matter schools.</p>
+<p>this village the question of rural development as a whole will have to be considered and such factors as general rural transport, more improved better roads, marketing facilities, efficient medical assistance, must be taken into account. The consolidated school will do more in the future than teach the children.</p>
+<p>It will serve as the centre of progress its means such movements a group of villages. as Co-operative Credit, the Co-operative sale of produce, establishment of better markets, the demonstration of simple improvements in agriculture, the distribution improved improved rural better seed, sanitation, housing and better communications will be provided with a suitable meeting</p>
+<p>In consequence should they place. gain greatly in force and in impetus.</p>
+<p>The head teacher will eventually become an personage in rural important will come contact with people life.</p>
+<p>generally</p>
+<p>Government other ways than through policeman and the tax selected gatherer.</p>
+<p>villages for the central schools of the future would have to be future for their vigorous prepared responsibilities.</p>
+<p>demonstration programme for</p>
+<p>Co-operative would improvement agriculture first step. When this is followed by a widespread desire on the part of the people for the better education &#36;f their children and when the locality is prepared to shoulder at least one local authority should be ready to third of the cost, the crown the movement by establishing a central school. this way the people would feel that they had worked for this result and it would never have arisen but for that their efforts in the past.</p>
+<p>BIBLIOGRAPHY</p>
+<p>Second</p>
+<p>India.</p>
+<p>Brayne,</p>
+<p>Village</p>
+<p>Uplift edition.</p>
+<p>Oxford, 1929.</p>
+<p>Socrates in an Indian Village. Oxford,</p>
+<p>Brayne, F. L.</p>
+<p>-The Wealth and Welfare of the Punjab.</p>
+<p>Calvert, H. Lahore, 1922.</p>
+<p>Census of India, Calcutta, 1, 1921, p. 236.</p>
+<p>Education in its Relation to Agriculture,</p>
+<p>Coventry, B. Agr. Jour, of India, XI, 1916, p. 1.</p>
+<p>The Punjab Peasant</p>
+<p>Darling, M.</p>
+<p>Prosperity and Debt.</p>
+<p>Second edition.</p>
+<p>Oxford, 1928.</p>
+<p>Fleming, D.</p>
+<p>with a Message</p>
+<p>Schools</p>
+<p>India. Oxford, 1921.</p>
+<p>American</p>
+<p>Rural</p>
+<p>Foght,</p>
+<p>School, its its Problems. New York, its Future and Characteristics, 1918.</p>
+<p>The Education</p>
+<p>Mayhew, a Study</p>
+<p>India, British Educational Policy in India, 1835-1920, and of Its Bearing on</p>
+<p>National Life and Problems in India To-day. London, 1926.</p>
+<p>Olcott, M.</p>
+<p>; an Investigation</p>
+<p>Village Schools in India with Suggestions.</p>
+<p>Calcutta, 1926.</p>
+<p>Progress of Education in</p>
+<p>India, 1917-22,</p>
+<p>Stationery Office.</p>
+<p>Report of the Committee on Co-operation</p>
+<p>India. Simla, 1915.</p>
+<p>Report on the Progress of Education in the Punjab,</p>
+<p>Lahore, 1927. 1925-26.</p>
+<p>Review of Agricultural Operations in India, 1926-27. Calcutta, 1928.</p>
+<p>Robertson</p>
+<p>Ttte Foundations of Japan.</p>
+<p>Scott, London, 1922.</p>
+<p>Statements showing the</p>
+<p>Progress of the</p>
+<p>Co-operative Movement in India during the Year</p>
+<p>1926-27.</p>
+<p>Calcutta, 1928.</p>
+<p>The General Education Board</p>
+<p>Account its Activities, 1902-14. New York, 1916.</p>
+<p>Education</p>
+<p>India</p>
+<p>Report</p>
+<p>Village Commission of Enquiry.</p>
+<p>Oxford, 1922.</p>
+<p>mass introduction general system</p>
+<p><em>Scan pages 71–86 of the <a href="https://archive.org/details/developmentofind031932mbp">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p80-1">
+<p>One</p>
+<p>thought would matter</p>
+<p>follows</p>
+<p>school utilize the village schoql for the dissemination</p>
+<p>useful information on such subjects</p>
+<p>as agriculture,</p>
+<p>sanitation, malaria, plague, hydrophobia, snake-bite, rent and revenue&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. CHAPTER IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. CHAPTER IV
+</div>
+</div>
+</a>
+<a href="chapter-vi-some-community-problems.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. CHAPTER VI SOME COMMUNITY PROBLEMS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. CHAPTER VI SOME COMMUNITY PROBLEMS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
