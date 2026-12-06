@@ -1,0 +1,968 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b20997681-text/fifteenth-colloquy.html">
+<link rel="prev" href="fourteenth-colloquy.html">
+<link rel="next" href="sixteenth-colloquy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. FIFTEENTH COLLOQUY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-fifteenth-colloquy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. FIFTEENTH COLLOQUY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Colloquies on the simples & drugs of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="colloquies-on-the-simples-and-drugs-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+COLLOQUIES ON THE SIMPLES AND DRUGS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dedication.html" class="md-nav__link">
+<span class="md-ellipsis">
+DEDICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ELEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TWELFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THIRTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. FOURTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. FIFTEENTH COLLOQUY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fifteenth-colloquy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. FIFTEENTH COLLOQUY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-fifteenth-colloquy" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 FIFTEENTH COLLOQUY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sixteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SIXTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventeenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SEVENTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EIGHTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nineteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. NINETEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twentieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TWENTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TWENTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. TWENTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. TWENTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TWENTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TWENTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TWENTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. TWENTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. TWENTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. TWENTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirtieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THIRTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THIRTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THIRTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THIRTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THIRTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THIRTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THIRTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THIRTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THIRTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THIRTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fortieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. FORTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. FORTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. FORTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. FORTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. FORTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. FORTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. FORTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. FORTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. FORTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. FORTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fiftieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. FIFTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. FIFTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. FIFTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. FIFTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. FIFTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. FIFTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. FIFTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. FIFTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. FIFTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-last-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. THE LAST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-persons.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PERSONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-fifteenth-colloquy" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 FIFTEENTH COLLOQUY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-fifteenth-colloquy">Chapter 15: FIFTEENTH COLLOQUY<a class="headerlink" href="#chapter-15-fifteenth-colloquy" title="Permanent link">&para;</a></h1>
+<h2 id="151-fifteenth-colloquy">15.1 FIFTEENTH COLLOQUY<a class="headerlink" href="#151-fifteenth-colloquy" title="Permanent link">&para;</a></h2>
+<p>INK. cannot eat any spice with pleasure</p>
+<p>“3 Se) except cinnamon. It is true that the</p>
+<p>' Germans and Flemings eat pepper,</p>
+<p>. and here our negresses eat cloves,</p>
+<p>= 4 but Spaniards do not eat any of the spices except cinnamon. [I bear it in memory that the food smelt strongly of it, and not of any other spice. I asked the cook whether he used it, and he said no, but that many dishes were seasoned with cinnamon water. In place of what we call cassia linea, the word canela is often used. It will be as well that we should discuss it now.</p>
+<p>CANELA, and what we call Cassia LIGNEA, are one and the<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">1</a></sup> same thing; but the ancient writers saw this spice after it had come from such a distance that they could not have had a correct notice of it, and as the price was very high there arose a thousand fables which Pliny and Herodotus repeat. ‘They relate them as true, when in reality they are quite fabulous. I do not propose to speak of them here, because every one now knows the truth. ‘The price being so high, and the avarice of men still higher, the drug was often falsified. As the false kind could never be exactly like the real spice in every respect, they made two kinds, one the true cinnamon and the other the falsified one, both being usually of the same species.</p>
+<p>Rvano</p>
+<p>Tell me what you know, and at the end I will mention any doubts which occur to me, for I do not wish to remain with them. I wish to hear from you the names in all languages, in the lands where cinnamon grows, and in Arabia and Persia, for by these names we shall be able to obtain a knowledge of cassia lignea and of cinnamon. For my present view, with others who have written on the subject, is that the true cassia is not the true cinnamon.</p>
+<p>I will satisfy you on all these points. Neither the Greeks nor the Arabs knew the cassia, and this was on account of the great distance and the little communication with the region where it grew. Those who brought it for sale to Ormuz and Arabia were Chinese, as I will explain to you presently. From Ormuz it was taken to Aleppo, a principal city of Syria. Those who brought it thence to the Greeks said that they had it in their country and in Ethiopia. It was taken with superstitious rights. ‘The priest divided what remained into shares for the devil, for his worshippers, for the king, and for the priests.</p>
+<p>119</p>
+<p>Rvano</p>
+<p>ITow is this Do you mean to say that neither the cassia nor the cinnamon are in Ethiopia or Arabia 4</p>
+<p>Yes! and I am astonished that you did not know it; for Ethiopia has been reached by our ships and great part of it explored by our people, and in it there is neither canela nor cinamomo nor cassia lignea ; and the Arabs themselves come to buy it and take it to their country, and at the time when they come the price is very high.</p>
+<p>Ruano</p>
+<p>Is this that you allude to the real canela? or they may not get the true cinnamon or cassia, but that other, and being a rude people they would not know the difference.</p>
+<p>The physicians of Arabia, Turkey, and Coragon are very learned men, and all call this thick canela, which they use, cassia henea.</p>
+<p>Ruano</p>
+<p>What proof can you give me that it does not grow in Ethiopia ?</p>
+<p>OrvTaA</p>
+<p>I say that both the Ethiopias are very well known to the Portuguese; for the coast of Guinea, which is the Ethiopia below Egypt, is known to us, not only the sea-shore, but also the interior; and as I have told you, a priest explored from the island of San ‘Tomé to Sofala' and Mozambique, and came thence to Goa, and 1 knew him very well. From the Cape of Good Hope to Mozambique and Melinde many persons have</p>
+<p>"That this priest went from San Tomé overland to Sofala is doubtfal.</p>
+<p>120 been along the coast, and these have come here, and none have ever seen the canela. So that we know that the canela does not grow in either of the Ethiopias, either above or below Egypt.</p>
+<p>Ruano</p>
+<p>Is this because they are few who have the curiosity to enquire ¢</p>
+<p>It is not so altogether. For the natives of the island of San Lourenco, who are very barbarous, showed some men who came to trade with a fruit of the size of a filbert without a head, and as it smelt like a clove' they wished to be shown the tree in case it should be cinnamon or cassia Lgnea. They were shown what appeared to be a medicine quite as odoriferous. The medicines were never better known than at present, especially by the Portuguese, so you must not suppose that such precious drugs are wanting with us, for the plants and fruits are now better known than ever. Of course the grafting makes diversity, as well as the transplanting them from one land to another.” For the love of me, do not suppose that we are deficient in cinnamon. We have as much as we require. I will now tell you the names.</p>
+<p>Rvano</p>
+<p>I say that I claim my right, as the lawyers have it.</p>
+<p>The cassia ened is called by the Arabs SaLuacna, and the Persians give it the same name. The Indians who do not know physic through the Arabian books, give it the same name as they give to cinnamon, because in all this country<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">2</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">3</a></sup> they make no difference between the names of cinnamon and cassia lignea. In truth, no person can see any difference between them, whether physician or druggist.</p>
+<p>RUANO</p>
+<p>I rejoice much to know this.</p>
+<p>The Chinese have navigated to this land from a very remote period, and as the people were barbarous and unlearned they adopted laws and customs from them. ‘The Chinese went in such large vessels and in such a way that, if it will not bore you, I will tell you many things which do not directly belong to the subject of our colloquy, but which may interest you.</p>
+<p>Ruano</p>
+<p>I shall be very much obliged if you will. and we have time to devote to it.</p>
+<p>OrvrA</p>
+<p>I know the number of Chinese ships that navigated, having counted those which went to Ormuz as recorded in their books, and there were 400 junks which entered the port of the island Jeru, now called Ormuz. They also say that 200 junks have been lost on the rocks of Chilam. Junks are long vessels, which have their bows and sterns alike. In Calicut they had a fortified factory, which still exists, and is called China Cota, or the fort of the Chinese. In Cochin they left a stone as a mark, in memory of their having been there. When the King of Calicut (called Zamorin or Emperor) besieged Cochin because the Portuguese held it who were then engaged in the discovery of India, he destroyed the place and carried off this stone as a trophy, which cost him very dear. On this stone the King of Repelin was crowned, the Zamorin placing the crown on his head, who received homage from him ; and the</p>
+<p>122 stone was left at Repelin by order of the Zamorin. Repelin is four leagues from Cochin, and there the stone remained until 1536. Then Martin Affonso de Sousa, the not less invincible than fortunate captain, burnt, sacked, and destroyed Repelin. The king fled and many with him, and many of those were slain who did not escape, as I can testify, being an eye-witness. The stone was taken back to Cochin, and the king ordered great festivities to be made over it, and thanks to be given to those who brought it. He remained deeply obliged to the Captain, Martin Affonso de Sousa, who twice drove the King of Calicut out of his territory, and sent him the sombrero, which he took with the prazs in Beadalla (there were 57), where 15,000 men were killed, remaining with him no more than 300. He also took 600 pieces of artillery, and more than 1000 muskets. As the deeds of this great captain are many, I will not tell you more. ‘These that I have mentioned are not told in praise, for he has acquired more praise than any one else of his time, but I tell you of them to make clear what I said about the Chinese.</p>
+<p>Ruano</p>
+<p>But I want to know about the cinnamon, for, in discussing the plants, you always give me some history of them.</p>
+<p>These merchants bring from their country gold and silk, porcelain, musk, copper, seed - pearls, alum, and many other things. They sell some in Malacca and bring thence sandal, nutmegs and mace, cloves, and aloes. Proceeding on their voyage they trade in Ceylon and Malabar. From Ceylon they bring a great deal of good cinnamon, which costs them very little money, while the sailors without any money collect wild and bad cinnamon in the woods. They also go to Java, and obtain pepper, cardamoms, and other drugs on this Malabar</p>
+<p>123 coast. They carry all to Ormuz or to the coast of Arabia, where merchants come to buy, and convey the merchandize to Alexandria, Aleppo, and Damascus. Asking these Chinese what sort of thing is this cinnamon which has such a smell and taste, they tell the fables which Herodotus and other ancient writers relate, to make a better sale for their goods. As the cinnamon from Ceylon was different from that of Malabar and Java they gave two names for the plant, but only one for the skin or bark. AAs a fruit is better in one country than in another, so the cinnamon of Ceylon is better than all others, all being cinnamon. They do not send any other cinnamon than that of Ceylon to Portugal. In Ormuz, because it is the bark brought for sale from China, they call it Darcaint, which in Persian means Chinese skin. They send the same to Alexandria and the other places mentioned above, changing the name so as to get a better price from the Greeks, and calling it ciamomo, which means odoriferous skin, like amomo brought from China. To the bad kind from Malabar and Java they put another name, which is what it is known by in Java, CAISMANIS, which means sweet skin in Malay. Though it is one species they put two names, calling the good Darcuini or Chinese skin, and Cixamomo, which is amomo of China, and the other CAISMANIS or sweet skin.</p>
+<p>Ruano</p>
+<p>DARCHINI is not an Arabic word, then how is it that it is used by Avicenna and Rasis and all the Arabian writers ?</p>
+<p>No, it is Persian; for many words in the Kanun of Avicenna are Persian. The name for cinnamon in Arabic is Qurrré, As it is said by Andreas Belunensis that it was the name for thick cinnamon, I communicated with the Arabs, who assured me that QUERFA or QuERFE was the name for any kind</p>
+<p>124 of cinnamon. ‘The Greeks corrupted the word to Cassia, and it was CAISMANIS that they called Cassia. These are all the names that the Arabs have written to designate it, and those that are written differently are corrupt, such as DarsinaHaM and others. Well, this is the truth; and I call God to witness that the druggists cannot deny it, for cassia lenea, bad cinnamon, is mixed with very fine cinnamon, of which there is such abundance, and they excuse the doubling of the weight of the cassia Lenea for cinnamon.</p>
+<p>Ruano</p>
+<p>This that you say about the weight of cassza enea being doubled in place of cinnamon does not want for authority, for Dioscorides and all the others say the same.</p>
+<p>For me the testimony of an eye-witness is worth more than that of all the physicians, and all the fathers of medicine who wrote on false information. So that what the Greeks and Latins called cinnamon, the Arabs call QuERFE or QUERF«, the Persians Darcuint, those of Ceylon Cuurpo, the Malays CaisMAO, and the people of Malabar CamrEa. It is found that Serapio adopts Darcuin1, which is a tree of China, giving a derivation that for you is false, which was increased by the translator, and which to me is the truth.</p>
+<p>Ruano</p>
+<p>It may be remembered that you have said that the cassia lenea was first called caismanis, meaning sweet stick, and if this is so, cinnamon may be bitter stick, as Menardo explains the Greek verb, which signifies that at least it may be corrosive.</p>
+<p>This verb, interpreted by Menardo, means to furnish with</p>
+<p>125 a bite soft and fragrant; and he further says that bitterness is outside things that are fragrant, but that it gives them a sweet smell and sharp taste. I also say of this, replying to Menardo, that the people of this country have not more than three kinds of tastes—sweet, acid and bitter, and what is known well and is not bitter they call sweet. So that the things they know well they call sweet, and so give it the name of sweet stick.</p>
+<p>RvANO</p>
+<p>A modern writer says that our cassia Ngnea is not that of the ancients, for he says that it is black and without smell, and that there was some cassia which is called pseudo cassia by Dioscorides, or false cassia.</p>
+<p>ORTA</p>
+<p>It is likely enough that in ancient times the cimmamon was falsified. Its great abundance makes it unnecessary to do that now; but one of the drugs that deteriorates most in the land is the cinnamon, owing to its being brought after such long voyages. It may be that good cinnamon is mixed with some that is damaged and is without smell and is not vermilion, and it may be held that it is not cinnamon at all, just as a dead man is not a man.</p>
+<p>Ruano</p>
+<p>What did those learned Persian and Arabian physicians use instead of cassia to cure that king who was your friend ?</p>
+<p>The thick cinnamon of Malabar. I argued with them that nothing except fine cinnamon should be used, but they were obstinate and would not listen to reason; though the king was convinced and was on my side. Returning to the cassza, it is impossible to understand these modern writers, for some say that there is no true cassia Henca, and Menardo says that there is, and that it is sold under the name of cancla and cassia, and</p>
+<p>126 this same Menardo says that it is not the true canela. Valerio Cordo says that he would not go so far as to say that we have not got the true canela, and that we must have some species of it. Laguna, quoting Galen, says that cassia lignea is converted into cinnamon, or it would be better to say that cinnamon is converted into cassia lenca, for one species cannot be turned into another more perfect species by lapse of time, but into another less perfect. So much for these authors. I say that one species can never turn into another, but that the good cinnamon may at times deteriorate and be called cassia Lenca, not because the cassia Nenea and cinnamon are different species, butone species grown in different countries. Afterwards, Amato Lusitano held that he had all the species, and he is followed by Mateolo Senense and some others. After these Laguna says that he who goes from India to Lisbon will find all the species of cinnamon. But, speaking the truth with you, I could never see more than two kinds or three, all of one species, the canela of Java, of Ceylon, and of Malabar. When Laguna says that in going from India to Lisbon a man will find all the species of cinnamon, I say that what he means is that he will find good and damaged cinnamon, some better, some much better, but not five distinct species as he says.</p>
+<p>Ruano</p>
+<p>Well, I know that he says further that, in the time of the Roman Emperors, if a stick of true cinnamon was obtained it was considered a great treasure, so no wonder if it was so hard to get. It is said that in the time of Pope Paul a piece was found which had been kept since the time of the Emperor aArcadius, and after 1400 years there was great rejoicing over it.</p>
+<p>I will answer all this. I say that you can get more</p>
+<p>127 knowledge now from the Portuguese in one day than was known to the Romans after a hundred years. The stick which was given may have been brought from Lisbon, and would not have deteriorated. The piece belonging to the Emperor Arcadius may have been preserved by the will of God, or it may have been an imposture.</p>
+<p>Ruano</p>
+<p>Ruelio says that the cinnamon smells like the o-vganum.</p>
+<p>The stick does not smell otherwise than as the bark smells, but not so strongly or intensely, and there is no ormganwm in the whole island of Ceylon, nor in Malabar, nor in any other part of India unless it is brought from Ormuz.</p>
+<p>Ruano</p>
+<p>Some say that we have cinnamon, but not that which was highly praised, called mosseltico. ‘They say that the better cinnamon is, the longer it lasts. Others say that it lasts thirty days, and that it lasts longer when it is powdered. What is your answer to this 7</p>
+<p>The first I will answer when I tell you where the canela comes from. As to the last, the drug of which we are treating lasts for a very short time before it begins to deteriorate. As to what you say that it lasts longer if it is powder, this is wrong, for the proper stick lasts longest. In houses where they cat cinnamon powdered over their dishes, they do not keep it more than from one day to another, because it deteriorates here in India. The bark as well as the stick can be conserved better in some countries than in others, lasting longer where the humidity is least. In other lands the</p>
+<p>128 physicians reckon with the climate and are guided by experience; so that they know very well that it will not keep for thirty years. As for the other canela which had been kept since the time of the Emperor Arcadius, my answer is that I should like to see it before I believe it.</p>
+<p>Ruano</p>
+<p>Another statement of Antonio Musa, given on the authority of Theophrastus, is that the ancient cinnamon had many knots, while this of our time has not.</p>
+<p>Theophrastus is wrong, for he was not a man of this country to know what the tree is like. When the bark is taken off neatly, you will clearly see the truth.</p>
+<p>Rvuano</p>
+<p>I say that I shall see at the end how my doubts have been solved.</p>
+<p>The trees are about the size of olives or rather smaller, the branches are numerous and not crooked, but somewhat straight. The flowers are white, the fruit black and round, larger than a myrtle, or between that and a nut.' The canela is the second bark? of the tree: for it has two barks like the cork tree, which has bark and shell. The canela is the same, except that the two layers are not so thick and distinct as in the cork tree. First, they take off the outer bark and clean the other. ‘The outer bark, cut in squares, is then thrown<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">4</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">5</a></sup> on the ground. When on the ground it rolls itself up in a round form, so as to look like the bark of a stick which it is not. For the poles or sticks are the size of a man’s thigh. The thickest of the bark is the thickness of a finger. It takes a vermilion colour, or that which is given when burnt by the sun; or more like ashes mixed with red wine, very little of the cinder and a great deal of the wine. The trees are not so small as is stated by Dioscorides and Pliny,’ and they are numerous, so that the price is very low in Ceylon. For more than thirty years it has not been possible to buy any, except from the agent of the king. This year’s bark is taken, and leaving the tree for three years it renews its bark.” There are many trees, the leaves like a laurel. The trees that yield bad canela in Malabar and Goa are much smaller than those of Ceylon, and are all wild, growing of themselves. The root gives a water the colour of camphor, and is considered to be cold. The king forbids the roots to be pulled up, so as not to destroy the trees.</p>
+<p>Ruano</p>
+<p>Is this cavnela white or vermilion or black ?</p>
+<p>That which has not been well dried remains white or grey, when very dry it is black. When well dried it is vermilion, as I said before. ‘The root is almost without taste, and smells like camphor. The fruit is not pleasant to the taste. They also distil the flower, but it has not so good a smell as the water distilled from the bark. Laguna says that they only<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">6</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">7</a></sup> distil from the flowers, but it is true that they distil more from the bark before it is dried. It is a very mild medicine for the stomach, or to remove the pain of the colic, from its cooling quality. For it draws off the pain as I have often seen. It improves the complexion, removes a bad smell from the mouth ; and for Portugal it is certainly a very good article of commerce. It is sent there in sufficient quantity, for besides being a good medicine, it is useful in seasoning dishes, as is the practice in India.</p>
+<p>Ruano</p>
+<p>Is Ceylon the only place for the best cinnamon /</p>
+<p>OrrTaA</p>
+<p>I have not heard of any other place.</p>
+<p>Ruaxo</p>
+<p>Well, Francisco de Tamara,’ in his book on Customs, says that in the strait of the Red Sea cinnamons and laurels cover the water when the sea rises. Also our Castilians, who write about the West Indies, say that there is cinnamon in many parts of those Indies, especially in a land called Zumaco. They also say, speaking of China, that there is much cinnamon and spices there. Answer me all this.</p>
+<p>As for what Francisco de ‘Tamara says you can reply that he repeats what others have falsely written, and that the Portuguese who navigate the Red Sea have never seen anything of the sort, sailing over it every year. The other chronicler who says that there is cavela in the West Indies<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">8</a></sup> acorns of the cork tree, whereas the fruit of the canela in Ceylon is like an olive, but smaller and more round. It would be well if some of this canela could be seen in Spain, when it would become known that it is another tree that yields this fruit and bark, and that the trees are different.' as the pear tree of engowva differs from other pear trees. What is said about China is well known to be false, for this drug is brought there from Malacca, and it is known that they have it not in China.</p>
+<p>Ruano</p>
+<p>What use do they make of the fruit of the canela ?</p>
+<p>They extract oil from it, as we do from the olive. It looks like French soap, and has no smell unless it is warmed, when it gives out an odour something like cinnamon. It is used to warm the stomach and nerves.</p>
+<p>Ruano</p>
+<p>Is all the cinnamon of Ceylon very fine 4</p>
+<p>OrvraAv</p>
+<p>No! some is very bad, which has not rolled up well or was very thick from not being of that year, and being old is not good, I speak of Ceylon, for that of Malabar and other countries is all very bad. The quintal of Ceylon canela is worth ten cruzados, and that of Malabar one Jor, which would make four quintals to the cruzado. The Malabar people take their canela to Cambaya, Chaul, and Dabul for<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">9</a></sup></p>
+<p>Ruano</p>
+<p>Tell me the names of the kinds given by Pliny, to see if we can identify them in any parts of India.</p>
+<p>We must do what we can, for what I said is true, and the names give themselves to it. As for zeg7r it may be that all the land of the Cingalese is so called, that is the people of Ceylon. For the Persians and Arabs call the blacks zangues, and all the people of Malabar and Ceylon are of that colour. Also, those rocks which are between Ceylon and India are called Chilam, whence we may derive the name xeg77.</p>
+<p>Rvano</p>
+<p>And the cinamomo musilitico, so highly praised, where is that ¢</p>
+<p>The island of Ceylon, a mountainous country, which is opposite Mount Cory, which is the Cape of Comorin, is where the seed is, on the scent of which Dioscorides puts his faith. And Pliny says that he traces that canela to the port of Genalabitas, as he calls Ceylon.’ See how clearly he wants to speak of the port of Chingualas, which is Ceylon. For he says that by a direct road from the promontory of Cory one comes to a port of Genalabitas called Ocila. If you are not satisfied with these derivations I can give you no better.</p>
+<p>Ruano</p>
+<p>These derivations appear better, but those who say that the canela leaf is like lyr?o espadanal say well.<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">10</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">11</a></sup></p>
+<p>No: because the leaf of the canela is like an orange or a laurel leaf, that is, the shape is that of the orange and the colour of the laurel.</p>
+<p>Ruano</p>
+<p>Is oil made from the canela also 7</p>
+<p>I have told you that it is only made from the fruit of the tree, and that it is made, as we make the olive oil, and that is the truth.</p>
+<p>Rvuaxo</p>
+<p>I found in the receipts of a doctor of credit “ take cenamomo allipitinio.” Does that place happen to be anywhere in Ceylon, or where is it 7</p>
+<p>It is Aleppo, a principal city of Syria, whither the canela comes by Ormuz and Gida, where they sell it. They take horses and many kinds of silks and brocades to Ormuz. As that canela was good and new they kept that name for it; and that is the reason.</p>
+<p>Ruano</p>
+<p>I am satisfied, and it seems to me well that we have the true cinnamon and the true cassia lignea,' and that it does not fail us. When cassia Henea is found in the receipts, or cinnamon, we shall always know that it is the best cinnamon, for all are one, and the things written by the doctors touching their qualities apply to one as well as to the other. If God spares me to return to Spain, I will explain this error to many physicians and apothecaries. I will also tell that famous<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">12</a></sup><sup id="fnref:p163-2"><a class="footnote-ref" href="#fn:p163-2">13</a></sup> doctor Thomas Rodriguez! how the exhortation which Mateolo made to the physicians of the King of Portugal is all answered, and that you present it to him from your heart, complying with the request that he had made to you. Now tell me what you know of that celebrated island of Ceylon.</p>
+<p>The island of Ceylon is rather more than 80 leagues in circumference, and its length is 30 leagues by six to eight broad. It is the most fruit bearing and best island in the world. Some have said that it is ‘Trapobana or Sumatra.’ In front of its coast is the promontory they call Cape Comorin. It is very populous, though mountainous in many parts. The people are called Cingalese. It belongs to the King our Lord, and the native kings are subject to him. It is certain that this island is the most noble in the world. It belonged to one king who was killed by his grandsons, and they divided it amongst themselves. When the Portuguese came to this land they took counsel to cut and sterilize many trees, such as nutmegs, cloves, and pepper. In this island there are all kinds of precious stones, including diamonds; and many pearls, as we shall state farther on. ‘They have gold and silver, and do not wish to bring it to the kings, but to keep it for treasure. They say that they combine sometimes to withdraw it secretly. The woods are full of all the birds in the world, many peacocks, fowls, and pigeons of many kinds, stags and deer, and pigs in great quantities. There are many fruits and orange groves in this land, which is all mountainous, and the<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">14</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">15</a></sup> oranges are the best fruit in the world for taste and sweetness. The land also yields all our fruits, such as figs and grapes. Certainly very good profit might be made of the oranges, for they are the best fruit in the world. ‘They have flax and iron. The natives say that it is the terrestrial paradise. ‘They have a fable that Adam stopped on the top of a very high mountain which they call Adam’s Peak. ‘They have other fables much stronger. There are many palm groves, and the elephants are the best in the world and very intelligent, and they say that the others which they have are obedient.'<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">16</a></sup> PLratre VI.—Canena. SIXTEENTH COLLOQUY</p>
+<p>Ruano</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0166.jpg" alt="Page 166 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 166.</strong> Page 166 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 147–166 of the <a href="https://wellcomecollection.org/works/zcrmcdxr">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p147-1">
+<p>Canella,” or ‘Wild Cinnamon,” is in modern Pharmacy the bark of Canella alba, Murray, a Bixad of the West Indies. Here it is “ Cassia” or ‘* Chinese Cinnamon,” the bark of Cinnamomiom Cassia, a Laurel of Cochin China and Southern China. True Cinnamon is obtained from C. zeylanicum of Ceylon.‘ Cassiae Pulpa” is, as stated in a footnote, p. 114, the pulp of the pod of Cathartocarpus Fistula.</p>
+<p>118&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>Ravensara aromatica ov Agathophyllam aromaticonm, Lauraceae. of Madagasear. Ravensara is its native name.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>Orta here recognises the variability of species.&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>{t is a small evergreen tree richly clothed with beautiful shining leaves. The panicles of greenish-white flowers are not sweet.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>The Canella of modern pharmacy is the bark of Canella alba, Murray, “ the Wild Cinnamon-tree.”</p>
+<p>129 k&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>The drug name [Skt.] Canella” does not occur in Pliny or Dioscorides. It is the French cannelle, diminutive of canne, a “ cane,” from the Latin canna, a reed.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>Kicalho characterises this as an unpardonable error, which is also adopted by Gaspar Correa; a result, he supposes, of some vague reminiscence of what occurs with the cork tree. But in the cinnamon tree to strip the bark causes the death of the branch. —Lenpas, 1. 652.</p>
+<p>130 also does not tell the truth, for they say that the fruit is like&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>A professor in} Cadiz. He wrote Juan Bohemo de las costumbres de todas las gentes (Antwerp, 1556).</p>
+<p>131 sale, and thence it is taken to Balaguate.&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>"The South American Cinnamon tree, of which Gonzalo Pizarro went in search, is the Vectandra cinnamomoides, a Laurel bloom of British Guiana. In modern pharmacy the ‘ Bark” [Skt.] Bibirw bark] ix referred to .V. Rodiaei, Hooker.</p>
+<p>132&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>&lt;&lt; 'Taprobane” and its productions are noticed by Pliny, vi. 22 (24), vii. 1 (2), ix.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>(54), and xxxii. 117 (53).</p>
+<p>133&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>Cassia lignea,” or Chinese Cinnamon, is the bark of Cinnamomum Cassia, Blume, and Cinnamomium Loureirii, Nees, of Cochin China, and both also yield the&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-2">
+<p>Cassia-buds " of modern pharmacy.</p>
+<p>134&#160;<a class="footnote-backref" href="#fnref:p163-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>Wrote Commentaries on Dioscorides (Venice, 1553 and 1557). Rodriguez was a famous Portuguese doctor of medicine. He seems to have been piqued by the exhortation of Matthioli to the Portuguese doctors and to have written to Orta on the subject; and Orta now redeems the obligation that was imposed upon him, to publish the results of his observations in India.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>No one ever said that Ceylon was Sumatra. It has been contended whether Taprobane was Ceylon or Sumatra.</p>
+<p>135&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>Orta visited Ceylon at least twice. He was with Martin Affonso de Sousa at the taking of Repelin, and when that captain landed at Colombo soon afterwards, Orta probably accompanied him. This was early in 1537. On the 15th of February 1538 the battle of Beadala was fought, and Orta seems to have been present. Beadala was in the Gulf of Manaar.</p>
+<p>136&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fourteenth-colloquy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. FOURTEENTH COLLOQUY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. FOURTEENTH COLLOQUY
+</div>
+</div>
+</a>
+<a href="sixteenth-colloquy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. SIXTEENTH COLLOQUY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. SIXTEENTH COLLOQUY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

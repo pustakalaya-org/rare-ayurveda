@@ -1,0 +1,853 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b20997681-text/fourteenth-colloquy.html">
+<link rel="prev" href="thirteenth-colloquy.html">
+<link rel="next" href="fifteenth-colloquy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. FOURTEENTH COLLOQUY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-fourteenth-colloquy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. FOURTEENTH COLLOQUY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Colloquies on the simples & drugs of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="colloquies-on-the-simples-and-drugs-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+COLLOQUIES ON THE SIMPLES AND DRUGS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dedication.html" class="md-nav__link">
+<span class="md-ellipsis">
+DEDICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ELEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TWELFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THIRTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. FOURTEENTH COLLOQUY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fourteenth-colloquy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. FOURTEENTH COLLOQUY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-fourteenth-colloquy" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 FOURTEENTH COLLOQUY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fifteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. FIFTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SIXTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventeenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SEVENTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EIGHTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nineteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. NINETEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twentieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TWENTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TWENTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. TWENTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. TWENTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TWENTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TWENTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TWENTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. TWENTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. TWENTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. TWENTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirtieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THIRTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THIRTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THIRTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THIRTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THIRTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THIRTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THIRTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THIRTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THIRTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THIRTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fortieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. FORTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. FORTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. FORTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. FORTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. FORTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. FORTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. FORTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. FORTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. FORTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. FORTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fiftieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. FIFTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. FIFTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. FIFTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. FIFTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. FIFTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. FIFTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. FIFTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. FIFTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. FIFTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-last-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. THE LAST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-persons.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PERSONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-fourteenth-colloquy" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 FOURTEENTH COLLOQUY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-fourteenth-colloquy">Chapter 14: FOURTEENTH COLLOQUY<a class="headerlink" href="#chapter-14-fourteenth-colloquy" title="Permanent link">&para;</a></h1>
+<h2 id="141-fourteenth-colloquy">14.1 FOURTEENTH COLLOQUY<a class="headerlink" href="#141-fourteenth-colloquy" title="Permanent link">&para;</a></h2>
+<p>ase ae |’ is very necessary to know about the roel ial Cana risro.a,! for in it your Arabs have given such a good medicine for purging, without trouble or injury to the patient. I believe for certain that the Greeks would have written about it, highly praised it, and experimented with it.</p>
+<p>We have little necessity to speak of a medicine so well known and tried. The only contradiction is in the name, which was wrongly given by Geraldo Cremonense who, as I have said to you many times, had much better have left it as it was given by Arabs, for they were the inventors of this medicine; nor ought Nicolas Leoniceno and Menardo and so many other modern writers to say so much evil of the Arabian<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">1</a></sup><sup id="fnref:p142-2"><a class="footnote-ref" href="#fn:p142-2">2</a></sup></p>
+<p>Ruano</p>
+<p>The other writers do not sav many things against Avicenna, but more or less follow him, without making any difference in the names. This being so, tell me the name in the countries where the tree grows.</p>
+<p>It is found in all these parts, but the best comes from the north. The Arabs call it HiarxampBer,’ a name of four syllables, but the most commonly used among them. Avicenna has Ci1arsaAMbDAr, which is corrupt. Compac.a? is the form it takes with the Malabar people and Canarese, while the Gentios of our land of Goa have Bava simcaua. The Deccanis and Brahmasis have Bava simoua." the Guzeratis and Deceani Moors GraMALLA.* They call its tree Bano *® among the people of this Canarese country. It is the size of a pear, with leaves like those of a peach tree, as green and slightly narrower. ‘The flowers are yellow, like those of broom, and the scent is like that of green cloves. As the flowers fall, there sprout from the stem buds like those of the chestnut ; and the cane is very green on the tree, and when it ripens it is not vermilion as Laguna says. It is six padmos in length to two palmos, the shortest. It grows, as I said, in all these countries, and in Cairo, but the best is in Cambay, and the hardest. They may also have it in Malacca and Sofala, but the people who go to those places have very little curiosity.’<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">3</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">4</a></sup><sup id="fnref:p143-3"><a class="footnote-ref" href="#fn:p143-3">5</a></sup><sup id="fnref:p143-4"><a class="footnote-ref" href="#fn:p143-4">6</a></sup><sup id="fnref:p143-5"><a class="footnote-ref" href="#fn:p143-5">7</a></sup></p>
+<p>Ruano</p>
+<p>Is the tree planted or wild ¢</p>
+<p>I have never seen it except in a wild state. I am told that in the West Indies it was originally wild and gave out a large hollow cane. They sowed seeds in the convent of San Francisco de la Vega, in the island of Santo Domingo, and the plants grew and yielded very good cana fistula, raised from cuttings and seeds. In this way each person planted the trees on their properties until the quantity that was raised sufficed to supply ail Castile. But I consider that the Portuguese are more fortunate for, without sowing, they have such a quantity that in Cathay the price of a candil (522 Ibs.) is 360 reis, equal to one parddo,' and praise be to God that He confers such benefits on us daily.</p>
+<p>Ruano</p>
+<p>Of what composition do the Indians consider it to be /</p>
+<p>They do not have much faith in the graduations, but they call it cold. Avicenna considered it to be temperate, with qualities both cold and warm, and that it was damp. Serapiam makes it temperate. Mesuel says that it inclines a little to warm, and this would be from its sweetness. Antonio Musa finds it to be warm and humid. &lt;All these views may be maintained, for the physician judges from outward feelings.</p>
+<p>Ruano It is used as a medicine in India ¢</p>
+<p>Yes; asa purgative. They make mouthfuls, scraping the cane as we do.<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">8</a></sup></p>
+<p>RuANo</p>
+<p>Are the grains purgative also /</p>
+<p>No, they are thrown aside; and I marvel much at Menardo saying that the grains are purgative, being a thing which requires more art to open than to relax. If he was deceived it was by giving some mixture compounded, and as the seeds may have been found in it, they would lower the effect considerably. For these lubricating medicines do not draw more than the materials they encounter. For this reason one ounce of cana fistula purges more than thirty grains of escamonea. Also, it may be that the imagination of purging would purge more than that with which Menardo purged.</p>
+<p>Rvano</p>
+<p>Is it used to provoke menstruation, or to make conception easy, or to discharge the placenta ?</p>
+<p>It is not used for any of these things.</p>
+<p>Ruano</p>
+<p>I did not ask this without a hidden reason, for we use the powders of the rind in a decoction of arfemisa or in an egg, with 4 ounces of honey, and Sepulveda says that this was the result of experience.</p>
+<p>This Sepulveda was not an evangelist. It is much more by the decoction of artemisa that menstruation can be promoted, and not by this rind, which is very cold and dry. As for discharge of the placenta that is not of much consequence, for, without medicine, in the course of nature such things cease to have retentive virtue and loosen by themselves.</p>
+<p>116</p>
+<p>Ruano</p>
+<p>Well! what will you say of Avicenna, who orders it to be given to facilitate conception /</p>
+<p>I should doubt very much whether this was the meaning of Avicenna. [I look upon it as a rule that when he uses the word cassia in writing of purgative medicines he means cassia fistula, and on all other occasions when he uses the word cassia he means cassia Lenea. IT now turn to Andreas Belunensis, who says that the correct word is CoGomBRro seco and not Cana risroia, hence those who use cana fistola wrongly remain clear of reprehension, let the imitators of the Greeks say what they like.</p>
+<p>RvAaNno</p>
+<p>In Portugal they told me that dysentery was very prevalent in India because the cows eat cana _fistola, causing the meat to be purgative. ‘Tell me whether this is so or not.</p>
+<p>I was also told im Portugal by a former Governor, and by an actual Viceroy, that they did not like to take cana _fistola for the same reason, and their physician agreed with them in this. I told them the truth, saying that it was not as was supposed in Portugal. For in India the trees were so high that the cows could not reach them, nor were they so numerous that the cows could be maintained by them, for the cows, in that our land, were innumerable. The reason is that the Gentios raise them, but do not eat them. Moreover, the cana fistola is hard in the rind when it is green, and would not be liked by the cows so much as green herbage, which comes up several times in the year. I also asked about it, and was told that the cows did not eat cana fistola, those of whom I enquired laughing at me.</p>
+<p>117</p>
+<p>Ruano</p>
+<p><em>Scan pages 142–146 of the <a href="https://wellcomecollection.org/works/zcrmcdxr">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p142-1">
+<p>physicians, as the faults are their own. ‘To tell the truth, the Arabs are deserving of praise, not of vituperation.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-2">
+<p>Cassia Fistula, Linn., Cathartocarpus Fistula, Pers., Leguminosae.</p>
+<p>113 I&#160;<a class="footnote-backref" href="#fnref:p142-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>Persian, Ahiyar-i-Chambar, ie. Cucumber of necklaces” (from its long strings of golden flowers).&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>Wouna, i.e. The King.”&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-3">
+<p>‘These names signify ** the good and strong medicine.”&#160;<a class="footnote-backref" href="#fnref:p143-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-4">
+<p>Girmala of Gujerat.&#160;<a class="footnote-backref" href="#fnref:p143-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-5">
+<p>Cana fistola” is here, E take it, the pulp of the pod of Cathartocarpus Fistula, which isa gentle aperient, and the &amp; Pulpa Cassiae,” Cass’, and “ Cassiae atramentum,” and, also, the “ Siliqua Aegyptia” and ‘+ Cassia Fistularis” of our older Pharmacists. The root is considered to he a febriftuge. The word cassia is Syrian, meaning “‘ peeled,” ie. bark.</p>
+<p>114&#160;<a class="footnote-backref" href="#fnref:p143-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>A parddo of gold was worth 360 reis, and a kandi varied from about 500 lbs. at different ports.</p>
+<p>115&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="thirteenth-colloquy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. THIRTEENTH COLLOQUY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. THIRTEENTH COLLOQUY
+</div>
+</div>
+</a>
+<a href="fifteenth-colloquy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. FIFTEENTH COLLOQUY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. FIFTEENTH COLLOQUY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b21011163-text/text.html">
+<link rel="prev" href="situation-and-discovery.html">
+<link rel="next" href="../lib-b21015041-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-text" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Medical, geographical, and agricultural report of a committee appointed by the Madras Government to inquire into the causes of the epidemic fever which prevailed in the provinces of Coimbatore, Madura, Dindigul, & Tinnivelly (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-geographical-and-agricultural-report-of-a-committee.html" class="md-nav__link">
+<span class="md-ellipsis">
+Medical, geographical, and agricultural report of a committee appointed by the Madras Government to inquire into the causes of the epidemic fever
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advertisement.html" class="md-nav__link">
+<span class="md-ellipsis">
+Advertisement
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narrative.html" class="md-nav__link">
+<span class="md-ellipsis">
+Narrative
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="situation-and-discovery.html" class="md-nav__link">
+<span class="md-ellipsis">
+Situation and Discovery
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>THE TOMB. Tue sepulchre, of which these two chambers form but a small<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">1</a></sup> Its original inhabitants are supposed to have dwelt in caverns in the rocks ; and Osiris, who taught them the use of husbandry, and whom they afterwards worshipped as a god, was imagined to have been the founder of the city. Carnac, where now stand the ruins of the oldest and most extensive temple, on the eastern side of the river, was the spot first inhabited, but as the population increased, the western bank was also occupied and covered with houses, palaces, and religious edifices. Though it has been surmised that Homer spoke rather as a poet than as a geographer<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">2</a></sup> inagazines, as it were, well stocked with mummies, the empty wooden cases in which they had been contained, large pieces of asphaltum, much used and prized by painters, and other objects of antiquity procured from these caverns. The natives also break up the wooden cases for fuel, with which, together with the bones of mummies, the asphaltum and rags, which embalmed and enveloped them, they heat the ovens in which they bake their bread. piled up in various ways, some standing, some lying, and some on their heads. The purpose of my researches was to rob the Egyptians of their papyri, of which I found a few hidden in their breasts, under their arms, in the space above the knees, or on the legs, and covered by the numerous folds of cloth, that envelop the mummy.”; The above description applies to most of the tombs of Gournou; though, as has been said before, there are some among them of a valley : probably some of the sepulchres of the kings were situated at Gournou: at all events, eight entrances only were open, before the discoveries Mr. Belzoni made. ‘On the 16th October, 1817,” says the traveller, “I set anumber of Fellahs, or labouring Arabs, to work, and caused the earth to be opened at the foot of a steep hill, and under the bed of a torrent which, when it rains, pours a great quantity of water over the spot in which they were digging. No one could<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">3</a></sup> inner part of the tomb. We passed through the small aperture, and then made the full discovery of the whole sepulchre. ‘An inspection of the model will exhibit the numerous galleries and halls through which we wandered ; and the vivid colours and extraordinary figures, on the walls and ceilings, which every where met our view, will convey an idea of the astonishment we must have felt at every step. In one apartment we found the carcase of a bull embalmed; and also, scattered in various places, wooden<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">4</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">5</a></sup> request, did as he desired, and having put the stone in its proper place, returned home with the head. Early in the morning, the king coming to the treasury, was not a little astonished to find the body of the thief taken im the net without a head, and the whole edifice entire, without the least sign of any person going out or coming in. In this perplexity he went away, and com. manded the body to be hanged on the wall; appointing a guard, with strict orders, if they should see any one weeping at the spectacle, or pitying the person, to bring him immediately before the king. But no sooner was the body thus exposed, than the mother fell into a great passion, and commanded her surviving son, by any means he could contrive, to take down and bring<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">6</a></sup> The other characters appear to mean, the sacred father of the protecting powers, living unalterable, reigning, and ministering. But the most remarkable teature of the whole embellishments of the catacomb, consists of a procession of captives; which will be seen on the left, Immediately as you enter the chamber on the‘lower tier, or compartment of the wall: — Before a hawk-headed divinity, are four red men, with white kir- _tles ; then four white men, with thick black beards, and with a simple white fillet round their black hair, wearing striped and fringed kirtles ; before these are four negroes, with hair of different colours, wearing large circular ear-rings, having white petticoats, supported by a belt over the shoulder; and</p>
+<p>UP STAIRS. It stands over a staircase, which communicates with a subterraneous passage, leading downwards 300 feet in length. On the right of the Saloon, is a small Chamber No. 10, roughly cut out of the rock, as if unfinished, and without painting. On the left of the Saloon is another Chamber No. 11, with two square Pillars. On the wall opposite the Model, are placed some casts from different parts of the Tomb.</p>
+<p>CASES OF EGYPTIAN CURIOSITIES, &amp;c. Nos. 1 and°2 contain female ornaments; the mummy of an ape; the toe of a colossal figure, the head and arm of which are coming to England. No, 3 contains different idols: some made of porcelain, others of a hard calcareous stone; and also fragments of the tomb of Psammis. No. 4. Various idols of white stone, or of beautiful blue porcelain, from the tomb of Psammis; different fragments of breccia, with hieroglyphics,—found among the ruins of the temple of Berenice, on the Red Sea. No. 5. Idols of calcareous stone; scarabzei of basalt, and of verde antico; one of a square form, used by the Kings of Egypt, and worn as an ornament on their breasts; some fragments of terra cotta, and lacrymatories. No. 6. Figures of alabaster; plates of the same substance,— supposed to have been used for the religious ceremonies; vases and fragments of alabaster; tomb-stones, from the mummy pits of Gournou. No. 7. Figures of wood, and of bronze; ancient coins; vases, containing the bowels of mummies, No. 8. Wooden idols; stone fragments; a most beautiful head of black basalt, from Sais; fragments of a sarcophagus of terra cotta, from the Oasis of Ammon. No. 9, Wooden boxes, which contained idols. Nv. 10. Ancieat shoes; and ropes, made of the leaves of the palm tree; mummies of various animals, quadrupeds, and fish; tresses of hair, in a state of wonderful preservation. No. 11. A mummy, opened in England a short time ago: it is the most perfect of any of those I unfolded in Egypt, during six " years’ research; the box in which it was contained, is placed above. _No. 12. The mummy of an Egyptian priest ; remarkable for the singular position, and binding of the arms. No. 13. A manuscript on papyrus, the largest known—it measures 23 feet. No. 14. A portion of the original tomb of Psammis, which had fallen off from the wall; the colours of the female figure are considerably faded. Onachemical examination of these colours, it appears that the red and yellow are given by oxide of iron; the green and blue, by copper. The colours of the ancient Egyptians seem, therefore, to agree with those employed afterwards by the Romans: for Sir Humphry Davy found, on analyzing the various pigments, contained in vases, discovered in some excavations under the ruins of the palace of Titus, at Rome, that the red colour was sometimes produced by iron ochre, and sometimes by red oxide of lead ; and that the blue and green colours were generally given by oxide of copper.</p>
+<p>LATELY WERE PUBLISHED.</p>
+<p>NARRATIVE OF THE OPERATIONS AND RECENT DISCOVERIES WITHIN THE PYRAMIDS, TEMPLES, TOMBS,</p>
+<p>AND EXCAVATIONS IN EGYPT AND NUBIA, And of a Journey to the Coast of the RED SEA, in search of the ancient Berenice, and another to the Oasis of Jupiter Ammon. By G. BELZONIT, With a Portrait, Second Epition; to which are now added an Appendix and a Map, 4to. 2. 5s.</p>
+<p>FORTY-FOUR LARGE PLATES, All coloured, to illustrate the OPERATIONS OF BELZONI in Egypt and</p>
+<p>Nubia, Atlas folio, 6/. 6s. (sold separately).</p>
+<p>“Printed for JOHN MUBRAY, Albemarle-Street.</p>
+<p>Demeo 293-5</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0305.jpg" alt="Page 305 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 305.</strong> Page 305 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0306.jpg" alt="Page 306 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 306.</strong> Page 306 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0307.jpg" alt="Page 307 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 307.</strong> Page 307 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0308.jpg" alt="Page 308 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 308.</strong> Page 308 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0309.jpg" alt="Page 309 of the scan: a picture, a plate or a page with little text." loading="lazy" width="910" height="1287">
+<figcaption><strong>Scan page 309.</strong> Page 309 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 294–309 of the <a href="https://wellcomecollection.org/works/q63y7ewh">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p294-1">
+<p>part, is a vast artificial excavation.in a rock distant about three miles from the Nile, to the west of the ancient city of Thebes in Egypt. All the various passages and halls of which it consists are covered with similarly painted figures in relief, and the whole length of the tomb equals 309 feet. These two apartments are not contiguous; but they have been selected for exhibition, the one for its great beauty, and the other for the instructive character of its emblematical representations; they will, together, give some idea of the splendour of the whole sepulchre. The figures are casts in plaster of Paris, from wax impressions taken on the spot, and painted with the greatest exactness and fidelity from drawings made at the same time: on the day the tomb was opened, the colours were found as fresh and vivid as they are here represented. In examining, however, this currous monument, its high antiquity ought not for a moment to be lost sight of, as it would scarcely be just or reasonable to compare the paintings, which have decorated its walls for nearly three thousand years, with the finer specimens of modern art. But this is only one of an immense number of excavations to be found in the neighbourhood, At the foot of the Libyan chain of mountains, is a tract of rocks, called Gournou, lying to the west of Thebes, and extending in length about two miles, which is hollowed out into chambers and galleries where the ancient inhabitants deposited their dead. No mines or catacombs in any part of the world can be compared with these astonishing places, the number and enormous extent of which, attest the vast population of a city, whose antiquity reaches far beyond all historical notice. For though the ruins of ‘Thebes afford the most complete evidence of the genius and amazing resources of the early Egyptians, no record enables us to form the slightest conjecture as to the date of its foundation; since its temples and obelisks had already begun to decay, when Menés, the first king of the country, commenced the building of Memphis. This latter, on the establishment of monarchy, became the capital of Egypt, but of the comparative greatness of the two cities, we may judge by the simple fact that the exact position of Memphis is now a matter of dispute, which the Members of the Institute, who accompanied the French expedition, were unable to determine; while Thebes, thouch ruined, has resisted, in a wonderful manner, the inroads otf time, of ignorance, and barbarity. when he describes it as having a hundred gates; yet Thebes, in its glory, filled the whole valley, resting on each chain of mountains, and the Nile flowed through the centre of a vast and populous city, which is estimated to have been thirty miles in circumference. And if it had greatly declined from its original splendour, long prior to the earliest notice of history, an ancient [Skt.] still says, that before the invasion of Cambyses, “‘ The sun had never shone on so magnificent a city.” The Persian conqueror, however, hastened its fall; pillaged its temples, and carried away the ornaments of gold, silver, and ivory, with which they were decorated. But even to this day, the remains of this wonderful place are so considerable, that M. Denon asserts, in his Travels in Egypt, it took him more than twenty minutes to ride at full gallop round the exterior of the single temple of Carnac. But it is not the object of this short description to dwell on the ruins of Thebes, of which it will be sufficient to mention that the most remarkable are the temples at Carnac and at Luxor, on the east side of the Nile. On the opposite bank are the temple of Gournou, partly buried in the sand, the Memnonium where anciently was the colossal statue of Osymandyas, and the two sitting gigantic figures, each fifty-two feet high, which remain in their original position. It was from the Memnonium that Mr. Belzoni brought the colossal bust of the young Memnon, as it has been called, now deposited in the British Museum. Such are some of the most striking monuments of the magnificence of the former inhabitants of Thebes; but the present natives of Gournou, the most independent of any of the Arabs in Egypt, and greatly superior to them all in cunning and deceit, live in the entrance of the caves, or ancient sepulchres mentioned above. Here, having made some partitions with earthen walls, they form habitations for themselves, as well as for their cows, camels, buffaloes, sheep, goats, and dogs. They cultivate qa small tract of land, extending from the rocks to the Nile; but even this is in part neglected, for they prefer to the labours of agriculture, the more profitable but disgusting employment of digging for mummies. Aware of the eagerness with which these articles are purchased by strangers, they make and arrange collections of them, and Mr. Belzoni has frequently seen in the dwellings of the Arabs,&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>Whiodorus Siculus. Every part of these rocks is cut out by art, in the form of large and small chambers, each of which has its separate entrance, and notwithstanding they are very close to each other, it is seldom that there is any interior communication between them. Some of them, though now much defaced, shew that they were originally of great magnificence, richly ornamented, and of surprising extent; but, in general, the sepaiksires at Gournou are the pits where the Arabs dig for mummies. It is scarcely possible by description to convey an adequate idea of these subterranean abodes, or of the strange and horrible figures with which they are filled. Most travellers are satisfied with entering the large hall, the gallery, and staircase; in fact, as far as they can conveniently proceed, but Mr. Belzoni frequently explored the inmost recesses of these extraordinary excavations. Of some of these tombs many persons could not withstand the suffocating air, which often occasions fainting. ‘‘ On entering the narrow passage,” says Mr.B., “which is roughly cut in the rock, and nearly filled up with sand and rubbish, a vast quantity of dust rises, so fine that it fills the throat and nostrils, and, together with the strong smell of the mummies, threatens suffocation. In some places there is not more than the vacancy of a foot left, which you must contrive to pass through ina creeping posture, on pointed and keen stones, that cut like fragments of glass. After getting through these passages, some of them 200 or 300 yards long, you generally find a more commodious spot, perhaps high enough to allow a sitting posture. But what a place of rest! surrounded by bodies, by heaps of mummies on every side, which, previous to my being accustomed to the sight, impressed me with horror. The blackness of the walls, the faint light given by the candles or torches for want of air, the different objects that surrounded me, looking at, and seeming to converse with each other, and the Arab guides, naked and covered with dust, themselves resembling living mummies, absolutely formed a scene that cannot be described. In such a situation I found myself several times, and when exhausted, fainting and nearly overcome, I sought a resting-place, and found one, my weight bore on the body of an Egyptian, and it crushed like a band-box. I naturally had recourse to my hands to sustain my weight, but they found no better support: so that I sunk altogether among the broken mummies, with a crash of bones, rags, and wooden cases, which raised such a dust as kept me motionless for a quarter of an hour, waiting till it subsided again. «Thus I proceeded from one cave to another, all full of mummies, more splendid construction ; but the sepulchres of the kings are in the sacred valley of Beban-el- Malook, which, beginning at Gournou, runs towards the west, and gradually turns due south. Another branch of the same valley runs two miles further to the westward, making five miles from the Nile to its extremity. At the bottom of the narrow valley of Beban-el-Malook, are openings cut in the solid rock ; which is a calcareous stone, of an extremely white colour. These entrances are generally surmounted with a bas relief, representing an oval, in which are sculptured, a scarabeus, or beetle, and the figure of a man with the head of ahawk. On each side of this emblem, are two figures in the act of adoration. Usual Entrance of a Tomb. In the time of Strabo, 47 such openings are said to have existed; which were considered as so many entrances to the tombs of Eeyptian kings. But there must be some mistake in this assertion, for it is not possible that so many could have been formed in this confined Imagine that the ancient Egyptians would make the entrance into such an immense and superb excavation, just under a torrent of water: but I had strone reasons to suppose, that there was a tomb in that place, from indications 1 had previously observed in my search of other sepulchres. The Arabs, who were accustomed to dig, were all of opinion, that nothing was to be found there; but I persisted in carrying on the work, and on the evening of the following day, we perceived the part of the rock that had been hewn and cut away. On the 18th, early in the morning, the task was resumed; and about noon the workmen reached the opening, which was 18 feet below the surface of the ground. When there was room enough for me to creep through a passage, that the earth had left under the ceiling of the first corridor, I perceived immediately, by the painting on the roof, and b the hieroglyphics in basso-relieve, that I had at length reached the entrance of alarge and magnificent tomb. I hastily passed along this corridor, and came to a staircase 23 feet long; at the foot of which, I entered another gallery, 37 feet 3 inches long, where my progress was suddenly arrested by a large pit, 30 feet deep, and 14 feet by&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>feet 3 inches wide. On the other side, and in front of me, [ observed a small aperture, 2 feet wide, and 2 feet 6 inches high; and at the bottom of the pit, a quantity of rubbish. A rope, fastened to a piece.of wood that was laid across the passage against the projections which formed a kind of door-way, appeared to have been used formerly for descending into the pit ; and from the small aperture on the opposite side, hung another, which reached the bottom, no doubt for the purpose of ascending. The wood, and rope fastened to it, crimbled to dust on being touched. At the bottom of the pit, were several pieces of wood, placed against the side of it, so as to assist the person who was to ascend, by means of the rope, into the aperture. It was not till the following day, that we contrived to make a bridge of two beams, and crossed the pit, when we discovered the little aperture to be an opening forced through a wall, that had entirely closed, what we afterwards found to be the entrance into magnificent halls and corridors beyond. The ancient Egyptians had closely shut it up, plastered the wall over, and painted it like the rest of the sides of the pit; so that but for the aperture, it would have been impossible to suppose that there was any further proceeding. Any one would have concluded, that the tomb ended with the pit. Besides, the pit served the purpose of receiving the rain-water, which might occasionally fall in the mountain, and thus kept out the damp from the figures of mummies, covered with asphaltum, to preserve them. In some of the rooms were lying about, statues of fine earth, baked, coloured blue, and strongly varnished ; in another part, were four wooden figures, standing erect, four feet high, with a circular hollow inside, as if intended to contain a roll of papyrus. The sarcophagus of oriental alabaster, was found in the centre of the hall, to which [ gave the name of the Saloon, without a cover, which had been removed and broken, and the body that had once occupied this superb coffin, had been carried away. We were not, therefore, the first who had profanely entered this mysterious mansion of the dead; though there is no doubt it had remained unom FF disturbed since the time of the invasion of the Persians *.&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>IT can never, however, be persuaded, continues the author, that the invading Persians, strangers as they must have been to the customs of the country, could have succeeded in opening it, unless they had been assisted by the treachery of some native guide, informed, probably by tradition, of the plan of its construction, and of the existence of the corridors and splendid halls beyond its apparent termination. That there was much mystery among the architects of Egypt, and that secrets of this nature were ended. down from father to son, and used for the purposes of deception and private emolument, we learn from the following amusing story related by Herodotus&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>Rhampsinitus,’’ says the historian, ‘‘ heaped together a far creater quantity of silver than any of the succeeding kings are said to have possessed, and being desirous tu secure his treasures, built an apartment of stone, which had one wall on the outside of the palace. This situation the architect made use of to deceive the king, and placed one of the stonesin so loose a manner, that a man might easily take it out. Some time after the building was finished, and the king had lodged his riches in the place, the architect, lying upon his death-bed, called his two sons, and acquainted them that he had contrived the king’s treasury insuch a manner, that they might always furnish themselves with the means of living plentifully; directing them to the place, and explaining all the particulars they were to observe in taking ont and putting in the stone; in a word, he told them, if they would follow his instructions, they might be the treasurers of all the king’s riches. The sons waited not long after the death of their father to put his counsel in execution, and went by night tothe palace; where, having found the place, they removed the stone without difficulty, and carried off a great quantity of silver. Rhampsinitus entering oue day into the treasury, and seeing his heaps much diminishec, fell into a greatsurprise: in regard he knew not whom to blame, having found all entire, and the apartment, in appearance, well secured, But after the king had two or three times successively visited his treasures, and always found them diminished, he ordered nets to be made, and spread about the vessels that contained his money. The thieves coming as before, one of them entered, and going to a vessel filled with silver, Was presently taken in the snare. Finding himself in this extremity, he immediately called his brother, and acquainting him with his misfortune, desired him to come in, and cut off his head, lest the whole intrigue should be discovered, and neither ef them escape with life. The brother, comprehending the reason of bis away the corpse of his brother; threatening, if he refused,to go to the king and let him know that he was the thief who hard robbed the treasury.” Herodotus goes on to relate how the brother succeeded, having made the guards drunk, in taking down the body in the dead of the night; and having, in derision, shaved all the guard on the right cheek, be laid the corpse upon one of his asses, and brought it home to his mother, according to her desire. The remainder of the story is still more curious, though perhaps a little improbable.—HeEropotus. £uterpe. EXPLANATION OF SOME OF THE HIEROGLYPHICS, THE MODEL, &amp;c. &amp;c. It would have been desirable, that the model of the whole Tomb should have been the first object to present itself to the eye of the spectator ; but since the local circumstances are such as to render that arrangement impracticable, it is recommended to begin with the examination of the farthest of the two chambers. This was the room in which Mr, B. found himself, after he had passed through the small aperture in the painted wall, spoken of before; and to this apartment he gave the name of the Entrance Hall. Its dimensions are 27 feet, 6 inches, by 25 feet, 10 inches ; and the pillars are 4 feet square. Immediately in front of the door, as you enter, is the finest painted group of the whole sepulchre, consisting of four figures, and representing the reception of some distinguished personage, by Osiris, the great divinity of the Egyptians. An explanation of the subject of this group, will serve as a specimen of the manner in which these curious pictures have been interpreted by the eminent scholar to whom he is indebted for the Appendix to the second edition of his Travels :— Osiris is seated on his throne of state, supported by pillars, or feet; he holds a hook in each hand, and in the left the flail also: King Psammis, with his name on his belt,&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>[Skt.]</p>
+<p>pay [Skt.] is presented to him by the Egyptian Apollo, Arueris, who has the head of a hawk. Behind Osiris, is a female figure, probably the Goddess Buto, with a cage anda bird over her head: according to the Egyptian mythology, she was the nurse of the children of Osiris and Isis. The dress of Osiris is almost entirely white, which, Plutarch says, was the usual colour of his attire, though sometimes it was black. The whole tablet is surmounted by the winged globe, accompanied by the inscription which is scarcely ever wanting when this tutelary genius is introduced, whose name seems to be indicated by a bent bar, with a hand, next in order, march four white men, with smaller beards and curled whiskers, bearing double spreading plumes in their heads, tattooed, and wearing robes, or mantles, spotted like the skins of wild beasts. Now Mr. B. is disposed to consider the red men as Egyptians, the black-bearded men as Jews, and the tattooed as Persians ; and these conjectures seem to accord remarkably well with the history of the times concerned: for Necho, the father of Psammis, whose tomb this is supposed to be, is known both from sacred history, and from Herodotus, to have had wars with the Jews, and with the Babylonians; and Herodotus mentions his expedition against the Ethiopians. So that this procession may very naturally be considered as consisting of captives made in his wars.—The passages in scripture, which illustrate this portion of history, will be found in the IL. Chronicles, chap. xxxv., ver. 20,21, 22, 93, 24; and chap. xxxvi., ver. 1, 2, 3,4; and in Jeremiah, chap, xxxvi. See also the 2d Book of Herodotus.—lIt is impossible to conceive any thing more striking than this agreement of sacred and profane history, with this remarkable representation in the catacomb. There is ample room for curiosity to indulge itself in conjecture, as to the import of the other pictures which adorn the pillars and the walls of the Entrance Hall. Heil of Becauties.—Returning into this chamber, where are two statues of granite, with lions’ heads, which Mr. B. brought from the temple situated behind the two colossi, in the plains ef Gournou; the chief subjects of the representations on its walls will be found to be the reception of Psammis by the principal divinities of the Egyptian mythology: he appears to be generally attended by the hawk-headed deity, Arueris ; and, in some places, is pre-senting offerings to Isis, or other female divinities; and is ultimately received by Osiris, clothed in white. Passage.—Tle principal tablets in the passage, are thus explained :— On the left, No.1, is Isis, in the form of a cow, adored by groups of figures. No.2, King Psammis is represented doing homage to a deity, considered to be a personification of Stability ; a pair of weeping eyes are inserted between the two lower plates, or bust, and the hands hold the hook and flail. Over the King, the hieroglyphics are interpreted, King Osiris, Dispenser of comforts to the Countries—Psammis the Powerful. Nos. 3and4. In these two tablets, the Goddess Buto is exhibited: she holds the King's right hand with her left, and with her right she presents to him a breastplate, which hangs round her neck, and which seems to be the Alethia, or Truth of Diodorus. No.5. Psammis is represented embracing a singular deity; over the King, is his name, followed by the epithet, Puleanian, or devoted to Phthah. No. 6. King Psammis, who is the principal figure of the catacomb, is represented sitting on a throne, or chair of state; his belt, or apron, is marked with his name. The vulture soaring over the King seems to represent some tutelary genius: it holds a ring, which, in other cases, serves for the support of plumes, or other honorary trophies. The altar before the figure is loaded with an offering of some substance, cut iute slices, and standing in a compact mass. THE MODEL. Witnovut enumerating the various dimensions of the different Halls and Passages of the Tomb, it will be sufficient to observe that the Model is constructed on a scale of one-sixth of the size of the original Sepulchre, No. 1. First Corridor. No. 2. Staircase. No. 3. Second Corridor. No. 4. Pit or Well; the position of the ancient ropes whiclr were found, and the bridge of two beams that was constructed, as well as the aperture which was enlarged and forced through the wall, will be observed. No. 5. The Entrance-hall; this is the farthest chamber represented below of its original dimensions. No. 6. The Room called the Drawing-room. From this apartment were taken the outlined figures to be seen opposite the cases containing the Egyptian Curiosities. From the Entrance-hall on the left, a large staircase descends into a corridor, and farther on is the other Chamber No. 7, represented below, called the Hall of Beauties. When standing in the centre of this Chamber, the traveller is surrounded by an assembly of Egyptian Gods and Goddesses. No. 8. Hall of Pillars. No. 9. Saloon, in the centre of which is the Sarcophagus of Oriental Alabaster, nine feet five inches long, and three feet seven inches wide; its thickness is only two inches, and it is semi-transparent when a light is placed in the inside. It is minutely sculptured within and without, with several hundred figures, which do not exceed two inches in height, and represent, it may be supposed, the whole of the funeral procession and ceremonies, relating to the deceased, united with several emblems, &amp;c. The substance of the Sarcophagus, is a stalactitical carbonate of lime, approaching in its nature to arragonite, but of inferior hardness, and slightly differing also in some other of its characters.&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="situation-and-discovery.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Situation and Discovery">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Situation and Discovery
+</div>
+</div>
+</a>
+<a href="../lib-b21015041-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

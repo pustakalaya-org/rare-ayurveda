@@ -1,0 +1,915 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda/rare-ayurveda/lib-b20997681-text/thirtieth-colloquy.html">
+<link rel="prev" href="twenty-ninth-colloquy.html">
+<link rel="next" href="thirty-first-colloquy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=7649619443"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>30. THIRTIETH COLLOQUY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#301-thirtieth-colloquy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+30. THIRTIETH COLLOQUY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Colloquies on the simples & drugs of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="colloquies-on-the-simples-and-drugs-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+COLLOQUIES ON THE SIMPLES AND DRUGS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dedication.html" class="md-nav__link">
+<span class="md-ellipsis">
+DEDICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ELEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TWELFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THIRTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. FOURTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. FIFTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SIXTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventeenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SEVENTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EIGHTEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nineteenth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. NINETEENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twentieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TWENTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TWENTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. TWENTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. TWENTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TWENTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TWENTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TWENTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. TWENTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. TWENTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. TWENTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+30. THIRTIETH COLLOQUY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="thirtieth-colloquy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+30. THIRTIETH COLLOQUY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#301-thirtieth-colloquy" class="md-nav__link">
+<span class="md-ellipsis">
+30.1 THIRTIETH COLLOQUY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="thirty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THIRTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THIRTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THIRTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THIRTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THIRTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THIRTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THIRTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THIRTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THIRTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fortieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. FORTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. FORTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. FORTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. FORTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. FORTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. FORTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. FORTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. FORTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. FORTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forty-ninth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. FORTY-NINTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fiftieth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. FIFTIETH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-first-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. FIFTY-FIRST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-second-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. FIFTY-SECOND COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-third-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. FIFTY-THIRD COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-fourth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. FIFTY-FOURTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-fifth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. FIFTY-FIFTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-sixth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. FIFTY-SIXTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-seventh-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. FIFTY-SEVENTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-eighth-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. FIFTY-EIGHTH COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-last-colloquy.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. THE LAST COLLOQUY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-persons.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PERSONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#301-thirtieth-colloquy" class="md-nav__link">
+<span class="md-ellipsis">
+30.1 THIRTIETH COLLOQUY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-30-thirtieth-colloquy">Chapter 30: THIRTIETH COLLOQUY<a class="headerlink" href="#chapter-30-thirtieth-colloquy" title="Permanent link">&para;</a></h1>
+<h2 id="301-thirtieth-colloquy">30.1 THIRTIETH COLLOQUY<a class="headerlink" href="#301-thirtieth-colloquy" title="Permanent link">&para;</a></h2>
+<p>INTENDED to ask you about the</p>
+<p>LinaLors,’ but I have not done so because it seemed to me that all that can be known about it has already been written.</p>
+<p>On the contrary, my dear Sir, it would be more true to say that little is known about it; yet not so little but that the tree has been seen by some Portuguese, or I should say a branch of it, and the whole tree by many of our slaves, as T will explain presently.</p>
+<p>Ruano</p>
+<p>Will you refer to what is said on the subject by Greek, Arabian, and Latin writers, and tell me where they are right Ve Aquilaria Agallocha, Roxb., growing in ‘Tenasserim, and on islands near Mergui, and in the valleys of Assam and Silhet. and the chief source of ‘ Aloes-wood,”<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">1</a></sup> and where wrong, and above all your own opinion, and what has come to your knowledge 4</p>
+<p>I say that you shall be served by me as regards what I know, although there can be no doubt about these simples or what relates to them.</p>
+<p>Ruano</p>
+<p>Galen, according to Serapiam, quoting the translation by Albatari,' states for what it is useful.</p>
+<p>The best modern authors all say that Galen does not mention this drug, and where he is otherwise quoted it is in books which falsely attribute statements to him, therefore this Grecian author may be left apart.</p>
+<p>Ruano</p>
+<p>Dioscorides calls it AGALoc, and says that it comes from India and Arabia and that it is sometimes used for incense.</p>
+<p>The true Lixaors is only found in these parts of India, and the land referred to by Dioscorides may be traced to Arabia for, as I have often mentioned, all the merchandize of that land goes by Gida, or Torso, or Ormuz to Cairo, Alexandria and Aleppo, and so to many other lands. If some is heard of in Arabia it is not this special Lixnanors, or if so it was adulterated. As to what Dioscorides says about its being used as incense, this cannot have been the statement of so grave an author. It would be less wrong to say that for want of Laixators they used incense. A quintal of incense is worth<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">2</a></sup> 1 cruzado and a half of the best, and it would be much cheaper in the land of Dioscorides. An avratel of the best aguila is worth 3 cruzados. Now judge whether this permutation of Dioscorides holds good.</p>
+<p>Rtcano</p>
+<p>It seems to me that in this you have much reason, for those which remain in Arabia ought not to be so dear as these.</p>
+<p>Do you know how far it is to come from India to Dofar. Caxem, Nael. or Barem ?!</p>
+<p>Ruano</p>
+<p>Let us examine Avicenna as an authority.</p>
+<p>OrTrA</p>
+<p>He gives two chapters—one, 742, to XILALOE ; another, 14, to AGALUGEM.</p>
+<p>Ruano</p>
+<p>How is that? Are there two medicines /</p>
+<p>No, there is only one; and he made two because he was doubtful, so that he explains better the second time than the first, and says that there was not more than one medicine. The names he gives in Chapter 742, when stating what lands they come from, are to be made out. ALMUDILUM may be presumed to mean Melinda, because in that land there is a black stick which sinks to the bottom in the water. Another, Avicenna says, is brought from Sofala. Now it is found in Encuama, and it is not inconvenient to call Sofala a region of India, for so we called it formerly. Another name is ALCAMERI which is Cape Comorin, a well-known promontory<sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">3</a></sup> called Cort by the ancients. Other names of LinaLors are ArsevuFr'! and ALBERL, another in the region of Catai and Seni, and others the derivations of which I confess I do not know.</p>
+<p>Rtano</p>
+<p>And what do you say of these parts? Do the true LINALOES come, or are they native here ?</p>
+<p>The true kind is not native. It is true that in the parts of Cape Comorin and Ceylon there is a plant that smells like it, which we called aguila brava; but the scent is that of other plants we have here. This plant was taken as an article of trade to Bengal under the name of aguila brava, but afterwards the Bengalis were undeceived and would no longer buy it. This plant is what they call ALCAMERI and ALSIFICASI at Cape Comorin and Ceylon. If these derivations do not satisfy you now, at another time they will seem good to you.</p>
+<p>Ruano</p>
+<p>Please me by saving whether it is from Catay or Seni ?</p>
+<p>Krom Cantam (most famous of all China) and Seni is Chincheo.</p>
+<p>RUANO</p>
+<p>Is the LixnaLokEs in that land ?</p>
+<p>Orr</p>
+<p>No. How many times have I told you that the Chinese who navigate those seas bring the good LinxaLors from Sumatra and Malacca, and the bad from Ceylon, buying it well and selling it. What they buy is very good. They<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">4</a></sup> take it to their country, for the LinaLors in China is an article of great price.</p>
+<p>Rtcano</p>
+<p>Avicenna also says that in boiling it, in the land where it grows, the plant loses its virtue. Tell me what you think of this, for many say it besides Avicenna.</p>
+<p>Nothing of the sort. It is not the custom to boil this wood, of this you may rest assured. Presently I will explain the way of selecting it and how it is treated, and here you can answer that the plant is not boiled.</p>
+<p>RUANO</p>
+<p>Serapio states this from Dioscorides, and I can well believe that it is true, for he says that it has a rind rather than bark, and that it has bitterness with styptic properties, and that it is brought from India and Arabia.</p>
+<p>This is not wholly true. They speak the truth when they say that it comes from India and Arabia, but it is not true that it grows in both those countries. It grows in India! and is brought to Arabia as merchandize. It is wrong to say that it has skin rather than bark, for it has bark like any other plant. But the scent is not good except that of the pith (what the Portuguese call cere’), but as the bark and wood become dry the scent gets stronger.</p>
+<p>RvANo</p>
+<p>There are many species of Linators Inpo, and it is said that some grow in an island called uma,’ which is better, being black and variegated. Then it is said that another kind comes from parts of India called Model, Sief, and Alcomori,‘<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">5</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">6</a></sup> from which places the journey by land takes three days, that the best is the kind that sinks in the water, and which does not burn when put in the fire.</p>
+<p>Orr</p>
+<p>Those names are very corrupt, and T confess to you that I do not know the interior very well. I cannot, therefore, criticise Serapio on this point, nor tell you whether he says well or ill. Tf by Fuma he means Sumatra he says well, but the derivation is very doubtful, and as to Model IT cannot tell what place he alludes to. «Alcomari and Sief are Cape Comorin and Ceylon, the voyage to them by sea taking three days, as he says. That this is right may be proved because those countries have a kind of Lixators which we call AGuILA Brava. And with this agua brava the Baneans are burnt when they die, these Baneans never cating anything that ‘an have died. ‘The Chinese, who bring Lixabors from Sumatra, touch at Ceylon and Cape Comorin, and when they sell it they would say whence it comes. Serapio also says that they bury it, and the sign that it is good is that it comes full of earth. This test may be applied to any fragrant wood. ‘The other statement is that besides this there is the abel brought from Sofala. It is not to be wondered at that the sticks from Sofala and Mozambique should be black, or that they make scented things from them, for it is said that combs and boards are so made. «As for the statements that they cut the branches and bury them for a year, that the earth does not injure them in the slightest degree, and that they come by the rivers, there is a certain amount of</p>
+<p>Nothing is said on'that point where I have been able to verify. ‘The Muhammadans do not speak of it; for neither Rasis, nor Avenrrois, nor Isac mention this plant except as to its uses, not as to whence it comes.</p>
+<p>Ruano</p>
+<p>Pliny says, according to Ruelio, that there are two places whence the casa comes; from the countries of the Nabateos and ‘Trogoloditas ; and that the merchants sell the aspaltum for it.</p>
+<p>Pliny does not make a good road in this. It may be that aspalto may have been adulterated and sold as linaloes. You do not suppose, as some do mistakenly, that aspalto is what we call betume judaico, for that is a cheap drug brought from the strait of Mecca, and sold here as pitch for ships.</p>
+<p>Ruano</p>
+<p>I also want to know this. Sepulveda, and the Friar who wrote Modus fauciendi and the author of De proprietatibus rerum says that it comes from the terrestrial paradise.</p>
+<p>I have never deserved to go to the terrestrial paradise. But I may say that the rivers which are said to come from the terrestrial paradise are far enough from where it grows, and that these authors have no excuse for repeating such a fable.</p>
+<p>RvuaNo</p>
+<p>A modern author is surprised that it should go to the bottom, when it is so light.</p>
+<p>257 S</p>
+<p>He is wrong, for the centre or core is quite light, and some of it floats on the water, being very good, and for tiis will cite other experiences and better proofs before we have done.</p>
+<p>Ruano</p>
+<p>The Italian Friars say that Avicenna is wrong in making two chapters for this drug when there ought to be only one, and they reprehend Savanerola for making a difference between vilaloes and lianaloes, there being really no difference, but one word being Greck and the other Latin. Savancrola does that in his fifth treatise, de euis.</p>
+<p>I do not want Friars as reprehenders except in the pulpit. I say that Avicenna makes two chapters, as of a thing that is not well known, and the second is more copious than the first. ‘To the first he gives the letter alif’ of the .Arabic alphabet, and to the last he gives another letter H(ayn), whence it may be deduced that when he got more information he wrote a fuller chapter. With regard to the fault found with Savanerola it should not be supposed that, though he was doubtful, he did not know that avlaloes and linaloes were the same. What he wrote was not from bad writing or forgetfulness, as often happens, for such a man would not err in a matter of importance.</p>
+<p>Ruano</p>
+<p>Sinforino says that he had never seen the true /naloes anywhere but at Liam in France.</p>
+<p>Come here, and pay well, and take it. To tell the truth the very good kind (which is called ca/ambac) is worth more in</p>
+<p>258 Malacca than here. Much comes from Malacca to this country, and is taken to Arabia, Turkey, Persia, and is used by the Moors and Gentios here. I will choose a sample for you to take to Castille, from the house of a merchant who has 10 quintals here, he to whom I gave the benjut de bonina the other day. When you want to go you will find the ships of Malacca at Cochin, and you can choose and buy them as you please.</p>
+<p>Rtano</p>
+<p>I kiss the hand of your worship for what you intend to give me so graciously, and for the advice vou have offered me. The Pandetario says that the best Lixavors is on the higher slopes of the mountains, either owing to the force of the winds, or the age to which the trees attain, or the long time since they have come from the river below. — It is also said that he falsified the plant, putting camalea in its place. So says Acacio Felici, that one of his species is from an island called in India Camar. and another Caemer, and a third Sares. I do not wish to repeat what he says about boiling it, because you have said that it is false.</p>
+<p>They do not grow on mountains, but in valleys; and they do not come by the rivers, or very few, for the best grow where they are and are brought by the river for sale, and sometimes by land, but the route by the river is most used, being the safest. For the tigers are very numerous in the woods, and are called rvezmdes. ‘The land where they grow may be Sumatra or Ceylon as I have said ; and the camalea is a false attribution, saving your reverence, for it is not in that land.</p>
+<p>Ruano</p>
+<p>Valerio Probo,’ a diligent writer, who has written some<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">7</a></sup> additions to Dioscorides, says that the worst and vilest kind is of Rhodes. Have you seen it ¢</p>
+<p>No, as you may see, nor are included in this genus the agaloco or Linaloes. It is well to know what is correct.</p>
+<p>Rvano</p>
+<p>Ruelio and Antonio Musa are writers, who being more modern and being persons having some knowledge of Portuguese navigation, should be more accurate.</p>
+<p>I well believe that they are more truthful, but I shall say what I say, and I say what I know.</p>
+<p>Ruano</p>
+<p>Well Ruelio says that the agaloco is nm our land, and that the first Grecian who called it “naloes was Aecio, I do not know why, and the whole company of physicians and druggists followed him. He says that Galen does not mention it, and that Paulo calls it lenho Indico. &lt;Aecio says that in the east it is principally found in the parts nearest the sun, also that it never has the scent until it has first been powdered with certain insects, then buried in the earth and pounded, and with rottenness the scent is attained. He adds that the natives break it in pieces and bury it, and when the scent comes they sell it to the merchants. There are four kinds, namely (Jndico the best known and most celebrated of all), the Safico (after a town called Sato), £f¢speon, and Higron. The</p>
+<p>In this he speaks correctly, and in saying that it is not known up to the present time he is right. But I say that it is now known in this land, and from this time it will be better known whence it comes,' and I will tell you how the scent is produced. Of the four kinds I only know one, namely that of India, and it may be that the other kinds are not really /inaloes, but only scented wood. I do not know and have not heard what fruit it bears, but the statement that it is not subject to becoming rotten cannot be entirely true. This plant powders very slowly in the pith (or core as we call it), so that in those parts it is less fsubject to decay. It is wrong to say that to make it into powder it is eaten by insects and that the scent then comes out. Afterwards he says that it is not subject to decay. From this it is to be understood that the core does not decay, and the second and other part next the bark does decay.</p>
+<p>Ruano</p>
+<p>Antonio Musa says many things in agreement with your views. He further says that your Portuguese find it in the forests, cut down the trees, and leave there until it decays, and that they are worth much in Sumatra whence they come, and that in spite of this much good “aloes does not come here, and when it is on the open hand the scent is strong, and that this is the kind called calambac taken to China and Canton, a very celebrated port, and that it is long before it burns when put in the fire.</p>
+<p>For the most part what he says is very true, but there are not a great many trees in the forests, for they are not numerous and it is dangerous to go there on account of the tigers.<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">8</a></sup></p>
+<p>THIRTIETH COLLOQUY must tell you that a great deal of the good kind comes to our hands through the captains of Malacca who navigate in those parts, if they wish to buy well. Here I will show you some of it.</p>
+<p>Ruano</p>
+<p>Now I would know the names in the different languages, and the appearance of the tree.'</p>
+<p>They call it AGaLvuGEM and Hatp in &lt;Arabic and the Guzeratis, and Deccanis Up which is nearly the cArabic. In Malay Garo, and the very fine kind CanamBac. The tree is like the olive, sometimes much larger. I do not know the fruit, as I have told vou, nor the flower, for I have not seen them, owing to the difficulty there is im procuring them. It would suffice if [ should see the leaves and branches brought from Malacca coming from higher up the river. They say that when it is cut there is no scent. But it is not necessary that it should decay before the scent comes out, as some say. You must know that the bark is thick, and that the scent is not there but in the core or pith, as it is called in the cork tree. When it decays outside there is a concentration on the pith and the grease of the plant and the scent becomes very strong, all the virtue centering on the inside. Owing to this, I say that it is necessary to decay first to produce the scent. When the plant is very dry the central part is better and the scent stronger because there is nothing to work against it. Persons who smell the plant presently say that it has a strong scent. Tor throughout the plant there is a difference in the wood. ‘The Malays clean the plant, which is a drawback when they bring it for sale.</p>
+<p>RvaNno</p>
+<p>Is the CaLamBac of the same species ?</p>
+<p>Allis one. The finest is called CanamBac and the others as I have said.</p>
+<p>Ruano</p>
+<p>How is the best kind known ?</p>
+<p>That which is very black with grey veins, and heavy with much oil in it, is the best. «As a test put it in the fire, and that which sweats most and has most grease is the best. Besides these points the Guzeratis and Deccanis require that it should be large, like a gem or a pearl, for they say that the largest have most virtue. That you may try this work T have taken this piece of CALAMBAC which they do not value much.</p>
+<p>Ruano</p>
+<p>Certainly I have not heard so much in all my life, and it surely seems to me to be good, and I well know that I owe much to you for it, and many thanks.</p>
+<p>What I wish you to know is that it has given me much trouble and some cost to acquire the little I know of this drug, and it gives me much satisfaction to know that you appreciate it.</p>
+<p>263 THIRTY-FIRST COLLOQU Y</p>
+<p>Rtano</p>
+<p><em>Scan pages 280–292 of the <a href="https://wellcomecollection.org/works/zcrmcdxr">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p280-1">
+<p>Lignaloes,” ** Eagle-wood,” or “ Calambac,” the Agalochi of the Arabs. A’ similar product is yielded by Alvexylon Agallochum, of the Leguminosae, and by Lecoecaria Agallochum, a Spurgewort. See p. 262.</p>
+<p>251&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>The name of the Arabian translator of Galen referred to in the Latin edition of Serapio( Brussels, 1531) occursin several forms: Athabarich, Albatarich, Atabari, Albatari.</p>
+<p>252&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>Ports in Arabia.</p>
+<p>253&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>A misprint. In Avicenna it is Ansar.</p>
+<p>Pot&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>India beyond the Ganges. * The core or heart of a tree.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>Fimua in Serapio. 4 Sief and Alkumeri in Serapio. truth in them, as I will explain presently. Ruano They also say that it has a red fruit like pepper. 256&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>Or Cordo. ‘* The errors of the press in the first edition are very numerous in this Colloquy ” (Portuguese Editor).</p>
+<p>259 Arabs say that its fruit is a red berry, smaller than pepper, which is called piperela, and the linaloes is not subject to rottenness. 260&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Count Ficalho thinks this statement of Orta rather audacious, for he did not himself know whence it came any more than the others.</p>
+<p>261 ‘The names by which Eagle-wood, or “ Aloes-wood,” is known in India are :— Sanskrit, agaru, meaning ** without weight"; Arabie, aya/igi; Persian, ayalurchi; Hindustani. agar; Telugu, krishna-agaru; and Malay, kalamba, See page 251. 262&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="twenty-ninth-colloquy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 29. TWENTY-NINTH COLLOQUY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+29. TWENTY-NINTH COLLOQUY
+</div>
+</div>
+</a>
+<a href="thirty-first-colloquy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 31. THIRTY-FIRST COLLOQUY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+31. THIRTY-FIRST COLLOQUY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
